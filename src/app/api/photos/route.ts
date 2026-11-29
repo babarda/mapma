@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import sharp from "sharp";
 
 import { getUserIdFromRequest } from "@/lib/auth";
-import { insertPhoto, listVerifiedPhotos } from "@/lib/db";
+import { insertPhoto, isAdmin, listVerifiedPhotos } from "@/lib/db";
 import { hasSupabase } from "@/lib/env";
 import { checkPublish, clientKey, recordPublish } from "@/lib/rateLimit";
 import { publishMetaSchema } from "@/lib/schemas";
@@ -28,8 +28,10 @@ export async function POST(req: Request) {
     }
 
     // Throttle publish bursts (>20 in a row) to protect curators and storage.
+    // Admins (curators bulk-loading archives) are exempt from the burst limit.
     const key = clientKey(req, userId);
-    const gate = checkPublish(key);
+    const admin = userId ? await isAdmin(userId) : false;
+    const gate = admin ? { allowed: true as const } : checkPublish(key);
     if (!gate.allowed) {
       return NextResponse.json(
         { error: gate.message, retryAfter: gate.retryAfter },

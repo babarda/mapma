@@ -20,6 +20,8 @@ export interface PhotoRow {
   ai_confidence: number | null;
   status: Photo["status"];
   uploader_id: string | null;
+  created_at?: string | null;
+  updated_at?: string | null;
   // Optional embedded profile from a PostgREST join
   // (`select("*, profiles:uploader_id(username)")`). A to-one relationship
   // returns an object or null, but we tolerate an array just in case.
@@ -57,5 +59,6 @@ export function rowToPhoto(r: PhotoRow): Photo {
     status: r.status,
     uploader: r.uploader_id,
     uploaderName: uploaderName(r),
+    updatedAt: r.updated_at ?? r.created_at ?? null,
   };
 }

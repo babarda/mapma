@@ -1,0 +1,49 @@
+import { getIndex } from "@/lib/archive";
+import { SITE_URL } from "@/lib/seo";
+
+// llms.txt: a plain summary of MAPMA for AI answer engines, built from the
+// live archive so every number is the current one.
+export const revalidate = 3600;
+
+export async function GET() {
+  const idx = await getIndex();
+  const years = idx.photos.map((p) => p.year).filter((y): y is number => y != null);
+  const from = years.length ? Math.min(...years) : "?";
+  const to = years.length ? Math.max(...years) : "?";
+  const link = (path: string) => `${SITE_URL}${path}`;
+
+  const lines: string[] = [
+    "# MAPMA, Morocco's Photographic Memory",
+    "",
+    `> MAPMA (mapma.org) is a collaborative archive of historical photographs of Morocco. Each photograph is dated, credited to its source and placed on an interactive map. The archive holds ${idx.photos.length} verified photographs, dated ${from} to ${to}, in ${idx.cities.length} cities and towns with their own page. Pages exist in English, French (/fr) and Arabic (/ar). Photo titles and descriptions are written in French.`,
+    "",
+    "Founded by Badr Abardazzou and Hubert Zalmata. Photographs come from contributors and collections, credited on each photo page.",
+    "",
+    "## Browse",
+    `- [Interactive map](${link("/")}): every photograph on a map of Morocco, filters by city, year, theme and subject`,
+    `- [Cities and towns](${link("/cities")})`,
+    `- [Decades](${link("/decades")})`,
+    `- [Themes](${link("/themes")})`,
+    `- [Places and subjects](${link("/topics")}): streets, squares, buildings`,
+    `- [Contributors](${link("/contributors")})`,
+    `- [About MAPMA](${link("/about")})`,
+    `- [How to contribute](${link("/contribute")})`,
+    "",
+    "## Cities",
+    ...idx.cities.map((h) => `- [${h.name}](${link(`/city/${h.slug}`)}): ${h.photos.length} photographs, ${h.from} to ${h.to}`),
+    "",
+    "## Decades",
+    ...idx.decades.map((h) => `- [${h.name}s](${link(`/decade/${h.slug}`)}): ${h.photos.length} photographs`),
+    "",
+    "## Most photographed places and subjects",
+    ...idx.topics.slice(0, 60).map((h) => `- [${h.name}](${link(`/topic/${h.slug}`)}): ${h.photos.length} photographs, ${h.from} to ${h.to}`),
+    "",
+    "## Optional",
+    `- [Sitemap](${link("/sitemap.xml")}): every photo page`,
+    "",
+  ];
+
+  return new Response(lines.join("\n"), {
+    headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" },
+  });
+}

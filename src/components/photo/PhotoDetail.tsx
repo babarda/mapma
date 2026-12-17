@@ -1,11 +1,12 @@
 "use client";
 
 import { useEffect } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { ChevronLeft, ChevronRight, MapPin, Tag, User, X } from "lucide-react";
 
 import type { Photo } from "@/lib/types";
 import Comments from "./Comments";
+import { localePath, photoPath } from "@/lib/seo";
 
 interface Props {
   photo: Photo;
@@ -32,6 +33,7 @@ export default function PhotoDetail({
   onSelectPublisher,
 }: Props) {
   const t = useTranslations("Photo");
+  const locale = useLocale();
   // Position within the gallery sequence, with wrap-around so the arrows always
   // move. Falls back gracefully if the photo isn't in the sequence.
   const idx = sequence.findIndex((p) => p.id === photo.id);
@@ -209,6 +211,12 @@ export default function PhotoDetail({
           >
             <MapPin className="h-4 w-4" /> {t("showOnMap")}
           </button>
+          <a
+            href={localePath(locale, photoPath(photo))}
+            className="ms-3 mt-4 inline-flex items-center text-sm text-sepia-700 underline-offset-2 hover:underline"
+          >
+            {t("openPage")}
+          </a>
 
           {/* Related from the same area */}
           {related.length > 0 && (

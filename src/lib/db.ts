@@ -1,12 +1,13 @@
 import "server-only";
 
 import { hasSupabaseAdmin } from "./env";
-import { getSupabaseAdmin } from "./supabase/server";
+import { getSupabaseAdmin, getSupabasePublicReader } from "./supabase/server";
 import { rowToPhoto, type PhotoRow } from "./photoRow";
 import { deleteImage, keyFromUrl } from "./storage";
 import type { AdminPhotoUpdate } from "./schemas";
 import type { Comment, Photo } from "./types";
 import { SAMPLE_PHOTOS } from "@/data/samplePhotos";
+import { canonicalizeCities } from "./seo";
 
 // PostgREST select that embeds the uploader's public display name.
 const PHOTO_SELECT = "*, profiles:uploader_id(username)";
@@ -58,19 +59,29 @@ async function writeLocal(photos: Photo[]): Promise<void> {
 // ---------------------------------------------------------------------------
 export async function listVerifiedPhotos(): Promise<Photo[]> {
   if (hasSupabaseAdmin) {
-    const sb = getSupabaseAdmin();
-    const { data, error } = await sb!
-      .from("photos")
-      .select(PHOTO_SELECT)
-      .eq("status", "verified")
-      .order("created_at", { ascending: false })
-      .limit(2000);
-    if (error) throw new Error(error.message);
-    return (data as PhotoRow[]).map(rowToPhoto);
+    const sb = getSupabasePublicReader();
+    // Supabase caps every response at 1,000 rows (max-rows), whatever
+    // .limit() says, so read in pages until a short page comes back.
+    // Before this loop the site showed 1,000 of 1,658 verified photos.
+    const PAGE = 1000;
+    const rows: PhotoRow[] = [];
+    for (let from = 0; ; from += PAGE) {
+      const { data, error } = await sb!
+        .from("photos")
+        .select(PHOTO_SELECT)
+        .eq("status", "verified")
+        .order("created_at", { ascending: false })
+        .order("id", { ascending: true })
+        .range(from, from + PAGE - 1);
+      if (error) throw new Error(error.message);
+      rows.push(...(data as PhotoRow[]));
+      if (!data || data.length < PAGE) break;
+    }
+    return canonicalizeCities(rows.map(rowToPhoto));
   }
   // Dev: built-in seed photos + anything published locally.
   const local = await readLocal();
-  return [...SAMPLE_PHOTOS, ...local];
+  return canonicalizeCities([...SAMPLE_PHOTOS, ...local]);
 }
 
 // All photos a contributor has submitted, any status, newest first. Uses the

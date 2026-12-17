@@ -1,0 +1,372 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Map as MapIcon } from "lucide-react";
+
+import { Link } from "@/i18n/navigation";
+import { getIndex, paginate, MIN_TOPIC, type ArchiveIndex, type Hub } from "@/lib/archive";
+import {
+  absoluteUrl,
+  alternatesFor,
+  decadeOf,
+  decadeSlug,
+  localePath,
+  photoPath,
+  slugify,
+} from "@/lib/seo";
+import {
+  Breadcrumbs,
+  HubList,
+  JsonLd,
+  Pager,
+  PageShell,
+  PhotoGrid,
+  SiteFooter,
+  SiteHeader,
+} from "./SiteChrome";
+
+export type HubKind = "city" | "decade" | "theme" | "topic" | "contributor";
+
+const KIND = {
+  city: { list: "cities", base: "/city/", index: "/cities", nav: "cities" },
+  decade: { list: "decades", base: "/decade/", index: "/decades", nav: "decades" },
+  theme: { list: "themes", base: "/theme/", index: "/themes", nav: "themes" },
+  topic: { list: "topics", base: "/topic/", index: "/topics", nav: "topics" },
+  contributor: { list: "contributors", base: "/contributor/", index: "/contributors", nav: "contributors" },
+} as const;
+
+type Tr = Awaited<ReturnType<typeof getTranslations>>;
+
+async function translators(locale: string) {
+  return {
+    t: await getTranslations({ locale, namespace: "Hub" }),
+    tn: await getTranslations({ locale, namespace: "Nav" }),
+    tcat: await getTranslations({ locale, namespace: "Categories" }),
+  };
+}
+
+function hubs(idx: ArchiveIndex, kind: HubKind): Hub[] {
+  return idx[KIND[kind].list];
+}
+
+/** Display name of a hub in the page language. */
+function displayName(kind: HubKind, h: Hub, t: Tr, tcat: Tr): string {
+  if (kind === "decade") return t("decadeLabel", { decade: Number(h.name) });
+  if (kind === "theme") return tcat(h.slug);
+  return h.name;
+}
+
+function citiesIn(photos: Hub["photos"]): number {
+  return new Set(photos.map((p) => p.city)).size;
+}
+
+function texts(kind: HubKind, h: Hub, t: Tr, tcat: Tr) {
+  const v = {
+    count: h.photos.length,
+    from: h.from ?? "?",
+    to: h.to ?? "?",
+  };
+  switch (kind) {
+    case "city":
+      return { title: t("cityTitle", { city: h.name }), intro: t("cityIntro", { ...v, city: h.name }) };
+    case "decade":
+      return {
+        title: t("decadeTitle", { decade: Number(h.name) }),
+        intro: t("decadeIntro", { ...v, cities: citiesIn(h.photos) }),
+      };
+    case "theme":
+      return {
+        title: t("themeTitle", { theme: tcat(h.slug) }),
+        intro: t("themeIntro", { ...v, theme: tcat(h.slug) }),
+      };
+    case "topic":
+      return { title: t("topicTitle", { topic: h.name }), intro: t("topicIntro", { ...v, topic: h.name }) };
+    case "contributor":
+      return {
+        title: t("contributorTitle", { name: h.name }),
+        intro: t("contributorIntro", { ...v, name: h.name }),
+      };
+  }
+}
+
+/** Map link pre-filtered on this hub (read by the home page). */
+function mapHref(kind: HubKind, h: Hub): string {
+  switch (kind) {
+    case "city":
+      return `/?city=${encodeURIComponent(h.name)}`;
+    case "decade":
+      return `/?from=${h.name}&to=${Number(h.name) + 9}`;
+    case "theme":
+      return `/?theme=${encodeURIComponent(h.name)}`;
+    case "topic":
+      return `/?tag=${encodeURIComponent(h.photos[0]?.tags.find((x) => slugify(x) === h.slug) ?? h.name)}`;
+    case "contributor":
+      return `/?q=${encodeURIComponent(h.name)}`;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Detail page (one city, decade, theme, subject or contributor)
+// ---------------------------------------------------------------------------
+export async function hubDetailMetadata(
+  kind: HubKind,
+  locale: string,
+  slug: string,
+  pageParam?: string | string[],
+): Promise<Metadata> {
+  const idx = await getIndex();
+  const h = hubs(idx, kind).find((x) => x.slug === slug);
+  if (!h) return {};
+  const { t, tcat } = await translators(locale);
+  const { title, intro } = texts(kind, h, t, tcat);
+  const { page } = paginate(h.photos, pageParam);
+  const path = `${KIND[kind].base}${slug}${page > 1 ? `?page=${page}` : ""}`;
+  return {
+    title: page > 1 ? `${title} (${t("page", { page, total: Math.ceil(h.photos.length / 48) })})` : title,
+    description: intro.length > 158 ? `${intro.slice(0, 155).replace(/\s+\S*$/, "")}...` : intro,
+    alternates: alternatesFor(locale, path),
+    openGraph: {
+      title,
+      description: intro,
+      url: absoluteUrl(locale, path),
+      images: h.photos[0] ? [{ url: h.photos[0].imageUrl, alt: h.photos[0].title }] : undefined,
+    },
+  };
+}
+
+export async function HubDetail({
+  kind,
+  locale,
+  slug,
+  pageParam,
+}: {
+  kind: HubKind;
+  locale: string;
+  slug: string;
+  pageParam?: string | string[];
+}) {
+  setRequestLocale(locale);
+  const idx = await getIndex();
+  const h = hubs(idx, kind).find((x) => x.slug === slug);
+  if (!h) notFound();
+  const { t, tn, tcat } = await translators(locale);
+  const { title, intro } = texts(kind, h, t, tcat);
+  const { page, total, items } = paginate(h.photos, pageParam);
+  const cfg = KIND[kind];
+
+  // Side facts: decades, cities and subjects inside this hub.
+  const decadeCounts = new Map<number, number>();
+  const cityCounts = new Map<string, number>();
+  const topicCounts = new Map<string, number>();
+  for (const p of h.photos) {
+    const d = decadeOf(p);
+    if (d != null) decadeCounts.set(d, (decadeCounts.get(d) ?? 0) + 1);
+    cityCounts.set(p.city, (cityCounts.get(p.city) ?? 0) + 1);
+    for (const tag of p.tags) {
+      const s = slugify(tag);
+      if (idx.topicSlugs.has(s) && !(kind === "topic" && s === h.slug)) {
+        topicCounts.set(s, (topicCounts.get(s) ?? 0) + 1);
+      }
+    }
+  }
+  const decadeLinks = Array.from(decadeCounts.entries())
+    .sort((a, b) => a[0] - b[0])
+    .filter(([d]) => idx.decades.some((x) => x.slug === decadeSlug(d)))
+    .map(([d, n]) => ({ href: `/decade/${decadeSlug(d)}`, name: t("decadeLabel", { decade: d }), count: n }));
+  const cityLinks = Array.from(cityCounts.entries())
+    .filter(([c]) => idx.citySlug.has(c))
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 12)
+    .map(([c, n]) => ({ href: `/city/${idx.citySlug.get(c)}`, name: c, count: n }));
+  const topicLinks = Array.from(topicCounts.entries())
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 18)
+    .map(([s, n]) => ({
+      href: `/topic/${s}`,
+      name: idx.topics.find((x) => x.slug === s)?.name ?? s,
+      count: n,
+    }));
+
+  const url = absoluteUrl(locale, `${cfg.base}${slug}`);
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": url,
+    url,
+    name: title,
+    description: intro,
+    isPartOf: { "@type": "WebSite", name: "MAPMA", url: "https://mapma.org/" },
+    ...(kind === "city"
+      ? { about: { "@type": "Place", name: h.name, address: { "@type": "PostalAddress", addressLocality: h.name, addressCountry: "MA" } } }
+      : {}),
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: h.photos.length,
+      itemListElement: items.slice(0, 24).map((p, i) => ({
+        "@type": "ListItem",
+        position: (page - 1) * 48 + i + 1,
+        url: absoluteUrl(locale, photoPath(p)),
+        name: p.title,
+      })),
+    },
+  };
+
+  return (
+    <>
+      <SiteHeader locale={locale} active={cfg.nav} />
+      <PageShell>
+        <Breadcrumbs
+          locale={locale}
+          items={[
+            { name: tn("home"), href: "/" },
+            { name: tn(cfg.nav), href: cfg.index },
+            { name: displayName(kind, h, t, tcat) },
+          ]}
+        />
+        <h1 className="mt-4 font-display text-3xl leading-tight text-ink sm:text-4xl">{title}</h1>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink/75">{intro}</p>
+        <a
+          href={`${localePath(locale, "/")}${mapHref(kind, h).slice(1)}`}
+          className="mt-4 inline-flex items-center gap-2 rounded-full bg-sepia-700 px-4 py-2 text-sm font-medium text-parchment transition hover:bg-sepia-800"
+        >
+          <MapIcon className="h-4 w-4" /> {t("seeOnMap")}
+        </a>
+
+        <div className="mt-8">
+          <PhotoGrid photos={items} eager={8} />
+          <Pager locale={locale} basePath={`${cfg.base}${slug}`} page={page} total={total} />
+        </div>
+
+        <div className="mt-12 grid gap-10 lg:grid-cols-3">
+          {kind !== "decade" && decadeLinks.length > 1 && (
+            <section>
+              <h2 className="font-display text-xl text-ink">{t("byDecade")}</h2>
+              <div className="mt-3">
+                <HubList items={decadeLinks} />
+              </div>
+            </section>
+          )}
+          {kind !== "city" && cityLinks.length > 0 && (
+            <section>
+              <h2 className="font-display text-xl text-ink">{t("inCities")}</h2>
+              <div className="mt-3">
+                <HubList items={cityLinks} />
+              </div>
+            </section>
+          )}
+          {topicLinks.length > 0 && (
+            <section className="lg:col-span-2">
+              <h2 className="font-display text-xl text-ink">{t("topTopics")}</h2>
+              <div className="mt-3">
+                <HubList items={topicLinks} />
+              </div>
+            </section>
+          )}
+        </div>
+      </PageShell>
+      <SiteFooter locale={locale} />
+      <JsonLd data={ld} />
+    </>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Index pages (/cities, /decades, /themes, /topics, /contributors)
+// ---------------------------------------------------------------------------
+async function indexTexts(kind: HubKind, idx: ArchiveIndex, t: Tr) {
+  const years = idx.photos.map((p) => p.year).filter((y): y is number => y != null);
+  const from = years.length ? Math.min(...years) : "?";
+  const to = years.length ? Math.max(...years) : "?";
+  switch (kind) {
+    case "city":
+      return {
+        title: t("citiesTitle"),
+        intro: t("citiesIntro", { count: idx.photos.length, cities: idx.cities.length }),
+      };
+    case "decade":
+      return { title: t("decadesTitle"), intro: t("decadesIntro", { from, to }) };
+    case "theme":
+      return { title: t("themesTitle"), intro: t("themesIntro") };
+    case "topic":
+      return { title: t("topicsTitle"), intro: t("topicsIntro", { min: MIN_TOPIC }) };
+    case "contributor":
+      return { title: t("contributorsTitle"), intro: t("contributorsIntro") };
+  }
+}
+
+export async function hubIndexMetadata(kind: HubKind, locale: string): Promise<Metadata> {
+  const idx = await getIndex();
+  const { t } = await translators(locale);
+  const { title, intro } = await indexTexts(kind, idx, t);
+  return {
+    title,
+    description: intro,
+    alternates: alternatesFor(locale, KIND[kind].index),
+    openGraph: { title, description: intro, url: absoluteUrl(locale, KIND[kind].index) },
+  };
+}
+
+export async function HubIndex({ kind, locale }: { kind: HubKind; locale: string }) {
+  setRequestLocale(locale);
+  const idx = await getIndex();
+  const { t, tn, tcat } = await translators(locale);
+  const { title, intro } = await indexTexts(kind, idx, t);
+  const cfg = KIND[kind];
+  const list = hubs(idx, kind);
+  const items = list.map((h) => ({
+    href: `${cfg.base}${h.slug}`,
+    name: displayName(kind, h, t, tcat),
+    count: h.photos.length,
+  }));
+
+  // A cover photo per hub for the first 12 (largest) entries.
+  const covers = list.slice(0, kind === "decade" ? 20 : 12).map((h) => ({ h, p: h.photos[Math.floor(h.photos.length / 2)] }));
+
+  return (
+    <>
+      <SiteHeader locale={locale} active={cfg.nav} />
+      <PageShell>
+        <Breadcrumbs locale={locale} items={[{ name: tn("home"), href: "/" }, { name: tn(cfg.nav) }]} />
+        <h1 className="mt-4 font-display text-3xl leading-tight text-ink sm:text-4xl">{title}</h1>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink/75">{intro}</p>
+
+        <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+          {covers.map(({ h, p }, i) => (
+            <li key={h.slug}>
+              <Link
+                href={`${cfg.base}${h.slug}`}
+                className="group block overflow-hidden rounded-lg border border-sepia-200 bg-white shadow-frame transition hover:border-sepia-400"
+              >
+                {p && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={p.thumbnailUrl}
+                    alt={p.title}
+                    loading={i < 8 ? "eager" : "lazy"}
+                    className="aspect-[4/3] w-full object-cover"
+                  />
+                )}
+                <span className="flex items-baseline justify-between gap-2 px-3 py-2">
+                  <span className="font-display text-base text-ink">{displayName(kind, h, t, tcat)}</span>
+                  <span className="text-xs tabular-nums text-sepia-600">{h.photos.length}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        {items.length > covers.length && (
+          <section className="mt-10">
+            <h2 className="font-display text-xl text-ink">
+              {kind === "city" ? t("allCities") : kind === "topic" ? t("allTopics") : title}
+            </h2>
+            <div className="mt-3">
+              <HubList items={items} />
+            </div>
+          </section>
+        )}
+      </PageShell>
+      <SiteFooter locale={locale} />
+    </>
+  );
+}

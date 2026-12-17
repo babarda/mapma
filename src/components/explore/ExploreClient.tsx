@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import {
@@ -20,6 +20,7 @@ import type { Category, Photo } from "@/lib/types";
 import { CATEGORIES } from "@/lib/types";
 import { YEAR_MAX, YEAR_MIN } from "@/data/samplePhotos";
 import { cn } from "@/lib/utils";
+import { categoryKey, localePath, photoIdPrefix, photoPath } from "@/lib/seo";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 import { authEnabled, useUser } from "@/lib/useUser";
 import Logo from "@/components/Logo";
@@ -46,9 +47,23 @@ type View = "map" | "gallery";
 export default function ExploreClient({ photos }: Props) {
   const t = useTranslations("Home");
   const tc = useTranslations("Common");
+  const tn = useTranslations("Nav");
+  const tcat = useTranslations("Categories");
+  const locale = useLocale();
   const { user } = useUser();
+
+  // Timeline bounds from the archive itself (the oldest photos are 1830s).
+  const { yearMin, yearMax } = useMemo(() => {
+    const ys = photos.map((p) => p.year).filter((y): y is number => y != null);
+    if (ys.length === 0) return { yearMin: YEAR_MIN, yearMax: YEAR_MAX };
+    return {
+      yearMin: Math.floor(Math.min(...ys) / 10) * 10,
+      yearMax: Math.max(...ys),
+    };
+  }, [photos]);
+
   const [query, setQuery] = useState("");
-  const [range, setRange] = useState({ from: YEAR_MIN, to: YEAR_MAX });
+  const [range, setRange] = useState({ from: yearMin, to: yearMax });
   const [activeCategories, setActiveCategories] = useState<Set<Category>>(new Set());
   const [city, setCity] = useState("");
   const [tag, setTag] = useState("");
@@ -61,6 +76,74 @@ export default function ExploreClient({ photos }: Props) {
 
   const [menuOpen, setMenuOpen] = useState(false);
   const [filtersOpen, setFiltersOpen] = useState(false);
+
+  // ---- Photo pop-up with its own URL ----
+  // Opening a photo pushes /photo/<slug> so it can be shared, bookmarked and
+  // counted; the browser back button closes it.
+  const pushedRef = useRef(false);
+
+  const openDetail = useCallback(
+    (p: Photo) => {
+      const url = localePath(locale, photoPath(p));
+      if (pushedRef.current) window.history.replaceState(window.history.state, "", url);
+      else {
+        window.history.pushState(window.history.state, "", url);
+        pushedRef.current = true;
+      }
+      setDetailPhoto(p);
+    },
+    [locale],
+  );
+
+  const closeDetail = useCallback(() => {
+    setDetailPhoto(null);
+    if (pushedRef.current) {
+      pushedRef.current = false;
+      window.history.back();
+    }
+  }, []);
+
+  useEffect(() => {
+    const onPop = () => {
+      const m = window.location.pathname.match(/\/photo\/([^/]+)$/);
+      const prefix = m ? photoIdPrefix(m[1]) : null;
+      const p = prefix ? photos.find((x) => x.id.toLowerCase().startsWith(prefix)) : undefined;
+      pushedRef.current = Boolean(p);
+      setDetailPhoto(p ?? null);
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [photos]);
+
+  // Links from city, decade, theme and subject pages land here pre-filtered:
+  // ?city= ?tag= ?theme= ?from=&to= ?q= and ?photo=<8 hex> (focus on the map).
+  useEffect(() => {
+    const sp = new URLSearchParams(window.location.search);
+    const c = sp.get("city");
+    if (c) setCity(c);
+    const tg = sp.get("tag");
+    if (tg) setTag(tg);
+    const q = sp.get("q");
+    if (q) setQuery(q);
+    const th = sp.get("theme");
+    if (th) {
+      const cat = CATEGORIES.find((x) => categoryKey(x) === categoryKey(th));
+      if (cat) setActiveCategories(new Set([cat]));
+    }
+    const f = Number(sp.get("from"));
+    const to = Number(sp.get("to"));
+    if (f || to) {
+      const from = f && f >= yearMin ? f : yearMin;
+      setRange({ from, to: to && to <= yearMax ? Math.max(to, from) : yearMax });
+    }
+    const ph = sp.get("photo");
+    if (ph) {
+      const p = photos.find((x) => x.id.toLowerCase().startsWith(ph.toLowerCase()));
+      if (p) setFocus({ photo: p, nonce: 1 });
+    }
+    // Read once on arrival only.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   // Distinct values for the browse dropdowns.
   const cities = useMemo(
@@ -138,7 +221,7 @@ export default function ExploreClient({ photos }: Props) {
   }
 
   function showOnMap(photo: Photo) {
-    setDetailPhoto(null);
+    closeDetail();
     setView("map");
     setFocus((f) => ({ photo, nonce: (f?.nonce ?? 0) + 1 }));
   }
@@ -152,13 +235,25 @@ export default function ExploreClient({ photos }: Props) {
 
   function browseBy(setter: (v: string) => void, value: string) {
     setter(value);
-    setDetailPhoto(null);
+    closeDetail();
     setView("gallery");
   }
 
   // ---- Reusable nav links ----
   const navLinks = (
     <>
+      <Link href="/cities" className="text-sepia-700 hover:text-sepia-900">
+        {tn("cities")}
+      </Link>
+      <Link href="/decades" className="text-sepia-700 hover:text-sepia-900">
+        {tn("decades")}
+      </Link>
+      <Link href="/themes" className="text-sepia-700 hover:text-sepia-900">
+        {tn("themes")}
+      </Link>
+      <Link href="/topics" className="text-sepia-700 hover:text-sepia-900">
+        {tn("topics")}
+      </Link>
       <Link href="/about" className="text-sepia-700 hover:text-sepia-900">
         {tc("about")}
       </Link>
@@ -204,7 +299,7 @@ export default function ExploreClient({ photos }: Props) {
         {/* Top bar */}
         <div className="flex items-start justify-between gap-3 px-4 pt-4 sm:px-6">
           <Link href="/" aria-label="MAPMA home" className="shrink-0">
-            <Logo size={28} tagline />
+            <Logo size={28} tagline taglineText={t("tagline")} />
           </Link>
           {/* Desktop nav */}
           <nav className="hidden min-w-0 flex-wrap items-center justify-end gap-x-3 gap-y-1 text-xs lg:flex">
@@ -231,15 +326,46 @@ export default function ExploreClient({ photos }: Props) {
           </nav>
         )}
 
-        {/* Hero — desktop only, to keep the map prominent on phones */}
-        <div className="hidden px-6 pt-4 lg:block">
-          <h2 className="font-display text-2xl leading-tight text-ink">
+        {/* Hero: short on phones so the map stays visible, full on desktop */}
+        <div className="px-4 pt-3 sm:px-6 lg:pt-4">
+          <h1 className="font-display text-lg leading-tight text-ink lg:text-2xl">
             {t("heroTitle")}
-          </h2>
-          <p className="mt-2 text-sm leading-relaxed text-ink/70">
+          </h1>
+          <p className="mt-1 text-xs leading-relaxed text-ink/70 lg:hidden">{t("heroShort")}</p>
+          <p className="mt-2 hidden text-sm leading-relaxed text-ink/70 lg:block">
             {t("heroBody")}
           </p>
         </div>
+
+        {/* Phones: a strip of real photo links, so a first visit sees photos */}
+        {filtered.length > 0 && (
+          <ul
+            aria-label={t("recent")}
+            className="flex gap-2 overflow-x-auto px-4 pt-3 sm:px-6 lg:hidden"
+          >
+            {filtered.slice(0, 10).map((p) => (
+              <li key={p.id} className="shrink-0">
+                <a
+                  href={localePath(locale, photoPath(p))}
+                  onClick={(e) => {
+                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+                    e.preventDefault();
+                    openDetail(p);
+                  }}
+                  className="block w-24 overflow-hidden rounded-md border border-sepia-200 bg-white"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={p.thumbnailUrl}
+                    alt={p.year ? `${p.title}, ${p.year}` : p.title}
+                    loading="lazy"
+                    className="aspect-[4/3] w-full object-cover"
+                  />
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
 
         {/* Controls */}
         <div className="flex flex-col gap-3 p-4 sm:px-6 lg:pt-4">
@@ -346,7 +472,7 @@ export default function ExploreClient({ photos }: Props) {
                         : "bg-sepia-100 text-sepia-700 hover:bg-sepia-200",
                     )}
                   >
-                    {c}
+                    {tcat(categoryKey(c))}
                   </button>
                 );
               })}
@@ -354,8 +480,8 @@ export default function ExploreClient({ photos }: Props) {
 
             {/* Timeline */}
             <TimelineFilter
-              min={YEAR_MIN}
-              max={YEAR_MAX}
+              min={yearMin}
+              max={yearMax}
               from={range.from}
               to={range.to}
               onChange={setRange}
@@ -380,7 +506,7 @@ export default function ExploreClient({ photos }: Props) {
         {featuredPhoto && (
           <div className="mt-auto hidden p-6 pt-2 lg:block">
             <figure className="overflow-hidden rounded-lg border border-sepia-200 bg-white shadow-frame">
-              <button onClick={() => setDetailPhoto(featuredPhoto)} className="block w-full">
+              <button onClick={() => openDetail(featuredPhoto)} className="block w-full">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={featuredPhoto.imageUrl}
@@ -419,7 +545,7 @@ export default function ExploreClient({ photos }: Props) {
           <div className="h-full w-full overflow-hidden rounded-xl border border-sepia-300 shadow-frame">
             <MoroccoMap
               photos={filtered}
-              onOpenDetail={setDetailPhoto}
+              onOpenDetail={openDetail}
               onSelectPhoto={syncFeatured}
               focusPhoto={focus?.photo ?? null}
               focusNonce={focus?.nonce ?? 0}
@@ -428,7 +554,7 @@ export default function ExploreClient({ photos }: Props) {
         </div>
         {view === "gallery" && (
           <div className="absolute inset-0 bg-parchment">
-            <GalleryGrid photos={filtered} onOpen={setDetailPhoto} />
+            <GalleryGrid photos={filtered} onOpen={openDetail} />
           </div>
         )}
       </main>
@@ -439,9 +565,9 @@ export default function ExploreClient({ photos }: Props) {
           photo={detailPhoto}
           all={photos}
           sequence={filtered}
-          onClose={() => setDetailPhoto(null)}
+          onClose={closeDetail}
           onShowOnMap={showOnMap}
-          onOpenPhoto={setDetailPhoto}
+          onOpenPhoto={openDetail}
           onSelectCity={(c) => browseBy(setCity, c)}
           onSelectTag={(t) => browseBy(setTag, t)}
           onSelectPublisher={(n) => browseBy(setPublisher, n)}

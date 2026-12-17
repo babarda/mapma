@@ -1,0 +1,186 @@
+"""Adds the navigation, hub, photo page and category strings to messages/*.json.
+Idempotent: existing keys are overwritten with these values, other keys kept.
+Usage: py -3 scripts/add_seo_messages.py"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+NEW = {
+    "en": {
+        "Nav": {"map": "Map", "cities": "Cities", "decades": "Decades", "themes": "Themes",
+                "topics": "Subjects", "contributors": "Contributors", "home": "Home",
+                "browse": "Browse the archive"},
+        "Home": {"timeline": "Timeline", "from": "From", "to": "To",
+                 "tagline": "Morocco's Photographic Memory",
+                 "heroShort": "Historical photographs of Morocco, placed on the map.",
+                 "recent": "From the archive"},
+        "Categories": {"architecture": "Architecture", "daily-life": "Daily life", "markets": "Markets",
+                       "railways": "Railways", "ports": "Ports", "colonial-era": "Colonial era",
+                       "independence-era": "Independence era", "amazigh-heritage": "Amazigh heritage",
+                       "jewish-heritage": "Jewish heritage", "cinema": "Cinema",
+                       "transportation": "Transportation", "family-archives": "Family archives"},
+        "Hub": {
+            "photos": "{count, plural, one {# photograph} other {# photographs}}",
+            "years": "{from} to {to}",
+            "decadeLabel": "{decade}s",
+            "page": "Page {page} of {total}",
+            "prev": "Previous",
+            "next": "Next",
+            "seeOnMap": "Open the map",
+            "citiesTitle": "Cities and towns",
+            "citiesIntro": "MAPMA holds {count} historical photographs of Morocco in {cities} cities and towns. Pick a place to see its photographs in date order.",
+            "cityTitle": "Old photographs of {city}",
+            "cityIntro": "MAPMA holds {count} historical photographs of {city}, dated {from} to {to}. They are listed below from the oldest to the most recent; each one opens its own page with the date, the source and its place on the map.",
+            "decadesTitle": "Morocco decade by decade",
+            "decadesIntro": "The archive covers {from} to {to}. Pick a decade to see the photographs taken in those years.",
+            "decadeTitle": "Morocco in the {decade}s",
+            "decadeIntro": "{count} photographs taken between {from} and {to}, in {cities} places across Morocco.",
+            "themesTitle": "Themes",
+            "themesIntro": "Every photograph carries one or more themes: architecture, daily life, ports, transport and more.",
+            "themeTitle": "{theme}: historical photographs of Morocco",
+            "themeIntro": "{count} photographs on the theme {theme}, dated {from} to {to}.",
+            "topicsTitle": "Places and subjects",
+            "topicsIntro": "Streets, squares, buildings and subjects that appear in at least {min} photographs.",
+            "topicTitle": "{topic}: old photographs",
+            "topicIntro": "{count} photographs of {topic}, dated {from} to {to}.",
+            "contributorsTitle": "Contributors",
+            "contributorsIntro": "The people and collections who shared these photographs with MAPMA.",
+            "contributorTitle": "Photographs shared by {name}",
+            "contributorIntro": "{name} shared {count} photographs with MAPMA, dated {from} to {to}.",
+            "inCities": "Cities",
+            "byDecade": "By decade",
+            "topTopics": "Most photographed places and subjects",
+            "allCities": "All cities",
+            "allTopics": "All places and subjects"
+        },
+        "PhotoPage": {
+            "date": "Date", "place": "Place", "decade": "Decade", "themes": "Themes",
+            "subjects": "Places and subjects", "sharedBy": "Shared by", "source": "Source",
+            "onMap": "See it on the map", "earlier": "Earlier photograph", "later": "Later photograph",
+            "related": "More photographs of {city}", "sameSubject": "More of {topic}",
+            "allOf": "All photographs of {city}", "metaFallback": "Historical photograph of {city}{year}, from the MAPMA archive of Morocco."
+        },
+        "Photo": {"openPage": "Photo page"}
+    },
+    "fr": {
+        "Nav": {"map": "Carte", "cities": "Villes", "decades": "Décennies", "themes": "Thèmes",
+                "topics": "Lieux et sujets", "contributors": "Contributeurs", "home": "Accueil",
+                "browse": "Parcourir les archives"},
+        "Home": {"timeline": "Chronologie", "from": "De", "to": "À",
+                 "tagline": "La mémoire photographique du Maroc",
+                 "heroShort": "Photographies anciennes du Maroc, placées sur la carte.",
+                 "recent": "Dans les archives"},
+        "Categories": {"architecture": "Architecture", "daily-life": "Vie quotidienne", "markets": "Marchés",
+                       "railways": "Chemins de fer", "ports": "Ports", "colonial-era": "Époque coloniale",
+                       "independence-era": "Indépendance", "amazigh-heritage": "Patrimoine amazigh",
+                       "jewish-heritage": "Patrimoine juif", "cinema": "Cinéma",
+                       "transportation": "Transports", "family-archives": "Archives familiales"},
+        "Hub": {
+            "photos": "{count, plural, one {# photographie} other {# photographies}}",
+            "years": "{from} à {to}",
+            "decadeLabel": "années {decade}",
+            "page": "Page {page} sur {total}",
+            "prev": "Précédent",
+            "next": "Suivant",
+            "seeOnMap": "Ouvrir la carte",
+            "citiesTitle": "Villes et localités",
+            "citiesIntro": "MAPMA réunit {count} photographies anciennes du Maroc dans {cities} villes et localités. Choisissez un lieu pour voir ses photographies par date.",
+            "cityTitle": "Photos anciennes de {city}",
+            "cityIntro": "MAPMA réunit {count} photographies anciennes de {city}, datées de {from} à {to}. Elles sont classées de la plus ancienne à la plus récente ; chacune a sa propre page avec la date, la source et sa place sur la carte.",
+            "decadesTitle": "Le Maroc décennie par décennie",
+            "decadesIntro": "Les archives couvrent la période de {from} à {to}. Choisissez une décennie pour voir les photographies de ces années.",
+            "decadeTitle": "Le Maroc dans les années {decade}",
+            "decadeIntro": "{count} photographies prises entre {from} et {to}, dans {cities} lieux du Maroc.",
+            "themesTitle": "Thèmes",
+            "themesIntro": "Chaque photographie porte un ou plusieurs thèmes : architecture, vie quotidienne, ports, transports et d'autres.",
+            "themeTitle": "{theme} : photographies anciennes du Maroc",
+            "themeIntro": "{count} photographies sur le thème {theme}, datées de {from} à {to}.",
+            "topicsTitle": "Lieux et sujets",
+            "topicsIntro": "Rues, places, bâtiments et sujets présents sur au moins {min} photographies.",
+            "topicTitle": "{topic} : photos anciennes",
+            "topicIntro": "{count} photographies de {topic}, datées de {from} à {to}.",
+            "contributorsTitle": "Contributeurs",
+            "contributorsIntro": "Les personnes et collections qui ont partagé ces photographies avec MAPMA.",
+            "contributorTitle": "Photographies partagées par {name}",
+            "contributorIntro": "{name} a partagé {count} photographies avec MAPMA, datées de {from} à {to}.",
+            "inCities": "Villes",
+            "byDecade": "Par décennie",
+            "topTopics": "Lieux et sujets les plus photographiés",
+            "allCities": "Toutes les villes",
+            "allTopics": "Tous les lieux et sujets"
+        },
+        "PhotoPage": {
+            "date": "Date", "place": "Lieu", "decade": "Décennie", "themes": "Thèmes",
+            "subjects": "Lieux et sujets", "sharedBy": "Partagée par", "source": "Source",
+            "onMap": "Voir sur la carte", "earlier": "Photographie précédente", "later": "Photographie suivante",
+            "related": "Autres photographies de {city}", "sameSubject": "Autres vues : {topic}",
+            "allOf": "Toutes les photographies de {city}", "metaFallback": "Photographie ancienne de {city}{year}, dans les archives MAPMA du Maroc."
+        },
+        "Photo": {"openPage": "Page de la photo"}
+    },
+    "ar": {
+        "Nav": {"map": "الخريطة", "cities": "المدن", "decades": "العقود", "themes": "المواضيع",
+                "topics": "أماكن ومواضيع", "contributors": "المساهمون", "home": "الرئيسية",
+                "browse": "تصفح الأرشيف"},
+        "Home": {"timeline": "الخط الزمني", "from": "من", "to": "إلى",
+                 "tagline": "الذاكرة الفوتوغرافية للمغرب",
+                 "heroShort": "صور تاريخية من المغرب، موضوعة على الخريطة.",
+                 "recent": "من الأرشيف"},
+        "Categories": {"architecture": "العمارة", "daily-life": "الحياة اليومية", "markets": "الأسواق",
+                       "railways": "السكك الحديدية", "ports": "الموانئ", "colonial-era": "الحقبة الاستعمارية",
+                       "independence-era": "حقبة الاستقلال", "amazigh-heritage": "التراث الأمازيغي",
+                       "jewish-heritage": "التراث اليهودي", "cinema": "السينما",
+                       "transportation": "النقل", "family-archives": "أرشيف العائلات"},
+        "Hub": {
+            "photos": "{count, plural, one {صورة واحدة} two {صورتان} few {# صور} many {# صورة} other {# صورة}}",
+            "years": "{from} إلى {to}",
+            "decadeLabel": "عقد {decade}",
+            "page": "الصفحة {page} من {total}",
+            "prev": "السابق",
+            "next": "التالي",
+            "seeOnMap": "افتح الخريطة",
+            "citiesTitle": "المدن والبلدات",
+            "citiesIntro": "يضم مابما {count} صورة تاريخية من المغرب في {cities} مدينة وبلدة. اختر مكانًا لرؤية صوره مرتبة حسب التاريخ.",
+            "cityTitle": "صور قديمة من {city}",
+            "cityIntro": "يضم مابما {count} صورة تاريخية من {city}، مؤرخة من {from} إلى {to}. وهي مرتبة من الأقدم إلى الأحدث، ولكل صورة صفحتها الخاصة بالتاريخ والمصدر وموقعها على الخريطة.",
+            "decadesTitle": "المغرب عقدًا بعد عقد",
+            "decadesIntro": "يغطي الأرشيف الفترة من {from} إلى {to}. اختر عقدًا لرؤية الصور الملتقطة في تلك السنوات.",
+            "decadeTitle": "المغرب في عقد {decade}",
+            "decadeIntro": "{count} صورة التقطت بين {from} و{to} في {cities} مكانًا في المغرب.",
+            "themesTitle": "المواضيع",
+            "themesIntro": "تحمل كل صورة موضوعًا أو أكثر: العمارة، الحياة اليومية، الموانئ، النقل وغيرها.",
+            "themeTitle": "{theme}: صور تاريخية من المغرب",
+            "themeIntro": "{count} صورة في موضوع {theme}، مؤرخة من {from} إلى {to}.",
+            "topicsTitle": "أماكن ومواضيع",
+            "topicsIntro": "شوارع وساحات ومبانٍ ومواضيع تظهر في {min} صور على الأقل.",
+            "topicTitle": "{topic}: صور قديمة",
+            "topicIntro": "{count} صورة لـ {topic}، مؤرخة من {from} إلى {to}.",
+            "contributorsTitle": "المساهمون",
+            "contributorsIntro": "الأشخاص والمجموعات الذين شاركوا هذه الصور مع مابما.",
+            "contributorTitle": "صور شاركها {name}",
+            "contributorIntro": "شارك {name} {count} صورة مع مابما، مؤرخة من {from} إلى {to}.",
+            "inCities": "المدن",
+            "byDecade": "حسب العقد",
+            "topTopics": "الأماكن والمواضيع الأكثر تصويرًا",
+            "allCities": "كل المدن",
+            "allTopics": "كل الأماكن والمواضيع"
+        },
+        "PhotoPage": {
+            "date": "التاريخ", "place": "المكان", "decade": "العقد", "themes": "المواضيع",
+            "subjects": "أماكن ومواضيع", "sharedBy": "شاركها", "source": "المصدر",
+            "onMap": "شاهدها على الخريطة", "earlier": "الصورة السابقة", "later": "الصورة التالية",
+            "related": "صور أخرى من {city}", "sameSubject": "صور أخرى: {topic}",
+            "allOf": "كل صور {city}", "metaFallback": "صورة تاريخية من {city}{year}، من أرشيف مابما للمغرب."
+        },
+        "Photo": {"openPage": "صفحة الصورة"}
+    },
+}
+
+for loc, add in NEW.items():
+    f = ROOT / "messages" / f"{loc}.json"
+    data = json.loads(f.read_text(encoding="utf-8"))
+    for ns, keys in add.items():
+        data.setdefault(ns, {}).update(keys)
+    f.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(loc, "ok", sum(len(v) for v in add.values()), "keys")

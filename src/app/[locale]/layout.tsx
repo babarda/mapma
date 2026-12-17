@@ -21,7 +21,7 @@ const body = Inter({
 });
 
 // Arabic-capable face for RTL rendering (the Latin display/body fonts don't
-// cover Arabic glyphs). Applied via CSS when dir="rtl" — see globals.css.
+// cover Arabic glyphs). Applied via CSS when dir="rtl", see globals.css.
 const arabic = Noto_Naskh_Arabic({
   subsets: ["arabic"],
   variable: "--font-arabic",
@@ -34,20 +34,20 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   metadataBase: new URL("https://mapma.org"),
   title: {
-    default: "MAPMA — Morocco's Photographic Memory",
-    template: "%s — MAPMA",
+    default: "MAPMA, Morocco's Photographic Memory",
+    template: "%s | MAPMA",
   },
   description: DESCRIPTION,
   openGraph: {
     type: "website",
     siteName: "MAPMA",
     url: "https://mapma.org",
-    title: "MAPMA — Morocco's Photographic Memory",
+    title: "MAPMA, Morocco's Photographic Memory",
     description: DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "MAPMA — Morocco's Photographic Memory",
+    title: "MAPMA, Morocco's Photographic Memory",
     description: DESCRIPTION,
   },
 };
@@ -69,7 +69,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   // Pass the catalog explicitly so Client Components (e.g. ExploreClient) can
-  // resolve translations — without this they render raw message keys.
+  // resolve translations; without this they render raw message keys.
   const messages = await getMessages();
   const dir = locale === "ar" ? "rtl" : "ltr";
 

@@ -1,9 +1,10 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { MapPin } from "lucide-react";
 
 import type { Photo } from "@/lib/types";
+import { localePath, photoPath } from "@/lib/seo";
 
 interface Props {
   photos: Photo[];
@@ -14,6 +15,7 @@ interface Props {
 // the full detail view (with related photos + comments).
 export default function GalleryGrid({ photos, onOpen }: Props) {
   const t = useTranslations("Gallery");
+  const locale = useLocale();
   if (photos.length === 0) {
     return (
       <div className="flex h-full items-center justify-center p-8 text-center text-sm text-ink/50">
@@ -26,9 +28,14 @@ export default function GalleryGrid({ photos, onOpen }: Props) {
     <div className="h-full overflow-y-auto p-3 sm:p-4">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
         {photos.map((p) => (
-          <button
+          <a
             key={p.id}
-            onClick={() => onOpen(p)}
+            href={localePath(locale, photoPath(p))}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+              e.preventDefault();
+              onOpen(p);
+            }}
             className="group flex flex-col overflow-hidden rounded-lg border border-sepia-200 bg-white text-left shadow-frame transition hover:border-sepia-300"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -58,7 +65,7 @@ export default function GalleryGrid({ photos, onOpen }: Props) {
                 </span>
               )}
             </div>
-          </button>
+          </a>
         ))}
       </div>
     </div>

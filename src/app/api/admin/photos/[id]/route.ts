@@ -1,3 +1,4 @@
+import { revalidateTag } from "next/cache";
 import { NextResponse } from "next/server";
 
 import { getUserIdFromRequest } from "@/lib/auth";
@@ -34,6 +35,7 @@ export async function PATCH(
       );
     }
     const photo = await updatePhotoAdmin(params.id, parsed.data);
+    revalidateTag("photos");
     return NextResponse.json({ photo });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Failed to update photo";
@@ -51,6 +53,7 @@ export async function DELETE(
 
   try {
     await deletePhotoById(params.id);
+    revalidateTag("photos");
     return NextResponse.json({ ok: true });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Failed to delete photo";

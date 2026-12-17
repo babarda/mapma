@@ -28,7 +28,13 @@
     "filterTag": "Étiquette : {value}",
     "filterBy": "Par : {value}",
     "back": "précédent",
-    "next": "suivant"
+    "next": "suivant",
+    "timeline": "Chronologie",
+    "from": "De",
+    "to": "À",
+    "tagline": "La mémoire photographique du Maroc",
+    "heroShort": "Photographies anciennes du Maroc, placées sur la carte.",
+    "recent": "Dans les archives"
   },
   "Gallery": {
     "empty": "Aucune photographie ne correspond à vos filtres. Essayez d'effacer la recherche ou d'élargir les années."
@@ -43,7 +49,8 @@
     "source": "Source : {source}",
     "viewDetails": "Voir les détails et commentaires",
     "prevPhoto": "Photo précédente",
-    "nextPhoto": "Photo suivante"
+    "nextPhoto": "Photo suivante",
+    "openPage": "Page de la photo"
   },
   "Comments": {
     "title": "Commentaires",
@@ -224,5 +231,79 @@
     "visionTitle": "Notre vision",
     "visionP1": "Nous croyons que préserver les photographies historiques ne consiste pas seulement à protéger des images. Il s'agit de préserver des histoires, des lieux, des identités, des traditions, des souvenirs et les innombrables expériences humaines qui ont façonné le Maroc au fil du temps.",
     "visionP2": "Ensemble, nous pouvons bâtir une archive vivante qui relie le passé aux générations futures."
+  },
+  "Nav": {
+    "map": "Carte",
+    "cities": "Villes",
+    "decades": "Décennies",
+    "themes": "Thèmes",
+    "topics": "Lieux et sujets",
+    "contributors": "Contributeurs",
+    "home": "Accueil",
+    "browse": "Parcourir les archives"
+  },
+  "Categories": {
+    "architecture": "Architecture",
+    "daily-life": "Vie quotidienne",
+    "markets": "Marchés",
+    "railways": "Chemins de fer",
+    "ports": "Ports",
+    "colonial-era": "Époque coloniale",
+    "independence-era": "Indépendance",
+    "amazigh-heritage": "Patrimoine amazigh",
+    "jewish-heritage": "Patrimoine juif",
+    "cinema": "Cinéma",
+    "transportation": "Transports",
+    "family-archives": "Archives familiales"
+  },
+  "Hub": {
+    "photos": "{count, plural, one {# photographie} other {# photographies}}",
+    "years": "{from} à {to}",
+    "decadeLabel": "années {decade}",
+    "page": "Page {page} sur {total}",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "seeOnMap": "Ouvrir la carte",
+    "citiesTitle": "Villes et localités",
+    "citiesIntro": "MAPMA réunit {count} photographies anciennes du Maroc dans {cities} villes et localités. Choisissez un lieu pour voir ses photographies par date.",
+    "cityTitle": "Photos anciennes de {city}",
+    "cityIntro": "MAPMA réunit {count} photographies anciennes de {city}, datées de {from} à {to}. Elles sont classées de la plus ancienne à la plus récente ; chacune a sa propre page avec la date, la source et sa place sur la carte.",
+    "decadesTitle": "Le Maroc décennie par décennie",
+    "decadesIntro": "Les archives couvrent la période de {from} à {to}. Choisissez une décennie pour voir les photographies de ces années.",
+    "decadeTitle": "Le Maroc dans les années {decade}",
+    "decadeIntro": "{count} photographies prises entre {from} et {to}, dans {cities} lieux du Maroc.",
+    "themesTitle": "Thèmes",
+    "themesIntro": "Chaque photographie porte un ou plusieurs thèmes : architecture, vie quotidienne, ports, transports et d'autres.",
+    "themeTitle": "{theme} : photographies anciennes du Maroc",
+    "themeIntro": "{count} photographies sur le thème {theme}, datées de {from} à {to}.",
+    "topicsTitle": "Lieux et sujets",
+    "topicsIntro": "Rues, places, bâtiments et sujets présents sur au moins {min} photographies.",
+    "topicTitle": "{topic} : photos anciennes",
+    "topicIntro": "{count} photographies de {topic}, datées de {from} à {to}.",
+    "contributorsTitle": "Contributeurs",
+    "contributorsIntro": "Les personnes et collections qui ont partagé ces photographies avec MAPMA.",
+    "contributorTitle": "Photographies partagées par {name}",
+    "contributorIntro": "{name} a partagé {count} photographies avec MAPMA, datées de {from} à {to}.",
+    "inCities": "Villes",
+    "byDecade": "Par décennie",
+    "topTopics": "Lieux et sujets les plus photographiés",
+    "allCities": "Toutes les villes",
+    "allTopics": "Tous les lieux et sujets"
+  },
+  "PhotoPage": {
+    "date": "Date",
+    "place": "Lieu",
+    "decade": "Décennie",
+    "themes": "Thèmes",
+    "subjects": "Lieux et sujets",
+    "sharedBy": "Partagée par",
+    "source": "Source",
+    "onMap": "Voir sur la carte",
+    "earlier": "Photographie précédente",
+    "later": "Photographie suivante",
+    "related": "Autres photographies de {city}",
+    "sameSubject": "Autres vues : {topic}",
+    "allOf": "Toutes les photographies de {city}",
+    "metaFallback": "Photographie ancienne de {city}{year}, dans les archives MAPMA du Maroc."
   }
 }

@@ -5,13 +5,15 @@ interface LogoProps {
   size?: number;
   /** Show the "Morocco's photographic memory" tagline beneath. */
   tagline?: boolean;
+  /** Tagline in the page language; English when not given. */
+  taglineText?: string;
   className?: string;
 }
 
-// MAPMA wordmark — "MAP" bold + "MA" regular, set in the display serif to read
+// MAPMA wordmark: "MAP" bold + "MA" regular, set in the display serif to read
 // like a heritage/academic institute mark. The "M" emblem lives only in the
 // browser-tab favicon (src/app/icon.svg), not in the page UI.
-export default function Logo({ size = 30, tagline = false, className }: LogoProps) {
+export default function Logo({ size = 30, tagline = false, taglineText, className }: LogoProps) {
   return (
     <span className={cn("inline-flex flex-col leading-none", className)}>
       <span
@@ -23,7 +25,7 @@ export default function Logo({ size = 30, tagline = false, className }: LogoProp
       </span>
       {tagline && (
         <span className="mt-1 text-[0.6rem] uppercase tracking-[0.22em] text-sepia-600">
-          Morocco&apos;s Photographic Memory
+          {taglineText ?? "Morocco's Photographic Memory"}
         </span>
       )}
     </span>

@@ -46,6 +46,8 @@ export interface Photo {
   uploader: string | null;
   /** Public display name of the contributor (profiles.username), or null. */
   uploaderName: string | null;
+  /** ISO timestamp of the last change (sitemap lastmod), when known. */
+  updatedAt?: string | null;
 }
 
 export interface Comment {

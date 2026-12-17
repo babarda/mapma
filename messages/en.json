@@ -28,7 +28,13 @@
     "filterTag": "Tag: {value}",
     "filterBy": "By: {value}",
     "back": "back",
-    "next": "next"
+    "next": "next",
+    "timeline": "Timeline",
+    "from": "From",
+    "to": "To",
+    "tagline": "Morocco's Photographic Memory",
+    "heroShort": "Historical photographs of Morocco, placed on the map.",
+    "recent": "From the archive"
   },
   "Gallery": {
     "empty": "No photographs match your filters yet. Try clearing the search or widening the years."
@@ -43,7 +49,8 @@
     "source": "Source: {source}",
     "viewDetails": "View details & comments",
     "prevPhoto": "Previous photo",
-    "nextPhoto": "Next photo"
+    "nextPhoto": "Next photo",
+    "openPage": "Photo page"
   },
   "Comments": {
     "title": "Comments",
@@ -224,5 +231,79 @@
     "visionTitle": "Our Vision",
     "visionP1": "We believe that preserving historical photographs is not only about protecting images. It is about preserving stories, places, identities, traditions, memories, and the countless human experiences that have shaped Morocco through time.",
     "visionP2": "Together, we can build a living archive that connects the past with future generations."
+  },
+  "Nav": {
+    "map": "Map",
+    "cities": "Cities",
+    "decades": "Decades",
+    "themes": "Themes",
+    "topics": "Subjects",
+    "contributors": "Contributors",
+    "home": "Home",
+    "browse": "Browse the archive"
+  },
+  "Categories": {
+    "architecture": "Architecture",
+    "daily-life": "Daily life",
+    "markets": "Markets",
+    "railways": "Railways",
+    "ports": "Ports",
+    "colonial-era": "Colonial era",
+    "independence-era": "Independence era",
+    "amazigh-heritage": "Amazigh heritage",
+    "jewish-heritage": "Jewish heritage",
+    "cinema": "Cinema",
+    "transportation": "Transportation",
+    "family-archives": "Family archives"
+  },
+  "Hub": {
+    "photos": "{count, plural, one {# photograph} other {# photographs}}",
+    "years": "{from} to {to}",
+    "decadeLabel": "{decade}s",
+    "page": "Page {page} of {total}",
+    "prev": "Previous",
+    "next": "Next",
+    "seeOnMap": "Open the map",
+    "citiesTitle": "Cities and towns",
+    "citiesIntro": "MAPMA holds {count} historical photographs of Morocco in {cities} cities and towns. Pick a place to see its photographs in date order.",
+    "cityTitle": "Old photographs of {city}",
+    "cityIntro": "MAPMA holds {count} historical photographs of {city}, dated {from} to {to}. They are listed below from the oldest to the most recent; each one opens its own page with the date, the source and its place on the map.",
+    "decadesTitle": "Morocco decade by decade",
+    "decadesIntro": "The archive covers {from} to {to}. Pick a decade to see the photographs taken in those years.",
+    "decadeTitle": "Morocco in the {decade}s",
+    "decadeIntro": "{count} photographs taken between {from} and {to}, in {cities} places across Morocco.",
+    "themesTitle": "Themes",
+    "themesIntro": "Every photograph carries one or more themes: architecture, daily life, ports, transport and more.",
+    "themeTitle": "{theme}: historical photographs of Morocco",
+    "themeIntro": "{count} photographs on the theme {theme}, dated {from} to {to}.",
+    "topicsTitle": "Places and subjects",
+    "topicsIntro": "Streets, squares, buildings and subjects that appear in at least {min} photographs.",
+    "topicTitle": "{topic}: old photographs",
+    "topicIntro": "{count} photographs of {topic}, dated {from} to {to}.",
+    "contributorsTitle": "Contributors",
+    "contributorsIntro": "The people and collections who shared these photographs with MAPMA.",
+    "contributorTitle": "Photographs shared by {name}",
+    "contributorIntro": "{name} shared {count} photographs with MAPMA, dated {from} to {to}.",
+    "inCities": "Cities",
+    "byDecade": "By decade",
+    "topTopics": "Most photographed places and subjects",
+    "allCities": "All cities",
+    "allTopics": "All places and subjects"
+  },
+  "PhotoPage": {
+    "date": "Date",
+    "place": "Place",
+    "decade": "Decade",
+    "themes": "Themes",
+    "subjects": "Places and subjects",
+    "sharedBy": "Shared by",
+    "source": "Source",
+    "onMap": "See it on the map",
+    "earlier": "Earlier photograph",
+    "later": "Later photograph",
+    "related": "More photographs of {city}",
+    "sameSubject": "More of {topic}",
+    "allOf": "All photographs of {city}",
+    "metaFallback": "Historical photograph of {city}{year}, from the MAPMA archive of Morocco."
   }
 }

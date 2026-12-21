@@ -57,7 +57,64 @@ async function writeLocal(photos: Photo[]): Promise<void> {
 // ---------------------------------------------------------------------------
 // Public API
 // ---------------------------------------------------------------------------
+// Supabase egress guard (21 Dec 2026). The verified archive is 2.2 MB, above
+// the 2 MB Next.js Data Cache limit, so every page render and crawler hit read
+// it again from Supabase (23,500 REST calls on 20 Dec, free quota blown). The
+// archive now lives as one JSON snapshot on R2 (free egress). Supabase is read
+// only when the snapshot is missing or older than 6 h. Writes drop it.
+const SNAPSHOT_KEY = "archive/verified-photos.json";
+const SNAPSHOT_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+const MEMO_MS = 5 * 60 * 1000;
+let memo: { at: number; photos: Photo[] } | null = null;
+
+async function readSnapshot(): Promise<Photo[] | null> {
+  const base = process.env.R2_PUBLIC_URL;
+  if (!base) return null;
+  // Minute bucket in the query: a CDN copy is never more than 1 min stale.
+  const url = `${base.replace(/\/$/, "")}/${SNAPSHOT_KEY}?m=${Math.floor(Date.now() / 60000)}`;
+  try {
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) return null;
+    const body = (await res.json()) as { at: number; photos: Photo[] };
+    if (!body?.photos || Date.now() - body.at > SNAPSHOT_MAX_AGE_MS) return null;
+    return body.photos;
+  } catch {
+    return null;
+  }
+}
+
+/** Drop the R2 snapshot and the in-memory copy; the next read rebuilds it. */
+export async function invalidateArchiveSnapshot(): Promise<void> {
+  memo = null;
+  try {
+    await deleteImage(SNAPSHOT_KEY);
+  } catch {
+    /* absent: nothing to drop */
+  }
+}
+
 export async function listVerifiedPhotos(): Promise<Photo[]> {
+  if (!hasSupabaseAdmin) return readVerifiedFromDb();
+  if (memo && Date.now() - memo.at < MEMO_MS) return memo.photos;
+  let photos = await readSnapshot();
+  if (!photos) {
+    photos = await readVerifiedFromDb();
+    try {
+      const { putImage } = await import("./storage");
+      await putImage(
+        SNAPSHOT_KEY,
+        Buffer.from(JSON.stringify({ at: Date.now(), photos })),
+        "application/json",
+      );
+    } catch {
+      /* R2 write failed: serve the DB read, retry next time */
+    }
+  }
+  memo = { at: Date.now(), photos };
+  return photos;
+}
+
+async function readVerifiedFromDb(): Promise<Photo[]> {
   if (hasSupabaseAdmin) {
     const sb = getSupabasePublicReader();
     // Supabase caps every response at 1,000 rows (max-rows), whatever

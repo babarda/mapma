@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import sharp from "sharp";
 
 import { getUserIdFromRequest } from "@/lib/auth";
-import { insertPhoto, isAdmin, listVerifiedPhotos } from "@/lib/db";
+import { insertPhoto, invalidateArchiveSnapshot, isAdmin, listVerifiedPhotos } from "@/lib/db";
 import { hasSupabase } from "@/lib/env";
 import { checkPublish, clientKey, recordPublish } from "@/lib/rateLimit";
 import { publishMetaSchema } from "@/lib/schemas";
@@ -97,6 +97,8 @@ export async function POST(req: Request) {
       aiConfidence: meta.aiConfidence,
       uploaderId: userId,
     });
+    await invalidateArchiveSnapshot();
+    await invalidateArchiveSnapshot();
 
     recordPublish(key);
     return NextResponse.json({ photo });

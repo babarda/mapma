@@ -2,7 +2,7 @@ import { revalidateTag } from "next/cache";
 import { NextResponse } from "next/server";
 
 import { getUserIdFromRequest } from "@/lib/auth";
-import { deletePhotoById, isAdmin, updatePhotoAdmin } from "@/lib/db";
+import { deletePhotoById, invalidateArchiveSnapshot, isAdmin, updatePhotoAdmin } from "@/lib/db";
 import { adminPhotoUpdateSchema } from "@/lib/schemas";
 
 export const runtime = "nodejs";
@@ -35,6 +35,7 @@ export async function PATCH(
       );
     }
     const photo = await updatePhotoAdmin(params.id, parsed.data);
+    await invalidateArchiveSnapshot();
     revalidateTag("photos");
     return NextResponse.json({ photo });
   } catch (err) {
@@ -53,6 +54,7 @@ export async function DELETE(
 
   try {
     await deletePhotoById(params.id);
+    await invalidateArchiveSnapshot();
     revalidateTag("photos");
     return NextResponse.json({ ok: true });
   } catch (err) {

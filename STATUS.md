@@ -1,4 +1,13 @@
-## NOW / NEXT (2026-12-23 20:30) REPAIR AND FULL REBUILD LIVE, NOTHING RUNNING
+## NOW / NEXT (2026-12-24 01:00) ALL FUNCTIONS TESTED LIVE, ONE FULL REBUILD LEFT
+- Live: pages of e7a3f30c, functions of d400f5f1 (23 Dec 21:17). Rollback: d00a0800, e7a3f30c, c06bacf6. check_api.py 51 of 51 on 24 Dec.
+- Tested live, signed in, on one test photo now deleted: display name, upload, edit and save, comment, delete. After the delete: photo page 404, both images 404, comments empty, out of /api/photos, listed in /api/photo-changes removed. Site back to 1,736 public photos.
+- Fixed live: unknown photo id answers 404 (signed-in case not replayed), deleted photo leaves the map, uploads accept JPEG, PNG and WebP only (filter tested on real first bytes, not by a live SVG upload).
+- Committed, NOT live until a full rebuild: "Loading map" and error page in French and Arabic; map pop-up cut at the bottom on short screens (MoroccoMap popupDrop, anchor bottom, type check only, not seen on screen yet).
+- Rebuild: starts by itself when the charger is in (log AppData/Local/mapma-build/rebuild_1224.log), build only. Then look at /fr?photo=<id> on a short window, then publish with pages_direct_upload.py --branch main --dir out --functions-dir functions.
+- Automatic rebuild on GitHub: deploy.yml is on main and stops green without secrets. Needs CF_PAGES_TOKEN (Cloudflare, Pages Edit) and a GITHUB_TOKEN (babarda/mapma, Secrets write) in .secrets, both created by Badr. The PLE-Harness GitHub token gets 403.
+- Push from here: git push https://babarda@github.com/babarda/mapma.git (plain push opens a sign-in window).
+
+## (earlier, 2026-12-23 20:30) REPAIR AND FULL REBUILD LIVE, NOTHING RUNNING
 - Live: deployment e7a3f30c (23 Dec 18:50), 1,714 photo pages. check_api.py 51 of 51, page sample 116 of 116. Rollback: c06bacf6, eb33c21c, fd338df5.
 - The temporary 12:12 hotfix is gone, the source fix is live. New photos show on the map without a rebuild (1,734 on 23 Dec evening); their own pages need one.
 - Seen on screen: map, search, gallery, photo window in French, phone width 375 px, visitors page, admin photo list.

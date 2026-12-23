@@ -76,6 +76,14 @@ function ClusterThumb({
   );
 }
 
+// How far below the middle of the map a photo's point goes, so its popup (about
+// 450 px tall with a full description, opening upward) fits above it. On a
+// short map the point goes as low as it can while staying visible.
+function popupDrop(mapHeight: number): number {
+  const half = mapHeight / 2;
+  return Math.max(0, Math.min(half - 16, Math.max(mapHeight * 0.22, 460 - half)));
+}
+
 export default function MoroccoMap({
   photos,
   onOpenDetail,
@@ -157,7 +165,7 @@ export default function MoroccoMap({
       const map = mapRef.current?.getMap();
       if (!map) return;
       const point = map.project([photo.lng, photo.lat]);
-      point.y -= map.getContainer().clientHeight * 0.22;
+      point.y -= popupDrop(map.getContainer().clientHeight);
       const center = map.unproject(point);
       map.easeTo({ center, duration: 400 });
     },
@@ -175,7 +183,7 @@ export default function MoroccoMap({
       center: [focusPhoto.lng, focusPhoto.lat],
       zoom: Math.max(map.getZoom(), 13),
       // Same room above the point as openPhoto, or the popup is cut off.
-      offset: [0, map.getContainer().clientHeight * 0.22],
+      offset: [0, popupDrop(map.getContainer().clientHeight)],
       duration: 700,
     });
   }, [focusPhoto]);
@@ -260,6 +268,7 @@ export default function MoroccoMap({
         <Popup
           longitude={selected.lng}
           latitude={selected.lat}
+          anchor="bottom"
           offset={20}
           maxWidth="280px"
           onClose={() => setSelected(null)}

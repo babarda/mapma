@@ -4,7 +4,7 @@
 - Fixed live: unknown photo id answers 404 (signed-in case not replayed), deleted photo leaves the map, uploads accept JPEG, PNG and WebP only (filter tested on real first bytes, not by a live SVG upload).
 - Committed, NOT live until a full rebuild: "Loading map" and error page in French and Arabic; map pop-up cut at the bottom on short screens (MoroccoMap popupDrop, anchor bottom, type check only, not seen on screen yet).
 - Rebuild: starts by itself when the charger is in (log AppData/Local/mapma-build/rebuild_1224.log), build only. Then look at /fr?photo=<id> on a short window, then publish with pages_direct_upload.py --branch main --dir out --functions-dir functions.
-- Automatic rebuild on GitHub: deploy.yml is on main and stops green without secrets. Needs CF_PAGES_TOKEN (Cloudflare, Pages Edit) and a GITHUB_TOKEN (babarda/mapma, Secrets write) in .secrets, both created by Badr. The PLE-Harness GitHub token gets 403.
+- Automatic rebuild on GitHub: all 11 secrets set on 24 Dec 01:20 (names in deploy.yml). It runs on every push to main and every 6 h. Keys in .secrets: CF_PAGES_TOKEN, GITHUB_TOKEN (Secrets write and Actions read, expires 22 Jan 2027, cannot start a run: push instead).
 - Push from here: git push https://babarda@github.com/babarda/mapma.git (plain push opens a sign-in window).
 
 ## (earlier, 2026-12-23 20:30) REPAIR AND FULL REBUILD LIVE, NOTHING RUNNING

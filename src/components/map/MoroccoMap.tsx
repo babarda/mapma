@@ -77,11 +77,11 @@ function ClusterThumb({
 }
 
 // How far below the middle of the map a photo's point goes, so its popup (about
-// 450 px tall with a full description, opening upward) fits above it. On a
+// 500 px tall with a source line, opening upward) fits above it. On a
 // short map the point goes as low as it can while staying visible.
 function popupDrop(mapHeight: number): number {
   const half = mapHeight / 2;
-  return Math.max(0, Math.min(half - 16, Math.max(mapHeight * 0.22, 460 - half)));
+  return Math.max(0, Math.min(half - 16, Math.max(mapHeight * 0.22, 530 - half)));
 }
 
 export default function MoroccoMap({

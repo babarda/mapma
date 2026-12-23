@@ -28,23 +28,31 @@ import TimelineFilter from "./TimelineFilter";
 import GalleryGrid from "@/components/gallery/GalleryGrid";
 import PhotoDetail from "@/components/photo/PhotoDetail";
 
+function MapLoading() {
+  const t = useTranslations("Common");
+  return (
+    <div className="flex h-full w-full items-center justify-center bg-sepia-100 text-sepia-700">
+      {t("loadingMap")}
+    </div>
+  );
+}
+
 // MapLibre touches `window` at import time, so load the map client-only.
 const MoroccoMap = dynamic(() => import("@/components/map/MoroccoMap"), {
   ssr: false,
-  loading: () => (
-    <div className="flex h-full w-full items-center justify-center bg-sepia-100 text-sepia-700">
-      Loading map…
-    </div>
-  ),
+  loading: () => <MapLoading />,
 });
 
 interface Props {
   photos: Photo[];
+  /** Build time: photos changed after it are read live. */
+  since?: string;
 }
 
 type View = "map" | "gallery";
 
-export default function ExploreClient({ photos }: Props) {
+export default function ExploreClient({ photos: built, since }: Props) {
+  const [photos, setPhotos] = useState(built);
   const t = useTranslations("Home");
   const tc = useTranslations("Common");
   const tn = useTranslations("Nav");
@@ -63,7 +71,13 @@ export default function ExploreClient({ photos }: Props) {
   }, [photos]);
 
   const [query, setQuery] = useState("");
-  const [range, setRange] = useState({ from: yearMin, to: yearMax });
+  // null = the visitor has not touched the timeline, so it follows the archive
+  // when a photo older or newer than the built ones arrives.
+  const [picked, setRange] = useState<{ from: number; to: number } | null>(null);
+  const range = useMemo(
+    () => picked ?? { from: yearMin, to: yearMax },
+    [picked, yearMin, yearMax],
+  );
   const [activeCategories, setActiveCategories] = useState<Set<Category>>(new Set());
   const [city, setCity] = useState("");
   const [tag, setTag] = useState("");
@@ -136,10 +150,27 @@ export default function ExploreClient({ photos }: Props) {
       const from = f && f >= yearMin ? f : yearMin;
       setRange({ from, to: to && to <= yearMax ? Math.max(to, from) : yearMax });
     }
-    const ph = sp.get("photo");
-    if (ph) {
-      const p = photos.find((x) => x.id.toLowerCase().startsWith(ph.toLowerCase()));
+    const ph = sp.get("photo")?.toLowerCase();
+    const focusOn = (list: Photo[]) => {
+      const p = ph ? list.find((x) => x.id.toLowerCase().startsWith(ph)) : undefined;
       if (p) setFocus({ photo: p, nonce: 1 });
+      return Boolean(p);
+    };
+    const found = focusOn(photos);
+
+    // Photos added, edited or withdrawn since this page was built.
+    if (since) {
+      fetch(`/api/photo-changes?since=${encodeURIComponent(since)}`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d: { photos: Photo[]; removed: string[] } | null) => {
+          if (!d || d.photos.length + d.removed.length === 0) return;
+          const drop = new Set([...d.removed, ...d.photos.map((p) => p.id)]);
+          setPhotos((cur) => [...d.photos, ...cur.filter((p) => !drop.has(p.id))]);
+          if (!found) focusOn(d.photos);
+        })
+        .catch(() => {
+          /* offline: the built archive stays on screen */
+        });
     }
     // Read once on arrival only.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -297,17 +328,17 @@ export default function ExploreClient({ photos }: Props) {
       {/* ---------------- Sidebar / mobile top panel ---------------- */}
       <aside className="flex max-h-[58vh] w-full shrink-0 flex-col overflow-y-auto border-b border-sepia-200 lg:h-dvh lg:max-h-none lg:w-[36%] lg:max-w-md lg:shrink lg:border-b-0 lg:border-e">
         {/* Top bar */}
-        <div className="flex items-start justify-between gap-3 px-4 pt-4 sm:px-6">
-          <Link href="/" aria-label="MAPMA home" className="shrink-0">
+        <div className="flex items-start justify-between gap-3 px-4 pt-4 sm:px-6 lg:flex-col">
+          <Link href="/" aria-label="MAPMA home" className="min-w-0 lg:shrink-0">
             <Logo size={28} tagline taglineText={t("tagline")} />
           </Link>
           {/* Desktop nav */}
-          <nav className="hidden min-w-0 flex-wrap items-center justify-end gap-x-3 gap-y-1 text-xs lg:flex">
+          <nav className="hidden min-w-0 flex-wrap items-center gap-x-3 gap-y-1 text-xs lg:flex">
             {navLinks}
             <LanguageSwitcher />
           </nav>
           {/* Mobile controls: always-visible language switcher + menu toggle */}
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex shrink-0 items-center gap-2 lg:hidden">
             <LanguageSwitcher />
             <button
               onClick={() => setMenuOpen((v) => !v)}
@@ -553,7 +584,7 @@ export default function ExploreClient({ photos }: Props) {
           </div>
         </div>
         {view === "gallery" && (
-          <div className="absolute inset-0 bg-parchment">
+          <div className="absolute inset-0 z-10 bg-parchment">
             <GalleryGrid photos={filtered} onOpen={openDetail} />
           </div>
         )}

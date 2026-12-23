@@ -1,6 +1,66 @@
+## NOW / NEXT (2026-12-23 20:30) REPAIR AND FULL REBUILD LIVE, NOTHING RUNNING
+- Live: deployment e7a3f30c (23 Dec 18:50), 1,714 photo pages. check_api.py 51 of 51, page sample 116 of 116. Rollback: c06bacf6, eb33c21c, fd338df5.
+- The temporary 12:12 hotfix is gone, the source fix is live. New photos show on the map without a rebuild (1,734 on 23 Dec evening); their own pages need one.
+- Seen on screen: map, search, gallery, photo window in French, phone width 375 px, visitors page, admin photo list.
+- Not tested because it writes to the database: upload, comment, display name, saving a photo edit.
+- Known, minor: editing an unknown photo id answers 500 instead of 404; a hard-deleted photo stays on the map until a rebuild; "Loading map" and the error page are English only.
+- Exact next action: on Badr's OK, commit as Badr, push fix/cloudflare-api and set the GitHub repo secrets, so deploy.yml rebuilds by itself. Until then: scripts/cf/rebuild_site.py by hand, one run at a time. Cut upload: run pages_direct_upload.py again without --resume-log.
+
+## (earlier, 2026-12-23 12:40) CLOUDFLARE REPAIR LIVE, FULL REBUILD RUNNING
+- Live: deployment c06bacf6 (23 Dec 12:12). check_api.py 51 of 51 at 12:38. Rollback: eb33c21c, fd338df5.
+- Fixed live 12:12: typing one letter in search, or any filter, crashed the map page ("No cluster with the specified id."). Cause: MoroccoMap asked a new Supercluster index for ids of the old one. Live fix is a renamed script plus an HTML rewrite in fn_build_hot, TEMPORARY: the rebuild replaces both with the source fix.
+- Lesson: /_next/static is cached one year at the edge on www. A changed file needs a NEW name, republishing the same name changes nothing.
+- Rebuild started 12:33: log AppData/Local/mapma-build/rebuild_1223.log (build about 3 h, then upload). It publishes by itself.
+- Ships with the rebuild: map crash source fix, photos on the map before tiles finish, /?photo= opens in place with the full pop-up, live merge of new photos, timeline follows new photos, French and Arabic labels in the pop-up and photo window, zoom buttons no longer over the gallery, phone header, page titles, upload text for guests.
+- Exact next action: when the log says published, run scripts/cf/check_api.py https://www.mapma.org, type in the search box on /fr, look at /fr on phone width.
+- Files in play: src/components/map/MoroccoMap.tsx, src/components/explore/ExploreClient.tsx, src/components/photo/PhotoDetail.tsx, functions/**, scripts/cf/*. Branch fix/cloudflare-api, nothing committed or pushed.
+- Open: daily rebuild. The GitHub workflow (deploy.yml, every 6 h) needs Badr's OK to push and the repo secrets; until then rebuild_site.py runs by hand.
+
+## NOW / NEXT (2026-12-22 19:45) LIVE ON CLOUDFLARE PAGES
+- mapma.org LIVE since 19:42 on Cloudflare Pages (deployment 06e94d11, static, 13,491 files). DNS: apex + www CNAME mapma.pages.dev proxied; img.mapma.org unchanged; Vercel records deleted (backup review/cf_move_2026-12-22/dns_before.json).
+- Deploy tool: scripts/cf/pages_direct_upload.py (wrangler stalls on this upload). Hash cache in AppData/Local/mapma-build/hash_cache.json, OAuth auto refresh.
+- NEXT: functions bundle (API: map-style, photos upload, comments, admin) gives 401 on deployment POST; base map tiles empty until /api/map-style is served. Then commit + push as Badr, GitHub secrets for the deploy workflow.
+- Exact next action: fix the functions 401. pages_direct_upload.py without --no-functions builds the bundle (wrangler pages functions build) and POSTs _worker.bundle with bindings from wrangler.toml (R2 IMAGES, vars); Cloudflare answers 401 code 10000. First test on branch s5test with a bundle WITHOUT the r2 binding to see if the R2 binding causes it; if the OAuth token lacks the scope, create a Pages Edit API token in Claude Edge (dash.cloudflare.com/profile/api-tokens) and save it to .secrets as CF_PAGES_TOKEN.
+- Files in play: scripts/cf/pages_direct_upload.py, wrangler.toml, functions/** (repo) and AppData/Local/mapma-build (out/, functions/, hash_cache.json). The office network resets *.pages.dev: test through mapma.org or a preview alias with a custom domain.
+- Uncommitted: all MAPMA changes of 22 Dec (static export, functions, workflows, revalidate 86400, parked OG images, cf scripts). Commit as Badr only, after the API part works; pushing triggers .github/workflows/deploy.yml, which needs GitHub secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+- DECISIONS.md entry to append: 2026-12-22 MAPMA hosting = Cloudflare Pages static + Functions, no Vercel.
+- Database and R2: untouched, read only. Backup backups/2026-12-22/.
+
 # STATUS - MAPMA
 
-## NOW / NEXT (17 Dec 2026) SEO build passes locally, NOT deployed
+## NOW / NEXT (22 Dec 2026, 12:10) MOVE OFF VERCEL TO CLOUDFLARE PAGES, IN PROGRESS
+- Cause: Vercel Hobby softBlock FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration), 21 Dec, unpause 20 Jan 2027. Badr chose option 1: Cloudflare Pages static + Functions, live TODAY.
+- Agents: S1 static export (`npm run build:static` -> out/), Pages project "mapma", deploy, then DNS switch; S2 functions/api/** Pages Functions (R2 bucket mapma-images); S3 DONE (src/lib/resize.ts, upload/page.tsx, .github/workflows/deploy.yml + keepalive.yml, vercel.json crons removed); S4 DONE (scripts/cf: dns_dump, dns_switch, check_urls, head_diff).
+- Secrets in .secrets: VERCEL_TOKEN (team), CF_API_TOKEN (DNS Edit, zone mapma.org only, created 22 Dec). Wrangler OAuth does Pages.
+- DNS before (dns_dump): apex + www CNAME a32a08063f051b1a.vercel-dns-017.com; img.mapma.org CNAME public.r2.dev proxied (keep); 2 TXT _vercel.
+- Data rule: Supabase + R2 read only during the move. Backup of every table: backups/2026-12-22 + D:/15_LAPTOP_OVERFLOW/MAPMA_db_backup_2026-12-22.
+- Missing for auto rebuild: GitHub repo secrets (PAT lacks Secrets permission) and a CLOUDFLARE_API_TOKEN with Pages Edit for Actions. Until then deploy from the laptop.
+- NEXT: S1 deploys to mapma.pages.dev, check_urls.py all 200 + head_diff, dns_switch.py --apply, verify live mapma.org; commit as Badr, push main.
+
+## NOW / NEXT (22 Dec 2026) SITE OFFLINE: Vercel paused the account
+- Since 21 Dec 12:59 UTC every mapma.org URL answers HTTP 402 DEPLOYMENT_DISABLED. Vercel mail 21 Dec: free team babardas-projects used 129 % of Fluid Active CPU (4 h); warnings 18 Dec (75 %), 19 Dec (90 %), 20 Dec (108 %, ISR writes 75 %). Unpause by itself on 20 Jan 2027.
+- Fix waits on Badr: Upgrade to Pro on vercel.com/babardas-projects (payment). Access register row 100.
+- Photo pipeline keeps reading and preparing lots offline; nothing can go online while the site is down.
+- NEXT after unpause: cut server CPU (5,586 server-rendered pages since the 17 Dec SEO build, bots in robots.txt), check usage page daily.
+
+## NOW / NEXT (22 Dec 2026) SITE DOWN: Vercel disabled the deployment
+- Fact: every URL (mapma.org, www, /cities, /api) answers 402 with header X-Vercel-Error: DEPLOYMENT_DISABLED (probe 22 Dec 08:02 UTC). Code and Supabase not involved.
+- Vercel API (team token, 22 Dec): softBlock reason FAIR_USE_LIMITS_EXCEEDED, overage type fluidCpuDuration, blocked 21 Dec 2026 ~13:00 UTC, unpauseAt 20 Jan 2027 ~13:00 UTC. Plan hobby.
+- Local fix, not pushed (push needs Badr's OK): revalidate 600 -> 86400 on 12 page types; per-photo OG/twitter ImageResponse routes parked in review\parked_2026-12-22 (photo page metadata already points share cards to the photo itself). tsc OK.
+- No Vercel token on the laptop, so the usage page and the fix wait on Badr. NEXT: read usage, then cut the overrun (static pages, lighter home) or move to Pro.
+
+## NOW / NEXT (21 Dec 2026) Supabase egress fix live, commit 31f81cd
+- Cause: archive read 2.2 MB > 2 MB Next.js cache limit, so every render hit Supabase (23,524 REST calls on 20 Dec). Supabase warns of restrictions from 20 Jan 2027 above 5.5 GB egress.
+- Fix: archive served from R2 snapshot archive/verified-photos.json (6 h max age, dropped on publish/edit/delete). Live check: snapshot 1,708 photos.
+- Security: revoked anon/authenticated on st_estimatedextent, search_path set on photos_in_bbox, spatial_ref_sys grants revoked (RLS on it needs owner, left as is).
+- NEXT: check REST count on 22-23 Dec via Management API (token in .secrets); turn on leaked password protection in Auth settings.
+
+## NOW / NEXT (17 Dec 2026, live) SEO build deployed, commit 9e42255
+- Live check: /, /cities, /city/casablanca, /decade/1950s, a photo page, /fr/cities, sitemap (5,586 URLs), robots all 200.
+- 17 Dec: Search Console verified (URL prefix https://mapma.org/, file public/googled01f0f89176ac393.html, keep it), sitemap submitted.
+- NEXT: Bing import from GSC (Badr), check GSC indexing in a week, lighten home payload, story pages from sourced text.
+
+## (earlier 17 Dec) SEO build passes locally
 - Done locally: photo pages /photo/<slug>, hubs (cities, decades, themes, topics, contributors), sitemap 5,586 URLs, robots with AI bots, llms.txt, home H1 + WebSite/Organization JSON-LD, pop-up pushes photo URL, map reads ?city ?tag ?theme ?from ?to ?q ?photo, timeline from 1830, translated chips and labels.
 - Build fix: src\lib\supabase\server.ts getSupabasePublicReader (fetch revalidate 600, tag photos); admin photo PATCH/DELETE call revalidateTag.
 - tsc and npm run build pass. Screenshots: review\seo_2026-12-16\after\. Home HTML 2.16 MB (405 KB gzip); map blank in the headless shot (check tiles).

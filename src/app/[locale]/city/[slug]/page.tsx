@@ -1,13 +1,18 @@
-import { HubDetail, hubDetailMetadata } from "@/components/site/hubPages";
+import { HubDetail, hubDetailMetadata, hubStaticParams } from "@/components/site/hubPages";
 
-export const revalidate = 600;
+// Static export: one HTML file per hub and locale, built from the archive.
+export const dynamicParams = false;
 
-type Props = { params: { locale: string; slug: string }; searchParams: { page?: string } };
-
-export function generateMetadata({ params, searchParams }: Props) {
-  return hubDetailMetadata("city", params.locale, params.slug, searchParams.page);
+export function generateStaticParams({ params }: { params: { locale: string } }) {
+  return hubStaticParams("city", params?.locale);
 }
 
-export default function Page({ params, searchParams }: Props) {
-  return <HubDetail kind="city" locale={params.locale} slug={params.slug} pageParam={searchParams.page} />;
+type Props = { params: { locale: string; slug: string } };
+
+export function generateMetadata({ params }: Props) {
+  return hubDetailMetadata("city", params.locale, params.slug);
+}
+
+export default function Page({ params }: Props) {
+  return <HubDetail kind="city" locale={params.locale} slug={params.slug} />;
 }

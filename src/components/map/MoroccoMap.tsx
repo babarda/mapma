@@ -8,10 +8,12 @@ import MapGL, {
   type MapRef,
 } from "react-map-gl/maplibre";
 import Supercluster from "supercluster";
+import { useTranslations } from "next-intl";
 import "maplibre-gl/dist/maplibre-gl.css";
 
 import type { Photo } from "@/lib/types";
 import { getMapStyle, MOROCCO_FIT_BOUNDS } from "@/lib/mapStyle";
+import { categoryKey } from "@/lib/seo";
 
 type PointProps = { photoId: string };
 type Cluster =
@@ -81,9 +83,17 @@ export default function MoroccoMap({
   focusPhoto,
   focusNonce,
 }: Props) {
+  const t = useTranslations("Photo");
+  const tcat = useTranslations("Categories");
   const mapRef = useRef<MapRef | null>(null);
   const [selected, setSelected] = useState<Photo | null>(null);
-  const [clusters, setClusters] = useState<Cluster[]>([]);
+  // Cluster ids only mean something to the index that produced them, so the two
+  // are stored together. Asking a newer index about an old id throws and takes
+  // the whole page down, which is what happened on every filter change.
+  const [view, setView] = useState<{
+    index: Supercluster<PointProps>;
+    clusters: Cluster[];
+  } | null>(null);
 
   const byId = useMemo(() => {
     const m = new Map<string, Photo>();
@@ -114,7 +124,7 @@ export default function MoroccoMap({
       b.getNorth(),
     ];
     const zoom = Math.round(map.getZoom());
-    setClusters(index.getClusters(bbox, zoom));
+    setView({ index, clusters: index.getClusters(bbox, zoom) });
   }, [index]);
 
   // Recompute when data changes (after the map is ready).
@@ -123,13 +133,18 @@ export default function MoroccoMap({
   }, [recompute]);
 
   const expandCluster = useCallback(
-    (clusterId: number, lng: number, lat: number) => {
+    (
+      source: Supercluster<PointProps>,
+      clusterId: number,
+      lng: number,
+      lat: number,
+    ) => {
       const map = mapRef.current?.getMap();
       if (!map) return;
-      const zoom = Math.min(index.getClusterExpansionZoom(clusterId), 16);
+      const zoom = Math.min(source.getClusterExpansionZoom(clusterId), 16);
       map.easeTo({ center: [lng, lat], zoom, duration: 500 });
     },
-    [index],
+    [],
   );
 
   // Open a photo's popup and pan so the point sits in the lower-middle of the
@@ -151,7 +166,7 @@ export default function MoroccoMap({
 
   // Fly to a photo requested from outside (gallery / detail "Show on map").
   // Zooms in enough to break it out of any cluster, then opens its popup.
-  useEffect(() => {
+  const focusNow = useCallback(() => {
     if (!focusPhoto) return;
     const map = mapRef.current?.getMap();
     if (!map) return;
@@ -159,10 +174,27 @@ export default function MoroccoMap({
     map.easeTo({
       center: [focusPhoto.lng, focusPhoto.lat],
       zoom: Math.max(map.getZoom(), 13),
+      // Same room above the point as openPhoto, or the popup is cut off.
+      offset: [0, map.getContainer().clientHeight * 0.22],
       duration: 700,
     });
+  }, [focusPhoto]);
+
+  useEffect(() => {
+    focusNow();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focusNonce]);
+
+  // Photos go on the map as soon as the style is in. onLoad alone waits for
+  // every tile, which left the map empty for 20 s on a slow line.
+  const started = useRef(false);
+  const start = () => {
+    if (started.current || !mapRef.current) return;
+    started.current = true;
+    recompute();
+    // A /?photo= link asks for its photo before the map exists.
+    focusNow();
+  };
 
   return (
     <MapGL
@@ -174,20 +206,21 @@ export default function MoroccoMap({
       mapStyle={getMapStyle()}
       minZoom={3}
       maxZoom={17}
-      onLoad={recompute}
+      onStyleData={start}
+      onLoad={start}
       onMove={recompute}
       onClick={() => setSelected(null)}
       style={{ width: "100%", height: "100%" }}
     >
       <NavigationControl position="top-right" showCompass={false} />
 
-      {clusters.map((c) => {
+      {view?.clusters.map((c) => {
         const [lng, lat] = c.geometry.coordinates as [number, number];
 
         if ("cluster" in c.properties && c.properties.cluster) {
           const clusterId = c.id as number;
           const count = c.properties.point_count as number;
-          const leaf = index.getLeaves(clusterId, 1)[0];
+          const leaf = view.index.getLeaves(clusterId, 1)[0];
           const photo = leaf ? byId.get(leaf.properties.photoId) : undefined;
           return (
             <Marker
@@ -197,7 +230,7 @@ export default function MoroccoMap({
               anchor="center"
               onClick={(e) => {
                 e.originalEvent.stopPropagation();
-                expandCluster(clusterId, lng, lat);
+                expandCluster(view.index, clusterId, lng, lat);
               }}
             >
               <ClusterThumb photo={photo} count={count} />
@@ -243,8 +276,8 @@ export default function MoroccoMap({
               <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-sepia-600">
                 <span>
                   {selected.year != null
-                    ? `${selected.yearApproximate ? "circa " : ""}${selected.year}`
-                    : "Year unknown"}
+                    ? `${selected.yearApproximate ? `${t("circa")} ` : ""}${selected.year}`
+                    : t("yearUnknown")}
                 </span>
                 <span aria-hidden>•</span>
                 <span>{selected.city}</span>
@@ -263,13 +296,13 @@ export default function MoroccoMap({
                     key={cat}
                     className="rounded-full bg-sepia-100 px-2 py-0.5 text-[11px] text-sepia-700"
                   >
-                    {cat}
+                    {tcat(categoryKey(cat))}
                   </span>
                 ))}
               </div>
               {selected.source && (
                 <p className="mt-2 text-[11px] italic text-ink/50">
-                  Source: {selected.source}
+                  {t("source", { source: selected.source })}
                 </p>
               )}
               {onOpenDetail && (
@@ -277,7 +310,7 @@ export default function MoroccoMap({
                   onClick={() => onOpenDetail(selected)}
                   className="mt-3 w-full rounded-full bg-sepia-700 px-3 py-1.5 text-xs font-medium text-parchment transition hover:bg-sepia-800"
                 >
-                  View details &amp; comments
+                  {t("viewDetails")}
                 </button>
               )}
             </div>

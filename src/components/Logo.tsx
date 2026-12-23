@@ -24,7 +24,7 @@ export default function Logo({ size = 30, tagline = false, taglineText, classNam
         <span className="font-normal text-sepia-700">MA</span>
       </span>
       {tagline && (
-        <span className="mt-1 text-[0.6rem] uppercase tracking-[0.22em] text-sepia-600">
+        <span className="mt-1 text-[0.6rem] uppercase leading-normal tracking-[0.12em] sm:tracking-[0.22em] text-sepia-600">
           {taglineText ?? "Morocco's Photographic Memory"}
         </span>
       )}

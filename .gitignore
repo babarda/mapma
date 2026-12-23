@@ -46,3 +46,13 @@ dev-err.log
 photo_pipeline/
 review/
 .secrets
+
+# static export for Cloudflare Pages
+/.static-aside
+/.next-static/
+/.static-en-cards/
+
+# Cloudflare local state, python cache, internal notes
+/.wrangler/
+__pycache__/
+/claims/

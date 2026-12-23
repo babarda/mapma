@@ -31,9 +31,9 @@ const ROLE_STYLES: Record<string, string> = {
 };
 
 function fmtDate(iso: string | null): string {
-  if (!iso) return "—";
+  if (!iso) return "-";
   const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return "—";
+  if (Number.isNaN(d.getTime())) return "-";
   return d.toLocaleDateString(undefined, {
     year: "numeric",
     month: "short",
@@ -121,7 +121,7 @@ export default function AdminPage() {
     <main className="mx-auto max-w-5xl px-6 py-12">
       <Link
         href="/profile"
-        className="mb-8 inline-flex items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
+        className="mb-8 flex w-fit items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
       >
         <ArrowLeft className="h-4 w-4" /> Back to profile
       </Link>
@@ -236,7 +236,7 @@ export default function AdminPage() {
                       key={a.id}
                       className="border-b border-sepia-100 last:border-0 hover:bg-sepia-50/50"
                     >
-                      <td className="px-4 py-3 text-ink">{a.email ?? "—"}</td>
+                      <td className="px-4 py-3 text-ink">{a.email ?? "-"}</td>
                       <td className="px-4 py-3 text-ink/80">
                         {a.username ?? (
                           <span className="text-ink/40">Anonymous</span>

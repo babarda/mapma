@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { ArrowLeft, Pencil, ShieldAlert, Trash2, X } from "lucide-react";
@@ -17,6 +17,14 @@ const LocationPicker = dynamic(
 );
 
 const STATUSES: VerificationStatus[] = ["verified", "pending", "flagged", "draft"];
+
+// Rows shown at once; the archive holds more than 1,700 photos.
+const STEP = 60;
+
+// Lower case, no accents: "Fes" finds "Fès".
+function fold(s: string): string {
+  return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
 
 interface EditForm {
   title: string;
@@ -56,6 +64,21 @@ export default function AdminPhotosPage() {
   const [status, setStatus] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [fetching, setFetching] = useState(false);
+  const [query, setQuery] = useState("");
+  const [statusFilter, setStatusFilter] = useState<VerificationStatus | "">("");
+  const [shown, setShown] = useState(STEP);
+
+  const matches = useMemo(() => {
+    const words = fold(query).split(/\s+/).filter(Boolean);
+    return (photos ?? []).filter((p) => {
+      if (statusFilter && p.status !== statusFilter) return false;
+      if (words.length === 0) return true;
+      const text = fold(
+        [p.title, p.city, p.region ?? "", p.year ?? "", p.source ?? "", p.tags.join(" "), p.id].join(" "),
+      );
+      return words.every((w) => text.includes(w));
+    });
+  }, [photos, query, statusFilter]);
 
   const [editing, setEditing] = useState<Photo | null>(null);
   const [form, setForm] = useState<EditForm | null>(null);
@@ -187,7 +210,7 @@ export default function AdminPhotosPage() {
     <main className="mx-auto max-w-5xl px-6 py-12">
       <Link
         href="/admin"
-        className="mb-8 inline-flex items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
+        className="mb-8 flex w-fit items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
       >
         <ArrowLeft className="h-4 w-4" /> Back to dashboard
       </Link>
@@ -227,9 +250,42 @@ export default function AdminPhotosPage() {
 
       {user && photos && (
         <>
-          <p className="mt-6 text-xs text-ink/60">{photos.length} photographs</p>
+          <div className="mt-6 flex flex-col gap-2 sm:flex-row">
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setShown(STEP);
+              }}
+              aria-label="Search photos"
+              placeholder="Search title, city, year, tag or source"
+              className="w-full rounded-lg border border-sepia-200 bg-white px-3 py-2 text-sm text-ink outline-none focus:border-sepia-400"
+            />
+            <select
+              value={statusFilter}
+              onChange={(e) => {
+                setStatusFilter(e.target.value as VerificationStatus | "");
+                setShown(STEP);
+              }}
+              aria-label="Status"
+              className="rounded-lg border border-sepia-200 bg-white px-3 py-2 text-sm text-ink outline-none focus:border-sepia-400"
+            >
+              <option value="">All statuses</option>
+              {STATUSES.map((s) => (
+                <option key={s} value={s}>
+                  {s}
+                </option>
+              ))}
+            </select>
+          </div>
+          <p className="mt-3 text-xs text-ink/60">
+            {matches.length === photos.length
+              ? `${photos.length} photographs`
+              : `${matches.length} of ${photos.length} photographs`}
+          </p>
           <ul className="mt-3 space-y-3">
-            {photos.map((p) => (
+            {matches.slice(0, shown).map((p) => (
               <li
                 key={p.id}
                 className="flex gap-4 rounded-xl border border-sepia-200 bg-white/70 p-3"
@@ -238,6 +294,7 @@ export default function AdminPhotosPage() {
                 <img
                   src={p.thumbnailUrl}
                   alt={p.title}
+                  loading="lazy"
                   className="h-20 w-28 shrink-0 rounded-lg object-cover"
                 />
                 <div className="min-w-0 flex-1">
@@ -271,6 +328,17 @@ export default function AdminPhotosPage() {
               </li>
             ))}
           </ul>
+          {matches.length > shown && (
+            <div className="mt-4 text-center">
+              <button
+                type="button"
+                onClick={() => setShown((n) => n + STEP)}
+                className="rounded-full border border-sepia-300 bg-white/70 px-5 py-2 text-sm font-medium text-sepia-800 transition hover:bg-sepia-50"
+              >
+                Show more ({shown} of {matches.length})
+              </button>
+            </div>
+          )}
         </>
       )}
 
@@ -408,7 +476,7 @@ export default function AdminPhotosPage() {
                 />
               </Field>
 
-              <Field label="Location — search, click, or drag the pin">
+              <Field label="Location: search, click, or drag the pin">
                 <LocationPicker
                   lng={form.lng}
                   lat={form.lat}

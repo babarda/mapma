@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect } from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 // Route-level error boundary. If any page in the app throws during render,
 // React unmounts the subtree — without this, Next.js shows a bare
@@ -14,6 +15,7 @@ export default function Error({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  const t = useTranslations("Common");
   useEffect(() => {
     // Surface the real error in the console for debugging.
     console.error(error);
@@ -21,23 +23,22 @@ export default function Error({
 
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center gap-4 bg-parchment px-6 text-center">
-      <h1 className="font-display text-3xl text-ink">Something went wrong</h1>
+      <h1 className="font-display text-3xl text-ink">{t("errorTitle")}</h1>
       <p className="max-w-md text-sm text-ink/60">
-        An unexpected error interrupted the page. You can try again, or head
-        back to the map.
+        {t("errorBody")}
       </p>
       <div className="mt-2 flex flex-wrap items-center justify-center gap-3">
         <button
           onClick={reset}
           className="rounded-full bg-sepia-700 px-4 py-2 text-sm font-medium text-parchment transition hover:bg-sepia-800"
         >
-          Try again
+          {t("tryAgain")}
         </button>
         <Link
           href="/"
           className="rounded-full border border-sepia-300 px-4 py-2 text-sm text-sepia-800 transition hover:bg-sepia-100"
         >
-          Back to the map
+          {t("backToMap")}
         </Link>
       </div>
     </main>

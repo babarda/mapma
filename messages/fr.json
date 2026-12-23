@@ -6,7 +6,11 @@
     "signUp": "Créer un compte",
     "signOut": "Déconnexion",
     "profile": "Profil",
-    "backToMap": "Retour à la carte"
+    "backToMap": "Retour à la carte",
+    "loadingMap": "Chargement de la carte…",
+    "errorTitle": "Une erreur est survenue",
+    "errorBody": "Une erreur inattendue a interrompu la page. Vous pouvez réessayer ou revenir à la carte.",
+    "tryAgain": "Réessayer"
   },
   "Language": {
     "label": "Langue"
@@ -83,6 +87,7 @@
     "confirmEmailNotice": "Vérifiez votre e-mail pour confirmer votre compte, puis connectez-vous."
   },
   "Profile": {
+    "showMore": "Afficher plus ({shown} sur {total})",
     "title": "Mes contributions",
     "signedOutPrompt": "Vous devez être connecté pour voir votre profil et vos contributions.",
     "account": "Compte",
@@ -105,7 +110,7 @@
     "loadingContributions": "Chargement de vos contributions…",
     "emptySubmissions": "Vous n’avez encore soumis aucune photographie. Ajoutez votre première photo historique pour commencer à enrichir l’archive.",
     "feedbackTitle": "Commentaires et retours",
-    "feedbackBody": "Les retours des curateurs et de la communauté sur vos soumissions apparaîtront ici une fois que le processus de revue collaborative aura pris en compte vos contributions. Continuez à documenter — des sources et un contexte précis aident vos photos à être vérifiées plus vite.",
+    "feedbackBody": "Les retours des curateurs et de la communauté sur vos soumissions apparaîtront ici une fois que le processus de revue collaborative aura pris en compte vos contributions. Continuez à documenter : des sources et un contexte précis aident vos photos à être vérifiées plus vite.",
     "statusVerified": "Vérifiée",
     "statusPending": "En cours de revue",
     "statusFlagged": "Signalée",
@@ -113,7 +118,7 @@
   },
   "Upload": {
     "title": "Ajouter une photo",
-    "introGuest": "Vous n'êtes pas connecté — connectez-vous pour associer cet ajout à votre compte, ou continuez en tant qu'invité.",
+    "introGuest": "Vous n'êtes pas connecté. Connectez-vous d'abord : un compte est nécessaire pour publier une photo.",
     "introUser": "Ajoutez une ancienne photographie, laissez l'IA suggérer les détails, vérifiez, puis publiez.",
     "chooseImage": "Choisir une image",
     "fileHint": "JPG ou PNG, jusqu'à 12 Mo",
@@ -128,7 +133,7 @@
     "outOfScopeDefault": "Cette image n'est pas une photographie du patrimoine marocain antérieure à 2000 ; elle ne peut pas être publiée.",
     "inScope": "Cette image correspond au cadre de MAPMA. Vérifiez les détails ci-dessous et publiez.",
     "aiConfidence": "Confiance de l'IA : {pct} %",
-    "lowConfidence": " — confiance faible. L'IA n'est pas sûre ; veuillez vérifier et corriger le titre, le lieu et l'année ci-dessous selon vos propres connaissances plutôt que de vous fier à ces suggestions.",
+    "lowConfidence": ", confiance faible. L'IA n'est pas sûre ; veuillez vérifier et corriger le titre, le lieu et l'année ci-dessous selon vos propres connaissances plutôt que de vous fier à ces suggestions.",
     "labelTitle": "Titre",
     "labelDescription": "Description",
     "labelCity": "Ville",
@@ -145,12 +150,12 @@
     "longitude": "Longitude",
     "lngPlaceholder": "par ex. -7.5898",
     "publishing": "Publication…",
-    "cannotPublish": "Publication impossible — hors cadre",
+    "cannotPublish": "Publication impossible, hors cadre",
     "publishBtn": "Publier sur la carte",
     "errOutOfScope": "Cette image sort du cadre de MAPMA (Maroc, patrimoine antérieur à 2000 uniquement) et ne peut pas être publiée.",
     "errLocation": "Définissez l'emplacement sur la carte.",
     "errTitleCity": "Le titre et la ville sont obligatoires.",
-    "errYear": "Une année connue antérieure à 2000 est requise — MAPMA n'archive que du contenu antérieur à 2000."
+    "errYear": "Une année connue antérieure à 2000 est requise. MAPMA n'archive que du contenu antérieur à 2000."
   },
   "About": {
     "title": "À propos de Mapma",

@@ -27,7 +27,14 @@ import {
   yearText,
 } from "@/lib/seo";
 
-export const revalidate = 600;
+// Static export: one HTML file per verified photo and locale. Old slugs of a
+// renamed photo are redirected by functions/_middleware.js (id prefix map).
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const idx = await getIndex();
+  return idx.photos.map((p) => ({ slug: photoSlug(p) }));
+}
 
 type Params = { locale: string; slug: string };
 

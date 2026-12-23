@@ -6,7 +6,7 @@ import { ChevronLeft, ChevronRight, MapPin, Tag, User, X } from "lucide-react";
 
 import type { Photo } from "@/lib/types";
 import Comments from "./Comments";
-import { localePath, photoPath } from "@/lib/seo";
+import { categoryKey, localePath, photoPath } from "@/lib/seo";
 
 interface Props {
   photo: Photo;
@@ -33,6 +33,7 @@ export default function PhotoDetail({
   onSelectPublisher,
 }: Props) {
   const t = useTranslations("Photo");
+  const tcat = useTranslations("Categories");
   const locale = useLocale();
   // Position within the gallery sequence, with wrap-around so the arrows always
   // move. Falls back gracefully if the photo isn't in the sequence.
@@ -154,7 +155,7 @@ export default function PhotoDetail({
                   key={c}
                   className="rounded-full bg-sepia-100 px-2.5 py-0.5 text-xs text-sepia-700"
                 >
-                  {c}
+                  {tcat(categoryKey(c))}
                 </span>
               ))}
             </div>

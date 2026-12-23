@@ -1,0 +1,18 @@
+# Cloudflare Pages project "mapma" (account 574cfae56b0dcb94044df0dabdd14cde).
+# Static pages come from the Next static export (out/); the API runs as Pages
+# Functions from functions/. Secrets are not here: they are set with
+# `wrangler pages secret put` (list in review/cf_move_2026-12-22/API_PORT.md).
+name = "mapma"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+R2_PUBLIC_URL = "https://pub-7f195e701c984df1887ef33cdd66bf71.r2.dev"
+GEMINI_MODEL = "gemini-2.5-flash"
+GITHUB_REPO = "babarda/mapma"
+
+# Same bucket the Vercel build wrote to (R2_BUCKET).
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "mapma-images"

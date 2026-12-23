@@ -1,16 +1,24 @@
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowLeft } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import Logo from "@/components/Logo";
+import { alternatesFor } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "How to Contribute — MAPMA",
-  description:
-    "Mapma is a collaborative project built by and for people who care about Morocco's historical and photographic heritage. Here's how to take part.",
-};
+export async function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "Contribute" });
+  return {
+    title: t("title"),
+    description: t("intro1"),
+    alternates: alternatesFor(locale, "/contribute"),
+  };
+}
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -34,7 +42,7 @@ export default function ContributePage({
     <main className="mx-auto max-w-3xl px-6 py-12">
       <Link
         href="/"
-        className="mb-8 inline-flex items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
+        className="mb-8 flex w-fit items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
       >
         <ArrowLeft className="h-4 w-4" /> {tc("backToMap")}
       </Link>
@@ -82,15 +90,15 @@ export default function ContributePage({
       <Section title={t("levelsTitle")}>
         <ul className="space-y-3">
           <li>
-            <strong className="font-medium text-ink">{t("levelTerm1")}</strong> —{" "}
+            <strong className="font-medium text-ink">{t("levelTerm1")}</strong>:{" "}
             {t("levelDesc1")}
           </li>
           <li>
-            <strong className="font-medium text-ink">{t("levelTerm2")}</strong> —{" "}
+            <strong className="font-medium text-ink">{t("levelTerm2")}</strong>:{" "}
             {t("levelDesc2")}
           </li>
           <li>
-            <strong className="font-medium text-ink">{t("levelTerm3")}</strong> —{" "}
+            <strong className="font-medium text-ink">{t("levelTerm3")}</strong>:{" "}
             {t("levelDesc3")}
           </li>
         </ul>

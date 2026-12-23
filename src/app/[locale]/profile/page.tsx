@@ -24,6 +24,9 @@ const STATUS_KEY: Record<string, string> = {
   draft: "statusDraft",
 };
 
+// Rows shown at once; the archive account holds more than 1,700 photos.
+const STEP = 60;
+
 export default function ProfilePage() {
   const t = useTranslations("Profile");
   const tc = useTranslations("Common");
@@ -32,6 +35,7 @@ export default function ProfilePage() {
   const [photos, setPhotos] = useState<Photo[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [fetching, setFetching] = useState(false);
+  const [shown, setShown] = useState(STEP);
 
   // Public display name (profiles.username).
   const [displayName, setDisplayName] = useState("");
@@ -121,7 +125,7 @@ export default function ProfilePage() {
     <main className="mx-auto max-w-3xl px-6 py-12">
       <Link
         href="/"
-        className="mb-8 inline-flex items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
+        className="mb-8 flex w-fit items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
       >
         <ArrowLeft className="h-4 w-4" /> {tc("backToMap")}
       </Link>
@@ -249,7 +253,7 @@ export default function ProfilePage() {
 
             {photos && photos.length > 0 && (
               <ul className="mt-4 space-y-3">
-                {photos.map((p) => (
+                {photos.slice(0, shown).map((p) => (
                   <li
                     key={p.id}
                     className="flex gap-4 rounded-xl border border-sepia-200 bg-white/70 p-3"
@@ -258,6 +262,7 @@ export default function ProfilePage() {
                     <img
                       src={p.thumbnailUrl}
                       alt={p.title}
+                      loading="lazy"
                       className="h-20 w-28 shrink-0 rounded-lg object-cover"
                     />
                     <div className="min-w-0 flex-1">
@@ -283,6 +288,18 @@ export default function ProfilePage() {
                   </li>
                 ))}
               </ul>
+            )}
+
+            {photos && photos.length > shown && (
+              <div className="mt-4 text-center">
+                <button
+                  type="button"
+                  onClick={() => setShown((n) => n + STEP)}
+                  className="rounded-full border border-sepia-300 bg-white/70 px-5 py-2 text-sm font-medium text-sepia-800 transition hover:bg-sepia-50"
+                >
+                  {t("showMore", { shown, total: photos.length })}
+                </button>
+              </div>
             )}
           </section>
 

@@ -3,7 +3,7 @@ import { SITE_URL } from "@/lib/seo";
 
 // llms.txt: a plain summary of MAPMA for AI answer engines, built from the
 // live archive so every number is the current one.
-export const revalidate = 3600;
+export const dynamic = "force-static";
 
 export async function GET() {
   const idx = await getIndex();

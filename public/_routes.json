@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/_next/*",
+    "/_meta/*",
+    "/*.txt",
+    "/*.xml",
+    "/*.svg",
+    "/*.ico",
+    "/*.png",
+    "/*.jpg",
+    "/*.webp",
+    "/*.css",
+    "/*.js",
+    "/googled01f0f89176ac393.html",
+    "/404.html",
+    "/*/opengraph-image",
+    "/*/twitter-image"
+  ]
+}

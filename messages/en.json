@@ -6,7 +6,11 @@
     "signUp": "Sign up",
     "signOut": "Sign out",
     "profile": "Profile",
-    "backToMap": "Back to the map"
+    "backToMap": "Back to the map",
+    "loadingMap": "Loading map…",
+    "errorTitle": "Something went wrong",
+    "errorBody": "An unexpected error interrupted the page. You can try again, or head back to the map.",
+    "tryAgain": "Try again"
   },
   "Language": {
     "label": "Language"
@@ -83,6 +87,7 @@
     "confirmEmailNotice": "Check your email to confirm your account, then sign in."
   },
   "Profile": {
+    "showMore": "Show more ({shown} of {total})",
     "title": "My contributions",
     "signedOutPrompt": "You need to be signed in to see your profile and contributions.",
     "account": "Account",
@@ -105,7 +110,7 @@
     "loadingContributions": "Loading your contributions…",
     "emptySubmissions": "You haven’t submitted any photographs yet. Upload your first historical photo to start building the archive.",
     "feedbackTitle": "Comments & feedback",
-    "feedbackBody": "Curator and community feedback on your submissions will appear here once the collaborative review process picks up your contributions. Keep documenting — accurate sources and context help your photos get verified faster.",
+    "feedbackBody": "Curator and community feedback on your submissions will appear here once the collaborative review process picks up your contributions. Keep documenting: accurate sources and context help your photos get verified faster.",
     "statusVerified": "Verified",
     "statusPending": "Pending review",
     "statusFlagged": "Flagged",
@@ -113,7 +118,7 @@
   },
   "Upload": {
     "title": "Upload a photo",
-    "introGuest": "You're not signed in — sign in to attribute this upload to your account, or continue as a guest.",
+    "introGuest": "You're not signed in. Sign in first: an account is needed to publish a photo.",
     "introUser": "Add an old photograph, let AI suggest the details, review, and publish.",
     "chooseImage": "Choose an image",
     "fileHint": "JPG or PNG, up to 12MB",
@@ -128,7 +133,7 @@
     "outOfScopeDefault": "This image isn't a pre-2000 Moroccan heritage photograph, so it can't be published.",
     "inScope": "This image fits MAPMA's scope. Review the details below and publish.",
     "aiConfidence": "AI confidence: {pct}%",
-    "lowConfidence": " — low confidence. The AI is unsure, so please verify and correct the title, location, and year below with your own knowledge rather than trusting these suggestions.",
+    "lowConfidence": ", low confidence. The AI is unsure, so please verify and correct the title, location, and year below with your own knowledge rather than trusting these suggestions.",
     "labelTitle": "Title",
     "labelDescription": "Description",
     "labelCity": "City",
@@ -145,12 +150,12 @@
     "longitude": "Longitude",
     "lngPlaceholder": "e.g. -7.5898",
     "publishing": "Publishing…",
-    "cannotPublish": "Cannot publish — out of scope",
+    "cannotPublish": "Cannot publish, out of scope",
     "publishBtn": "Publish to the map",
     "errOutOfScope": "This image is outside MAPMA's scope (Morocco, pre-2000 heritage only) and can't be published.",
     "errLocation": "Set the location on the map.",
     "errTitleCity": "Title and city are required.",
-    "errYear": "A known year before 2000 is required — MAPMA only archives pre-2000 material."
+    "errYear": "A known year before 2000 is required. MAPMA only archives pre-2000 material."
   },
   "About": {
     "title": "About Mapma",

@@ -1,16 +1,24 @@
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowLeft } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import Logo from "@/components/Logo";
+import { alternatesFor } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About — MAPMA",
-  description:
-    "Mapma is a collaborative digital heritage platform dedicated to preserving, documenting, and geolocating historical photographs of Morocco.",
-};
+export async function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "About" });
+  return {
+    title: { absolute: t("title") },
+    description: t("intro1"),
+    alternates: alternatesFor(locale, "/about"),
+  };
+}
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -34,7 +42,7 @@ export default function AboutPage({
     <main className="mx-auto max-w-3xl px-6 py-12">
       <Link
         href="/"
-        className="mb-8 inline-flex items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
+        className="mb-8 flex w-fit items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
       >
         <ArrowLeft className="h-4 w-4" /> {tc("backToMap")}
       </Link>
@@ -65,19 +73,19 @@ export default function AboutPage({
         <p>{t("verifyIntro")}</p>
         <ul className="list-disc space-y-1.5 ps-5">
           <li>
-            <strong className="font-medium text-ink">{t("verifyTerm1")}</strong> —{" "}
+            <strong className="font-medium text-ink">{t("verifyTerm1")}</strong>:{" "}
             {t("verifyDesc1")}
           </li>
           <li>
-            <strong className="font-medium text-ink">{t("verifyTerm2")}</strong> —{" "}
+            <strong className="font-medium text-ink">{t("verifyTerm2")}</strong>:{" "}
             {t("verifyDesc2")}
           </li>
           <li>
-            <strong className="font-medium text-ink">{t("verifyTerm3")}</strong> —{" "}
+            <strong className="font-medium text-ink">{t("verifyTerm3")}</strong>:{" "}
             {t("verifyDesc3")}
           </li>
           <li>
-            <strong className="font-medium text-ink">{t("verifyTerm4")}</strong> —{" "}
+            <strong className="font-medium text-ink">{t("verifyTerm4")}</strong>:{" "}
             {t("verifyDesc4")}
           </li>
         </ul>

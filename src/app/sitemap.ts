@@ -6,7 +6,7 @@ import { SITE_LOCALES, absoluteUrl, photoPath } from "@/lib/seo";
 // Every public page in English, French and Arabic, each entry carrying its
 // hreflang alternates: home, about pages, the five hub indexes, every hub,
 // every verified photograph.
-export const revalidate = 3600;
+export const dynamic = "force-static";
 
 type Entry = MetadataRoute.Sitemap[number];
 

@@ -4,7 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Map as MapIcon } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
-import { getIndex, paginate, MIN_TOPIC, type ArchiveIndex, type Hub } from "@/lib/archive";
+import { getIndex, paginate, MIN_TOPIC, PAGE_SIZE, type ArchiveIndex, type Hub } from "@/lib/archive";
 import {
   absoluteUrl,
   alternatesFor,
@@ -103,6 +103,28 @@ function mapHref(kind: HubKind, h: Hub): string {
     case "contributor":
       return `/?q=${encodeURIComponent(h.name)}`;
   }
+}
+
+// ---------------------------------------------------------------------------
+// Static export: the slugs (and pages 2..N) of every hub
+// ---------------------------------------------------------------------------
+const ALL_KINDS: HubKind[] = ["city", "decade", "theme", "topic", "contributor"];
+
+export async function hubStaticParams(kind: HubKind, _locale?: string) {
+  const idx = await getIndex();
+  return hubs(idx, kind).map((h) => ({ slug: h.slug }));
+}
+
+export async function hubPageStaticParams() {
+  const idx = await getIndex();
+  const out: { kind: HubKind; slug: string; page: string }[] = [];
+  for (const kind of ALL_KINDS) {
+    for (const h of hubs(idx, kind)) {
+      const total = Math.ceil(h.photos.length / PAGE_SIZE);
+      for (let p = 2; p <= total; p++) out.push({ kind, slug: h.slug, page: String(p) });
+    }
+  }
+  return out;
 }
 
 // ---------------------------------------------------------------------------

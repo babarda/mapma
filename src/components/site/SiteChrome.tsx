@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import Logo from "@/components/Logo";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
-import { absoluteUrl, jsonLd, photoPath, yearText } from "@/lib/seo";
+import { absoluteUrl, jsonLd, localePath, photoPath, yearText } from "@/lib/seo";
 import type { Photo } from "@/lib/types";
 
 // Shared header, breadcrumbs, photo grid and pager for the server pages
@@ -27,7 +27,7 @@ export async function SiteHeader({ locale, active }: { locale: string; active?: 
   return (
     <header className="border-b border-sepia-200 bg-parchment">
       <div className="mx-auto flex max-w-6xl items-start justify-between gap-3 px-4 pt-4 sm:px-6">
-        <Link href="/" aria-label="MAPMA" className="shrink-0">
+        <Link href="/" aria-label="MAPMA" className="min-w-0">
           <Logo size={26} tagline taglineText={th("tagline")} />
         </Link>
         <LanguageSwitcher />
@@ -148,21 +148,23 @@ export async function Pager({
 }) {
   if (total <= 1) return null;
   const t = await getTranslations({ locale, namespace: "Hub" });
-  const href = (n: number) => (n === 1 ? basePath : `${basePath}?page=${n}`);
+  // Plain <a>, not the client router: on the static site ?page=N is served
+  // by the Pages middleware, which a client-side RSC fetch would bypass.
+  const href = (n: number) => localePath(locale, n === 1 ? basePath : `${basePath}?page=${n}`);
   return (
     <nav aria-label="Pagination" className="mt-8 flex items-center justify-between text-sm">
       {page > 1 ? (
-        <Link href={href(page - 1)} rel="prev" className="text-sepia-700 hover:text-ink">
+        <a href={href(page - 1)} rel="prev" className="text-sepia-700 hover:text-ink">
           {t("prev")}
-        </Link>
+        </a>
       ) : (
         <span />
       )}
       <span className="text-ink/60">{t("page", { page, total })}</span>
       {page < total ? (
-        <Link href={href(page + 1)} rel="next" className="text-sepia-700 hover:text-ink">
+        <a href={href(page + 1)} rel="next" className="text-sepia-700 hover:text-ink">
           {t("next")}
-        </Link>
+        </a>
       ) : (
         <span />
       )}

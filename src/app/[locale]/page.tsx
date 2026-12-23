@@ -8,8 +8,6 @@ import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
 
 // The map IS the homepage. The verified archive comes from the shared
 // 10-minute cache (lib/archive), the same read as every hub and photo page.
-export const revalidate = 600;
-
 export async function generateMetadata({
   params: { locale },
 }: {
@@ -50,10 +48,12 @@ export default async function HomePage({ params: { locale } }: { params: { local
       ],
     },
   ];
+  // The archive read can be a few hours older than the page: ask from 12 h back.
+  const since = new Date(Date.now() - 12 * 60 * 60 * 1000).toISOString();
   return (
     <>
       <JsonLd data={ld} />
-      <ExploreClient photos={photos} />
+      <ExploreClient photos={photos} since={since} />
     </>
   );
 }

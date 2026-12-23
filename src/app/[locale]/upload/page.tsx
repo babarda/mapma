@@ -10,6 +10,7 @@ import { CATEGORIES, type Category } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { authEnabled, getAccessToken, useUser } from "@/lib/useUser";
 import type { AiSuggestion } from "@/lib/schemas";
+import { makeRenditions } from "@/lib/resize";
 
 const LocationPicker = dynamic(
   () => import("@/components/upload/LocationPicker"),
@@ -187,8 +188,13 @@ export default function UploadPage() {
         source: form.source.trim() || null,
         aiConfidence: form.aiConfidence,
       };
+      // Main and thumb are built in the browser (sharp does not run on
+      // Cloudflare Pages Functions); the original still goes as "file".
+      const { main, thumb } = await makeRenditions(file);
       const fd = new FormData();
       fd.append("file", file);
+      fd.append("main", main, "main.jpg");
+      fd.append("thumb", thumb, "thumb.jpg");
       fd.append("meta", JSON.stringify(meta));
 
       const token = await getAccessToken();
@@ -293,7 +299,7 @@ export default function UploadPage() {
         <div className="mt-6 space-y-4 rounded-xl border border-sepia-200 bg-white/70 p-5">
           {mockNote && (
             <p className="rounded-lg bg-sepia-50 px-3 py-2 text-xs text-sepia-700">
-              AI key not configured — these are placeholder suggestions. Add{" "}
+              AI key not configured. These are placeholder suggestions. Add{" "}
               <code>GEMINI_API_KEY</code> for real analysis. Edit freely.
             </p>
           )}

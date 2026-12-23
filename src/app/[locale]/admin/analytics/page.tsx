@@ -350,7 +350,7 @@ export default function AnalyticsPage() {
     <main className="mx-auto max-w-5xl px-6 py-12">
       <Link
         href="/admin"
-        className="mb-8 inline-flex items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
+        className="mb-8 flex w-fit items-center gap-1 text-sm text-sepia-700 hover:text-sepia-900"
       >
         <ArrowLeft className="h-4 w-4" /> Back to admin
       </Link>

@@ -24,7 +24,7 @@ export default function LanguageSwitcher() {
   }
 
   return (
-    <label className="inline-flex items-center gap-1 text-sepia-700">
+    <label className="inline-flex shrink-0 items-center gap-1 text-sepia-700">
       <Globe className="h-4 w-4 shrink-0" aria-hidden />
       <span className="sr-only">Language</span>
       <select

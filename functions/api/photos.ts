@@ -21,6 +21,16 @@ function asImage(v: FormDataEntryValue | null): File | null {
   return v instanceof File && v.type.startsWith("image/") && v.size > 0 ? v : null;
 }
 
+/** The real format from the first bytes. The type sent by the browser is not
+ *  trusted: an SVG stored as an image can run a script on the image domain. */
+function rasterType(buf: ArrayBuffer): string | null {
+  const b = new Uint8Array(buf, 0, Math.min(12, buf.byteLength));
+  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "image/jpeg";
+  if (b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) return "image/png";
+  const s = String.fromCharCode(...b);
+  return s.startsWith("RIFF") && s.slice(8, 12) === "WEBP" ? "image/webp" : null;
+}
+
 export const onRequestPost: Handler = async ({ request, env }) => {
   try {
     const userId = await getUserIdFromRequest(request, env);
@@ -64,19 +74,27 @@ export const onRequestPost: Handler = async ({ request, env }) => {
       return json({ error: "Image too large (max 12MB)" }, { status: 413 });
     }
 
+    const mainBuf = await mainFile.arrayBuffer();
+    const thumbBuf = await thumbFile.arrayBuffer();
+    const mainType = rasterType(mainBuf);
+    const thumbType = rasterType(thumbBuf);
+    if (!mainType || !thumbType) {
+      return json({ error: "Only JPEG, PNG or WebP images are accepted" }, { status: 400 });
+    }
+
     const id = crypto.randomUUID();
     // Keys stay photos/<id>.jpg and photos/<id>_thumb.jpg as on Vercel.
     const imageUrl = await putImage(
       env,
       `photos/${id}.jpg`,
-      await mainFile.arrayBuffer(),
-      mainFile === file ? file.type : "image/jpeg",
+      mainBuf,
+      mainType,
     );
     const thumbnailUrl = await putImage(
       env,
       `photos/${id}_thumb.jpg`,
-      await thumbFile.arrayBuffer(),
-      thumbFile === file ? file.type : "image/jpeg",
+      thumbBuf,
+      thumbType,
     );
 
     const photo = await insertPhoto(env, {

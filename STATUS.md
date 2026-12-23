@@ -1,4 +1,11 @@
-## NOW / NEXT (2026-12-24 01:00) ALL FUNCTIONS TESTED LIVE, ONE FULL REBUILD LEFT
+## NOW / NEXT (2026-12-24 02:00) MIGRATION REPAIR FINISHED, GITHUB REBUILDS THE SITE
+- Live: commit 9896e72, published by GitHub Actions run 51454298763 (24 Dec 01:39). Build plus publish takes about 7 min. Runs on every push to main and every 6 h.
+- Checked live: check_api.py 51 of 51; 1,737 photo pages; 108 sampled pages 200 (run before the last pop-up change); French map loading text and full pop-up seen at 1280 x 600.
+- Not seen on screen: Arabic loading text, translated error page. Not replayed live: SVG upload refusal, PATCH on an unknown photo id while signed in.
+- Laptop rebuild (rebuild_site.py, rebuild_when_plugged.py) is only a fallback now.
+- Exact next action: both keys were pasted in a chat, so Badr rolls CF_PAGES_TOKEN and regenerates GITHUB_TOKEN into .secrets; then update the GitHub secret CLOUDFLARE_API_TOKEN from .secrets and push to prove a run. GITHUB_TOKEN expires 22 Jan 2027 (only needed to change secrets).
+
+## (earlier, 2026-12-24 01:00) ALL FUNCTIONS TESTED LIVE, ONE FULL REBUILD LEFT
 - Live: pages of e7a3f30c, functions of d400f5f1 (23 Dec 21:17). Rollback: d00a0800, e7a3f30c, c06bacf6. check_api.py 51 of 51 on 24 Dec.
 - Tested live, signed in, on one test photo now deleted: display name, upload, edit and save, comment, delete. After the delete: photo page 404, both images 404, comments empty, out of /api/photos, listed in /api/photo-changes removed. Site back to 1,736 public photos.
 - Fixed live: unknown photo id answers 404 (signed-in case not replayed), deleted photo leaves the map, uploads accept JPEG, PNG and WebP only (filter tested on real first bytes, not by a live SVG upload).

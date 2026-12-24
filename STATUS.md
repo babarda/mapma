@@ -1,4 +1,13 @@
-## NOW / NEXT (2026-12-24 02:00) MIGRATION REPAIR FINISHED, GITHUB REBUILDS THE SITE
+## NOW / NEXT (2026-12-25 01:00) MIGRATION REPAIR COMPLETE, NOTHING RUNNING
+- Live: commit 5344a19, GitHub run 51672546688 succeeded (25 Dec 00:55). check_api.py 51 of 51 after it.
+- Rebuild schedule: every 3 h at minute 17 (was every 6 h on the full hour; GitHub ran only 2 of the 4 daily slots on 24 Dec). First scheduled run at the new time not seen yet.
+- Photos: 1,811 public, 1,808 with their own page. The 3 newest show on the map at once and get their page at the next rebuild.
+- Checked 25 Dec: Arabic map loading text is in the live page; Arabic error screen seen live and "try again" recovers the map.
+- Checked on the real server code with stand-ins for login, database and storage, not by a live request: SVG upload refused (400, nothing written), also when labelled JPEG; PATCH on an unknown id answers 404.
+- Keys: Badr decided on 25 Dec that they stay as they are. Do not ask again. GITHUB_TOKEN expires 22 Jan 2027; it is only needed to change GitHub secrets or read runs, the rebuild does not use it.
+- Exact next action: none for the migration. If new photos lack a page for more than a day, look at the Actions page of babarda/mapma, then push any commit to main to start a rebuild.
+
+## (earlier, 2026-12-24 02:00) MIGRATION REPAIR FINISHED, GITHUB REBUILDS THE SITE
 - Live: commit 9896e72, published by GitHub Actions run 51454298763 (24 Dec 01:39). Build plus publish takes about 7 min. Runs on every push to main and every 6 h.
 - Checked live: check_api.py 51 of 51; 1,737 photo pages; 108 sampled pages 200 (run before the last pop-up change); French map loading text and full pop-up seen at 1280 x 600.
 - Not seen on screen: Arabic loading text, translated error page. Not replayed live: SVG upload refusal, PATCH on an unknown photo id while signed in.

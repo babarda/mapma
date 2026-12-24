@@ -1,13 +1,13 @@
 name: Deploy to Cloudflare Pages
 
 # Rebuilds the static site and deploys it to the Cloudflare Pages project "mapma".
-# Triggers: push to main, every 6 h (picks up newly verified photos),
+# Triggers: push to main, every 3 h (picks up newly verified photos),
 # repository_dispatch "rebuild" (sent after a publish or edit), manual run.
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 */3 * * *"
   repository_dispatch:
     types: [rebuild]
   workflow_dispatch:

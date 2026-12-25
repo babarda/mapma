@@ -1,0 +1,146 @@
+{
+  "slug": "glaoui",
+  "name": "Immeuble El Glaoui",
+  "architect": "Marius Boyer et Jean Balois",
+  "years": "1922-1927",
+  "address": "Boulevard Mohammed V (ancien boulevard de la Gare)",
+  "updated": "2026-12-25",
+  "summary": "Le grand immeuble du pacha de Marrakech, sa colonnade, sa galerie ajourée et son passage commerçant sous rotondes.",
+  "tags": [
+    "Immeuble El Glaoui"
+  ],
+  "sky": {
+    "img": "glaoui",
+    "pos": "42% 50%",
+    "grow": 1.5,
+    "height": 400,
+    "shape": 1
+  },
+  "facts": [
+    [
+      "Architectes",
+      "Marius Boyer et Jean Balois"
+    ],
+    [
+      "Dates",
+      "1922-1927"
+    ],
+    [
+      "Commanditaire",
+      "Thami El Glaoui, pacha de Marrakech"
+    ],
+    [
+      "Hauteur",
+      "quatre étages sur rez-de-chaussée, belvédères au-dessus"
+    ],
+    [
+      "Passage",
+      "du boulevard à la rue Allal Ben Abdallah"
+    ]
+  ],
+  "lead": {
+    "img": "glaoui_1935",
+    "cap": "L’angle du boulevard en 1935.",
+    "p": [
+      "Thami El Glaoui, pacha de Marrakech, commande à Boyer et Balois ce grand immeuble sur l’artère principale de la ville nouvelle.",
+      "Une colonnade de marbre réunit le deuxième et le troisième étage. Elle porte la galerie du quatrième, qu’un moucharabieh de ciment protège du soleil.",
+      "Un passage commerçant traverse le bloc de part en part. Trois rotondes vitrées y font descendre la lumière du jour."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "glaoui",
+        "cap": "L’immeuble et ses belvédères, vers 1930."
+      },
+      {
+        "h": "Quatre duplex sur le toit",
+        "p": [
+          "Boyer et Balois marquent les entrées de l’immeuble et du passage par de hautes travées verticales. Quatre duplex les couronnent, couverts de zellige rouge et vert. Chacun ouvre sur une terrasse-jardin.",
+          "Antoine de Saint-Exupéry, alors pilote de l’Aéropostale, y a séjourné avec sa femme Consuelo."
+        ]
+      }
+    ],
+    [
+      {
+        "img": "glaoui_tour",
+        "cap": "La galerie du dernier étage et la rue de l’Horloge, 1927."
+      },
+      {
+        "img": "glaoui_1932",
+        "cap": "Le boulevard de la Gare en 1932."
+      }
+    ],
+    [
+      {
+        "img": "glaoui_auj",
+        "cap": "L’angle du boulevard en 2024.",
+        "credit": {
+          "who": "Reda Benkhadra",
+          "url": "https://commons.wikimedia.org/wiki/File:Immeuble_El_Glaoui_2.jpg",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+        }
+      },
+      {
+        "h": "D’un style à l’autre",
+        "p": [
+          "L’ordre classique tient encore la façade : un socle, des colonnes, un couronnement. Le décor, lui, est déjà géométrique. L’immeuble montre le passage de l’un à l’autre."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "glaoui_1935",
+      "box": [
+        14,
+        36,
+        48,
+        74
+      ],
+      "text": "La colonnade, qui réunit deux étages en un seul ordre monumental."
+    },
+    {
+      "img": "glaoui_tour",
+      "box": [
+        50,
+        42,
+        100,
+        80
+      ],
+      "text": "La galerie haute, couverte d’un réseau géométrique et percée de baies à pans coupés."
+    },
+    {
+      "img": "glaoui_1935",
+      "box": [
+        14,
+        7,
+        40,
+        38
+      ],
+      "text": "Les belvédères à larges toits débordants."
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble El Glaoui. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/183"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

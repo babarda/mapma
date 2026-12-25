@@ -1,0 +1,204 @@
+{
+  "slug": "vox",
+  "name": "Cinéma Vox",
+  "architect": "Marius Boyer",
+  "years": "1935",
+  "address": "Ancienne place de France. Démoli dans les années 1970",
+  "updated": "2026-12-25",
+  "summary": "Deux mille places et un toit qui s’ouvre sur le ciel : le cinéma géant de Marius Boyer, aujourd’hui disparu.",
+  "tags": [
+    "Cinéma Vox"
+  ],
+  "sky": {
+    "img": "vox",
+    "pos": "50% 30%",
+    "grow": 1.2,
+    "height": 480,
+    "shape": 0
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Marius Boyer"
+    ],
+    [
+      "Ouverture",
+      "12 décembre 1935"
+    ],
+    [
+      "Salle",
+      "2 000 places, orchestre, mezzanine et balcon"
+    ],
+    [
+      "Toit",
+      "coupole ouvrante"
+    ],
+    [
+      "Devise",
+      "« Métropole du spectacle »"
+    ],
+    [
+      "Démolition",
+      "années 1970"
+    ]
+  ],
+  "lead": {
+    "img": "vox",
+    "cap": "Le Vox en 1936. Photo Denise Bellon.",
+    "p": [
+      "Boyer traite l’angle comme une affiche : des murs blancs à petites ouvertures et trois lettres géantes, VOX.",
+      "Le 12 décembre 1935, une soirée de gala ouvre la plus grande salle du Maroc : 2 000 places, sur trois niveaux.",
+      "La coupole s’ouvre en deux par le milieu et laisse voir le ciel. Le Vox peut ainsi jouer tout l’été."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "vox_salle",
+        "cap": "La salle vue de la scène : l’orchestre, la mezzanine et le grand balcon."
+      },
+      {
+        "img": "vox_toit",
+        "cap": "La coupole entrouverte, 1935. Photo Demeure."
+      }
+    ],
+    [
+      {
+        "h": "Entrer au Vox",
+        "p": [
+          "Des caisses de verre occupent le hall. À gauche, un ascenseur emmène trente-cinq personnes toutes les trois minutes vers les places les plus hautes et les moins chères.",
+          "L’escalier se divise bientôt. Un panneau de glaces de sept mètres et une baie vitrée, haute jusqu’au premier étage, prolongent ses courbes."
+        ]
+      },
+      {
+        "img": "vox_escalier",
+        "cap": "L’accès aux balcons."
+      },
+      {
+        "img": "vox_fauteuils",
+        "cap": "Les fauteuils et la courbe du balcon."
+      }
+    ],
+    [
+      {
+        "img": "vox_ecran",
+        "cap": "L’écran monumental, 1935. Photo Demeure."
+      },
+      {
+        "h": "La lumière pour seul décor",
+        "p": [
+          "Aucun lustre dans la salle. Des gorges lumineuses, de chaque côté de la scène, s’allument peu à peu et changent de couleur.",
+          "La fosse accueille trente musiciens. La scène reçoit aussi le music-hall et la boxe : Marcel Cerdan y dispute un championnat de France."
+        ]
+      }
+    ],
+    [
+      {
+        "img": "vox_projecteurs",
+        "cap": "Les projecteurs Simplex de la cabine."
+      },
+      {
+        "img": "vox_moteurs",
+        "cap": "La centrale électrique du cinéma et ses groupes électrogènes."
+      },
+      {
+        "h": "Une usine à images",
+        "p": [
+          "Le Vox produit son courant avec trois moteurs. Il tourne aussi ses propres actualités : la pellicule est développée et sous-titrée dans un laboratoire du bâtiment, et parfois projetée le soir même."
+        ]
+      }
+    ],
+    [
+      {
+        "img": "vox_square",
+        "cap": "Le Vox et la pergola du square, fin des années 1930."
+      },
+      {
+        "img": "vox_avion",
+        "cap": "Le Vox vu d’avion, en bas à droite, juin 1955."
+      }
+    ],
+    [
+      {
+        "img": "vox_1943",
+        "cap": "La salle devenue American Red Cross Theater, 1943."
+      },
+      {
+        "h": "Un théâtre pour les soldats",
+        "p": [
+          "Les troupes américaines débarquent au Maroc en novembre 1942. L’année suivante, la Croix-Rouge américaine met son nom sur la façade, et des militaires attendent devant l’entrée."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "vox",
+      "box": [
+        34,
+        11,
+        68,
+        64
+      ],
+      "text": "Les cannelures de l’angle, qui montent en gradins jusqu’à l’enseigne."
+    },
+    {
+      "img": "vox_ecran",
+      "box": [
+        30,
+        1,
+        86,
+        26
+      ],
+      "text": "Le nom de la salle, gravé aussi au-dessus de l’écran."
+    },
+    {
+      "img": "vox_escalier",
+      "box": [
+        50,
+        24,
+        90,
+        100
+      ],
+      "text": "La courbe de la rampe, au pied d’une haute baie vitrée."
+    }
+  ],
+  "documents": [
+    {
+      "img": "vox_affiche",
+      "title": "« … Métropole du spectacle, 2.000 places… »",
+      "date": "Publicité, vers 1937",
+      "text": "Le dessinateur étire l’enseigne vers le ciel. En bas, les trois lettres de VOX forment à elles seules la marque du cinéma."
+    },
+    {
+      "img": "courrier_1936",
+      "title": "Courrier des spectacles",
+      "date": "La Vigie marocaine, avril 1936",
+      "text": "Le Vox ouvre la page : le chanteur Georgel sur scène, *Miss Barrett* à l’écran, avec Norma Shearer et Charles Laughton."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 79-80",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Vox-Casablanca.pdf"
+    },
+    {
+      "t": "*La Cinématographie française*, 26 septembre 1936",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Vox-Casablanca.pdf"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

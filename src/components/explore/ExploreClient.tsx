@@ -285,6 +285,9 @@ export default function ExploreClient({ photos: built, since }: Props) {
       <Link href="/topics" className="text-sepia-700 hover:text-sepia-900">
         {tn("topics")}
       </Link>
+      <Link href="/art-deco" className="text-sepia-700 hover:text-sepia-900">
+        {tn("artDeco")}
+      </Link>
       <Link href="/about" className="text-sepia-700 hover:text-sepia-900">
         {tc("about")}
       </Link>

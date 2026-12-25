@@ -1,0 +1,374 @@
+{
+"assayag": [
+718,
+540
+],
+"assayag_auj": [
+1280,
+1707
+],
+"assayag_cafe": [
+503,
+540
+],
+"assayag_maquette": [
+720,
+540
+],
+"assayag_marche": [
+1028,
+640
+],
+"assayag_rue": [
+526,
+830
+],
+"assayag_sky": [
+718,
+496
+],
+"bendahan": [
+526,
+701
+],
+"bendahan_auj": [
+526,
+701
+],
+"bendahan_haut": [
+502,
+600
+],
+"bendahan_place": [
+512,
+590
+],
+"bendahan_sky": [
+498,
+596
+],
+"courrier_1936": [
+510,
+720
+],
+"d_assayag_1": [
+230,
+260
+],
+"d_assayag_2": [
+173,
+238
+],
+"d_assayag_3": [
+411,
+160
+],
+"d_bendahan_1": [
+158,
+288
+],
+"d_bendahan_2": [
+337,
+140
+],
+"d_bendahan_3": [
+189,
+309
+],
+"d_glaoui_1": [
+217,
+191
+],
+"d_glaoui_2": [
+557,
+322
+],
+"d_glaoui_3": [
+166,
+156
+],
+"d_imcama_1": [
+401,
+125
+],
+"d_imcama_2": [
+640,
+177
+],
+"d_imcama_3": [
+486,
+224
+],
+"d_levy-bendayan_1": [
+284,
+221
+],
+"d_levy-bendayan_2": [
+378,
+114
+],
+"d_levy-bendayan_3": [
+224,
+282
+],
+"d_maret_1": [
+640,
+337
+],
+"d_maret_2": [
+400,
+640
+],
+"d_maret_3": [
+391,
+640
+],
+"d_moretti-milone_1": [
+179,
+215
+],
+"d_moretti-milone_2": [
+194,
+181
+],
+"d_moretti-milone_3": [
+331,
+166
+],
+"d_rialto_1": [
+148,
+165
+],
+"d_rialto_2": [
+233,
+131
+],
+"d_rialto_3": [
+375,
+272
+],
+"d_sacre-coeur_1": [
+137,
+316
+],
+"d_sacre-coeur_2": [
+402,
+209
+],
+"d_sacre-coeur_3": [
+210,
+371
+],
+"d_vox_1": [
+175,
+287
+],
+"d_vox_2": [
+358,
+130
+],
+"d_vox_3": [
+297,
+431
+],
+"glaoui": [
+827,
+510
+],
+"glaoui_1932": [
+720,
+508
+],
+"glaoui_1935": [
+640,
+503
+],
+"glaoui_auj": [
+1280,
+960
+],
+"glaoui_tour": [
+1114,
+848
+],
+"imcama": [
+925,
+522
+],
+"imcama_auj": [
+1280,
+1122
+],
+"imcama_carte": [
+590,
+400
+],
+"imcama_dessin": [
+526,
+539
+],
+"imcama_face": [
+590,
+392
+],
+"levy": [
+526,
+713
+],
+"levy_facade": [
+799,
+522
+],
+"maret": [
+1280,
+1707
+],
+"maret_dome": [
+1280,
+853
+],
+"maret_facade": [
+1280,
+1920
+],
+"maret_sol": [
+1280,
+1707
+],
+"moretti": [
+511,
+565
+],
+"moretti_1938": [
+494,
+667
+],
+"moretti_bus": [
+700,
+540
+],
+"moretti_marche": [
+526,
+791
+],
+"moretti_place": [
+843,
+510
+],
+"moretti_rue": [
+460,
+664
+],
+"rialto_1938": [
+940,
+655
+],
+"rialto_gala": [
+504,
+640
+],
+"rialto_hall": [
+388,
+570
+],
+"rialto_nuit": [
+521,
+565
+],
+"rialto_presse": [
+526,
+837
+],
+"rialto_promenoir": [
+742,
+601
+],
+"rialto_salle": [
+494,
+681
+],
+"rialto_scene": [
+708,
+494
+],
+"sacre": [
+526,
+832
+],
+"sacre_avion": [
+827,
+512
+],
+"sacre_chantier": [
+803,
+522
+],
+"sacre_foule": [
+508,
+640
+],
+"sacre_nef": [
+501,
+640
+],
+"sacre_presse": [
+526,
+679
+],
+"tournon": [
+512,
+640
+],
+"tournon_dessin": [
+842,
+540
+],
+"vox": [
+515,
+540
+],
+"vox_1943": [
+960,
+520
+],
+"vox_affiche": [
+526,
+873
+],
+"vox_avion": [
+526,
+767
+],
+"vox_ecran": [
+640,
+518
+],
+"vox_escalier": [
+742,
+567
+],
+"vox_fauteuils": [
+940,
+684
+],
+"vox_moteurs": [
+742,
+503
+],
+"vox_projecteurs": [
+494,
+538
+],
+"vox_salle": [
+940,
+684
+],
+"vox_square": [
+827,
+498
+],
+"vox_toit": [
+507,
+600
+]
+}

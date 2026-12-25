@@ -1,0 +1,147 @@
+{
+  "slug": "maret",
+  "name": "Immeuble Maret",
+  "architect": "Hippolyte Delaporte",
+  "years": "1932",
+  "address": "128, boulevard Mohammed V (ancien boulevard de la Gare)",
+  "updated": "2026-12-25",
+  "summary": "Une rotonde, un étage entier de zellige turquoise et une coupole sur le boulevard Mohammed V.",
+  "tags": [
+    "Immeuble Maret"
+  ],
+  "sky": {
+    "img": "maret",
+    "pos": "50% 12%",
+    "grow": 1.0,
+    "height": 560,
+    "shape": 3
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Hippolyte Delaporte"
+    ],
+    [
+      "Date",
+      "1932"
+    ],
+    [
+      "Hauteur",
+      "six étages sur rez-de-chaussée"
+    ],
+    [
+      "Décor",
+      "zellige polychrome à dominante turquoise"
+    ],
+    [
+      "Entrée",
+      "dans l’impasse"
+    ]
+  ],
+  "lead": {
+    "img": "maret",
+    "cap": "L’angle sur le boulevard, 2024.",
+    "credit": {
+      "who": "Reda Benkhadra",
+      "url": "https://commons.wikimedia.org/wiki/File:Immeuble_Maret.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+    },
+    "p": [
+      "Une coupole couverte de zellige marque l’angle du boulevard. Elle répond à celles de l’immeuble Lévy-Charbon, élevé tout près en 1929.",
+      "De la rotonde partent des ondulations qui courent sur toute la façade, le long d’une impasse.",
+      "Au dernier niveau s’ouvre une galerie. Juste au-dessous, Delaporte habille un étage entier de zellige polychrome où domine le turquoise. On pense à Gaudí."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "maret_dome",
+        "cap": "La coupole et les bandes de zellige, 2015.",
+        "credit": {
+          "who": "إيان",
+          "url": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%85%D8%A7%D8%B1%D8%A9_%D9%85%D8%A7%D8%BA%D8%A7%D9%8A.jpg",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+        }
+      },
+      {
+        "h": "Hippolyte Delaporte",
+        "p": [
+          "Delaporte arrive à Casablanca en 1913. Avec les frères Perret, il signe les magasins Paris-Maroc, futures Galeries marocaines, démolis dans les années 1970. On lui doit aussi l’hôtel Excelsior."
+        ]
+      }
+    ],
+    [
+      {
+        "img": "maret_facade",
+        "cap": "La façade depuis les arcades, 2008.",
+        "credit": {
+          "who": "Mustapha Ennaimi",
+          "url": "https://commons.wikimedia.org/wiki/File:Q7Y1221_%282935949986%29.jpg",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/deed.fr"
+        }
+      },
+      {
+        "img": "maret_sol",
+        "cap": "Le carrelage du hall, 2018.",
+        "credit": {
+          "who": "Sambasoccer27",
+          "url": "https://commons.wikimedia.org/wiki/File:%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9_%D8%B1%D8%AF%D9%87%D8%A9_%D8%B9%D9%85%D8%A7%D8%B1%D8%A9_%D9%85%D8%A7%D8%BA%D8%A7%D9%8A.jpg",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+        }
+      },
+      {
+        "h": "Dans le hall",
+        "p": [
+          "L’entrée principale se cache dans l’impasse. Le carrelage répète un médaillon de fleurs bleues et rouges. La lumière y projette l’ombre d’une grille.",
+          "Balustres néoclassiques, courbes venues de l’Art nouveau, céramique marocaine : Delaporte mêle les trois sur une seule façade."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "maret_facade",
+      "box": [
+        12,
+        14,
+        86,
+        40
+      ],
+      "text": "Le bandeau turquoise, lisible depuis le boulevard."
+    },
+    {
+      "img": "maret",
+      "box": [
+        32,
+        2,
+        72,
+        50
+      ],
+      "text": "L’angle en rotonde, continu du premier étage à la coupole."
+    },
+    {
+      "img": "maret_facade",
+      "box": [
+        44,
+        48,
+        88,
+        96
+      ],
+      "text": "Les balustrades, reprises d’étage en étage."
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble Maret. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/41"
+    },
+    {
+      "t": "Photographies : Wikimedia Commons, auteurs et licences sous chaque image"
+    }
+  ]
+}

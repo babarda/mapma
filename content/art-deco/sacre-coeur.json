@@ -1,0 +1,166 @@
+{
+  "slug": "sacre-coeur",
+  "name": "Église du Sacré-Cœur",
+  "architect": "Paul Tournon",
+  "years": "1930-1953",
+  "address": "Parc de la Ligue arabe",
+  "updated": "2026-12-25",
+  "summary": "La grande église de béton de Paul Tournon : clochers à claustras, cinq nefs et murs de vitraux.",
+  "tags": [
+    "Église du Sacré-Cœur",
+    "Cathédrale du Sacré-Cœur",
+    "Sacré-Cœur",
+    "Cathédrale Sacré-Cœur"
+  ],
+  "sky": {
+    "img": "sacre",
+    "pos": "70% 20%",
+    "grow": 1.0,
+    "height": 640,
+    "shape": 3
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Paul Tournon"
+    ],
+    [
+      "Dates",
+      "1930-1953"
+    ],
+    [
+      "Hauteur",
+      "33 mètres sous la voûte"
+    ],
+    [
+      "Longueur",
+      "environ 75 mètres"
+    ],
+    [
+      "Plan",
+      "cinq nefs"
+    ],
+    [
+      "Vitraux",
+      "Florence Tournon-Branly, Jean Mamez, Louis Barillet"
+    ]
+  ],
+  "lead": {
+    "img": "sacre",
+    "cap": "La façade principale et ses deux clochers.",
+    "p": [
+      "Paul Tournon construit tout en béton armé : les clochers, les piles, et jusqu’aux réseaux qui tiennent les vitraux.",
+      "La première campagne, au début des années 1930, donne le porche, les clochers et trois travées. Le chantier reprend plus tard et s’achève en 1953.",
+      "On l’appelle souvent cathédrale, un titre qu’elle ne porte pas. L’évêché la rend à la ville au début des années 1970. Elle accueille aujourd’hui des expositions et des concerts."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "tournon_dessin",
+        "cap": "La perspective dessinée par Tournon, qui nomme l’édifice « Église du Christ Roi, à Casablanca »."
+      },
+      {
+        "h": "Du dessin au béton",
+        "p": [
+          "Sur la feuille, tout est déjà là : les deux clochers, la grande arche de la façade, la file de contreforts. Les travées de la nef, elles, attendront vingt ans."
+        ]
+      }
+    ],
+    [
+      {
+        "img": "sacre_nef",
+        "cap": "La nef et le mur de verre du chœur."
+      },
+      {
+        "h": "La lumière du chœur",
+        "p": [
+          "Au fond de la nef, un grand vitrail représente le Christ en majesté. Une résille de béton tient les verres. Ses motifs géométriques rappellent l’architecture arabo-andalouse.",
+          "Les clochers prennent des allures de minarets, dans une ville nouvelle encore dépourvue de mosquées."
+        ]
+      }
+    ],
+    [
+      {
+        "img": "sacre_chantier",
+        "cap": "Le chantier de la seconde partie de la nef."
+      },
+      {
+        "img": "sacre_avion",
+        "cap": "L’église et le parc vus d’avion."
+      }
+    ],
+    [
+      {
+        "img": "sacre_foule",
+        "cap": "La foule devant l’église, vue d’avion, 1952."
+      },
+      {
+        "img": "tournon",
+        "cap": "Paul Tournon en habit d’académicien, devant sa maquette."
+      },
+      {
+        "h": "Une forme gothique, un matériau neuf",
+        "p": [
+          "Les clochers jumeaux et l’élan vertical rappellent les cathédrales gothiques. Tournon les traduit en béton : des volumes nets, des gradins, une lumière filtrée par des claustras."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "sacre",
+      "box": [
+        34,
+        4,
+        60,
+        42
+      ],
+      "text": "Les clochers en gradins, percés de claustras."
+    },
+    {
+      "img": "sacre_chantier",
+      "box": [
+        14,
+        20,
+        64,
+        60
+      ],
+      "text": "La rangée de contreforts dentelés le long de la nef."
+    },
+    {
+      "img": "sacre_nef",
+      "box": [
+        58,
+        4,
+        100,
+        62
+      ],
+      "text": "Les piles fines et serrées de la nef, qui montent d’un seul jet jusqu’à la voûte."
+    }
+  ],
+  "documents": [
+    {
+      "img": "sacre_presse",
+      "title": "Les travaux d’achèvement du Sacré-Cœur",
+      "date": "Presse de Casablanca, vers 1950. Photo Verdy",
+      "text": "Le chantier, longtemps ajourné, entre dans une phase très active. Une travée neuve s’ajoute aux trois premières, sur lesquelles se découpe un palmier de la rue d’Alger."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Église du Sacré-Cœur. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/70"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

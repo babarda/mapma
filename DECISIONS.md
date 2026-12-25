@@ -46,3 +46,12 @@ Why: a static page only knows the photos of its build day, and the pipeline adds
 ## 2026-12-23 Never change a published script under the same name
 Rule: a file under /_next/static keeps its name only if its content is unchanged. A changed script gets a new name.
 Why: www.mapma.org caches these files for one year at the edge. The first two search fixes were published and visitors still got the old script.
+
+## 2026-12-25 Art deco section: option 1 "La rue", top 10 iconic buildings
+Rule: the section uses option 1 "La rue". Its first page shows the 10 most iconic art deco buildings of Casablanca, chosen by how many published guides and studies name them, never by which photos are easy to get. Photos come from the whole Adil Imad collection, MAPMA and free sources; comments are leads to test.
+Why: Badr rejected the first 12 buildings as not the iconic ones (25 Dec).
+
+## 2026-12-25 Art deco section: one page per building, enriched over time
+Rule: the section lives at /art-deco. Each building has its own page, fed by content/art-deco/<slug>.json. When a new photo, drawing, advert, press article or study turns up, the file is completed and pushed; the page address never changes. The update steps are in content/art-deco/README.md.
+Rule: every page shows what exists beyond photos: architect drawings, adverts, posters, press pages. "A regarder" shows thumbnails; one click opens the full picture. The introduction informs about the period and never describes the page itself.
+Why: Badr approved the section on 25 Dec and asked for pages that grow as research goes on, with rich content.

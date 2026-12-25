@@ -1,0 +1,151 @@
+{
+  "slug": "assayag",
+  "name": "Immeuble Assayag",
+  "architect": "Marius Boyer",
+  "years": "1930-1932",
+  "address": "18, rue Hassan Seghir (ancienne avenue Poeymirau)",
+  "updated": "2026-12-25",
+  "summary": "Trois tours blanches en gradins, soudées jusqu’au septième étage, par Marius Boyer.",
+  "tags": [
+    "Immeuble Assayag"
+  ],
+  "sky": {
+    "img": "assayag_sky",
+    "pos": "36% 50%",
+    "grow": 1.3,
+    "height": 540,
+    "shape": 2
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Marius Boyer"
+    ],
+    [
+      "Dates",
+      "1930-1932"
+    ],
+    [
+      "Logements",
+      "environ 90 appartements"
+    ],
+    [
+      "Hauteur",
+      "huit étages, puis trois duplex"
+    ],
+    [
+      "Garage",
+      "au sous-sol, sous une rue intérieure"
+    ]
+  ],
+  "lead": {
+    "img": "assayag",
+    "cap": "L’immeuble abrite alors les bureaux de l’O.C.E.",
+    "p": [
+      "Dans les années 1920, la Résidence veut changer les abords du port en quartier d’affaires. Eirik Labonne, son secrétaire général, pousse les architectes à construire en hauteur. Boyer imagine alors des tours-portiques.",
+      "Il dresse trois blocs blancs, soudés jusqu’au septième étage. Au-dessus, ils se séparent et reculent en larges terrasses. Trois duplex couronnent l’ensemble.",
+      "Trois escaliers desservent les appartements par des paliers circulaires. Chaque logement reçoit la lumière de trois côtés."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "assayag_maquette",
+        "cap": "Une maquette de l’immeuble montre les trois tours et leurs terrasses."
+      },
+      {
+        "img": "assayag_rue",
+        "cap": "L’avenue Poeymirau et les terrasses en gradins."
+      }
+    ],
+    [
+      {
+        "h": "Deux corps, une rue intérieure",
+        "p": [
+          "Un second immeuble, de quatre étages, complète le grand corps de huit. La rue intérieure qui les sépare couvre le garage du sous-sol.",
+          "Les gradins et les tours rappellent les immeubles parisiens d’Henri Sauvage."
+        ]
+      },
+      {
+        "img": "assayag_marche",
+        "cap": "Les trois tours au-dessus du Marché central, années 1930."
+      }
+    ],
+    [
+      {
+        "img": "assayag_cafe",
+        "cap": "La terrasse de Ma Chaumière, avenue Poeymirau, 28 mars 1955. L’immeuble ferme la perspective. Photo Jacques Belin."
+      },
+      {
+        "img": "assayag_auj",
+        "cap": "L’immeuble en 2019.",
+        "credit": {
+          "who": "C. Messier",
+          "url": "https://commons.wikimedia.org/wiki/File:Immeuble_Assayang_1816.jpg",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+        }
+      },
+      {
+        "h": "La vie dans l’immeuble",
+        "p": [
+          "Les buanderies communes occupent le huitième étage et donnent sur les terrasses où l’on étend le linge.",
+          "Depuis 2023, le sous-sol accueille un lieu culturel, Chez Marius."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "assayag_maquette",
+      "box": [
+        14,
+        36,
+        46,
+        84
+      ],
+      "text": "Les bandes vitrées verticales, une par escalier, qui rythment la façade."
+    },
+    {
+      "img": "assayag",
+      "box": [
+        30,
+        20,
+        54,
+        64
+      ],
+      "text": "Les balcons en saillie, qui découpent des ombres nettes."
+    },
+    {
+      "img": "assayag_marche",
+      "box": [
+        0,
+        6,
+        40,
+        31
+      ],
+      "text": "Les couronnements à pans coupés, que l’on aperçoit derrière le Marché central."
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble Assayag. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/32"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

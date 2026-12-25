@@ -1,0 +1,134 @@
+{
+  "slug": "bendahan",
+  "name": "Immeuble Bendahan",
+  "architect": "Edmond Brion",
+  "years": "1935-1937",
+  "address": "Place du 16-Novembre (ancienne place Edmond-Doutté)",
+  "updated": "2026-12-25",
+  "summary": "La proue blanche d’Edmond Brion sur la place du 16-Novembre, modèle du style paquebot à Casablanca.",
+  "tags": [
+    "Immeuble Bendahan",
+    "Îlot Bendahan"
+  ],
+  "sky": {
+    "img": "bendahan_sky",
+    "pos": "50% 0%",
+    "grow": 1.1,
+    "height": 450,
+    "shape": 1
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Edmond Brion"
+    ],
+    [
+      "Dates",
+      "conçu en 1935, construit en 1937"
+    ],
+    [
+      "Style",
+      "paquebot"
+    ],
+    [
+      "Entrée",
+      "rue Bendahan, sous une verrière"
+    ]
+  ],
+  "lead": {
+    "img": "bendahan",
+    "cap": "L’immeuble vers 1939, avec le nom de son architecte. Photo Albert.",
+    "p": [
+      "Brion dessine l’immeuble pour une parcelle en trapèze, à la pointe d’un îlot de la ville nouvelle.",
+      "L’architecte arrondit tous les angles. La façade étroite s’avance sur la place comme la proue d’un navire : c’est le style paquebot.",
+      "Brion vient de se séparer de son associé Auguste Cadet. Il laisse le décor néo-marocain de leurs œuvres communes et choisit la ligne claire."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "bendahan_place",
+        "cap": "La place et l’immeuble, carte postale en couleurs."
+      },
+      {
+        "img": "bendahan_haut",
+        "cap": "L’immeuble et la place Edmond-Doutté vus de haut, 1950. Au premier plan, des ouvriers sur un échafaudage."
+      },
+      {
+        "img": "bendahan_auj",
+        "cap": "La proue en 2025. Photo Adil Imad."
+      }
+    ],
+    [
+      {
+        "h": "Boutiques en bas, logements au-dessus",
+        "p": [
+          "Des boutiques occupent le rez-de-chaussée, quatre niveaux de logements se superposent au-dessus. Sur la place, un cinquième étage partiel et un sixième en retrait terminent la proue."
+        ]
+      },
+      {
+        "h": "Derrière les courbes",
+        "p": [
+          "On entre par la façade courbe de la rue Bendahan. Le hall reçoit le jour par une verrière et mène à quatre escaliers, placés dans les angles."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "bendahan_auj",
+      "box": [
+        44,
+        19,
+        74,
+        60
+      ],
+      "text": "Les balcons pleins et courbes, empilés comme des ponts de navire."
+    },
+    {
+      "img": "bendahan_auj",
+      "box": [
+        20,
+        8,
+        84,
+        28
+      ],
+      "text": "La large casquette du dernier étage, qui coiffe la proue."
+    },
+    {
+      "img": "bendahan",
+      "box": [
+        18,
+        18,
+        54,
+        62
+      ],
+      "text": "L’absence de décor : la courbe et l’ombre suffisent."
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble Bendahan. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/184"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, architectes, notice Edmond Brion",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 96-97",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

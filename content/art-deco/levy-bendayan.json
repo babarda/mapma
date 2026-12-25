@@ -1,0 +1,113 @@
+{
+  "slug": "levy-bendayan",
+  "name": "Immeuble Lévy-Bendayan",
+  "architect": "Marius Boyer",
+  "years": "1928",
+  "address": "Avenue Lalla Yacout",
+  "updated": "2026-12-25",
+  "summary": "Deux corps arrondis, une cage d’escalier vitrée : Marius Boyer fait onduler la façade d’angle.",
+  "tags": [
+    "Immeuble Lévy-Bendayan"
+  ],
+  "sky": {
+    "img": "levy",
+    "pos": "50% 0%",
+    "grow": 1.05,
+    "height": 590,
+    "shape": 3
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Marius Boyer"
+    ],
+    [
+      "Date",
+      "1928"
+    ],
+    [
+      "Plan",
+      "deux corps arrondis autour d’un retrait"
+    ],
+    [
+      "Escalier",
+      "vitré sur toute la hauteur"
+    ]
+  ],
+  "lead": {
+    "img": "levy",
+    "cap": "La façade d’angle, à la fin du chantier.",
+    "p": [
+      "Boyer fait onduler l’immeuble : deux corps arrondis avancent, le centre recule.",
+      "Entre les deux, une haute colonne de verre éclaire l’escalier sur toute sa hauteur.",
+      "Au sommet, un étage suspendu relie les deux ailes. Les toits débordent et dessinent une vague au-dessus du carrefour."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "levy_facade",
+        "cap": "Les redans et la cage d’escalier vitrée."
+      },
+      {
+        "h": "Marius Boyer",
+        "p": [
+          "Né à Marseille en 1885, Boyer arrive à Casablanca en 1919. De 1925 à 1929, il travaille avec Jean Balois. On lui doit l’hôtel de ville, l’hôtel Volubilis, l’immeuble Assayag et le cinéma Vox. Il meurt à Casablanca en 1947."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "levy",
+      "box": [
+        26,
+        9,
+        80,
+        40
+      ],
+      "text": "Le corps suspendu qui relie les deux ailes au sommet."
+    },
+    {
+      "img": "levy",
+      "box": [
+        14,
+        0,
+        86,
+        16
+      ],
+      "text": "Les corniches en vague au sommet des deux corps."
+    },
+    {
+      "img": "levy_facade",
+      "box": [
+        72,
+        2,
+        100,
+        56
+      ],
+      "text": "Les hublots ronds, motif venu des navires."
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, architectes, notice Marius Boyer",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

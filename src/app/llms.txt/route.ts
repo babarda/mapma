@@ -1,4 +1,5 @@
 import { getIndex } from "@/lib/archive";
+import { getBuildings } from "@/lib/artDeco";
 import { SITE_URL } from "@/lib/seo";
 
 // llms.txt: a plain summary of MAPMA for AI answer engines, built from the
@@ -28,6 +29,10 @@ export async function GET() {
     `- [Contributors](${link("/contributors")})`,
     `- [About MAPMA](${link("/about")})`,
     `- [How to contribute](${link("/contribute")})`,
+    "",
+    "## Art deco buildings of Casablanca (articles in French)",
+    `- [Casablanca Art déco](${link("/art-deco")}): the section`,
+    ...getBuildings().map((b) => `- [${b.name}](${link(`/art-deco/${b.slug}`)}): ${b.architect}, ${b.years}. ${b.summary}`),
     "",
     "## Cities",
     ...idx.cities.map((h) => `- [${h.name}](${link(`/city/${h.slug}`)}): ${h.photos.length} photographs, ${h.from} to ${h.to}`),

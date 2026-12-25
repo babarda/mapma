@@ -1,0 +1,175 @@
+{
+  "slug": "rialto",
+  "name": "Cinéma Rialto",
+  "architect": "Pierre Jabin",
+  "years": "1930",
+  "address": "Rue Mohammed El Qorri (ancienne rue Roget)",
+  "updated": "2026-12-25",
+  "summary": "Le cinéma-théâtre de Pierre Jabin, ouvert en mars 1930 : son angle arrondi, son hall à vitrail et sa coupole.",
+  "tags": [
+    "Cinéma Rialto"
+  ],
+  "sky": {
+    "img": "rialto_nuit",
+    "pos": "50% 30%",
+    "grow": 1.05,
+    "height": 470,
+    "shape": 1
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Pierre Jabin"
+    ],
+    [
+      "Ouverture",
+      "mars 1930"
+    ],
+    [
+      "Construction",
+      "Entreprise Baille, béton armé"
+    ],
+    [
+      "Salle",
+      "environ 1 300 places, dont 400 au balcon"
+    ],
+    [
+      "Scène",
+      "250 m², 10 mètres d’ouverture"
+    ],
+    [
+      "Protection",
+      "inscrit au patrimoine en 2018"
+    ]
+  ],
+  "lead": {
+    "img": "rialto_nuit",
+    "cap": "Le quatrième anniversaire du cinéma, 1934. Les néons annoncent Maurice Chevalier dans *L’Amour guide*.",
+    "p": [
+      "Le Rialto ouvre en mars 1930, rue Roget. Pierre Jabin place l’entrée dans l’angle arrondi du carrefour. Au-dessus, les néons suivent la courbe de la façade.",
+      "Une poutre de 22 mètres, sans appui intermédiaire, porte le balcon et ses 400 fauteuils. Une coupole couvre la salle à 14 mètres de hauteur.",
+      "Le Rialto est aussi un théâtre. Sa scène, machinée du dessous jusqu’aux cintres, reçoit l’opéra et le music-hall. Maurice Chevalier et Joséphine Baker y ont chanté."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "h": "Un hall de lumière",
+        "p": [
+          "Dans le hall des guichets, un lustre à gradins renversés descend de la coupole. Au fond, le ferronnier casablancais Batifoulier signe un vitrail en fer forgé de 3,50 m sur 2,50 m.",
+          "Les fauteuils, le mobilier et l’éclairage sortent eux aussi d’ateliers de Casablanca."
+        ]
+      },
+      {
+        "img": "rialto_hall",
+        "cap": "Le hall des guichets, son lustre et son vitrail."
+      },
+      {
+        "img": "rialto_salle",
+        "cap": "La salle vue de la scène, sous la coupole."
+      }
+    ],
+    [
+      {
+        "img": "rialto_promenoir",
+        "cap": "Le promenoir : fauteuils profonds, rideaux et portraits de vedettes."
+      },
+      {
+        "img": "rialto_scene",
+        "cap": "La salle et la scène."
+      }
+    ],
+    [
+      {
+        "h": "Les films en même temps qu’à Paris",
+        "p": [
+          "Le Rialto projette les nouveautés au moment de leur sortie à Paris. Chaque anniversaire a son grand film : *Le Réquisitoire* en 1931, *Marius* en 1932, *Une heure près de toi* en 1933, *L’Amour guide* en 1934."
+        ]
+      },
+      {
+        "h": "La cabine dans la coupole",
+        "p": [
+          "Jabin loge les cabines de projection dans la coupole et les revêt de faïence blanche. La salle peut se vider en moins de deux minutes et demie."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "rialto_hall",
+      "box": [
+        24,
+        1,
+        62,
+        30
+      ],
+      "text": "Le lustre du hall, en gradins renversés."
+    },
+    {
+      "img": "rialto_hall",
+      "box": [
+        26,
+        77,
+        86,
+        100
+      ],
+      "text": "Les garde-corps en fer forgé qui guident le public vers les guichets."
+    },
+    {
+      "img": "rialto_nuit",
+      "box": [
+        18,
+        16,
+        90,
+        64
+      ],
+      "text": "L’angle arrondi, qui fait du carrefour le parvis du cinéma."
+    }
+  ],
+  "documents": [
+    {
+      "img": "rialto_presse",
+      "title": "Le quatrième anniversaire du « Rialto »",
+      "date": "Presse de Casablanca, 1934",
+      "text": "Le journal raconte l’ouverture de mars 1930, quand la rue Roget « devint tout à coup célèbre », puis les films des trois premiers anniversaires."
+    },
+    {
+      "img": "rialto_gala",
+      "title": "Grand gala de réouverture",
+      "date": "Presse de Casablanca, vers 1937",
+      "text": "La soirée est donnée au profit des œuvres de bienfaisance, avec *Gribouille*, joué par Raimu et Michèle Morgan. La foule attend devant l’entrée."
+    },
+    {
+      "img": "courrier_1936",
+      "title": "Courrier des spectacles",
+      "date": "La Vigie marocaine, avril 1936",
+      "text": "Les programmes de la semaine : *Le Mouchard* au Rialto, le chanteur Georgel et *Miss Barrett* au Vox, une corrida aux arènes."
+    },
+    {
+      "img": "rialto_1938",
+      "title": "Le hall et la façade de nuit",
+      "date": "Édouard Sarrat, *Le Maroc en 1938*",
+      "text": "Deux vues réunies en une page pour présenter le Rialto parmi les beaux cinémas de la ville."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Cinéma Rialto. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/62"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 80-81",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Rialto-Casablanca.pdf"
+    },
+    {
+      "t": "*La Cinématographie française*, 29 août et 26 septembre 1936",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Rialto-Casablanca.pdf"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

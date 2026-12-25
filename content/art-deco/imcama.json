@@ -1,0 +1,146 @@
+{
+  "slug": "imcama",
+  "name": "Immeuble IMCAMA",
+  "architect": "Albert Greslin",
+  "years": "1928",
+  "address": "Place Saint-Exupéry (ancien rond-point Lyautey)",
+  "updated": "2026-12-25",
+  "summary": "Une façade courbe, une galerie d’arcades et deux coupoles de zellige sur l’ancien rond-point Lyautey.",
+  "tags": [
+    "Immeuble Imcama"
+  ],
+  "sky": {
+    "img": "imcama",
+    "pos": "46% 40%",
+    "grow": 1.6,
+    "height": 400,
+    "shape": 1
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Albert Greslin"
+    ],
+    [
+      "Dates",
+      "dessin de 1926, immeuble de 1928"
+    ],
+    [
+      "Logements",
+      "une soixantaine d’appartements"
+    ],
+    [
+      "Confort",
+      "ascenseurs, réfrigérateurs, buanderie"
+    ],
+    [
+      "Décor",
+      "zellige, marbre, granito, fer forgé"
+    ]
+  ],
+  "lead": {
+    "img": "imcama_face",
+    "cap": "La façade sur le rond-point.",
+    "p": [
+      "Greslin courbe toute la façade pour tenir le rond-point. Deux coupoles revêtues de zellige ferment la composition.",
+      "Une galerie d’arcades couronne le dernier étage, côté parc. Le zellige encadre aussi les fenêtres des quatre façades.",
+      "En 1938, l’architecte a son adresse dans l’immeuble, au 2, rond-point Lyautey."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "imcama_dessin",
+        "cap": "La façade dessinée par l’architecte, Casablanca, juin 1926."
+      },
+      {
+        "h": "Du dessin au bâtiment",
+        "p": [
+          "La feuille porte le titre « Façade sur rond-point » et la signature de Greslin. Deux ans la séparent de l’immeuble achevé. L’architecte a gardé la symétrie, les coupoles et la galerie : on lit encore son dessin sur la façade actuelle."
+        ]
+      }
+    ],
+    [
+      {
+        "img": "imcama",
+        "cap": "L’immeuble sur le rond-point Lyautey. Photo Flandrin."
+      },
+      {
+        "img": "imcama_carte",
+        "cap": "L’immeuble depuis le parc Lyautey, carte postale."
+      }
+    ],
+    [
+      {
+        "img": "imcama_auj",
+        "cap": "La même façade en 2019.",
+        "credit": {
+          "who": "إيان",
+          "url": "https://commons.wikimedia.org/wiki/File:IMCAMA_Building_03.jpg",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+        }
+      },
+      {
+        "h": "Le confort moderne",
+        "p": [
+          "En 1938, chaque appartement a son réfrigérateur. Des ascenseurs, une buanderie, des escaliers de service et des boxes de parking dans les cours complètent l’équipement.",
+          "Dans les parties communes, Greslin pose des sols en granito, du marbre et des rampes en fer forgé."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "imcama_face",
+      "box": [
+        24,
+        2,
+        92,
+        34
+      ],
+      "text": "La courbe de la façade, qui suit celle de la place."
+    },
+    {
+      "img": "imcama_auj",
+      "box": [
+        20,
+        14,
+        93,
+        37
+      ],
+      "text": "La galerie haute à arcs, seule bande d’ombre continue."
+    },
+    {
+      "img": "imcama_auj",
+      "box": [
+        16,
+        5,
+        54,
+        25
+      ],
+      "text": "Les deux petites coupoles aux angles, couvertes de zellige."
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble IMCAMA. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
+      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/30"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 89",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

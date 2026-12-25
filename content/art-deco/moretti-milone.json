@@ -1,0 +1,141 @@
+{
+  "slug": "moretti-milone",
+  "name": "Immeuble Moretti-Milone",
+  "architect": "Pierre Jabin",
+  "years": "1934-1935",
+  "address": "Place des Nations-Unies (ancienne place de France)",
+  "updated": "2026-12-25",
+  "summary": "Onze niveaux face à la vieille ville : la tour blanche qui domine la place de France.",
+  "tags": [
+    "Immeuble Moretti-Milone",
+    "Immeuble Moretti Milone"
+  ],
+  "sky": {
+    "img": "moretti",
+    "pos": "42% 20%",
+    "grow": 1.15,
+    "height": 620,
+    "shape": 0
+  },
+  "facts": [
+    [
+      "Architecte",
+      "Pierre Jabin"
+    ],
+    [
+      "Dates",
+      "1934-1935"
+    ],
+    [
+      "Constructeurs",
+      "Moretti et Milone, pour leur propre compte"
+    ],
+    [
+      "Hauteur",
+      "onze niveaux"
+    ],
+    [
+      "Confort",
+      "cinq ascenseurs rapides, chauffage central, eau chaude"
+    ]
+  ],
+  "lead": {
+    "img": "moretti",
+    "cap": "L’immeuble en 1945.",
+    "p": [
+      "Une tour blanche de onze niveaux ferme la place de France, à l’angle du boulevard du 4e-Zouaves. Ses étages reculent en gradins et ses balcons tournent avec l’angle.",
+      "Mario Moretti, César Milone et Raphaël Moretti ont bâti des voies ferrées, des routes et la gare d’Oujda. Ils construisent cette tour pour eux-mêmes, sur les plans de Pierre Jabin, l’architecte du Rialto.",
+      "Le confort est celui d’un grand hôtel : cinq ascenseurs rapides, chauffage central, eau chaude, adoucisseurs d’eau et incinérateur d’ordures."
+    ]
+  },
+  "rows": [
+    [
+      {
+        "img": "moretti_place",
+        "cap": "La place de France en 1949. L’immeuble domine l’ancienne Banque d’État et son toit en pyramide."
+      },
+      {
+        "img": "moretti_rue",
+        "cap": "L’angle du boulevard du 4e-Zouaves."
+      }
+    ],
+    [
+      {
+        "img": "moretti_bus",
+        "cap": "La gare des autobus au pied de l’immeuble, 1955."
+      },
+      {
+        "img": "moretti_marche",
+        "cap": "Les étals et les voitures au pied de l’immeuble, vers 1950."
+      }
+    ],
+    [
+      {
+        "h": "Deux styles côte à côte",
+        "p": [
+          "À ses pieds, le bâtiment au toit en pyramide est l’ancienne Banque d’État, de style néo-marocain, devenue maison des Anciens combattants. Entre les deux, on passe du décor traditionnel aux lignes horizontales des années 1930."
+        ]
+      }
+    ]
+  ],
+  "look": [
+    {
+      "img": "moretti",
+      "box": [
+        36,
+        8,
+        71,
+        46
+      ],
+      "text": "L’angle arrondi, qui conduit le regard du boulevard vers la place."
+    },
+    {
+      "img": "moretti",
+      "box": [
+        8,
+        32,
+        46,
+        64
+      ],
+      "text": "Les balcons filants, longues lignes d’ombre superposées."
+    },
+    {
+      "img": "moretti_rue",
+      "box": [
+        26,
+        5,
+        98,
+        30
+      ],
+      "text": "Les derniers étages en retrait, qui allègent la silhouette."
+    }
+  ],
+  "documents": [
+    {
+      "img": "moretti_1938",
+      "title": "Immeuble de MM. Moretti et Milone, place de France",
+      "date": "Édouard Sarrat, *Le Maroc en 1938*",
+      "text": "La légende d’origine vante « tout le confort moderne » et détaille les équipements de l’immeuble, des ascenseurs à l’incinérateur."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 95-96",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 93",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Casamémoire, architectes emblématiques",
+      "u": "https://casamemoire.org/architectes-emblematiques/"
+    },
+    {
+      "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ]
+}

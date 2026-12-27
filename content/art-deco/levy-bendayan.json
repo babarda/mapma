@@ -2,9 +2,9 @@
   "slug": "levy-bendayan",
   "name": "Immeuble Lévy-Bendayan",
   "architect": "Marius Boyer",
-  "years": "1928",
-  "address": "Avenue Lalla Yacout",
-  "updated": "2026-12-25",
+  "years": "1930-1932",
+  "address": "Avenue Lalla Yacout, rue Ferhat Hachad, boulevard du 11 Janvier",
+  "updated": "2026-12-27",
   "summary": "Deux corps arrondis, une cage d’escalier vitrée : Marius Boyer fait onduler la façade d’angle.",
   "tags": [
     "Immeuble Lévy-Bendayan"
@@ -23,7 +23,11 @@
     ],
     [
       "Date",
-      "1928"
+      "plan de mars 1930, façades achevées en février 1932 ; certains ouvrages donnent 1928"
+    ],
+    [
+      "Entreprise",
+      "Selva frères"
     ],
     [
       "Plan",
@@ -32,6 +36,10 @@
     [
       "Escalier",
       "vitré sur toute la hauteur"
+    ],
+    [
+      "Hauteur",
+      "huit ou sept étages, les sources divergent"
     ]
   ],
   "lead": {
@@ -52,7 +60,15 @@
       {
         "h": "Marius Boyer",
         "p": [
-          "Né à Marseille en 1885, Boyer arrive à Casablanca en 1919. De 1925 à 1929, il travaille avec Jean Balois. On lui doit l’hôtel de ville, l’hôtel Volubilis, l’immeuble Assayag et le cinéma Vox. Il meurt à Casablanca en 1947."
+          "Né à Marseille en 1885, Boyer arrive au Maroc à la fin de 1917 ou en 1918 selon mariusboyer.ma et assayag.ma ; la fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca. Il travaille avec Jean Balois de 1925 à 1929 selon la fiche Mutual Heritage 118, de 1926 à 1929 selon mariusboyer.ma. On lui doit l’hôtel de ville, l’hôtel Volubilis, l’immeuble Assayag et le cinéma Vox. Il meurt à Casablanca en décembre 1947."
+        ]
+      }
+    ],
+    [
+      {
+        "h": "Un procès perdu",
+        "p": [
+          "Une fois l’immeuble livré, MM. Lévy et Bendayan attaquent leur architecte : selon mariusboyer.ma, ils lui reprochent des pièces trop petites et un seul escalier principal. Selon le même site, le tribunal de Casablanca les déboute en juin 1936 ; la cour d’appel de Rabat confirme le 13 avril 1937, selon la Gazette des tribunaux du Maroc."
         ]
       }
     ]
@@ -92,12 +108,32 @@
   "documents": [],
   "sources": [
     {
-      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
-      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      "t": "mariusboyer.ma, Immeuble Lévy-Bendayan",
+      "u": "https://mariusboyer.ma/oeuvres/immeuble-levy-bendayan"
+    },
+    {
+      "t": "*Les Chantiers nord-africains*, septembre 1932, « Trois immeubles modernes à Casablanca », p. 745-751",
+      "u": "https://gallica.bnf.fr/ark:/12148/bpt6k9740985t/f213"
+    },
+    {
+      "t": "*Bâtir*, n° 1, février 1932",
+      "u": "https://assayag.ma/archives/batir-1932-02"
+    },
+    {
+      "t": "*Gazette des tribunaux du Maroc*, 22 mai 1937, Lévy et Bendayan contre Boyer",
+      "u": "https://assayag.ma/archives/gtm-1937-05-22-levy-bendayan-contre-boyer-cour-appel"
     },
     {
       "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, architectes, notice Marius Boyer",
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, entrepreneurs, notice Louis Selva",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 118 : Marius Boyer, notice biographique d’après J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998, p. 462, copie de la Wayback Machine du 18 mai 2026",
+      "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
     },
     {
       "t": "Casamémoire, architectes emblématiques",
@@ -108,6 +144,510 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "immeuble Lévy-Bendayan, aussi « Lévy et Bendayan »",
+      "note": "Bâtir n° 1, février 1932, p. 49 ; Les Chantiers nord-africains, septembre 1932, p. 745-751 ; É. Sarrat, Le Maroc en 1938, notice Marius Boyer"
+    },
+    {
+      "label": "Adresse d’origine",
+      "value": "îlot entre la rue de Marseille, le boulevard de la Liberté et la rue Lassalle",
+      "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan) ; plan du 5e étage, Les Chantiers nord-africains, septembre 1932, p. 745-751, p. 750"
+    },
+    {
+      "label": "Adresse actuelle",
+      "value": "avenue Lalla Yacout, rue Ferhat Hachad, boulevard du 11 Janvier",
+      "note": "mariusboyer.ma, Immeuble Lévy-Bendayan"
+    },
+    {
+      "label": "Architecte",
+      "value": "Marius Boyer, architecte diplômé par le gouvernement",
+      "note": "Bâtir n° 1, février 1932, p. 49 ; Les Chantiers nord-africains, septembre 1932, p. 745-751 ; Gazette des tribunaux du Maroc, 22 mai 1937"
+    },
+    {
+      "label": "Gros œuvre",
+      "value": "Selva frères ; Sarrat cite M. Louis Selva",
+      "note": "Bâtir n° 1, février 1932, p. 49 ; Les Chantiers nord-africains, septembre 1932, p. 745-751 ; É. Sarrat, Le Maroc en 1938, liste de l’entreprise Selva, p. 97"
+    },
+    {
+      "label": "Maîtres d’ouvrage",
+      "value": "MM. Lévy et Bendayan ; prénoms inconnus",
+      "note": "Bâtir n° 1, février 1932, p. 49 ; Gazette des tribunaux du Maroc, 22 mai 1937"
+    },
+    {
+      "label": "Coût des travaux",
+      "value": "2 500 000 francs, sur la liste de l’entreprise Selva, à la ligne « Immeuble Lévy et Bendayan, rue de Marseille »",
+      "note": "É. Sarrat, Le Maroc en 1938, liste de l’entreprise Selva, p. 97 ; la même liste porte une autre ligne à 2 500 000 francs, rue de Marseille, pour un autre immeuble"
+    },
+    {
+      "label": "Plan",
+      "value": "plan du 5e étage daté de mars 1930",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751, p. 750, lu par mariusboyer.ma, Immeuble Lévy-Bendayan"
+    },
+    {
+      "label": "Date",
+      "value": "les sources divergent : 1928 (Cohen et Eleb, Neiger et Plaza), 1929 (mrrakc.com), 1930-1932 (plan de 1930, presse de 1932, Sarrat)",
+      "note": "J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998 ; E. Neiger et P. Plaza, cahier Marius Boyer, 2013 ; mariusboyer.ma, Immeuble Lévy-Bendayan ; Bâtir n° 1, février 1932, p. 49"
+    },
+    {
+      "label": "Fin des travaux",
+      "value": "façades achevées en février 1932 ; environ deux ans d’exécution selon l’arrêt de 1937",
+      "note": "Bâtir n° 1, février 1932, p. 49 ; Gazette des tribunaux du Maroc, 22 mai 1937"
+    },
+    {
+      "label": "Hauteur",
+      "value": "les sources divergent : huit étages (Chantiers nord-africains, Cohen et Eleb), sept étages (Neiger et Plaza)",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751 ; J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998 ; E. Neiger et P. Plaza, cahier Marius Boyer, 2013"
+    },
+    {
+      "label": "Logements",
+      "value": "les sources divergent : 48 appartements selon une réclame de 1932, environ 45 selon Neiger et Plaza",
+      "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan) ; E. Neiger et P. Plaza, cahier Marius Boyer, 2013"
+    },
+    {
+      "label": "Entreprises",
+      "value": "Léglise et Maria (marbres et mosaïques), Specioso frères (ferronnerie), Roux-Combaluzier (ascenseurs)",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751 ; É. Sarrat, Le Maroc en 1938, p. 168-169 et 172-173 ; Le Maroc en 1932, p. 119"
+    },
+    {
+      "label": "Style",
+      "value": "façades blanches et lisses, redans, lignes verticales : Art déco moderne",
+      "note": "photographies de 1932 ; assayag.ma"
+    },
+    {
+      "label": "Premier usage",
+      "value": "logements, boutiques au rez-de-chaussée",
+      "note": "Bâtir n° 1, février 1932, p. 49 ; Les Chantiers nord-africains, septembre 1932, p. 745-751"
+    },
+    {
+      "label": "Protection",
+      "value": "absent de l’arrêté d’inscription de 2003 ; aucune autre protection connue",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, BO n° 5166, p. 3960"
+    },
+    {
+      "label": "État",
+      "value": "debout",
+      "note": "mariusboyer.ma, Immeuble Lévy-Bendayan"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "1928",
+      "text": "Date donnée par Cohen et Eleb, puis par Neiger et Plaza ; aucun document d’époque connu ne la confirme.",
+      "note": "J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998 ; E. Neiger et P. Plaza, cahier Marius Boyer, 2013"
+    },
+    {
+      "date": "mars 1930",
+      "text": "Boyer et les propriétaires signent le plan du 5e étage.",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751, p. 750, lu par mariusboyer.ma, Immeuble Lévy-Bendayan"
+    },
+    {
+      "date": "février 1932",
+      "text": "La revue Bâtir publie trois vues de l’immeuble, façades terminées.",
+      "note": "Bâtir n° 1, février 1932, p. 49"
+    },
+    {
+      "date": "septembre 1932",
+      "text": "Les Chantiers nord-africains consacrent un article à « Trois immeubles modernes à Casablanca » de Boyer.",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751"
+    },
+    {
+      "date": "décembre 1932",
+      "text": "Une réclame pour les cuisinières Puritan cite les 48 appartements de l’immeuble. L’Architecture d’aujourd’hui résume l’article des Chantiers nord-africains.",
+      "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan) ; L’Architecture d’aujourd’hui, décembre 1932, p. 102"
+    },
+    {
+      "date": "22 juin 1936",
+      "text": "Selon mariusboyer.ma, le tribunal de Casablanca déboute les propriétaires dans leur procès contre Boyer.",
+      "note": "mariusboyer.ma, Immeuble Lévy-Bendayan"
+    },
+    {
+      "date": "13 avril 1937",
+      "text": "La cour d’appel de Rabat confirme le jugement.",
+      "note": "Gazette des tribunaux du Maroc, 22 mai 1937 ; mariusboyer.ma, Immeuble Lévy-Bendayan"
+    },
+    {
+      "date": "1938",
+      "text": "Sarrat cite l’immeuble parmi les œuvres de Boyer.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Marius Boyer"
+    },
+    {
+      "date": "2003",
+      "text": "L’immeuble ne figure pas dans l’arrêté qui inscrit quinze bâtiments du centre.",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, BO n° 5166, p. 3960"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Marius Boyer",
+      "text": "Né à Marseille en 1885, élève des Beaux-Arts de Paris, officier du génie. Les sources divergent sur le jour de sa naissance : le 12 septembre 1885 selon assayag.ma et mariusboyer.ma, le 22 selon Wikipédia. Il arrive au Maroc à la fin de 1917 ou en 1918 selon mariusboyer.ma et assayag.ma ; la fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca. Il meurt à Casablanca en décembre 1947.",
+      "note": "assayag.ma, biographie de Marius Boyer ; Mutual Heritage, fiche 118"
+    },
+    {
+      "role": "Maîtres d’ouvrage",
+      "name": "MM. Lévy et Bendayan",
+      "text": "Ils commandent l’immeuble, puis poursuivent leur architecte en justice en 1936 et 1937 et perdent. Leurs prénoms et leur activité restent inconnus.",
+      "note": "Bâtir n° 1, février 1932, p. 49 ; Gazette des tribunaux du Maroc, 22 mai 1937"
+    },
+    {
+      "role": "Gros œuvre",
+      "name": "Selva frères (Louis Selva)",
+      "text": "L’entreprise, installée boulevard de Marseille, construit aussi une tranche de l’hôtel de ville en 1932.",
+      "note": "É. Sarrat, Le Maroc en 1938, liste de l’entreprise Selva, p. 97"
+    },
+    {
+      "role": "Second œuvre",
+      "name": "Léglise et Maria, Specioso frères, Roux-Combaluzier",
+      "text": "Marbres et mosaïques, ferronnerie de l’escalier, ascenseurs.",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751 ; É. Sarrat, Le Maroc en 1938, p. 168-173"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "La parcelle",
+      "text": "Un îlot entier, ouvert sur trois rues, sans cour fermée. Les redans remplacent la cour.",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751 ; J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998"
+    },
+    {
+      "title": "Le plan",
+      "text": "Quatre corps autour d’un grand escalier central ; des escaliers latéraux dessinent des lignes verticales sur les façades ; les étages reculent en terrasses jusqu’au dernier.",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751"
+    },
+    {
+      "title": "L’angle",
+      "text": "Deux corps arrondis en avant, un centre en retrait, une colonne vitrée sur toute la hauteur pour l’escalier, un corps suspendu et des toits débordants au sommet.",
+      "note": "photographies de 1932, Bâtir n° 1, février 1932, p. 49"
+    },
+    {
+      "title": "La façade latérale",
+      "text": "Redans, balcons arrondis superposés et hublots ronds.",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751, p. 751"
+    },
+    {
+      "title": "L’escalier central",
+      "text": "Au palier, une couronne de colonnes cannelées entoure le vide ; la rampe en fer suit des lignes ondulées. Neiger et Plaza rapprochent cet escalier de celui de l’immeuble Assayag.",
+      "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751, p. 750, photo Demeure ; E. Neiger et P. Plaza, cahier Marius Boyer, 2013"
+    },
+    {
+      "title": "Le rez-de-chaussée",
+      "text": "Des boutiques sous une marquise continue.",
+      "note": "photographies de 1932"
+    },
+    {
+      "title": "Le confort",
+      "text": "Cuisinières Puritan au pétrole et ascenseurs Roux-Combaluzier.",
+      "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan) ; Les Chantiers nord-africains, septembre 1932, p. 745-751"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "Selva frères exécutent le gros œuvre. Le chantier s’achève avant février 1932 ; l’arrêt de 1937 parle d’environ deux ans d’exécution.",
+        "note": "Bâtir n° 1, février 1932, p. 49 ; Gazette des tribunaux du Maroc, 22 mai 1937"
+      },
+      {
+        "p": "Une photographie montre la fin du chantier : façades terminées, rez-de-chaussée encore ouvert et échafaudé, voitures du début des années 1930. Aucune photographie du gros œuvre n’est connue.",
+        "note": "photographie, collection Jean-Louis Cohen"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Coût déclaré",
+        "value": "2 500 000 francs",
+        "note": "É. Sarrat, Le Maroc en 1938, liste de l’entreprise Selva, p. 97"
+      },
+      {
+        "label": "Plan du 5e étage",
+        "value": "mars 1930",
+        "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751, p. 750"
+      },
+      {
+        "label": "Durée d’exécution",
+        "value": "environ deux ans",
+        "note": "Gazette des tribunaux du Maroc, 22 mai 1937"
+      },
+      {
+        "label": "Logements",
+        "value": "48 ou environ 45",
+        "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan) ; E. Neiger et P. Plaza, cahier Marius Boyer, 2013"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Plan du 5e étage",
+      "content": "Plan signé par Boyer et les propriétaires, mars 1930.",
+      "where": "Publié dans Les Chantiers nord-africains, septembre 1932, p. 750 (Gallica) ; original non localisé"
+    },
+    {
+      "title": "Plans d’exécution",
+      "content": "Plans cités par l’arrêt de 1937.",
+      "where": "Non localisés"
+    },
+    {
+      "title": "Album Boyer",
+      "content": "« Casablanca, travaux d’architecture M. Boyer », 38 planches, vers 1930-1933 ; l’immeuble y figure peut-être.",
+      "where": "Centre canadien d’architecture, Montréal, ID 86-B20657, non consulté"
+    },
+    {
+      "title": "Permis de construire",
+      "content": "Non retrouvé.",
+      "where": "Commune de Casablanca ou Archives du Maroc"
+    }
+  ],
+  "life": [
+    {
+      "date": "1932",
+      "text": "Des boutiques ouvrent au rez-de-chaussée ; une enseigne « Patti » et un panneau d’ascenseurs paraissent sur la façade latérale.",
+      "note": "photographies de 1932"
+    },
+    {
+      "date": "décembre 1932",
+      "text": "La réclame Puritan cite des locataires satisfaites de leurs cuisinières.",
+      "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan)"
+    },
+    {
+      "date": "1936-1937",
+      "text": "Le procès des propriétaires contre leur architecte se termine par leur défaite en appel.",
+      "note": "Gazette des tribunaux du Maroc, 22 mai 1937 ; mariusboyer.ma, Immeuble Lévy-Bendayan"
+    }
+  ],
+  "today": [
+    {
+      "text": "L’immeuble est toujours debout, au carrefour de l’avenue Lalla Yacout, de la rue Ferhat Hachad et du boulevard du 11 Janvier.",
+      "note": "mariusboyer.ma, Immeuble Lévy-Bendayan"
+    },
+    {
+      "text": "Sur place, levez les yeux vers la proue d’angle et la colonne de verre, puis cherchez les hublots sur les autres façades.",
+      "note": "photographies de 1932 ; Les Chantiers nord-africains, septembre 1932, p. 745-751"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "Quels étaient les prénoms et le métier de MM. Lévy et Bendayan ?",
+    "Sur quel document Cohen et Eleb fondent-ils la date de 1928 ?",
+    "L’immeuble compte-t-il sept ou huit étages, 45 ou 48 logements ?",
+    "Où sont conservés le permis et les plans d’origine ?",
+    "Quelle est la structure du gros œuvre ?",
+    "Dans quel état est la façade aujourd’hui ?",
+    "Marius Boyer arrive-t-il au Maroc à la fin de 1917 ou en 1918, comme l’écrivent mariusboyer.ma et assayag.ma ? La fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca."
+  ],
+  "archives": [
+    {
+      "holder": "Gallica (BnF)",
+      "items": [
+        "Les Chantiers nord-africains, septembre 1932, p. 745-751",
+        "Gazette des tribunaux du Maroc, 22 mai 1937",
+        "Journal général des travaux publics et du bâtiment, 20 septembre 1932"
+      ]
+    },
+    {
+      "holder": "Centre canadien d’architecture, Montréal",
+      "items": [
+        "Album « Casablanca, travaux d’architecture M. Boyer », ID 86-B20657"
+      ]
+    },
+    {
+      "holder": "Commune de Casablanca, Archives du Maroc",
+      "items": [
+        "Permis de construire et titre foncier, non localisés"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "*Bâtir*, n° 1, février 1932",
+        "u": "https://assayag.ma/archives/batir-1932-02"
+      },
+      {
+        "t": "*Les Chantiers nord-africains*, septembre 1932, « Trois immeubles modernes à Casablanca »",
+        "u": "https://gallica.bnf.fr/ark:/12148/bpt6k9740985t/f213"
+      },
+      {
+        "t": "*Journal général des travaux publics et du bâtiment*, 20 septembre 1932",
+        "u": "https://gallica.bnf.fr/ark:/12148/bpt6k5856108t/f1"
+      },
+      {
+        "t": "*L’Architecture d’aujourd’hui*, décembre 1932, p. 102",
+        "u": "https://assayag.ma/archives/lah-1932-12-p102-revue-des-revues-trois-immeubles-casablanca-boyer"
+      },
+      {
+        "t": "*Gazette des tribunaux du Maroc*, 22 mai 1937",
+        "u": "https://gallica.bnf.fr/ark:/12148/bpt6k9364910x/f2"
+      },
+      {
+        "t": "*Bulletin officiel* n° 5166, 2003, arrêté n° 2010.03",
+        "u": "https://assayag.ma/archives/bo-2003-07-05-inscription-monuments-historiques"
+      }
+    ],
+    "livres": [
+      {
+        "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Sarrat-Maroc_1938.pdf"
+      },
+      {
+        "t": "Jean-Louis Cohen et Monique Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      },
+      {
+        "t": "Emmanuel Neiger et Pascal Plaza, cahier d’architecture Marius Boyer, 2013",
+        "u": "https://www.fichier-pdf.fr/2014/11/27/boyer-cahier-d-archi-neiger-plaza-07-2013/"
+      },
+      {
+        "t": "A. Kassou, dans *Arquitecturas Art Déco en el Mediterráneo*, UNED, 2008, p. 371 et 388"
+      }
+    ],
+    "web": [
+      {
+        "t": "mariusboyer.ma, Immeuble Lévy-Bendayan",
+        "u": "https://mariusboyer.ma/oeuvres/immeuble-levy-bendayan"
+      },
+      {
+        "t": "assayag.ma, biographie de Marius Boyer",
+        "u": "https://assayag.ma/biographie-marius-boyer"
+      },
+      {
+        "t": "assayag.ma, les commanditaires juifs de Casablanca",
+        "u": "https://assayag.ma/actualites/les-commanditaires-juifs-de-casablanca"
+      },
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 118, Marius Boyer (copie de la Wayback Machine du 18 mai 2026)",
+        "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "levy-bendayan-01-batir1932-trois-vues.jpg",
+      "caption": "Trois vues de l’immeuble, revue Bâtir.",
+      "credit": "revue Bâtir",
+      "date": "février 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-02-aujourdhui.jpg",
+      "caption": "L’immeuble aujourd’hui, façade blanche.",
+      "credit": "Alex Bego (assayag.ma)",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-03-batir1932-02.jpg",
+      "caption": "Page de Bâtir n° 1, février 1932, p. 49.",
+      "credit": "revue Bâtir",
+      "date": "février 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-04-batir1932-04.jpg",
+      "caption": "Page de Bâtir n° 2, avril 1932.",
+      "credit": "revue Bâtir",
+      "date": "avril 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-05-batir1932-12.jpg",
+      "caption": "Page de Bâtir n° 5, décembre 1932 (réclame Puritan).",
+      "credit": "revue Bâtir",
+      "date": "décembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-06-cna1932-09-a.jpg",
+      "caption": "Les Chantiers nord-africains, septembre 1932, p. 748 : début de l’article, avec en haut la Banque commerciale du Maroc.",
+      "credit": "auteur inconnu, Les Chantiers nord-africains (Gallica, BnF)",
+      "date": "septembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-07-cna1932-09-boyer-pignon.jpg",
+      "caption": "Les Chantiers nord-africains, septembre 1932, p. 751 : la façade latérale à redans et un autre immeuble de Boyer.",
+      "credit": "photo Demeure, Les Chantiers nord-africains (Gallica, BnF)",
+      "date": "septembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-08-cna1932-09-palier.jpg",
+      "caption": "Les Chantiers nord-africains, septembre 1932, p. 750 : le palier de l’escalier central et le plan du 5e étage.",
+      "credit": "photos Demeure, Les Chantiers nord-africains (Gallica, BnF)",
+      "date": "septembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-09-cna1932-09-b.jpg",
+      "caption": "Les Chantiers nord-africains, septembre 1932, p. 749 : le pignon d’angle, les boutiques et la marquise.",
+      "credit": "photo Demeure, Les Chantiers nord-africains (Gallica, BnF)",
+      "date": "septembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-10-2025-10-18-cohen.jpg",
+      "caption": "L’angle de l’immeuble à la fin du chantier, rez-de-chaussée encore ouvert.",
+      "credit": "auteur inconnu, collection Jean-Louis Cohen, publié par la collection Adil Imad",
+      "date": "fin du chantier, au plus tard février 1932 ; la légende d’origine de la photographie dit 1928",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-11-langle-de-limmeuble-a-la.jpg",
+      "caption": "L’angle de l’immeuble à la fin du chantier, même cliché.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "fin du chantier, au plus tard février 1932 ; la légende d’origine de la photographie dit 1928",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-12-kahn-1926-liberte-marseille-a50056s.jpg",
+      "caption": "Le boulevard de la Liberté à la hauteur de la rue de Marseille, avant l’immeuble.",
+      "credit": "Georges Chevalier, musée Albert-Kahn, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "9 juillet 1926",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "levy-bendayan-13-kahn-1926-liberte-marseille-a50057s.jpg",
+      "caption": "Le boulevard de la Liberté à la hauteur de la rue de Marseille, avant l’immeuble.",
+      "credit": "Georges Chevalier, musée Albert-Kahn, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "9 juillet 1926",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "levy-bendayan-14-plaza-1207.jpg",
+      "caption": "L’angle de l’immeuble à la fin du chantier, reproduction.",
+      "credit": "auteur inconnu, collection Pascal Plaza",
+      "date": "fin du chantier, au plus tard février 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-15-plaza-1831.jpg",
+      "caption": "La façade latérale à redans, reproduction d’une revue.",
+      "credit": "auteur inconnu, collection Pascal Plaza",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "levy-bendayan-16-sarrat-portrait-boyer.jpg",
+      "caption": "Portrait de Marius Boyer, architecte.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

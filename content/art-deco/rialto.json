@@ -3,8 +3,8 @@
   "name": "Cinéma Rialto",
   "architect": "Pierre Jabin",
   "years": "1930",
-  "address": "Rue Mohammed El Qorri (ancienne rue Roget)",
-  "updated": "2026-12-25",
+  "address": "Rue Mohammed El Qorri, angle rue Claude Bernard (ancienne rue Roget)",
+  "updated": "2026-12-27",
   "summary": "Le cinéma-théâtre de Pierre Jabin, ouvert en mars 1930 : son angle arrondi, son hall à vitrail et sa coupole.",
   "tags": [
     "Cinéma Rialto"
@@ -27,19 +27,15 @@
     ],
     [
       "Construction",
-      "Entreprise Baille, béton armé"
+      "Entreprise Baille, béton armé sauf les murs de façade"
     ],
     [
       "Salle",
-      "environ 1 300 places, dont 400 au balcon"
+      "environ 1 350 places"
     ],
     [
       "Scène",
       "250 m², 10 mètres d’ouverture"
-    ],
-    [
-      "Protection",
-      "inscrit au patrimoine en 2018"
     ]
   ],
   "lead": {
@@ -47,8 +43,8 @@
     "cap": "Le quatrième anniversaire du cinéma, 1934. Les néons annoncent Maurice Chevalier dans *L’Amour guide*.",
     "p": [
       "Le Rialto ouvre en mars 1930, rue Roget. Pierre Jabin place l’entrée dans l’angle arrondi du carrefour. Au-dessus, les néons suivent la courbe de la façade.",
-      "Une poutre de 22 mètres, sans appui intermédiaire, porte le balcon et ses 400 fauteuils. Une coupole couvre la salle à 14 mètres de hauteur.",
-      "Le Rialto est aussi un théâtre. Sa scène, machinée du dessous jusqu’aux cintres, reçoit l’opéra et le music-hall. Maurice Chevalier et Joséphine Baker y ont chanté."
+      "Une poutre de 22 mètres, sans appui intermédiaire, porte le balcon. Une coupole couvre la salle à 14 mètres de hauteur.",
+      "Le Rialto est aussi un théâtre. Sa scène, machinée du dessous jusqu’aux cintres, reçoit l’opéra et le music-hall. En mars 1934, les néons de la façade annoncent le nouveau film de Maurice Chevalier, *L’Amour guide*."
     ]
   },
   "rows": [
@@ -56,7 +52,7 @@
       {
         "h": "Un hall de lumière",
         "p": [
-          "Dans le hall des guichets, un lustre à gradins renversés descend de la coupole. Au fond, le ferronnier casablancais Batifoulier signe un vitrail en fer forgé de 3,50 m sur 2,50 m.",
+          "Dans le hall des guichets, un lustre à gradins renversés descend de la coupole. Au fond, un vitrail ferme la perspective.",
           "Les fauteuils, le mobilier et l’éclairage sortent eux aussi d’ateliers de Casablanca."
         ]
       },
@@ -83,7 +79,7 @@
       {
         "h": "Les films en même temps qu’à Paris",
         "p": [
-          "Le Rialto projette les nouveautés au moment de leur sortie à Paris. Chaque anniversaire a son grand film : *Le Réquisitoire* en 1931, *Marius* en 1932, *Une heure près de toi* en 1933, *L’Amour guide* en 1934."
+          "En 1938, le Rialto projette les nouveautés au moment de leur sortie à Paris, parfois avant. Selon la presse de 1934, chaque anniversaire a son grand film : *Le Réquisitoire* en 1931, *Marius* en 1932, *Une heure près de toi* en 1933, *L’Amour guide* en 1934."
         ]
       },
       {
@@ -136,14 +132,14 @@
     {
       "img": "rialto_gala",
       "title": "Grand gala de réouverture",
-      "date": "Presse de Casablanca, vers 1937",
-      "text": "La soirée est donnée au profit des œuvres de bienfaisance, avec *Gribouille*, joué par Raimu et Michèle Morgan. La foule attend devant l’entrée."
+      "date": "Rubrique « Chronique du cinéma », journal et date non imprimés sur la coupure",
+      "text": "La coupure annonce le gala de réouverture du Rialto, au profit des œuvres de bienfaisance, avec *Gribouille*, joué par Raimu et Michèle Morgan. La photo montre une foule devant le cinéma."
     },
     {
       "img": "courrier_1936",
       "title": "Courrier des spectacles",
       "date": "La Vigie marocaine, avril 1936",
-      "text": "Les programmes de la semaine : *Le Mouchard* au Rialto, le chanteur Georgel et *Miss Barrett* au Vox, une corrida aux arènes."
+      "text": "Les programmes de la semaine : *Le Mouchard* au Rialto, le diseur fantaisiste Georgel et *Miss Barrett* au Vox, une corrida aux arènes."
     },
     {
       "img": "rialto_1938",
@@ -154,22 +150,670 @@
   ],
   "sources": [
     {
-      "t": "Université de Tours, Mutual Heritage Casablanca : Cinéma Rialto. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
-      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/62"
-    },
-    {
-      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 80-81",
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 80-81, et *La Cinématographie française*, 29 août et 26 septembre 1936",
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Rialto-Casablanca.pdf"
     },
     {
-      "t": "*La Cinématographie française*, 29 août et 26 septembre 1936",
-      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Rialto-Casablanca.pdf"
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, architectes, notice Pierre Jabin",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 146 : Pierre Jabin, notice biographique d’après J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998, p. 465, copie de la Wayback Machine du 13 mai 2017",
+      "u": "https://web.archive.org/web/20170513063557/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/146"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, entrepreneurs, notice F. Baille",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 62 : Cinéma Rialto, notice de Jacqueline Alluchon d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire et Mutual Heritage, 2011, p. 78), copie de la Wayback Machine du 19 janvier 2025",
+      "u": "https://web.archive.org/web/20250119073723/https://mutualheritage-casablanca.univ-tours.fr/items/show/62"
+    },
+    {
+      "t": "Médias24, 14 mars 2022 ; Maroc Hebdo, 16 mars 2022 ; Le360, 18 mars 2022",
+      "u": "https://www.maroc-hebdo.com/article/liquidation-judiciaire-cinema-rialto-encheres-13-millions-dirhams"
     },
     {
       "t": "Collection Adil Imad (Casablanca Histoire et Architecture)"
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "Cinéma Rialto, aussi « Cinéma Théâtre Rialto »",
+      "note": "enseignes des photos de 1934 et 1935 ; Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "label": "Ancien nom",
+      "value": "« Splendid », selon La Vie éco",
+      "note": "La Vie éco, « Pleurez, ô cinémas bien aimés »"
+    },
+    {
+      "label": "Adresse",
+      "value": "rue Mohammed El Qorri, angle rue Claude Bernard",
+      "note": "Wikipédia (anglais), Cinema Rialto ; Médias24, 14 mars 2022"
+    },
+    {
+      "label": "Anciennes rues",
+      "value": "rue Roget et rue Claude",
+      "note": "presse de Casablanca, 1934 ; Sarrat, Le Maroc en 1938, p. 80-81 (imprimé « rue Roger »)"
+    },
+    {
+      "label": "Architecte",
+      "value": "Pierre Jabin",
+      "note": "Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin ; Mutual Heritage, fiche 62, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 78"
+    },
+    {
+      "label": "Entreprise",
+      "value": "Entreprise Baille, de Casablanca",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81 ; Sarrat, entrepreneurs, notice F. Baille"
+    },
+    {
+      "label": "Ouverture",
+      "value": "mars 1930",
+      "note": "presse du quatrième anniversaire, 1934 ; enseignes « 1930-1934 » et « 1930-1935 »"
+    },
+    {
+      "label": "Coût",
+      "value": "2 400 000 francs, selon la liste des travaux de Jabin",
+      "note": "Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin"
+    },
+    {
+      "label": "Surface",
+      "value": "environ 1 500 m², loges d’artistes comprises",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "label": "Places",
+      "value": "environ 1 350 places selon Sarrat ; environ 1 300, dont un balcon de 400 places, selon la fiche Mutual Heritage 62 ; 1 300 selon Médias24",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81 ; Mutual Heritage, fiche 62, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 78 ; Médias24, 14 mars 2022"
+    },
+    {
+      "label": "Hauteurs",
+      "value": "coupole à 14 m, gril de scène à près de 20 m",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "label": "Scène",
+      "value": "plateau de 250 m², ouverture de 10 m, dessous machiné",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "label": "Structure",
+      "value": "béton armé, sauf les murs de façade ; poutre de balcon de 22 m sans appui",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81 ; Mutual Heritage, fiche 62, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 78"
+    },
+    {
+      "label": "Style",
+      "value": "Art déco",
+      "note": "Mutual Heritage, fiche 62, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 78"
+    },
+    {
+      "label": "Premier usage",
+      "value": "cinéma, opéra, music-hall",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "label": "Protection",
+      "value": "aucun arrêté de protection retrouvé",
+      "note": "liste du patrimoine matériel national, ministère de la Culture, consultée en décembre 2026"
+    },
+    {
+      "label": "État",
+      "value": "les sources divergent : en activité selon Al Jazeera (2024) et citiz-on (2026), fermé selon le blog Salles de cinémas (2025)",
+      "note": "Al Jazeera, 16 nov. 2024 ; citiz-on, 18 mai 2026 ; P. Célérier, 27 août 2025"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "mars 1930",
+      "text": "Ouverture du Rialto, rue Roget.",
+      "note": "presse de Casablanca, 1934"
+    },
+    {
+      "date": "1931-1933",
+      "text": "Selon une coupure de presse de 1934, chaque anniversaire a son film : *Le Réquisitoire*, *Marius*, *Une heure près de toi*.",
+      "note": "presse de Casablanca, 1934 (une seule coupure)"
+    },
+    {
+      "date": "mars 1934",
+      "text": "Quatrième anniversaire avec *L’Amour guide* ; les néons portent le nom de Maurice Chevalier.",
+      "note": "presse de 1934 ; photos de nuit"
+    },
+    {
+      "date": "1935",
+      "text": "Cinquième anniversaire, enseigne lumineuse « 1930-1935 ».",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81, photo"
+    },
+    {
+      "date": "avril 1936",
+      "text": "*Le Mouchard* à l’affiche.",
+      "note": "La Vigie marocaine, avril 1936"
+    },
+    {
+      "date": "1er octobre 1936",
+      "text": "Jean Gautier et Hugo Tosi reprennent la salle : nouvel éclairage, peintures, loges remplacées par des fauteuils pullman.",
+      "note": "La Cinématographie française, n° 930, p. 14, et n° 934, p. 207"
+    },
+    {
+      "date": "1937",
+      "text": "Gala de solidarité : *Le Secret magnifique* au Rialto.",
+      "note": "affiche de 1937"
+    },
+    {
+      "date": "années 1930",
+      "text": "Selon une coupure de presse non datée, le Rialto donne un grand gala de réouverture avec *Gribouille*.",
+      "note": "coupure « Chronique du cinéma », date non imprimée"
+    },
+    {
+      "date": "1938",
+      "text": "Notice illustrée dans *Le Maroc en 1938*.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "date": "avril 1939",
+      "text": "*La Voix du cœur*, *S.O.S. Sahara* et *Le Récif de corail* au programme.",
+      "note": "page de publicités, avril 1939"
+    },
+    {
+      "date": "13 avril 1943",
+      "text": "Selon La Vie éco, Joséphine Baker chante au Rialto devant des officiers américains.",
+      "note": "La Vie éco, « Pleurez, ô cinémas bien aimés »"
+    },
+    {
+      "date": "2001",
+      "text": "Selon une coupure de presse, la salle est restaurée pour 4 millions de dirhams.",
+      "note": "coupure de presse, 2001"
+    },
+    {
+      "date": "mars 2022",
+      "text": "Une vente aux enchères est annoncée, autour de 13 millions de dirhams, puis reportée.",
+      "note": "Médias24, 14 mars 2022 ; Maroc Hebdo, 16 mars 2022 ; SNRT News, 15 mars 2022"
+    },
+    {
+      "date": "mars 2022",
+      "text": "L’exploitant annonce une rénovation et une réouverture en avril 2022.",
+      "note": "Le360, 18 mars 2022"
+    },
+    {
+      "date": "juillet 2026",
+      "text": "La façade est photographiée pour Wikimedia Commons.",
+      "note": "Wikimedia Commons, B. Soubeyrand"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Pierre Jabin",
+      "text": "En 1938, son cabinet est rue Guy Lussac. Sarrat lui attribue, outre le Rialto, l’immeuble Razon, les immeubles Pappalardo, un immeuble de onze étages boulevard Circulaire, le Cercle de l’Alliance israélite et l’immeuble Moretti-Milone. Selon la fiche Mutual Heritage 146, il naît à Blida en 1894 et meurt à Nantes en 1967 ; le magazine Ideat donne les mêmes années, le site de Casamémoire 1915-1955.",
+      "note": "Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin ; Mutual Heritage, fiche 146 ; Ideat ; Casamémoire, architectes emblématiques"
+    },
+    {
+      "role": "Entrepreneur",
+      "name": "F. Baille",
+      "text": "Ingénieur et entrepreneur, Sarrat le présente comme le constructeur du Rialto. *Le Maroc en 1932* décrit un M. Baille né à Tunis en 1889, ingénieur de l’École centrale, installé au Maroc en 1913 ; rien n’établit qu’il s’agisse du même homme.",
+      "note": "Sarrat, Le Maroc en 1938, notice F. Baille, p. 21-22 du PDF Entrepreneurs de Casablanca ; Le Maroc en 1932, p. 84"
+    },
+    {
+      "role": "Directeurs",
+      "name": "Jean Gautier et Hugo Tosi",
+      "text": "Ils reprennent la salle le 1er octobre 1936 et la dirigent encore en 1938.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81 ; La Cinématographie française, 1936"
+    },
+    {
+      "role": "Exploitant",
+      "name": "Hassan Belghiti",
+      "text": "En 2022, il explique que sa famille détient le fonds de commerce et paie un loyer au propriétaire des murs.",
+      "note": "Le360, 18 mars 2022"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "L’angle",
+      "text": "Le bâtiment tourne le coin par une grande courbe. L’entrée occupe l’angle, sous un auvent continu qui porte les vitrines d’affiches.",
+      "note": "photos de 1934 et de 2026"
+    },
+    {
+      "title": "La façade",
+      "text": "Au-dessus de l’auvent : petites fenêtres horizontales, corniche saillante, bandeau « Le Rialto », mot « Cinéma » à gauche. Des enseignes lumineuses montent sur la toiture.",
+      "note": "photos de 1934 et 1935"
+    },
+    {
+      "title": "Le hall",
+      "text": "Plafond en coupole, grand lustre à gradins, garde-corps en fer forgé, vitrail au fond.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81, photos"
+    },
+    {
+      "title": "Le promenoir",
+      "text": "Fauteuils, rideaux, affiches et grande baie vitrée.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81, photo"
+    },
+    {
+      "title": "La salle",
+      "text": "Parterre à allée centrale, un balcon porté par une poutre de 22 m, coupole centrale ajourée à éclairage indirect, cadre de scène à gradins lumineux.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "title": "La technique",
+      "text": "Cabines de projection logées dans la coupole et revêtues de faïence blanche ; 7 000 m³ d’air renouvelé au-dessus du gril ; issues permettant de vider la salle en moins de 2 minutes 30.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "title": "Fait à Casablanca",
+      "text": "Construction, décor, mobilier, éclairage et fauteuils viennent d’entreprises casablancaises.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+    },
+    {
+      "title": "Les changements",
+      "text": "1936 : éclairage, peintures, fauteuils à la place des loges. 2022 : peinture et sièges annoncés. Une photo de l’intérieur en 2010 permet de comparer avec 1938.",
+      "note": "La Cinématographie française, 1936 ; Le360, 2022 ; photo Adam Jones, 2010"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "L’entreprise Baille conduit le chantier. Tout est en béton armé, sauf les murs de façade. En 1938, Sarrat présente la poutre du balcon et la coupole comme des prouesses de calcul.",
+        "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+      },
+      {
+        "p": "Les dates de début et de fin des travaux, le permis et les photos de chantier n’ont pas été retrouvés.",
+        "note": "recherche de décembre 2026"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Coût",
+        "value": "2 400 000 francs, selon la liste des travaux de Jabin",
+        "note": "Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin"
+      },
+      {
+        "label": "Surface",
+        "value": "environ 1 500 m²",
+        "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+      },
+      {
+        "label": "Poutre du balcon",
+        "value": "22 m sans appui",
+        "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+      },
+      {
+        "label": "Coupole",
+        "value": "14 m de haut",
+        "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+      },
+      {
+        "label": "Gril de scène",
+        "value": "près de 20 m",
+        "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+      },
+      {
+        "label": "Air renouvelé",
+        "value": "7 000 m³",
+        "note": "Sarrat, Le Maroc en 1938, p. 80-81"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Plans, coupes et élévations d’origine",
+      "content": "Aucun document retrouvé en ligne.",
+      "where": "À chercher : service des autorisations de bâtir de Casablanca ; fonds Casamémoire ; Les Chantiers nord-africains sur Gallica."
+    }
+  ],
+  "life": [
+    {
+      "date": "années 1930",
+      "text": "Cinéma, opéra et music-hall. En 1938, les films sortent en même temps qu’à Paris, parfois avant.",
+      "note": "Sarrat, Le Maroc en 1938, p. 80-81 ; Mutual Heritage, fiche 62, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 78"
+    },
+    {
+      "date": "1934",
+      "text": "Le néon « Maurice Chevalier » annonce son film *L’Amour guide* ; à lui seul, il ne prouve pas un passage du chanteur sur scène. La fiche Mutual Heritage 62 compte Maurice Chevalier et Joséphine Baker parmi les vedettes de la chanson française accueillies au Rialto, sans date.",
+      "note": "photos de nuit, 1934 ; Mutual Heritage, fiche 62, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 78"
+    },
+    {
+      "date": "date inconnue",
+      "text": "Selon Wikipédia et Médias24, Édith Piaf et Charles Aznavour s’y produisent.",
+      "note": "Wikipédia (anglais), Cinema Rialto ; Médias24, 14 mars 2022"
+    },
+    {
+      "date": "après la guerre",
+      "text": "Des écoliers posent devant la salle pour un photographe de presse.",
+      "note": "coupure de presse, photo Verdy, date inconnue"
+    },
+    {
+      "date": "2022",
+      "text": "La société propriétaire est en liquidation ; la vente annoncée fait craindre un changement d’usage.",
+      "note": "Maroc Hebdo, 16 mars 2022"
+    }
+  ],
+  "today": [
+    {
+      "text": "Le Rialto se dresse toujours à l’angle des rues Mohammed El Qorri et Claude Bernard. L’ensemble mis en vente en 2022 compte le cinéma, un café, une placette et des passages, sur environ 2 830 m².",
+      "note": "Médias24, 14 mars 2022"
+    },
+    {
+      "text": "Les sources divergent sur son état : en activité selon Al Jazeera (2024) et citiz-on (2026), qui citent concerts et festivals ; fermé selon le blog Salles de cinémas (2025).",
+      "note": "Al Jazeera, 16 nov. 2024 ; citiz-on, 18 mai 2026 ; P. Célérier, 27 août 2025"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "Quand le permis de bâtir a-t-il été accordé, et à qui ?",
+    "Qui a commandé le cinéma en 1929-1930 ?",
+    "Qui a réalisé le vitrail du hall, et quelles sont ses dimensions ?",
+    "Que disent les journaux de Casablanca de mars 1930 sur l’ouverture ?",
+    "Le Rialto a-t-il reçu une protection officielle ?",
+    "La salle est-elle ouverte ou fermée aujourd’hui ?",
+    "Où Pierre Jabin s’est-il formé ?",
+    "Un acte d’état civil confirme-t-il les dates de Pierre Jabin que donne la fiche Mutual Heritage 146 (Blida 1894, Nantes 1967), et à quoi correspondent les années 1915-1955 du site de Casamémoire ?",
+    "Dans quelle salle Joséphine Baker a-t-elle été photographiée en avril 1943 ?"
+  ],
+  "archives": [
+    {
+      "holder": "Ville de Casablanca, service des autorisations de bâtir",
+      "items": [
+        "Permis de 1929-1930, rue Roget"
+      ]
+    },
+    {
+      "holder": "Bibliothèque nationale du Royaume du Maroc",
+      "items": [
+        "La Vigie marocaine et Le Petit Marocain, mars 1930"
+      ]
+    },
+    {
+      "holder": "Gallica (BnF)",
+      "items": [
+        "La Cinématographie française, 1936",
+        "Les Chantiers nord-africains"
+      ]
+    },
+    {
+      "holder": "Casamémoire",
+      "items": [
+        "Guide des architectures du XXe siècle de Casablanca, 2011, p. 78"
+      ]
+    },
+    {
+      "holder": "Collections Adil Imad et Pascal Plaza",
+      "items": [
+        "Photos, presse et affiches du Rialto"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, p. 80-81, et *La Cinématographie française*, 1936",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Rialto-Casablanca.pdf"
+      },
+      {
+        "t": "Médias24, « Monument à vendre pour 13 millions de DH seulement », 14 mars 2022",
+        "u": "https://medias24.com/2022/03/14/monument-a-vendre-pour-13-millions-de-dh-seulement/"
+      },
+      {
+        "t": "Maroc Hebdo, liquidation judiciaire du cinéma Rialto, 16 mars 2022",
+        "u": "https://www.maroc-hebdo.com/article/liquidation-judiciaire-cinema-rialto-encheres-13-millions-dirhams"
+      },
+      {
+        "t": "SNRT News, 15 mars 2022",
+        "u": "https://snrtnews.com/article/36146"
+      },
+      {
+        "t": "Le360, les explications de l’exploitant, 18 mars 2022",
+        "u": "https://fr.le360.ma/culture/vente-aux-encheres-du-cinema-rialto-les-explications-de-lexploitant-hassan-belghiti-256832/"
+      },
+      {
+        "t": "La Vie éco, « Pleurez, ô cinémas bien aimés »",
+        "u": "https://www.lavieeco.com/influences/culture/pleurez-o-cinemas-bien-aimes/"
+      },
+      {
+        "t": "Al Jazeera, « The atmosphere was electric », 16 novembre 2024",
+        "u": "https://www.aljazeera.com/features/2024/11/16/the-atmosphere-was-electric-the-fall-and-rise-of-moroccos-cinemas"
+      },
+      {
+        "t": "citiz-on, « Les cinémas de Casablanca », 18 mai 2026",
+        "u": "https://citiz-on.com/en/2026/05/18/les-cinemas-de-casablanca/"
+      }
+    ],
+    "livres": [
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, notice Pierre Jabin, p. 93-94",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+      },
+      {
+        "t": "*Guide des architectures du XXe siècle de Casablanca*, Casamémoire, 2011, p. 78"
+      },
+      {
+        "t": "J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      },
+      {
+        "t": "Blondeau et Joundy Ouazzani, *Casablanca courts-circuits*, 2016"
+      }
+    ],
+    "web": [
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 62, Cinéma Rialto (copie de la Wayback Machine du 19 janvier 2025)",
+        "u": "https://web.archive.org/web/20250119073723/https://mutualheritage-casablanca.univ-tours.fr/items/show/62"
+      },
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 146, Pierre Jabin (copie de la Wayback Machine du 13 mai 2017)",
+        "u": "https://web.archive.org/web/20170513063557/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/146"
+      },
+      {
+        "t": "Wikipédia (anglais), Cinema Rialto",
+        "u": "https://en.wikipedia.org/wiki/Cinema_Rialto"
+      },
+      {
+        "t": "Salles de cinémas (P. Célérier), Rialto, 27 août 2025",
+        "u": "https://sallesdecinemas.blogspot.com/2025/08/rialto-casablanca-maroc.html"
+      },
+      {
+        "t": "Casamémoire, architectes emblématiques",
+        "u": "https://casamemoire.org/architectes-emblematiques/"
+      },
+      {
+        "t": "mariusboyer.ma, documents et personnes",
+        "u": "https://mariusboyer.ma/documents"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "rialto-01-nuit-couleur.jpg",
+      "caption": "La façade de nuit pour le quatrième anniversaire, 1934 : néons « Le Rialto », « 1930-1934 », « Maurice Chevalier », « L’Amour guide ». Image colorisée.",
+      "credit": "auteur inconnu",
+      "date": "1934",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-02-nuit.jpg",
+      "caption": "La même vue de nuit, tirage sépia, 1934.",
+      "credit": "auteur inconnu",
+      "date": "1934",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-03-presse1934.jpg",
+      "caption": "Coupure de presse « Le quatrième anniversaire du Rialto », 1934.",
+      "credit": "journal non identifié",
+      "date": "1934",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-04-coupure2001.jpg",
+      "caption": "Coupure de presse sur une restauration de la salle, 2001.",
+      "credit": "journal non identifié",
+      "date": "2001 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-05-presse1937.jpg",
+      "caption": "Coupure « Chronique du cinéma » annonçant le gala de réouverture du Rialto avec *Gribouille*. Date non imprimée.",
+      "credit": "journal non identifié",
+      "date": "années 1930 (date non imprimée sur la coupure)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-06-vigie1936.jpg",
+      "caption": "Page « Courrier des spectacles » : Rialto « Le Mouchard », Vox, Eden, Apollo.",
+      "credit": "La Vigie marocaine",
+      "date": "1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-07-affiches1939.jpg",
+      "caption": "Page « Courrier des spectacles » avril 1939, programme du Rialto.",
+      "credit": "auteur inconnu",
+      "date": "avril 1939",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-08-charite1937.jpg",
+      "caption": "Affiche de solidarité listant les salles de la ville, dont le Rialto, 1937.",
+      "credit": "auteur inconnu",
+      "date": "1937 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-09-baker1943.jpg",
+      "caption": "Joséphine Baker en scène devant un public de militaires, avril 1943. La salle n’est pas identifiée.",
+      "credit": "auteur inconnu",
+      "date": "14 avril 1943 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-10-ecoliers.jpg",
+      "caption": "Coupure : des écoliers devant le Rialto.",
+      "credit": "Photo Verdy",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-11-aerienne1931.jpg",
+      "caption": "Vue aérienne de la ville, 23 janvier 1931. Le Rialto n’y est pas encore repéré.",
+      "credit": "Walter Mittelholzer",
+      "date": "23 janvier 1931",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-12-panneaux1936.jpg",
+      "caption": "Panneaux publicitaires place de France, dont celui du Rialto, 1936.",
+      "credit": "auteur inconnu",
+      "date": "1936 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-13-sarrat-facade-1935.jpg",
+      "caption": "Façade avec l’enseigne du 5e anniversaire « 1930-1935 »",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-14-sarrat-hall-facade-nuit.png",
+      "caption": "Montage : « Le hall d’entrée et les guichets » et « La façade (nuit) »",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-15-sarrat-hall-promenoir.png",
+      "caption": "« Un hall-promenoir »",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-16-sarrat-salle-coupole.png",
+      "caption": "« La salle, vue de la scène » : parterre, balcon, coupole.",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-17-sarrat-salle-scene.png",
+      "caption": "« La salle et la scène »",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-18-commons-interieur-2010.jpg",
+      "caption": "Intérieur Art déco de la salle.",
+      "credit": "Adam Jones, Wikimedia Commons, CC BY-SA 3.0",
+      "date": "8 juin 2010",
+      "rights": "CC BY-SA 3.0",
+      "public": true
+    },
+    {
+      "file": "rialto-19-commons-facade-2018.jpg",
+      "caption": "Le cinéma Rialto, état récent.",
+      "credit": "Naamanes7, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "12 avril 2018",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "rialto-20-commons-facade-2026.jpg",
+      "caption": "Façade en juillet 2026.",
+      "credit": "Bertrand Soubeyrand, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "19 juillet 2026",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "rialto-21-commons-facade-2023.jpg",
+      "caption": "Façade en 2023.",
+      "credit": "Turdyfirst, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "24 avril 2023",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "rialto-22-commons-theatre-2017.jpg",
+      "caption": "Le cinéma-théâtre Rialto en 2017.",
+      "credit": "إيان, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "6 novembre 2017",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "rialto-23-sarrat-portrait-jabin.jpg",
+      "caption": "Portrait de Pierre Jabin, architecte.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "rialto-24-sarrat-portrait-baille.jpg",
+      "caption": "Portrait de F. Baille, ingénieur et entrepreneur (constructeur du Rialto).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

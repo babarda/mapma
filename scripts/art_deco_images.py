@@ -1,7 +1,7 @@
 """Prepare the pictures of the Art deco pages.
 
 Reads content/art-deco/<slug>.json, checks that every picture exists in
-public/images/art-deco/, cuts the "look" thumbnails and writes the size of
+public/images/art-deco/ (including the inventory pictures marked public), cuts the "look" thumbnails and writes the size of
 each picture to content/art-deco/images.json.
 
 Run after any change of text or picture:  py -3 scripts/art_deco_images.py
@@ -39,7 +39,9 @@ def main():
             b = json.load(f)
         if "look" not in b:  # index.json
             continue
-        for n in names(b):
+        # Inventory pictures with a free licence are shown on the page (saved as <stem>.jpg).
+        public = [os.path.splitext(m["file"])[0] for m in b.get("images", []) if m.get("public")]
+        for n in list(names(b)) + public:
             used.add(n)
             if not os.path.exists(os.path.join(IMAGES, n + ".jpg")):
                 missing.add(f"{b['slug']}: {n}.jpg")

@@ -4,7 +4,7 @@
   "architect": "Edmond Brion",
   "years": "1935-1937",
   "address": "Place du 16-Novembre (ancienne place Edmond-Doutté)",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "summary": "La proue blanche d’Edmond Brion sur la place du 16-Novembre, modèle du style paquebot à Casablanca.",
   "tags": [
     "Immeuble Bendahan",
@@ -24,24 +24,32 @@
     ],
     [
       "Dates",
-      "conçu en 1935, construit en 1937"
+      "conçu en 1935, achevé en 1937"
     ],
     [
-      "Style",
-      "paquebot"
+      "Entreprise",
+      "Selva frères, maçonnerie et béton armé"
     ],
     [
       "Entrée",
-      "rue Bendahan, sous une verrière"
+      "rue Bendahan ; hall sous verrière selon la fiche Mutual Heritage 184"
+    ],
+    [
+      "Style",
+      "« paquebot », selon la fiche Mutual Heritage 184"
+    ],
+    [
+      "Protection",
+      "inscrit au patrimoine national en 2004"
     ]
   ],
   "lead": {
     "img": "bendahan",
-    "cap": "L’immeuble vers 1939, avec le nom de son architecte. Photo Albert.",
+    "cap": "L’immeuble dans une revue de 1939, avec le nom de son architecte. Photo Albert.",
     "p": [
-      "Brion dessine l’immeuble pour une parcelle en trapèze, à la pointe d’un îlot de la ville nouvelle.",
-      "L’architecte arrondit tous les angles. La façade étroite s’avance sur la place comme la proue d’un navire : c’est le style paquebot.",
-      "Brion vient de se séparer de son associé Auguste Cadet. Il laisse le décor néo-marocain de leurs œuvres communes et choisit la ligne claire."
+      "Brion dessine l’immeuble en 1935 pour une parcelle en trapèze qui forme à elle seule un îlot de la ville nouvelle.",
+      "L’architecte arrondit tous les angles. La façade étroite s’avance sur la place comme une proue.",
+      "Selon la fiche Mutual Heritage 184, Brion se sépare de Cadet en 1935 et s’éloigne alors des styles néo-marocain et Art déco de leurs œuvres communes, pour une écriture moderne, lumineuse et dépouillée. En 1938, Édouard Sarrat parle du « magnifique immeuble Bendahan », construit en 1937."
     ]
   },
   "rows": [
@@ -52,7 +60,7 @@
       },
       {
         "img": "bendahan_haut",
-        "cap": "L’immeuble et la place Edmond-Doutté vus de haut, 1950. Au premier plan, des ouvriers sur un échafaudage."
+        "cap": "L’immeuble et la place Edmond-Doutté vus de haut, 1950. Un mât d’échafaudage au premier plan."
       },
       {
         "img": "bendahan_auj",
@@ -61,15 +69,15 @@
     ],
     [
       {
-        "h": "Boutiques en bas, logements au-dessus",
+        "h": "Boutiques en bas, proue sur la place",
         "p": [
-          "Des boutiques occupent le rez-de-chaussée, quatre niveaux de logements se superposent au-dessus. Sur la place, un cinquième étage partiel et un sixième en retrait terminent la proue."
+          "Des boutiques occupent le rez-de-chaussée sur les vues de 1940 comme en 2025. Selon la fiche Mutual Heritage 184, quatre niveaux de logements surmontent ce rez-de-chaussée réservé aux commerces. Sur la place, la proue monte de deux étages au-dessus du reste ; une revue d’architecture de 1939 loue ce décrochement."
         ]
       },
       {
         "h": "Derrière les courbes",
         "p": [
-          "On entre par la façade courbe de la rue Bendahan. Le hall reçoit le jour par une verrière et mène à quatre escaliers, placés dans les angles."
+          "On entre par la façade courbe de la rue Bendahan. Selon la fiche Mutual Heritage 184, c’est le seul accès aux étages ; le hall, surmonté d’une verrière, mène à quatre escaliers placés dans les angles."
         ]
       }
     ]
@@ -109,16 +117,23 @@
   "documents": [],
   "sources": [
     {
-      "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble Bendahan. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
-      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/184"
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 184 : Immeuble Bendahan, notice de Jacqueline Alluchon d’après le *Guide architectural de Casablanca* (Casamémoire et Mutual Heritage, 2011, p. 71), copie de la Wayback Machine du 30 janvier 2018",
+      "u": "https://web.archive.org/web/20180130152545/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/184"
     },
     {
       "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, architectes, notice Edmond Brion",
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
     },
     {
-      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 96-97",
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 96-97, notice Louis Selva",
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
+    },
+    {
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, p. 125-126, fermetures CIVORO",
+      "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Sarrat-Maroc_1938.pdf"
+    },
+    {
+      "t": "Bulletin officiel n° 5209 du 3 mai 2004, arrêté n° 540.04 du 17 mars 2004"
     },
     {
       "t": "Casamémoire, architectes emblématiques",
@@ -129,6 +144,455 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "Immeuble Bendahan ; « immeuble Ben Dahan » au Bulletin officiel",
+      "note": "arrêté n° 540.04 du 17 mars 2004, Bulletin officiel n° 5209 du 3 mai 2004 ; É. Sarrat, Le Maroc en 1938, notice Edmond Brion"
+    },
+    {
+      "label": "Adresse ancienne",
+      "value": "place Edmond-Doutté",
+      "note": "La Vie éco, 25 mai 2011 ; Wikipédia (fr), Edmond Brion"
+    },
+    {
+      "label": "Adresse actuelle",
+      "value": "place du 16-Novembre",
+      "note": "photographies récentes ; La Vie éco, 2011 ; Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
+    },
+    {
+      "label": "Architecte",
+      "value": "Edmond Brion (1885-1973)",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Edmond Brion ; Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71 ; Wikipédia (fr)"
+    },
+    {
+      "label": "Entreprise",
+      "value": "Selva frères, maçonnerie et béton armé",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur, photo « Vue partielle de M. Bendahan »"
+    },
+    {
+      "label": "Commanditaire",
+      "value": "Haïm Bendahan, selon assayag.ma",
+      "note": "assayag.ma, balade Art déco ; commanditaires juifs de Casablanca"
+    },
+    {
+      "label": "Conception",
+      "value": "1935",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71 ; La Vie éco, 2011 ; assayag.ma"
+    },
+    {
+      "label": "Achèvement",
+      "value": "1937",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Edmond Brion"
+    },
+    {
+      "label": "Niveaux",
+      "value": "les sources divergent : sur un rez-de-chaussée commercial, quatre niveaux de logements, plus un cinquième étage partiel et un sixième en retrait sur la place, selon la fiche Mutual Heritage 184 ; cinq niveaux selon une base cartographique collaborative",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71 ; base cartographique collaborative"
+    },
+    {
+      "label": "Style",
+      "value": "« paquebot » selon la fiche Mutual Heritage 184, qui rapporte que Monique Eleb le rapproche du style « Steam Line »",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
+    },
+    {
+      "label": "Usage d’origine",
+      "value": "commerces au rez-de-chaussée, logements aux étages ; selon la fiche Mutual Heritage 184, trois des quatre niveaux de logements comptent des appartements de trois à quatre pièces",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
+    },
+    {
+      "label": "Fermetures",
+      "value": "volets roulants CIVORO",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 125-126, légende « Immeuble Bendahan (Architecte Brion D.P.L.G.) équipé en fermetures CIVORO »"
+    },
+    {
+      "label": "Usage actuel",
+      "value": "commerces, dont un glacier, et étages occupés",
+      "note": "photographie du 16 mars 2025"
+    },
+    {
+      "label": "Protection",
+      "value": "inscrit au patrimoine national en 2004",
+      "note": "arrêté n° 540.04 du 17 mars 2004, Bulletin officiel n° 5209 du 3 mai 2004 ; liste du ministère de la Culture"
+    },
+    {
+      "label": "État",
+      "value": "debout, enseignes en façade",
+      "note": "photographie du 16 mars 2025"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "vers 1919",
+      "text": "Des commerces bas occupent l’emplacement.",
+      "note": "photographie ancienne, collection Adil Imad"
+    },
+    {
+      "date": "1935",
+      "text": "Edmond Brion dessine l’immeuble.",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71 ; La Vie éco, 2011"
+    },
+    {
+      "date": "1937",
+      "text": "Fin de la construction.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Edmond Brion"
+    },
+    {
+      "date": "1938",
+      "text": "Sarrat publie une vue partielle de l’immeuble dans la notice de l’entrepreneur Selva.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
+    },
+    {
+      "date": "1939",
+      "text": "Une revue d’architecture publie la façade, photo Albert.",
+      "note": "page de revue, titre à identifier, date de la légende de la page"
+    },
+    {
+      "date": "janvier 1940",
+      "text": "Vue de la rue Chénier : une boutique Nehera est visible au pied de l’immeuble.",
+      "note": "photographie ancienne, collection Adil Imad"
+    },
+    {
+      "date": "7 octobre 1950",
+      "text": "Une vue aérienne montre l’îlot entier.",
+      "note": "photographie ancienne, collection Adil Imad"
+    },
+    {
+      "date": "3 mai 2004",
+      "text": "Publication de l’arrêté d’inscription au patrimoine national.",
+      "note": "arrêté n° 540.04 du 17 mars 2004, Bulletin officiel n° 5209 du 3 mai 2004"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Edmond Brion",
+      "text": "Né à Soissons le 23 mai 1885, mort à Saint-Gervais-les-Bains le 9 juin 1973. Associé à Auguste Cadet jusqu’au milieu des années 1930, il signe avec lui la Pharmacie centrale, l’immeuble de la S.M.D. et le Grand Bon Marché. Seul, il construit en 1937 l’immeuble Bendahan et le nouveau bâtiment de la Banque d’État à Casablanca.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Edmond Brion ; Wikipédia (fr), Edmond Brion"
+    },
+    {
+      "role": "Commanditaire",
+      "name": "Haïm Bendahan",
+      "text": "Selon assayag.ma, il fait élever l’immeuble par Brion en 1935. Les études de P. Garret le montrent investisseur foncier dès 1914, avec des terrains entre la rue de l’Horloge et l’avenue du Général-Drude.",
+      "note": "assayag.ma ; P. Garret, HAL halshs-00127045, 2005"
+    },
+    {
+      "role": "Entrepreneur",
+      "name": "Louis Selva, Selva frères",
+      "text": "Entrepreneur du boulevard de Marseille. Sarrat illustre sa notice d’une vue partielle de l’immeuble.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
+    },
+    {
+      "role": "Photographe",
+      "name": "Albert",
+      "text": "Il signe la photographie de la façade publiée en 1939.",
+      "note": "page de revue, 1939"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "Un îlot à lui seul",
+      "text": "La parcelle trapézoïdale forme un îlot entier. Tous les angles sont arrondis. Selon la fiche Mutual Heritage 184, la rue Bendahan sépare cet immeuble-îlot de l’autre partie du projet.",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71 ; vue aérienne du 7 octobre 1950"
+    },
+    {
+      "title": "La proue",
+      "text": "La plus petite façade, sur la place, monte de deux étages au-dessus du reste : selon la fiche Mutual Heritage 184, un cinquième étage partiel et un sixième en retrait, couronné d’une fine galette aux angles arrondis. Une revue d’architecture de 1939 loue ce décrochement, qui donne sa silhouette au bâtiment depuis le carrefour.",
+      "note": "page de revue de 1939, photo Albert ; Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
+    },
+    {
+      "title": "Entrée et circulations",
+      "text": "Selon la fiche Mutual Heritage 184, le seul accès aux étages s’ouvre sur la façade incurvée de la rue Bendahan ; le hall d’entrée, surmonté d’une verrière, conduit à quatre escaliers placés dans les angles.",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
+    },
+    {
+      "title": "Façades",
+      "text": "Selon la fiche Mutual Heritage 184, une écriture moderne, lumineuse et dépouillée ; l’allure profilée et les angles arrondis donnent à l’ensemble un réel mouvement.",
+      "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
+    },
+    {
+      "title": "Balcons",
+      "text": "Balcons pleins et courbes, empilés comme les ponts d’un navire.",
+      "note": "photographie du 16 mars 2025"
+    },
+    {
+      "title": "Fermetures",
+      "text": "Sarrat cite l’immeuble parmi les réalisations équipées de volets roulants CIVORO.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 125-126"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "Selva frères exécutent la maçonnerie et le béton armé. Aucune photographie du chantier n’est connue avec certitude.",
+        "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
+      },
+      {
+        "p": "Dans la notice de Selva (Sarrat, 1938), la liste des travaux de 1935 cite un « immeuble de M. A. Bendaham, place de France » de 1 600 000 francs. Rien ne prouve encore qu’il s’agisse de cet immeuble.",
+        "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Conception",
+        "value": "1935",
+        "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
+      },
+      {
+        "label": "Achèvement",
+        "value": "1937",
+        "note": "É. Sarrat, Le Maroc en 1938, notice Edmond Brion"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Plans, coupes, élévations",
+      "content": "Aucun document trouvé en ligne.",
+      "where": "À chercher au service des plans de la commune et dans le dossier d’inscription de 2004"
+    },
+    {
+      "title": "Façade publiée en 1939",
+      "content": "Photographie de la façade, « E. Brion, architecte. Immeuble Bendahan », photo Albert.",
+      "where": "Revue d’architecture de 1939, titre à identifier"
+    }
+  ],
+  "life": [
+    {
+      "date": "janvier 1940",
+      "text": "Une boutique Nehera est visible au pied de l’immeuble, rue Chénier, sur une vue de janvier 1940. En 2025, un glacier occupe le rez-de-chaussée.",
+      "note": "photographies de 1940 et du 16 mars 2025, collection Adil Imad"
+    },
+    {
+      "date": "1950",
+      "text": "Une vue plongeante montre les terrasses aménagées pour étendre le linge.",
+      "note": "photographie de 1950, collection Adil Imad"
+    }
+  ],
+  "today": [
+    {
+      "text": "L’immeuble est debout et inscrit au patrimoine national depuis 2004. En 2025, un glacier occupe le rez-de-chaussée et des enseignes couvrent une partie de la façade.",
+      "note": "photographie du 16 mars 2025 ; arrêté n° 540.04 du 17 mars 2004, Bulletin officiel n° 5209 du 3 mai 2004"
+    },
+    {
+      "text": "La place du 16-Novembre a été réaménagée. L’état de la verrière, des escaliers et des menuiseries reste à vérifier sur place.",
+      "note": "photographies de 2025"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "Quelle revue a publié la façade en 1939, dans quel numéro et à quelle page ?",
+    "Haïm Bendahan est-il bien le commanditaire ? Le permis ou le titre foncier le dirait.",
+    "L’« immeuble de M. A. Bendaham, place de France » cité par Sarrat est-il cet immeuble ?",
+    "Quelles sont les dates du permis et du chantier ?",
+    "Combien de niveaux compte réellement l’immeuble : quatre niveaux de logements, un cinquième partiel et un sixième en retrait sur la place, comme l’écrit la fiche Mutual Heritage 184, ou cinq niveaux, comme l’indique une base cartographique collaborative ?",
+    "L’immeuble a-t-il porté un surnom, comme « immeuble bateau » ?",
+    "Quelle est l’autre partie du projet, que la fiche Mutual Heritage 184 place de l’autre côté de la rue Bendahan ?",
+    "Brion avait-il son agence dans l’immeuble ?",
+    "Existe-t-il des archives privées de Brion ?",
+    "Quels sont les noms actuels des rues qui bordent l’îlot ?"
+  ],
+  "archives": [
+    {
+      "holder": "Commune de Casablanca, service des plans",
+      "items": [
+        "Permis 1935-1936, plans"
+      ]
+    },
+    {
+      "holder": "Ministère de la Culture, Rabat",
+      "items": [
+        "Dossier d’inscription de 2004"
+      ]
+    },
+    {
+      "holder": "Bulletin officiel",
+      "items": [
+        "N° 5209 du 3 mai 2004, arrêté n° 540.04"
+      ]
+    },
+    {
+      "holder": "Conservation foncière de Casablanca",
+      "items": [
+        "Titre foncier, propriétaires successifs"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "*La Vie éco*, « Casablanca, 100 ans d’histoire à travers 100 bâtisses historiques », 25 mai 2011",
+        "u": "https://www.lavieeco.com/culture/casablanca-100-ans-dhistoire-a-travers-100-ba%C2%A2tisses-historiques-19608/"
+      },
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, architectes",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+      },
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, entrepreneurs",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
+      }
+    ],
+    "livres": [
+      {
+        "t": "*Guide des architectures du XXe siècle de Casablanca*, Casamémoire, 2011, p. 71"
+      },
+      {
+        "t": "M. Meffre et B. Delgado, *Architecture marocaine du XXe siècle : Edmond Brion et Auguste Cadet*, Senso Unico, 2009"
+      },
+      {
+        "t": "J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      },
+      {
+        "t": "P. Garret, étude sur le foncier de Casablanca, 2005",
+        "u": "https://hal.science/halshs-00127045"
+      }
+    ],
+    "web": [
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 184, Immeuble Bendahan (copie de la Wayback Machine du 30 janvier 2018)",
+        "u": "https://web.archive.org/web/20180130152545/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/184"
+      },
+      {
+        "t": "assayag.ma, balade Art déco",
+        "u": "https://assayag.ma/en/balade-art-deco"
+      },
+      {
+        "t": "assayag.ma, les commanditaires juifs de Casablanca",
+        "u": "https://assayag.ma/en/actualites/les-commanditaires-juifs-de-casablanca"
+      },
+      {
+        "t": "Wikipédia, Edmond Brion",
+        "u": "https://fr.wikipedia.org/wiki/Edmond_Brion"
+      },
+      {
+        "t": "Ministère de la Culture, patrimoine matériel national",
+        "u": "https://mjcc.gov.ma/fr/departements/culture/patrimoine-materiel-national/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "bendahan-01-page-de-revue-e-brion.jpg",
+      "caption": "Page de revue : « E. Brion, architecte. Immeuble Bendahan ». Photo Albert.",
+      "credit": "Albert, revue non identifiée",
+      "date": "1939 (date de la légende de la revue)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-02-sarrat1938-selva-vue-bendahan.png",
+      "caption": "Vue légendée « Vue partielle de M. Bendahan » (page de l’entreprise Selva).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-03-avant-place-16-novembre.jpg",
+      "caption": "Place du 16 Novembre avant l’immeuble : marché bas.",
+      "credit": "auteur inconnu, collection Pascal Plaza",
+      "date": "avant 1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-04-commerces-de-la-fin-des.jpg",
+      "caption": "Commerces de la fin des années 1910 sur l’emplacement.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "vers 1919 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-05-vue-aerienne-de-la-place.jpg",
+      "caption": "Vue aérienne de la place Edmond-Doutté, immeuble Bendahan à droite.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-06-place-edmond-doutte-maison-de.jpg",
+      "caption": "Place Edmond-Doutté, Maison de Blanc et immeuble Bendahan (enseigne Nehera).",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-07-rue-chenier-a-gauche-la.jpg",
+      "caption": "Rue Chénier : à gauche la boutique Nehera au pied de l’immeuble Bendahan ; au fond, un autre immeuble.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "janvier 1940 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-08-rue-chenier-limmeuble-a-gauche.jpg",
+      "caption": "Rue Chénier, l’immeuble à gauche.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-09-vue-aerienne-limmeuble-ilot-et.jpg",
+      "caption": "Vue aérienne : l’immeuble-îlot et ses angles arrondis.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "7 octobre 1950 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-10-limmeuble-et-la-place-edmond.jpg",
+      "caption": "L’immeuble et la place Edmond-Doutté vus de haut, 1950. Un mât d’échafaudage au premier plan.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1950 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-11-place-du-16-novembre-avec.jpg",
+      "caption": "Place du 16 Novembre avec bassin, l’immeuble au centre.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "vers 1970",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-12-la-facade-en-photo-noir.jpg",
+      "caption": "La façade en photo noir et blanc.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "années 1980-1990",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-13-facade-actuelle-eden-ice-au.jpg",
+      "caption": "Façade actuelle, Eden Ice au rez-de-chaussée.",
+      "credit": "Adil Imad",
+      "date": "16 mars 2025 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-14-sarrat-portrait-brion.jpg",
+      "caption": "Portrait présumé d’Edmond Brion, sans légende.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "bendahan-15-sarrat-vue-partielle-m-bendahan.jpg",
+      "caption": "« Vue partielle de M. Bendahan » : immeuble à angle arrondi, enseigne de la Compagnie marocaine des carburants. Identification à confirmer.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

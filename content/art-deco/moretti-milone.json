@@ -4,8 +4,8 @@
   "architect": "Pierre Jabin",
   "years": "1934-1935",
   "address": "Place des Nations-Unies (ancienne place de France)",
-  "updated": "2026-12-25",
-  "summary": "Onze niveaux face à la vieille ville : la tour blanche qui domine la place de France.",
+  "updated": "2026-12-27",
+  "summary": "La tour blanche de Pierre Jabin, bâtie par les entrepreneurs Moretti et Milone pour eux-mêmes, domine la place de France.",
   "tags": [
     "Immeuble Moretti-Milone",
     "Immeuble Moretti Milone"
@@ -31,8 +31,12 @@
       "Moretti et Milone, pour leur propre compte"
     ],
     [
+      "Coût",
+      "4 000 000 de francs"
+    ],
+    [
       "Hauteur",
-      "onze niveaux"
+      "onze étages selon la fiche Mutual Heritage 43, assayag.ma et N. Zaher ; douze selon SkyscraperPage"
     ],
     [
       "Confort",
@@ -43,8 +47,8 @@
     "img": "moretti",
     "cap": "L’immeuble en 1945.",
     "p": [
-      "Une tour blanche de onze niveaux ferme la place de France, à l’angle du boulevard du 4e-Zouaves. Ses étages reculent en gradins et ses balcons tournent avec l’angle.",
-      "Mario Moretti, César Milone et Raphaël Moretti ont bâti des voies ferrées, des routes et la gare d’Oujda. Ils construisent cette tour pour eux-mêmes, sur les plans de Pierre Jabin, l’architecte du Rialto.",
+      "Une tour blanche ferme la place de France. Ses balcons filants s’allongent en montant et deviennent une galerie continue au couronnement.",
+      "Mario Moretti, César Milone et Raphaël Moretti ont bâti des voies ferrées, des routes et la gare d’Oujda. Ils construisent cette tour pour eux-mêmes, sur les plans de Pierre Jabin, l’architecte du Rialto. Sarrat chiffre l’ouvrage à 4 millions de francs.",
       "Le confort est celui d’un grand hôtel : cinq ascenseurs rapides, chauffage central, eau chaude, adoucisseurs d’eau et incinérateur d’ordures."
     ]
   },
@@ -56,7 +60,7 @@
       },
       {
         "img": "moretti_rue",
-        "cap": "L’angle du boulevard du 4e-Zouaves."
+        "cap": "L’angle du boulevard du 4e-Zouaves, selon la légende de la photographie."
       }
     ],
     [
@@ -71,9 +75,9 @@
     ],
     [
       {
-        "h": "Deux styles côte à côte",
+        "h": "Deux époques côte à côte",
         "p": [
-          "À ses pieds, le bâtiment au toit en pyramide est l’ancienne Banque d’État, de style néo-marocain, devenue maison des Anciens combattants. Entre les deux, on passe du décor traditionnel aux lignes horizontales des années 1930."
+          "À ses pieds, le bâtiment au toit en pyramide est l’ancienne Banque d’État, devenue maison des Anciens combattants, puis démolie. Entre les deux, on passe d’une architecture plus ancienne aux lignes horizontales des années 1930."
         ]
       }
     ]
@@ -124,8 +128,20 @@
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
     },
     {
-      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 93",
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 93-94",
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 146 : Pierre Jabin, notice biographique d’après J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998, p. 465, copie de la Wayback Machine du 13 mai 2017",
+      "u": "https://web.archive.org/web/20170513063557/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/146"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 43 : Immeuble Moretti-Milone, notice de Jacqueline Alluchon d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire et Mutual Heritage, 2011, p. 66), copie de la Wayback Machine du 24 mars 2018",
+      "u": "https://web.archive.org/web/20180324143849/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/43"
+    },
+    {
+      "t": "F. Akalay, « Style Moretti, postérité », entretien avec Raffaele Moretti, *A+E Magazine*, 23 novembre 2018",
+      "u": "https://aemagazine.ma/style-moretti-posterite/"
     },
     {
       "t": "Casamémoire, architectes emblématiques",
@@ -136,6 +152,600 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "Immeuble Moretti-Milone, aussi « immeuble Moretti »",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone ; Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "label": "Surnom",
+      "value": "« immeuble talieni », l’immeuble italien, selon N. Zaher",
+      "note": "N. Zaher, Dialoghi Mediterranei, n° 52, 2021"
+    },
+    {
+      "label": "Adresse ancienne",
+      "value": "place de France ; angle du boulevard du 4e-Zouaves selon des légendes de photographies de la collection Adil Imad",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone ; légendes de photographies, collection Adil Imad"
+    },
+    {
+      "label": "Adresse actuelle",
+      "value": "place des Nations-Unies, selon assayag.ma ; un hall d’accès donne sur l’avenue Houphouët-Boigny, selon la fiche Mutual Heritage 43",
+      "note": "assayag.ma ; Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "label": "Architecte",
+      "value": "Pierre Jabin",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin ; Mutual Heritage, fiche 146"
+    },
+    {
+      "label": "Entrepreneurs",
+      "value": "Moretti et Milone, rue Jean-Jacques-Rousseau",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+    },
+    {
+      "label": "Maîtres d’ouvrage",
+      "value": "les entrepreneurs eux-mêmes, « immeuble de MM. Moretti et Milone »",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone ; F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+    },
+    {
+      "label": "Coût",
+      "value": "4 000 000 de francs",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin (ligne « Le building Moretti et Milan », coquille pour Milone)"
+    },
+    {
+      "label": "Travaux",
+      "value": "1934-1935",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "label": "Hauteur",
+      "value": "les sources divergent : onze étages selon la fiche Mutual Heritage 43, assayag.ma et N. Zaher ; douze selon SkyscraperPage",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66 ; N. Zaher, Dialoghi Mediterranei, n° 52, 2021 ; SkyscraperPage, fiche 24973"
+    },
+    {
+      "label": "Style",
+      "value": "moderne, selon les mots-clés de la fiche Mutual Heritage 43",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "label": "Halls",
+      "value": "trois halls d’accès ; celui de l’avenue Houphouët-Boigny conjugue marbres et miroirs, selon la fiche Mutual Heritage 43",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "label": "Équipements en 1938",
+      "value": "cinq ascenseurs rapides, chauffage central, eau chaude, adoucisseurs d’eau, incinérateur d’ordures ménagères",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+    },
+    {
+      "label": "Usage d’origine",
+      "value": "commerces au rez-de-chaussée, appartements",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66 ; F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+    },
+    {
+      "label": "Usage actuel",
+      "value": "commerces et logements ; enseigne d’assurance en toiture entre 2010 et 2020",
+      "note": "photographies de 2010 et 2020, Wikimedia Commons"
+    },
+    {
+      "label": "Protection",
+      "value": "aucune inscription trouvée à ce jour",
+      "note": "liste du ministère de la Culture ; presse 2024-2026"
+    },
+    {
+      "label": "État",
+      "value": "debout, façade blanche, balcons filants lisibles",
+      "note": "photographies de 2013 et 2020, Wikimedia Commons"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "début du XXe siècle",
+      "text": "Selon le récit familial, le grand-père Moretti achète le terrain.",
+      "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+    },
+    {
+      "date": "1934-1935",
+      "text": "Moretti et Milone construisent l’immeuble sur les plans de Pierre Jabin.",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66 ; É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+    },
+    {
+      "date": "1937",
+      "text": "Une vue de la place de France montre l’immeuble achevé.",
+      "note": "photographie attribuée à Flandrin, date de la légende de la photographie"
+    },
+    {
+      "date": "1938",
+      "text": "Sarrat publie la photographie de l’immeuble et la liste de ses équipements.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+    },
+    {
+      "date": "1940-1946",
+      "text": "Pendant la guerre, selon le récit familial, les Italiens de la famille perdent leurs appartements et se regroupent dans la villa de la rue Jean-Jacques-Rousseau jusqu’en 1946.",
+      "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+    },
+    {
+      "date": "1942",
+      "text": "L’immeuble domine le port ; le cuirassé Jean Bart paraît à l’arrière-plan d’une vue de Jacques Belin.",
+      "note": "photographie, date de la légende de la photographie, collection Adil Imad"
+    },
+    {
+      "date": "1952",
+      "text": "Selon la fiche Mutual Heritage 43, l’avenue des FAR ne s’ouvre qu’en 1952 ; l’immeuble prend alors toute sa valeur, dans un environnement dégagé.",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "date": "1982",
+      "text": "Démolitions aux abords de l’immeuble et de l’hôtel Plaza.",
+      "note": "photographie, date de la légende de la photographie, collection Adil Imad"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Pierre Jabin",
+      "text": "Selon la fiche Mutual Heritage 146, il naît à Blida en 1894, travaille à Casablanca à partir de 1919, s’associe à François Pénicaud et meurt à Nantes en 1967 ; elle lui attribue la brasserie Le Petit Poucet, l’immeuble Liscia et le cinéma Lux. En 1938, Sarrat lui attribue le cinéma Rialto et imprime une liste d’une vingtaine de ses ouvrages avec leurs coûts. Le magazine Ideat donne les mêmes années, 1894-1967 ; le site de Casamémoire donne 1915-1955.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin ; Mutual Heritage, fiche 146 ; Ideat ; Casamémoire, architectes emblématiques"
+    },
+    {
+      "role": "Entrepreneurs",
+      "name": "Raphaël Moretti, Mario Moretti, César Milone",
+      "text": "Raphaël Moretti est officier de la Couronne d’Italie, César Milone croix de guerre. La firme annonce 90 millions de francs de travaux : lignes de chemin de fer Casablanca-Marrakech et autour d’Oujda, gare d’Oujda, routes, égouts de Fédala et de Casablanca, canal de l’oued Beth.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+    },
+    {
+      "role": "Héritier et témoin",
+      "name": "Raffaele Moretti",
+      "text": "Architecte né en 1936, petit-fils du bâtisseur dont il porte le prénom, il raconte l’immeuble dans un entretien de 2018.",
+      "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "Une tour sur la place",
+      "text": "Longtemps seul immeuble à dominer la place, il annonce les grands immeubles prévus dès les années 1930 à l’entrée du quartier des affaires.",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "title": "Trois registres",
+      "text": "La façade se lit en trois registres, qui correspondent à des types d’appartements différents.",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "title": "Balcons filants",
+      "text": "Les balcons s’allongent en montant et deviennent une galerie continue au couronnement.",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "title": "Halls",
+      "text": "Le rez-de-chaussée abrite des commerces et trois halls d’accès. Selon la fiche Mutual Heritage 43, celui de l’avenue Houphouët-Boigny conjugue marbres et miroirs pour créer une atmosphère très cinématographique.",
+      "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+    },
+    {
+      "title": "Équipements",
+      "text": "Cinq ascenseurs rapides, chauffage central, eau chaude, adoucisseurs d’eau et incinérateur d’ordures ménagères.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+    },
+    {
+      "title": "Voisinage",
+      "text": "Sur la même place se trouvent la Socifrance, le Café de France et le cinéma Vox. L’immeuble Assayag, commencé en 1930, le précède parmi les premières tours de la ville.",
+      "note": "assayag.ma"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "Aucune photographie du chantier n’est identifiée. Un montage avant et après montre l’emplacement, puis l’immeuble achevé ou en finition.",
+        "note": "montage de photographies, collection Adil Imad"
+      },
+      {
+        "p": "Selon le récit familial, une partie du prix du terrain n’aurait été payée que quinze à vingt ans plus tard, à l’ancien prix, après le départ de la CTM et d’un commissariat qui barraient la future avenue des FAR.",
+        "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Coût",
+        "value": "4 000 000 de francs",
+        "note": "É. Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin"
+      },
+      {
+        "label": "Ascenseurs",
+        "value": "5",
+        "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+      },
+      {
+        "label": "Halls d’entrée",
+        "value": "3",
+        "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
+      },
+      {
+        "label": "Étages",
+        "value": "11 selon la fiche Mutual Heritage 43, assayag.ma et N. Zaher ; 12 selon SkyscraperPage",
+        "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66 ; SkyscraperPage"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Plans, coupes, élévations",
+      "content": "Aucun document trouvé en ligne.",
+      "where": "À chercher au service des plans de la commune et dans les archives de la famille Moretti"
+    },
+    {
+      "title": "Photographie de 1938",
+      "content": "« Immeuble de MM. Moretti et Milone, place de France », avec la liste des équipements.",
+      "where": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
+    }
+  ],
+  "life": [
+    {
+      "date": "années 1930-1950",
+      "text": "Selon Raffaele Moretti, le pédiatre Rémi Pichon a son cabinet dans l’immeuble.",
+      "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+    },
+    {
+      "date": "1940-1946",
+      "text": "Selon le même témoin, la famille, italienne, perd ses appartements pendant la guerre.",
+      "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
+    },
+    {
+      "date": "1942-1955",
+      "text": "L’immeuble sert de toile de fond aux vues de la place de France : le port en 1942, la place en 1949, l’hôtel Plaza en 1954, la gare routière en 1955.",
+      "note": "photographies datées par leurs légendes, collection Adil Imad"
+    }
+  ],
+  "today": [
+    {
+      "text": "L’immeuble est debout. Les photographies de 2013 et 2020 montrent la façade blanche, les balcons filants et une enseigne d’assurance en toiture.",
+      "note": "Wikimedia Commons, 2013 et 2020"
+    },
+    {
+      "text": "Le propriétaire actuel et une éventuelle protection restent à établir.",
+      "note": "recherche du 26 décembre 2026"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "L’immeuble compte-t-il onze ou douze étages au-dessus du rez-de-chaussée ?",
+    "Quelles sont la date du permis et les dates exactes du chantier ?",
+    "Qui a calculé la structure en béton armé ?",
+    "L’immeuble est-il inscrit ou classé ?",
+    "Qui en est propriétaire aujourd’hui ?",
+    "Quand l’ancienne Banque d’État voisine a-t-elle été démolie ?",
+    "Un acte d’état civil confirme-t-il les dates de Pierre Jabin que donne la fiche Mutual Heritage 146 (Blida 1894, Nantes 1967), et à quoi correspondent les années 1915-1955 du site de Casamémoire ?",
+    "Sur quelles rues ouvrent les deux autres halls d’accès ?"
+  ],
+  "archives": [
+    {
+      "holder": "Commune de Casablanca, service des plans",
+      "items": [
+        "Permis, plans, élévations"
+      ]
+    },
+    {
+      "holder": "Archives du Maroc, Rabat",
+      "items": [
+        "Bulletin officiel, autorisations"
+      ]
+    },
+    {
+      "holder": "Famille Moretti",
+      "items": [
+        "Photographies, plans, papiers d’entreprise (archives privées)"
+      ]
+    },
+    {
+      "holder": "Centre des Archives diplomatiques de Nantes",
+      "items": [
+        "Dossiers d’urbanisme du Protectorat, séquestre des biens italiens"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, architectes",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+      },
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, entrepreneurs",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Entrepreneurs_de_Casablanca.pdf"
+      },
+      {
+        "t": "F. Akalay, entretien avec Raffaele Moretti, *A+E Magazine*, 23 novembre 2018",
+        "u": "https://aemagazine.ma/style-moretti-posterite/"
+      },
+      {
+        "t": "N. Zaher, « La presenza italiana in Marocco tra l’800 e la prima metà del 900 », *Dialoghi Mediterranei*, n° 52, 2021",
+        "u": "https://www.istitutoeuroarabo.it/DM/la-presenza-italiana-in-marocco-tra-l800-e-la-prima-meta-del-900/"
+      }
+    ],
+    "livres": [
+      {
+        "t": "*Guide des architectures du XXe siècle de Casablanca*, Casamémoire, 2011, p. 66"
+      },
+      {
+        "t": "J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      },
+      {
+        "t": "R. Y. Catalano, *Schegge di memoria : gli italiani in Marocco*, Senso Unico, 2009"
+      }
+    ],
+    "web": [
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 43, Immeuble Moretti-Milone (copie de la Wayback Machine du 24 mars 2018)",
+        "u": "https://web.archive.org/web/20180324143849/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/43"
+      },
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 146, Pierre Jabin (copie de la Wayback Machine du 13 mai 2017)",
+        "u": "https://web.archive.org/web/20170513063557/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/146"
+      },
+      {
+        "t": "assayag.ma, balade Art déco",
+        "u": "https://assayag.ma/en/balade-art-deco"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "moretti-milone-01-commons-2020-ayoubpazolini.jpg",
+      "caption": "L’immeuble en 2020.",
+      "credit": "AyoubPazolini, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "3 novembre 2020",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "moretti-milone-02-commons-2013-ennaimi.jpg",
+      "caption": "L’immeuble en 2013.",
+      "credit": "Mustapha Ennaimi, Wikimedia Commons, CC BY 2.0",
+      "date": "10 septembre 2013",
+      "rights": "CC BY 2.0",
+      "public": true
+    },
+    {
+      "file": "moretti-milone-03-commons-2010-radouane.jpg",
+      "caption": "L’immeuble en 2010.",
+      "credit": "Radouane (Wikivoyage), Wikimedia Commons, domaine public",
+      "date": "8 avril 2010",
+      "rights": "domaine public",
+      "public": true
+    },
+    {
+      "file": "moretti-milone-04-sarrat1938-immeuble-moretti-milone.png",
+      "caption": "Vue d’époque de l’immeuble, place de France.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-05-avant-apres-finition.jpg",
+      "caption": "Montage avant et après : l’emplacement, puis l’immeuble achevé ou en finition.",
+      "credit": "auteur inconnu, collection Pascal Plaza",
+      "date": "vers 1934",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-06-place-de-france-tour-de.jpg",
+      "caption": "Place de France, tour de l’horloge et immeuble.",
+      "credit": "Flandrin (d’après la légende de la photographie)",
+      "date": "1937 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-07-immeuble-derriere-la-premiere-tour.jpg",
+      "caption": "Immeuble derrière la première tour de l’horloge.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1942 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-08-immeuble-port-et-cuirasse-jean.jpg",
+      "caption": "Immeuble, port et cuirassé Jean Bart à l’arrière-plan.",
+      "credit": "Belin (d’après la légende de la photographie)",
+      "date": "1942 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-09-vue-du-boulevard-du-4e.jpg",
+      "caption": "Vue du boulevard du 4e-Zouaves.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1943 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-10-angle-et-balcons-filants-vus.jpg",
+      "caption": "Angle et balcons filants vus d’en bas.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1945 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-11-place-de-france-immeuble-au.jpg",
+      "caption": "Place de France, immeuble au centre.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1949 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-12-boulevard-du-4e-zouaves-et.jpg",
+      "caption": "Boulevard du 4e-Zouaves et l’immeuble.",
+      "credit": "Bernard Rouget (d’après la légende de la photographie)",
+      "date": "1952 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-13-limmeuble-et-lancienne-banque-detat.jpg",
+      "caption": "L’immeuble et l’ancienne Banque d’État.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-14-hotel-plaza-taxi-2cv-limmeuble.jpg",
+      "caption": "Hôtel Plaza, taxi 2CV, l’immeuble au-dessus.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "mars 1954 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-15-limmeuble-lancienne-banque-detat-et.jpg",
+      "caption": "L’immeuble, l’ancienne Banque d’État et l’entrée du marché.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1954 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-16-gare-routiere-et-limmeuble.jpg",
+      "caption": "Gare routière et l’immeuble.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1955 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-17-limmeuble-et-la-maison-des.jpg",
+      "caption": "L’immeuble et la maison des Anciens combattants.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "années 1950",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-18-place-de-france-avenue-des.jpg",
+      "caption": "Place de France, avenue des FAR.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-19-vue-aerienne.jpg",
+      "caption": "Vue aérienne.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-20-ancienne-banque-detat-au-pied.jpg",
+      "caption": "Ancienne Banque d’État au pied de l’immeuble.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-21-cafe-de-france-et-limmeuble.jpg",
+      "caption": "Café de France et l’immeuble.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-22-facade-blanche-vue-de-la.jpg",
+      "caption": "Façade blanche vue de la place.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "vers 1970",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-23-demolition-de-1982-pres-de.jpg",
+      "caption": "Démolition de 1982 près de l’immeuble et de l’hôtel Plaza.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1982 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-24-sarrat1938-portrait-pierre-jabin.png",
+      "caption": "Portrait de Pierre Jabin, architecte.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-25-sarrat1938-portrait-raphael-moretti.png",
+      "caption": "Portrait présumé de Raphaël Moretti (attribution d’après la mise en page).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-26-sarrat1938-portrait-mario-moretti.png",
+      "caption": "Portrait présumé de Mario Moretti (attribution d’après la mise en page).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-27-sarrat1938-portrait-cesar-milone.png",
+      "caption": "Portrait présumé de César Milone (attribution d’après la mise en page).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-28-sarrat-immeuble-place-de-france.jpg",
+      "caption": "Immeuble de MM. Moretti et Milone, place de France.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-29-sarrat-portrait-mario-moretti.jpg",
+      "caption": "Portrait présumé de Mario Moretti (attribution d’après la mise en page).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-30-sarrat-portrait-milone.jpg",
+      "caption": "Portrait présumé de César Milone (attribution d’après la mise en page).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-31-sarrat-portrait-raphael-moretti.jpg",
+      "caption": "Portrait présumé de Raphaël Moretti (attribution d’après la mise en page).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "moretti-milone-32-sarrat-portrait-jabin.jpg",
+      "caption": "Portrait de Pierre Jabin.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

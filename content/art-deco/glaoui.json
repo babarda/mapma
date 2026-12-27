@@ -2,9 +2,9 @@
   "slug": "glaoui",
   "name": "Immeuble El Glaoui",
   "architect": "Marius Boyer et Jean Balois",
-  "years": "1922-1927",
+  "years": "1922-1927 selon le guide de Casamémoire, 1928 selon Cohen et Eleb",
   "address": "Boulevard Mohammed V (ancien boulevard de la Gare)",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "summary": "Le grand immeuble du pacha de Marrakech, sa colonnade, sa galerie ajourée et son passage commerçant sous rotondes.",
   "tags": [
     "Immeuble El Glaoui"
@@ -23,7 +23,7 @@
     ],
     [
       "Dates",
-      "1922-1927"
+      "1922-1927 selon le guide de Casamémoire (2011), 1928 selon Cohen et Eleb ; demande de permis en juin 1927"
     ],
     [
       "Commanditaire",
@@ -31,18 +31,22 @@
     ],
     [
       "Hauteur",
-      "quatre étages sur rez-de-chaussée, belvédères au-dessus"
+      "cinq étages selon la demande de 1927 ; quatre étages et des duplex selon le guide de Casamémoire (2011)"
     ],
     [
       "Passage",
       "du boulevard à la rue Allal Ben Abdallah"
+    ],
+    [
+      "Protection",
+      "inscrit au patrimoine national en 2003"
     ]
   ],
   "lead": {
     "img": "glaoui_1935",
-    "cap": "L’angle du boulevard en 1935.",
+    "cap": "L’angle du boulevard, daté de 1935 par sa légende.",
     "p": [
-      "Thami El Glaoui, pacha de Marrakech, commande à Boyer et Balois ce grand immeuble sur l’artère principale de la ville nouvelle.",
+      "Thami El Glaoui, pacha de Marrakech, commande à Boyer et Balois ce grand immeuble sur l’artère principale de la ville nouvelle. La demande d’autorisation de bâtir paraît en juin 1927.",
       "Une colonnade de marbre réunit le deuxième et le troisième étage. Elle porte la galerie du quatrième, qu’un moucharabieh de ciment protège du soleil.",
       "Un passage commerçant traverse le bloc de part en part. Trois rotondes vitrées y font descendre la lumière du jour."
     ]
@@ -51,24 +55,24 @@
     [
       {
         "img": "glaoui",
-        "cap": "L’immeuble et ses belvédères, vers 1930."
+        "cap": "L’immeuble et ses belvédères."
       },
       {
         "h": "Quatre duplex sur le toit",
         "p": [
           "Boyer et Balois marquent les entrées de l’immeuble et du passage par de hautes travées verticales. Quatre duplex les couronnent, couverts de zellige rouge et vert. Chacun ouvre sur une terrasse-jardin.",
-          "Antoine de Saint-Exupéry, alors pilote de l’Aéropostale, y a séjourné avec sa femme Consuelo."
+          "Selon la biographie de Chevrier et Quesnel, Antoine de Saint-Exupéry, alors pilote du courrier, habite l’immeuble en août 1932. Le guide de Casamémoire (2011) ajoute qu’il y vit avec sa femme Consuelo."
         ]
       }
     ],
     [
       {
         "img": "glaoui_tour",
-        "cap": "La galerie du dernier étage et la rue de l’Horloge, 1927."
+        "cap": "La galerie du dernier étage, vue de la rue de l’Horloge."
       },
       {
         "img": "glaoui_1932",
-        "cap": "Le boulevard de la Gare en 1932."
+        "cap": "Le boulevard de la Gare, vers 1932."
       }
     ],
     [
@@ -85,7 +89,7 @@
       {
         "h": "D’un style à l’autre",
         "p": [
-          "L’ordre classique tient encore la façade : un socle, des colonnes, un couronnement. Le décor, lui, est déjà géométrique. L’immeuble montre le passage de l’un à l’autre."
+          "L’ordre classique tient encore la façade : un socle, des colonnes, un couronnement. Le décor, lui, est déjà géométrique. Selon mariusboyer.ma, qui résume la presse technique de 1931, ses grandes surfaces de céramique ont un caractère plus marocain."
         ]
       }
     ]
@@ -125,12 +129,27 @@
   "documents": [],
   "sources": [
     {
+      "t": "*Journal général des travaux publics et du bâtiment*, 30 juin 1927, demande d’autorisation de bâtir",
+      "u": "https://gallica.bnf.fr/ark:/12148/bpt6k7153413z/f2"
+    },
+    {
+      "t": "*Le Maroc en 1932*, *L’Afrique du Nord illustrée*, n° 577, 21 mai 1932, p. 42 et 60"
+    },
+    {
+      "t": "Bulletin officiel n° 5166 du 4 décembre 2003, p. 3960, arrêté n° 2010.03 du 5 juillet 2003",
+      "u": "https://assayag.ma/archives/bo-2003-07-05-inscription-monuments-historiques"
+    },
+    {
       "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble El Glaoui. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
       "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/183"
     },
     {
-      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
-      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 118 : Marius Boyer, notice biographique d’après J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998, p. 462, copie de la Wayback Machine du 18 mai 2026",
+      "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+    },
+    {
+      "t": "mariusboyer.ma, Immeuble El Glaoui",
+      "u": "https://mariusboyer.ma/oeuvres/immeuble-el-glaoui"
     },
     {
       "t": "Casamémoire, architectes emblématiques",
@@ -141,6 +160,527 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "Immeuble El Glaoui ; passage Glaoui",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69 ; enseigne du passage, photo de 2024 ; La Vie éco, 17 juin 2005"
+    },
+    {
+      "label": "Adresse",
+      "value": "boulevard Mohammed V, rue Brahim El Amraoui et rue Allal Ben Abdallah",
+      "note": "mariusboyer.ma ; boulevart-deco.ma"
+    },
+    {
+      "label": "Numéro",
+      "value": "31, boulevard Mohammed V, selon Wikipédia",
+      "note": "Wikipédia, « Boulevard Mohammed-V (Casablanca) »"
+    },
+    {
+      "label": "Anciennes rues",
+      "value": "boulevard de la Gare ; rue Nolly, devenue rue Brahim El Amraoui",
+      "note": "Le Maroc en 1932, L’Afrique du Nord illustrée, n° 577, 21 mai 1932, p. 60 ; mariusboyer.ma"
+    },
+    {
+      "label": "Architectes",
+      "value": "Marius Boyer et Jean Balois",
+      "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "label": "Commanditaire",
+      "value": "Si El Hadj Thami El Glaoui, pacha de Marrakech",
+      "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "label": "Demande d’autorisation",
+      "value": "juin 1927 : cinq étages, 7 000 000 francs estimés",
+      "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927"
+    },
+    {
+      "label": "Dates",
+      "value": "les sources divergent : 1922-1927 selon le guide de Casamémoire (2011), 1928 selon Cohen et Eleb",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69 ; Cohen et Eleb, 1998, cités par mariusboyer.ma"
+    },
+    {
+      "label": "Étages",
+      "value": "les sources divergent : cinq étages (demande de 1927) ; quatre étages sur rez-de-chaussée et des duplex au-dessus (guide de Casamémoire, 2011)",
+      "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "label": "Coût",
+      "value": "les sources divergent : 7 000 000 francs estimés en 1927 ; 15 millions « coûtés » selon la presse de 1932",
+      "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927 ; Le Maroc en 1932, L’Afrique du Nord illustrée, n° 577, 21 mai 1932, p. 42"
+    },
+    {
+      "label": "Matériaux",
+      "value": "colonnade de marbre, moucharabieh de ciment, zellige rouge et vert",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "label": "Style",
+      "value": "Art déco ; céramique d’un caractère plus marocain selon mariusboyer.ma",
+      "note": "Les Chantiers nord-africains, juillet 1931, paraphrasés par mariusboyer.ma"
+    },
+    {
+      "label": "Usage d’origine",
+      "value": "logements, commerces au rez-de-chaussée, passage couvert",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "label": "Usage actuel",
+      "value": "habitation et commerces",
+      "note": "boulevart-deco.ma ; photos Wikimedia Commons, 2024"
+    },
+    {
+      "label": "Protection",
+      "value": "inscrit au patrimoine national en 2003 ; titre foncier 73/C, propriétaire privé",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "label": "État",
+      "value": "debout, habité",
+      "note": "mariusboyer.ma ; photos de 2024"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "1922",
+      "text": "Début des travaux selon le guide de Casamémoire (2011) ; les autres sources placent le chantier plus tard.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "date": "juin 1927",
+      "text": "Demande d’autorisation de bâtir : cinq étages, 7 000 000 francs, pour le pacha El Glaoui.",
+      "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927"
+    },
+    {
+      "date": "1928",
+      "text": "Date retenue par Jean-Louis Cohen et Monique Eleb.",
+      "note": "Cohen et Eleb, 1998, cités par mariusboyer.ma"
+    },
+    {
+      "date": "juillet 1931",
+      "text": "Les Chantiers nord-africains relèvent les grandes surfaces de céramique.",
+      "note": "Les Chantiers nord-africains, juillet 1931 ; octobre 1931, p. 991"
+    },
+    {
+      "date": "21 mai 1932",
+      "text": "*Le Maroc en 1932* publie l’immeuble, « qui a coûté 15 millions », et nomme Balois « collaborateur associé » de Boyer.",
+      "note": "Le Maroc en 1932, L’Afrique du Nord illustrée, n° 577, 21 mai 1932, p. 42 et 60"
+    },
+    {
+      "date": "août 1932",
+      "text": "Antoine de Saint-Exupéry habite l’immeuble, rue Nolly.",
+      "note": "P. Chevrier et M. Quesnel, Saint-Exupéry, 1971, cités par mariusboyer.ma"
+    },
+    {
+      "date": "5 juillet 2003",
+      "text": "Inscription au patrimoine national, avec quatorze autres bâtiments de la ville.",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "date": "17 juin 2005",
+      "text": "La Vie éco décrit la décrépitude des passages Glaoui, Tazi et Sumica.",
+      "note": "La Vie éco, 17 juin 2005"
+    },
+    {
+      "date": "mai 2024",
+      "text": "Photos libres de la façade et du passage sur Wikimedia Commons.",
+      "note": "Wikimedia Commons"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Marius Boyer",
+      "text": "Né à Marseille en 1885, fils du député puis sénateur Antide Boyer. Élève des Beaux-Arts en 1904, il arrive au Maroc à la fin de 1917 ou en 1918 selon mariusboyer.ma et assayag.ma ; la fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca. Il ouvre son cabinet à Casablanca en 1919 et obtient le diplôme d’architecte en 1929. Il meurt à Casablanca en décembre 1947. Les sources divergent sur le jour de sa naissance : le 12 septembre 1885 selon assayag.ma et mariusboyer.ma, le 22 selon Wikipédia.",
+      "note": "Mutual Heritage, fiche 118 ; assayag.ma ; mariusboyer.ma"
+    },
+    {
+      "role": "Architecte associé",
+      "name": "Jean Balois",
+      "text": "Associé de Boyer de 1925 à 1929 selon la fiche Mutual Heritage 118, de 1926 à 1929 selon mariusboyer.ma ; ces deux dates s’accordent mal avec un début du chantier en 1922. La presse de 1932 le nomme « collaborateur associé ».",
+      "note": "Mutual Heritage, fiche 118 ; mariusboyer.ma ; Le Maroc en 1932, L’Afrique du Nord illustrée, n° 577, 21 mai 1932, p. 60"
+    },
+    {
+      "role": "Commanditaire",
+      "name": "Thami El Glaoui",
+      "text": "Pacha de Marrakech, il fait bâtir l’immeuble sur le boulevard de la Gare.",
+      "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "role": "Habitant",
+      "name": "Antoine de Saint-Exupéry",
+      "text": "Pilote du courrier, il habite l’immeuble en août 1932. Le guide de Casamémoire (2011) ajoute la présence de sa femme Consuelo.",
+      "note": "Chevrier et Quesnel, 1971 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "L’angle",
+      "text": "Un angle arrondi sur le boulevard et une longue façade vers la rue Nolly. Au rez-de-chaussée, arcades et commerces.",
+      "note": "photos de 1932 et 2024"
+    },
+    {
+      "title": "La colonnade",
+      "text": "Des colonnes de marbre réunissent le deuxième et le troisième étage et portent la galerie du quatrième.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "title": "La galerie haute",
+      "text": "Un moucharabieh de ciment protège la galerie. Sur la photo de 1932, on la voit comme un bandeau d’arcades.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69 ; photo de 1932"
+    },
+    {
+      "title": "Les belvédères",
+      "text": "Selon Cohen et Eleb, les tourelles à toit débordant logent les séjours à double hauteur du dernier niveau, une signature de Boyer.",
+      "note": "Cohen et Eleb, 1998, cités par assayag.ma"
+    },
+    {
+      "title": "Le couronnement",
+      "text": "Quatre duplex couverts de zellige rouge et vert, chacun avec sa terrasse-jardin.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "title": "Les entrées",
+      "text": "Deux entrées rue Brahim El Amraoui. Les entrées du passage, sur le boulevard et sur la rue Allal Ben Abdallah, sont marquées par trois travées verticales.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
+    },
+    {
+      "title": "Le passage",
+      "text": "Trois rotondes vitrées, des dalles de verre et des galeries.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69 ; La Vie éco, 17 juin 2005"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "Aucune photo du chantier n’a été identifiée. L’entreprise, l’ingénieur et la durée des travaux restent inconnus.",
+        "note": "recherche de décembre 2026"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Coût estimé en 1927",
+        "value": "7 000 000 francs",
+        "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927"
+      },
+      {
+        "label": "Coût annoncé en 1932",
+        "value": "15 millions de francs",
+        "note": "Le Maroc en 1932, L’Afrique du Nord illustrée, n° 577, 21 mai 1932, p. 42"
+      },
+      {
+        "label": "Étages demandés",
+        "value": "cinq",
+        "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Plans, façades et coupes",
+      "content": "Aucun dessin de l’immeuble retrouvé en ligne.",
+      "where": "À chercher : permis de juin 1927 aux archives communales de Casablanca ; Les Chantiers nord-africains, 1931, sur Gallica ; Cohen et Eleb, 1998."
+    }
+  ],
+  "life": [
+    {
+      "date": "1932",
+      "text": "Un salon de thé, « Fleur de thé », apparaît au pied de l’immeuble.",
+      "note": "photo de 1932, mariusboyer.ma"
+    },
+    {
+      "date": "août 1932",
+      "text": "Antoine de Saint-Exupéry habite l’immeuble.",
+      "note": "Chevrier et Quesnel, 1971"
+    },
+    {
+      "date": "2005",
+      "text": "La presse s’alarme de l’état des passages couverts du centre, dont le passage Glaoui.",
+      "note": "La Vie éco, 17 juin 2005"
+    }
+  ],
+  "today": [
+    {
+      "text": "L’immeuble est debout, habité et commerçant. Sa façade est blanche ; le passage garde son enseigne « Passage Glaoui ».",
+      "note": "photos Wikimedia Commons, mai 2024"
+    },
+    {
+      "text": "Il est inscrit au patrimoine national depuis 2003. Son titre foncier appartient à un propriétaire privé.",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "Quand le chantier a-t-il commencé et fini ? La demande de juin 1927 et le permis d’habiter le diraient.",
+    "Combien l’immeuble a-t-il coûté : 7 ou 15 millions de francs ?",
+    "Quelle entreprise et quel ingénieur l’ont construit ?",
+    "Consuelo de Saint-Exupéry a-t-elle vécu ici avec son mari ?",
+    "Quelles sont la surface et la hauteur exactes du bâtiment ?"
+  ],
+  "archives": [
+    {
+      "holder": "Gallica (BnF)",
+      "items": [
+        "Journal général des travaux publics et du bâtiment, 30 juin 1927",
+        "Les Chantiers nord-africains, juillet 1931"
+      ]
+    },
+    {
+      "holder": "Archives nationales, Paris",
+      "items": [
+        "AJ/52/416, dossier d’élève de Marius Boyer aux Beaux-Arts"
+      ]
+    },
+    {
+      "holder": "Archives communales de Casablanca",
+      "items": [
+        "Permis de 1927"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "*Journal général des travaux publics et du bâtiment*, 30 juin 1927",
+        "u": "https://gallica.bnf.fr/ark:/12148/bpt6k7153413z/f2"
+      },
+      {
+        "t": "*Les Chantiers nord-africains*, juillet 1931",
+        "u": "https://gallica.bnf.fr/ark:/12148/bpt6k9740231v/f359"
+      },
+      {
+        "t": "*Le Maroc en 1932*, *L’Afrique du Nord illustrée*, n° 577, 21 mai 1932, p. 42 et 60"
+      },
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, p. 86-90"
+      },
+      {
+        "t": "La Vie éco, « Passages couverts de Casa, la décrépitude », 17 juin 2005",
+        "u": "https://www.lavieeco.com/?p=17860"
+      }
+    ],
+    "livres": [
+      {
+        "t": "J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      },
+      {
+        "t": "*Guide des architectures du XXe siècle de Casablanca*, Casamémoire, 2011, p. 69"
+      },
+      {
+        "t": "P. Chevrier et M. Quesnel, *Saint-Exupéry*, 1971"
+      }
+    ],
+    "web": [
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 183",
+        "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/183"
+      },
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 118, Marius Boyer (copie de la Wayback Machine du 18 mai 2026)",
+        "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      },
+      {
+        "t": "mariusboyer.ma, Immeuble El Glaoui",
+        "u": "https://mariusboyer.ma/oeuvres/immeuble-el-glaoui"
+      },
+      {
+        "t": "assayag.ma, la rue de l’Horloge",
+        "u": "https://assayag.ma/actualites/la-rue-de-l-horloge"
+      },
+      {
+        "t": "assayag.ma, Marius Boyer, itinéraire casablancais",
+        "u": "https://assayag.ma/actualites/marius-boyer-itineraire-casablancais"
+      },
+      {
+        "t": "boulevart-deco.ma, Immeuble El Glaoui",
+        "u": "https://boulevart-deco.ma/fr/culture-patrimoniale/immeubles/immeuble-el-glaoui"
+      },
+      {
+        "t": "Casamémoire, architectes emblématiques",
+        "u": "https://casamemoire.org/architectes-emblematiques/"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "glaoui-01-commons-immeuble-el-glaoui-01.jpg",
+      "caption": "L’immeuble El Glaoui sur le boulevard Mohammed V, 2024.",
+      "credit": "Reda Benkhadra, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "18 mai 2024",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "glaoui-02-commons-immeuble-el-glaoui-2.jpg",
+      "caption": "L’angle du boulevard Mohammed V, 2024.",
+      "credit": "Reda Benkhadra, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "18 mai 2024",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "glaoui-03-commons-immeuble-el-glaoui-3.jpg",
+      "caption": "La façade sur le boulevard Mohammed V, 2024.",
+      "credit": "Reda Benkhadra, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "18 mai 2024",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "glaoui-04-commons-passage-glaoui.jpg",
+      "caption": "L’entrée du passage Glaoui, 2024.",
+      "credit": "Reda Benkhadra, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "18 mai 2024",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "glaoui-05-maroc1932-vue-boulevard-gare.jpg",
+      "caption": "L’immeuble vu du boulevard de la Gare, publié en mai 1932.",
+      "credit": "auteur inconnu, Le Maroc en 1932",
+      "date": "vers 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-06-maroc1932-p42.jpg",
+      "caption": "Page 42 du *Maroc en 1932* : le boulevard de la Gare et l’immeuble « qui a coûté 15 millions ».",
+      "credit": "L’Afrique du Nord illustrée, n° 577",
+      "date": "21 mai 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-07-maroc1932-p60.jpg",
+      "caption": "Page 60 du *Maroc en 1932* : notice sur Marius Boyer.",
+      "credit": "L’Afrique du Nord illustrée, n° 577",
+      "date": "21 mai 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-08-aujourdhui.jpg",
+      "caption": "L’immeuble aujourd’hui.",
+      "credit": "Alex Bego (assayag.ma)",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-09-assayag-ma-facade-angle.jpg",
+      "caption": "L’angle arrondi, l’attique, les tourelles et la galerie.",
+      "credit": "assayag.ma",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-10-jg-1927-permis-apercu.webp",
+      "caption": "Demande d’autorisation de bâtir, Journal général des travaux publics, 30 juin 1927 (aperçu).",
+      "credit": "Journal général des travaux publics et du bâtiment",
+      "date": "30 juin 1927",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-11-mh-fiche183.jpg",
+      "caption": "Photo de la notice du Guide des architectures du XXe siècle (fiche 183).",
+      "credit": "auteur inconnu, Casamémoire et Mutual Heritage",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-12-langle-du-boulevard-de-la.jpg",
+      "caption": "L’angle du boulevard de la Gare et des rues Nolly et de l’Horloge.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1935 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-13-le-boulevard-de-la-gare.jpg",
+      "caption": "Le boulevard de la Gare, l’immeuble au second plan.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1932 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-14-vue-aerienne-de-la-ville.jpg",
+      "caption": "Vue aérienne de la ville ; l’immeuble n’y est pas encore repéré.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1929 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-15-belvederes-et-toits-vus-de.jpg",
+      "caption": "Belvédères et toits vus de la rue de l’Horloge.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-16-langle-de-limmeuble-noir-et.jpg",
+      "caption": "L’angle de l’immeuble, noir et blanc.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-17-le-boulevard-de-la-gare.jpg",
+      "caption": "Le boulevard de la Gare.",
+      "credit": "Flandrin (d’après la légende de la photographie), collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-18-carte-postale-n-1765-le.jpg",
+      "caption": "Carte postale n° 1765 : le boulevard de la Gare.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-19-portrait-de-marius-boyer.jpg",
+      "caption": "Portrait de Marius Boyer.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-20-commons-glaoui-house-in-casablanca.jpg",
+      "caption": "La façade de l’immeuble El Glaoui.",
+      "credit": "Oumaima Loudini, Wikimedia Commons, CC BY 4.0",
+      "date": "date incomplète sur la fiche d’origine",
+      "rights": "CC BY 4.0",
+      "public": true
+    },
+    {
+      "file": "glaoui-21-sarrat-portrait-boyer.jpg",
+      "caption": "Portrait de Marius Boyer, architecte.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "glaoui-22-sarrat-portrait-balois.jpg",
+      "caption": "Portrait de J. Balois, architecte.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

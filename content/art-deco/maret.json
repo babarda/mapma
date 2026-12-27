@@ -4,8 +4,8 @@
   "architect": "Hippolyte Delaporte",
   "years": "1932",
   "address": "128, boulevard Mohammed V (ancien boulevard de la Gare)",
-  "updated": "2026-12-25",
-  "summary": "Une rotonde, un étage entier de zellige turquoise et une coupole sur le boulevard Mohammed V.",
+  "updated": "2026-12-27",
+  "summary": "Une rotonde, un bandeau de zellige turquoise et une coupole sur le boulevard Mohammed V.",
   "tags": [
     "Immeuble Maret"
   ],
@@ -27,7 +27,7 @@
     ],
     [
       "Hauteur",
-      "six étages sur rez-de-chaussée"
+      "six étages sur rez-de-chaussée, selon le guide de Casamémoire"
     ],
     [
       "Décor",
@@ -36,6 +36,10 @@
     [
       "Entrée",
       "dans l’impasse"
+    ],
+    [
+      "Protection",
+      "inscrit au patrimoine national en 2003"
     ]
   ],
   "lead": {
@@ -48,9 +52,9 @@
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
     },
     "p": [
-      "Une coupole couverte de zellige marque l’angle du boulevard. Elle répond à celles de l’immeuble Lévy-Charbon, élevé tout près en 1929.",
-      "De la rotonde partent des ondulations qui courent sur toute la façade, le long d’une impasse.",
-      "Au dernier niveau s’ouvre une galerie. Juste au-dessous, Delaporte habille un étage entier de zellige polychrome où domine le turquoise. On pense à Gaudí."
+      "Une coupole couverte de zellige marque l’angle du boulevard. Le guide de Casamémoire la rapproche de celles de l’immeuble Lévy-Charbon, élevé tout près en 1929.",
+      "De la rotonde partent des ondulations de béton qui courent sur la façade, le long d’une impasse.",
+      "Au dernier niveau s’ouvre une galerie à colonnes. Sous elle, un bandeau de zellige polychrome où domine le turquoise ; les sources le placent au cinquième étage ou au sol de la galerie du sixième."
     ]
   },
   "rows": [
@@ -68,7 +72,7 @@
       {
         "h": "Hippolyte Delaporte",
         "p": [
-          "Delaporte arrive à Casablanca en 1913. Avec les frères Perret, il signe les magasins Paris-Maroc, futures Galeries marocaines, démolis dans les années 1970. On lui doit aussi l’hôtel Excelsior."
+          "Delaporte arrive à Casablanca en 1913. Avec Perret, il signe les magasins Paris-Maroc. On lui doit aussi l’hôtel Excelsior, et en 1922 il gagne le concours du théâtre de Casablanca devant Marius Boyer."
         ]
       }
     ],
@@ -96,8 +100,8 @@
       {
         "h": "Dans le hall",
         "p": [
-          "L’entrée principale se cache dans l’impasse. Le carrelage répète un médaillon de fleurs bleues et rouges. La lumière y projette l’ombre d’une grille.",
-          "Balustres néoclassiques, courbes venues de l’Art nouveau, céramique marocaine : Delaporte mêle les trois sur une seule façade."
+          "L’entrée principale se cache dans l’impasse. Le carrelage répète un médaillon de fleurs bleues et rouges.",
+          "Balustres néoclassiques, courbes venues de l’Art nouveau, céramique marocaine : le guide de Casamémoire relève ce mélange sur une seule façade."
         ]
       }
     ]
@@ -141,7 +145,348 @@
       "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/41"
     },
     {
+      "t": "Bulletin officiel n° 5166 du 4 décembre 2003, p. 3960, arrêté n° 2010.03 du 5 juillet 2003",
+      "u": "https://www.sgg.gov.ma/BO/bo_ar/2003/BO_5166_Ar.pdf"
+    },
+    {
+      "t": "Wikipédia (en), Maret Building",
+      "u": "https://en.wikipedia.org/wiki/Maret_Building"
+    },
+    {
+      "t": "Wikipédia (en), Hippolyte Delaporte",
+      "u": "https://en.wikipedia.org/wiki/Hippolyte_Delaporte"
+    },
+    {
       "t": "Photographies : Wikimedia Commons, auteurs et licences sous chaque image"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "Immeuble Maret ; au Bulletin officiel, « bâtiment connu sous le nom d’immeuble Maret »",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "label": "Noms d’usage",
+      "value": "عمارة ماغاي ; Maret Building",
+      "note": "Wikipédia (ar et en) ; Wikimedia Commons"
+    },
+    {
+      "label": "À ne pas confondre",
+      "value": "avec l’immeuble A. Maré, rue Guynemer, de Marius Boyer",
+      "note": "mariusboyer.ma, œuvre n° 33 ; É. Sarrat, Le Maroc en 1938"
+    },
+    {
+      "label": "Adresse",
+      "value": "les sources divergent : 128, boulevard Mohammed V (ancien boulevard de la Gare) selon Wikipédia ; « place Mohammed V » au Bulletin officiel",
+      "note": "Wikipédia (en), Maret Building et Hippolyte Delaporte ; arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "label": "Entrée",
+      "value": "dans l’impasse",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41) ; assayag.ma, balade Art déco, étape 2"
+    },
+    {
+      "label": "Architecte",
+      "value": "Hippolyte-Joseph Delaporte, selon le guide de Casamémoire",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
+    },
+    {
+      "label": "Commanditaire",
+      "value": "non identifié",
+      "note": "aucune source trouvée"
+    },
+    {
+      "label": "Date",
+      "value": "1932",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41) ; assayag.ma, balade Art déco, étape 2 ; Le360, 2025 ; Wikipédia (en), Maret Building et Hippolyte Delaporte"
+    },
+    {
+      "label": "Niveaux",
+      "value": "six étages sur rez-de-chaussée",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41) ; Wikipédia (en), Maret Building et Hippolyte Delaporte"
+    },
+    {
+      "label": "Décor",
+      "value": "zellige polychrome à dominante turquoise ; au cinquième étage selon assayag.ma, au sol de la galerie du sixième selon le guide de Casamémoire",
+      "note": "assayag.ma, balade Art déco, étape 2 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
+    },
+    {
+      "label": "Style",
+      "value": "mélange néo-mauresque, néoclassique et Art nouveau, avec des touches Art déco",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41) ; Wikipédia (en), Maret Building et Hippolyte Delaporte"
+    },
+    {
+      "label": "Propriétaire en 2003",
+      "value": "syndicat des copropriétaires, titre foncier 1791/C",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "label": "Protection",
+      "value": "inscrit au patrimoine national en 2003",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "label": "État",
+      "value": "habité ; façade encrassée, zellige manquant par endroits ; hall au décor conservé",
+      "note": "photographies 2008-2024, Wikimedia Commons ; assayag.ma, balade Art déco, étape 2"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "1932",
+      "text": "Construction de l’immeuble.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41) ; assayag.ma, balade Art déco, étape 2 ; Wikipédia (en), Maret Building et Hippolyte Delaporte"
+    },
+    {
+      "date": "5 juillet 2003",
+      "text": "Inscription au patrimoine national.",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "date": "5 octobre 2008",
+      "text": "Photographie de la façade depuis les arcades.",
+      "note": "Mustapha Ennaimi, Wikimedia Commons"
+    },
+    {
+      "date": "2011",
+      "text": "Le guide de Casamémoire consacre une notice à l’immeuble.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
+    },
+    {
+      "date": "25 mars 2025",
+      "text": "L’historienne Salwa Jattari présente le boulevard Mohammed V dans une vidéo de Le360.",
+      "note": "Le360, « Un quartier, une histoire », épisode 7"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Hippolyte-Joseph Delaporte",
+      "text": "Né à Versailles le 14 octobre 1875 selon Wikipédia, en 1874 selon une catégorie de Wikipédia, mort à Marseille le 8 mars 1962. Élève de l’atelier Laloux à l’École des beaux-arts, diplômé en 1902, il arrive au Maroc en 1913. Il signe avec Perret les magasins Paris-Maroc, puis l’hôtel Excelsior, l’immeuble Robelin, l’immeuble Cannestraro. En 1922, il gagne le concours du théâtre de Casablanca devant Marius Boyer.",
+      "note": "Wikipédia (en), Maret Building et Hippolyte Delaporte ; assayag.ma ; Moniteur des travaux publics, 10 août 1922"
+    },
+    {
+      "role": "Commanditaire",
+      "name": "Maret",
+      "text": "Le nom de l’immeuble désigne peut-être son propriétaire d’origine ; aucune source ne l’identifie.",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "La rotonde",
+      "text": "L’angle s’arrondit en rotonde, coiffée d’une coupole couverte de zellige, avec un lanternon et un garde-corps.",
+      "note": "photographies 2011-2017, Wikimedia Commons"
+    },
+    {
+      "title": "Les ondulations",
+      "text": "De la rotonde partent des ondulations horizontales en béton qui longent la façade sur l’impasse.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
+    },
+    {
+      "title": "Balcons et galerie",
+      "text": "Balcons courbes à balustres ; galerie à colonnes au dernier étage ; bandeau de zellige turquoise à motifs sous la galerie.",
+      "note": "photographies, Wikimedia Commons"
+    },
+    {
+      "title": "Un voisin",
+      "text": "La coupole dialogue avec celles de l’immeuble Lévy-Charbon de 1929, tout proche.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41) ; assayag.ma, balade Art déco, étape 2"
+    },
+    {
+      "title": "Le hall",
+      "text": "Le hall ouvre sur l’impasse. Son sol carrelé répète un médaillon de fleurs bleues et rouges.",
+      "note": "photographie de 2018, Wikimedia Commons"
+    },
+    {
+      "title": "À regarder sur place",
+      "text": "Depuis les arcades d’en face, la rotonde jusqu’à la coupole ; le bandeau turquoise ; les balustrades ; le portail dans l’impasse.",
+      "note": "photographies, Wikimedia Commons"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "Aucune photographie du chantier ni aucun document d’entreprise n’a été trouvé. L’entrepreneur, l’ingénieur et le coût restent inconnus.",
+        "note": "recherche du 26 décembre 2026"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Étages",
+        "value": "six sur rez-de-chaussée",
+        "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
+      },
+      {
+        "label": "Titre foncier",
+        "value": "1791/C",
+        "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Plans et élévations",
+      "content": "Aucun document trouvé.",
+      "where": "À chercher au service des permis de la commune et à la conservation foncière (titre 1791/C)"
+    }
+  ],
+  "life": [
+    {
+      "date": "aujourd’hui",
+      "text": "Des commerces occupent le rez-de-chaussée ; les étages restent habités.",
+      "note": "photographies 2008-2024, Wikimedia Commons"
+    }
+  ],
+  "today": [
+    {
+      "text": "L’immeuble est inscrit au patrimoine national depuis 2003. Toute modification doit être déclarée à l’Inspection des monuments au moins six mois à l’avance.",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960, article 2, résumé par assayag.ma"
+    },
+    {
+      "text": "La façade est encrassée et le zellige manque par endroits. Le hall garde son décor.",
+      "note": "photographies 2011-2024, Wikimedia Commons ; assayag.ma, balade Art déco, étape 2"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "Qui était Maret : propriétaire, promoteur ?",
+    "Qui a construit l’immeuble, pour quel coût, avec quel permis ?",
+    "Une revue de 1932 en parle-t-elle ?",
+    "L’adresse officielle est-elle place ou boulevard Mohammed V ?",
+    "À quel étage se trouve exactement le bandeau de zellige ?",
+    "Hippolyte Delaporte est-il né en 1874 ou en 1875 ?"
+  ],
+  "archives": [
+    {
+      "holder": "Bulletin officiel",
+      "items": [
+        "N° 5166 du 4 décembre 2003, p. 3960, arrêté n° 2010.03"
+      ]
+    },
+    {
+      "holder": "Conservation foncière de Casablanca",
+      "items": [
+        "Titre foncier 1791/C"
+      ]
+    },
+    {
+      "holder": "Commune de Casablanca, Archives du Maroc",
+      "items": [
+        "Permis de construire, à localiser"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "*Le360*, « Un quartier, une histoire », épisode 7, boulevard Mohammed V, 25 mars 2025",
+        "u": "https://fr.le360.ma/societe/un-quartier-une-histoire-ep-7-a-la-redecouverte-du-boulevard-mohammed-v-joyau-architectural-de_ITIAFNW4LJCQPKKHNAUQFSR6QU/"
+      },
+      {
+        "t": "Bulletin officiel n° 5166 du 4 décembre 2003",
+        "u": "https://www.sgg.gov.ma/BO/bo_ar/2003/BO_5166_Ar.pdf"
+      }
+    ],
+    "livres": [
+      {
+        "t": "*Guide des architectures du XXe siècle de Casablanca*, Casamémoire, 2011, p. 101"
+      },
+      {
+        "t": "T. Jawhar, *Itinérance d’un architecte*, Les Éditions du Net, 2019"
+      },
+      {
+        "t": "D. Wylie, *Buildings and Landscapes*, 25 (1), 2018, p. 44-63"
+      }
+    ],
+    "web": [
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 41",
+        "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/41"
+      },
+      {
+        "t": "Wikipédia (en), Maret Building",
+        "u": "https://en.wikipedia.org/wiki/Maret_Building"
+      },
+      {
+        "t": "Wikipédia (en), Hippolyte Delaporte",
+        "u": "https://en.wikipedia.org/wiki/Hippolyte_Delaporte"
+      },
+      {
+        "t": "Wikimedia Commons, Maret Building",
+        "u": "https://commons.wikimedia.org/wiki/Category:Maret_Building"
+      },
+      {
+        "t": "assayag.ma, inscription de 2003",
+        "u": "https://assayag.ma/archives/bo-2003-07-05-inscription-monuments-historiques"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "maret-01-commons-maret-2024-a.jpg",
+      "caption": "L’angle et la façade, 2024.",
+      "credit": "Reda Benkhadra, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "18 mai 2024",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "maret-02-commons-maret-2024-b.jpg",
+      "caption": "L’angle et la façade, autre vue, 2024.",
+      "credit": "Reda Benkhadra, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "18 mai 2024",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "maret-03-commons-maret-2008.jpg",
+      "caption": "La façade depuis les arcades, 2008.",
+      "credit": "Mustapha Ennaimi, Wikimedia Commons, CC BY 2.0",
+      "date": "5 octobre 2008",
+      "rights": "CC BY 2.0",
+      "public": true
+    },
+    {
+      "file": "maret-04-commons-maret-2018-sol-hall.jpg",
+      "caption": "Le carrelage du hall, 2018.",
+      "credit": "Sambasoccer27, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "9 mai 2018",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "maret-05-commons-maret-2015.jpg",
+      "caption": "La coupole et le zellige, 2015.",
+      "credit": "إيان, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "29 mai 2015",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "maret-06-langle-photographie-de-la-notice.jpg",
+      "caption": "L’angle, photographie de la notice du guide de Casamémoire.",
+      "credit": "auteur non identifié, notice Mutual Heritage et Casamémoire",
+      "date": "2011 ou avant",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "maret-07-enwiki-maret-pluie.jpg",
+      "caption": "L’angle sous la pluie, 2017.",
+      "credit": "Sambasoccer27, CC BY-SA 4.0",
+      "date": "22 janvier 2017",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "maret-08-page-du-bulletin-officiel-n.png",
+      "caption": "Page du Bulletin officiel n° 5166 qui inscrit l’immeuble au patrimoine national.",
+      "credit": "Bulletin officiel du Royaume du Maroc",
+      "date": "4 décembre 2003",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

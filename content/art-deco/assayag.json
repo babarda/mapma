@@ -2,9 +2,9 @@
   "slug": "assayag",
   "name": "Immeuble Assayag",
   "architect": "Marius Boyer",
-  "years": "1930-1932",
-  "address": "18, rue Hassan Seghir (ancienne avenue Poeymirau)",
-  "updated": "2026-12-25",
+  "years": "chantier ouvert en 1930",
+  "address": "14-18, boulevard Hassan Seghir (ancienne avenue Poeymirau)",
+  "updated": "2026-12-27",
   "summary": "Trois tours blanches en gradins, soudées jusqu’au septième étage, par Marius Boyer.",
   "tags": [
     "Immeuble Assayag"
@@ -22,29 +22,37 @@
       "Marius Boyer"
     ],
     [
-      "Dates",
-      "1930-1932"
+      "Commanditaire",
+      "Moses R. Assayag, négociant"
+    ],
+    [
+      "Chantier",
+      "ouvert en 1930, gros œuvre encore en cours en décembre 1932"
     ],
     [
       "Logements",
-      "environ 90 appartements"
+      "les sources divergent : 120 prévus selon Bâtir (1932), environ 90 selon le guide de Casamémoire (2011), environ 130 aujourd’hui selon Le360"
     ],
     [
       "Hauteur",
-      "huit étages, puis trois duplex"
+      "les sources divergent : sept étages selon Le360, huit étages et trois duplex selon le guide de Casamémoire (2011), neuf étages prévus selon Bâtir (1932), dix niveaux sur les commerces selon assayag.ma"
     ],
     [
       "Garage",
       "au sous-sol, sous une rue intérieure"
+    ],
+    [
+      "Protection",
+      "inscrit au patrimoine national en 2003"
     ]
   ],
   "lead": {
     "img": "assayag",
     "cap": "L’immeuble abrite alors les bureaux de l’O.C.E.",
     "p": [
-      "Dans les années 1920, la Résidence veut changer les abords du port en quartier d’affaires. Eirik Labonne, son secrétaire général, pousse les architectes à construire en hauteur. Boyer imagine alors des tours-portiques.",
+      "Eirik Labonne, secrétaire général du Protectorat, pousse les architectes à construire en hauteur aux abords du port. Boyer imagine alors des tours-portiques.",
       "Il dresse trois blocs blancs, soudés jusqu’au septième étage. Au-dessus, ils se séparent et reculent en larges terrasses. Trois duplex couronnent l’ensemble.",
-      "Trois escaliers desservent les appartements par des paliers circulaires. Chaque logement reçoit la lumière de trois côtés."
+      "Trois escaliers desservent les appartements par des paliers circulaires. Des bandes verticales à lames de verre éclairent les cages d’escalier."
     ]
   },
   "rows": [
@@ -62,7 +70,7 @@
       {
         "h": "Deux corps, une rue intérieure",
         "p": [
-          "Un second immeuble, de quatre étages, complète le grand corps de huit. La rue intérieure qui les sépare couvre le garage du sous-sol.",
+          "Un second immeuble, de quatre étages, fait face au grand corps. La rue intérieure qui les sépare couvre le garage du sous-sol.",
           "Les gradins et les tours rappellent les immeubles parisiens d’Henri Sauvage."
         ]
       },
@@ -130,12 +138,27 @@
   "documents": [],
   "sources": [
     {
+      "t": "*Bâtir*, n° 5, décembre 1932, p. 29",
+      "u": "https://assayag.ma/archives/batir-1932-02"
+    },
+    {
+      "t": "*Les Chantiers nord-africains*, 1933, p. 553"
+    },
+    {
+      "t": "Bulletin officiel n° 5166 du 4 décembre 2003, p. 3960, arrêté n° 2010.03 du 5 juillet 2003",
+      "u": "https://assayag.ma/archives/bo-2003-07-05-inscription-monuments-historiques"
+    },
+    {
       "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble Assayag. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
       "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/32"
     },
     {
-      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
-      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 118 : Marius Boyer, notice biographique d’après J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998, p. 462, copie de la Wayback Machine du 18 mai 2026",
+      "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+    },
+    {
+      "t": "assayag.ma, site tenu par des habitants : chronologie, archives, galerie",
+      "u": "https://assayag.ma"
     },
     {
       "t": "Casamémoire, architectes emblématiques",
@@ -146,6 +169,834 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "Immeuble Assayag, parfois écrit Asayag",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; mariusboyer.ma"
+    },
+    {
+      "label": "Autres noms",
+      "value": "Immeuble Benassayag ; Immeubles Moses R. Assayag",
+      "note": "Sarrat, Le Maroc en 1938 ; Bâtir, n° 5, déc. 1932, p. 29"
+    },
+    {
+      "label": "Adresse",
+      "value": "14-18, boulevard Hassan Seghir ; entrées au 14 et au 18",
+      "note": "assayag.ma ; Le360, 2023"
+    },
+    {
+      "label": "Anciennes adresses",
+      "value": "avenue Poeymirau, n° 52 puis 46, renumérotés entre 1941 et 1943 ; angle de la rue de l’Horloge",
+      "note": "annonces de presse, reproduites par assayag.ma"
+    },
+    {
+      "label": "Architecte",
+      "value": "Marius Boyer",
+      "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32)"
+    },
+    {
+      "label": "Entreprise",
+      "value": "les sources divergent : Ch. Penet selon Bâtir (1932), M. Perret selon Les Chantiers nord-africains (1933)",
+      "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
+    },
+    {
+      "label": "Commanditaire",
+      "value": "Moses R. Assayag, négociant (1880-1954 selon assayag.ma)",
+      "note": "Bâtir, n° 5, déc. 1932, p. 29 ; assayag.ma"
+    },
+    {
+      "label": "Conception",
+      "value": "première perspective vers 1928 selon assayag.ma, publiée dans l’album de Boyer en 1933",
+      "note": "assayag.ma"
+    },
+    {
+      "label": "Travaux",
+      "value": "ouverts en 1930 ; gros œuvre en cours en décembre 1932 ; premiers habitants connus en mai 1934",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; Bâtir, n° 5, déc. 1932, p. 29 ; La Vigie marocaine, 4 mai 1934"
+    },
+    {
+      "label": "Niveaux",
+      "value": "les sources divergent : neuf étages prévus selon Bâtir (1932), relayé par assayag.ma ; huit étages et trois duplex selon le guide de Casamémoire (2011) ; dix niveaux sur les commerces selon assayag.ma ; sept étages selon Le360 (2023)",
+      "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; assayag.ma ; Le360, 2023"
+    },
+    {
+      "label": "Logements",
+      "value": "les sources divergent : 120 prévus selon Bâtir (1932), relayé par assayag.ma ; environ 90 selon le guide de Casamémoire (2011) ; environ 130 aujourd’hui selon Le360",
+      "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; Le360, 2023"
+    },
+    {
+      "label": "Terrain",
+      "value": "4 050 m² en 1916, diminués de 198 m² en 1918 selon assayag.ma",
+      "note": "Bulletin officiel, 17 juil. 1916, p. 747 ; assayag.ma"
+    },
+    {
+      "label": "Structure",
+      "value": "béton armé, briques, arcades ; dalles de verre sur le garage",
+      "note": "photos de chantier, 1932 ; assayag.ma"
+    },
+    {
+      "label": "Style",
+      "value": "Art déco à gradins",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32)"
+    },
+    {
+      "label": "Usage d’origine",
+      "value": "appartements, studios, duplex, commerces, garage",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; assayag.ma"
+    },
+    {
+      "label": "Usage actuel",
+      "value": "logements, commerces ; lieu culturel « Chez Marius » au sous-sol",
+      "note": "Le360, mai 2023"
+    },
+    {
+      "label": "Protection",
+      "value": "inscrit au patrimoine national en 2003 ; titre foncier 1648/C, syndicat des copropriétaires",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "label": "État",
+      "value": "habité ; façades en travaux en 2025-2026",
+      "note": "assayag.ma"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "1913",
+      "text": "Selon assayag.ma, Moses Assayag, Elias Guitta et J. Reutemann achètent le terrain aux Habous.",
+      "note": "assayag.ma"
+    },
+    {
+      "date": "23 juin 1916",
+      "text": "Réquisition 490c, « Terrain de l’Exposition », 4 050 m².",
+      "note": "Bulletin officiel, 17 juil. 1916, p. 747"
+    },
+    {
+      "date": "1918",
+      "text": "Selon assayag.ma, l’élargissement de l’avenue de la Marine prend 198 m² sur le terrain.",
+      "note": "assayag.ma"
+    },
+    {
+      "date": "vers 1928",
+      "text": "Selon assayag.ma, première perspective de Boyer, tours coiffées de coupoles.",
+      "note": "assayag.ma"
+    },
+    {
+      "date": "4 septembre 1929",
+      "text": "Échange de terrains avec la ville, publié au Bulletin officiel du 11 octobre 1929.",
+      "note": "Bulletin officiel, 11 oct. 1929, p. 2551"
+    },
+    {
+      "date": "30 janvier 1930",
+      "text": "Selon assayag.ma, qui cite le Journal général des travaux publics, Boyer plaide dans un entretien pour gagner en hauteur.",
+      "note": "Journal général des travaux publics, cité par assayag.ma"
+    },
+    {
+      "date": "1930",
+      "text": "Ouverture du chantier.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; mariusboyer.ma"
+    },
+    {
+      "date": "15 juin 1932",
+      "text": "Selon le Bulletin officiel du 15 juillet 1932, les titres fonciers passent au seul nom de M. Assayag.",
+      "note": "Bulletin officiel, 15 juil. 1932, p. 1108"
+    },
+    {
+      "date": "décembre 1932",
+      "text": "Bâtir montre deux corps en chantier, construits par l’entreprise Penet ; selon assayag.ma, la revue annonce neuf étages et 120 appartements.",
+      "note": "Bâtir, n° 5, déc. 1932, p. 29 ; assayag.ma"
+    },
+    {
+      "date": "1933",
+      "text": "Les Chantiers nord-africains décrivent un « immeuble multiple » de Boyer, entrepreneur Perret.",
+      "note": "Les Chantiers nord-africains, 1933, p. 553 (f. 565 sur Gallica)"
+    },
+    {
+      "date": "mai 1934",
+      "text": "Premiers occupants connus : un expert-comptable et une entreprise de transports.",
+      "note": "La Vigie marocaine, 4 mai 1934"
+    },
+    {
+      "date": "décembre 1934",
+      "text": "Selon assayag.ma, le Touring-Club de France ouvre un bureau dans l’immeuble.",
+      "note": "assayag.ma"
+    },
+    {
+      "date": "31 janvier 1935",
+      "text": "La presse publie la photo de Flandrin et décrit l’éclairage des escaliers.",
+      "note": "La Vigie marocaine ; Le Petit Marocain, 31 janv. 1935"
+    },
+    {
+      "date": "février 1935",
+      "text": "Salles d’exposition de l’Office chérifien d’exportation à l’angle.",
+      "note": "photo Demeure, reproduite par assayag.ma"
+    },
+    {
+      "date": "18 février 1937",
+      "text": "Le Résident général Noguès visite l’atelier de François Cogné, qui modèle la statue équestre de Lyautey.",
+      "note": "photographie de 1937, reproduite par assayag.ma"
+    },
+    {
+      "date": "1938",
+      "text": "Sarrat publie la photo « Immeuble Benassayag ».",
+      "note": "Sarrat, Le Maroc en 1938, p. 86-90"
+    },
+    {
+      "date": "1941-1943",
+      "text": "Les numéros 52 et 46 deviennent 14 et 18.",
+      "note": "annonces de presse"
+    },
+    {
+      "date": "5 janvier 1951",
+      "text": "Explosion accidentelle au cinquième étage ; une jeune fille de 18 ans meurt des suites de l’explosion.",
+      "note": "La Vigie marocaine, 9 janv. 1951, et quatre autres articles"
+    },
+    {
+      "date": "21 septembre 1953",
+      "text": "Une bombe explose dans l’escalier A et blesse le gardien.",
+      "note": "Le Petit Marocain, 22 sept. 1953"
+    },
+    {
+      "date": "5 juillet 2003",
+      "text": "Inscription au patrimoine national.",
+      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "date": "mai 2023",
+      "text": "Journées du patrimoine au sous-sol, hommage à l’historienne Monique Eleb ; naissance de « Chez Marius ».",
+      "note": "Le360, mai 2023"
+    },
+    {
+      "date": "2025-2026",
+      "text": "Travaux de façade ; tournage d’une série dans la cour.",
+      "note": "assayag.ma"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Marius Boyer",
+      "text": "Né à Marseille en 1885, élève des Beaux-Arts en 1904, il ouvre son cabinet à Casablanca en 1919 et obtient le diplôme d’architecte en 1929. En 1932, il voyage en URSS et en tire un livre, *Chez les Tovaritschi*. Il meurt à Casablanca en décembre 1947. Les sources divergent sur le jour de sa naissance : le 12 septembre 1885 selon assayag.ma et mariusboyer.ma, le 22 selon Wikipédia.",
+      "note": "Mutual Heritage, fiche 118 ; mariusboyer.ma ; assayag.ma"
+    },
+    {
+      "role": "Commanditaire",
+      "name": "Moses R. Assayag",
+      "text": "Négociant juif originaire du nord du Maroc, grand importateur de thé dans les années 1930. Il commande aussi à Boyer sa villa d’Aïn Sebaa, publiée en août 1932. En 1940, il donne 500 000 francs à la Défense nationale.",
+      "note": "assayag.ma ; Les Chantiers nord-africains, août 1932, p. 655-659"
+    },
+    {
+      "role": "Entrepreneurs",
+      "name": "Ch. Penet et M. Perret",
+      "text": "Bâtir nomme l’entreprise Ch. Penet, qui maçonne aussi la villa d’Aïn Sebaa ; Les Chantiers nord-africains citent M. Perret. Les deux noms restent possibles.",
+      "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
+    },
+    {
+      "role": "Haut fonctionnaire",
+      "name": "Eirik Labonne",
+      "text": "Secrétaire général du Protectorat, il pousse les architectes à construire des tours-portiques aux abords du port.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32)"
+    },
+    {
+      "role": "Architecte",
+      "name": "Cristiana Mazzoni",
+      "text": "Elle redessine le plan général et le plan du premier étage publiés par Jean-Louis Cohen et Monique Eleb en 1998.",
+      "note": "Cohen et Eleb, 1998"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "Deux corps",
+      "text": "Deux bâtiments se font face de part et d’autre d’une rue intérieure parallèle à l’ancienne avenue Poeymirau : le grand corps, surmonté de duplex, et un second immeuble de quatre étages. Le garage occupe le sous-sol, sous la rue.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; assayag.ma"
+    },
+    {
+      "title": "Gradins",
+      "text": "Trois blocs restent soudés jusqu’au septième niveau, puis reculent en terrasses. Chaque tour se termine par un duplex que la presse de 1935 compare à une petite villa.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; presse, janv. 1935"
+    },
+    {
+      "title": "Plan",
+      "text": "Chaque tour suit un plan en croix, que la légende de Cohen et Eleb dit « floriforme » : quatre appartements autour d’un escalier circulaire et d’un ascenseur, deux escaliers de service en diagonale, un noyau octogonal éclairé par une verrière.",
+      "note": "assayag.ma ; Cohen et Eleb, 1998"
+    },
+    {
+      "title": "Répartition",
+      "text": "Selon assayag.ma : niveaux 1 à 6, quatre appartements de trois ou quatre pièces par tour ; septième, quatre studios ; huitième, deux garçonnières, buanderies, chambres de service ; neuvième et dixième, trois duplex.",
+      "note": "assayag.ma"
+    },
+    {
+      "title": "Lumière",
+      "text": "Des bandes verticales à lames de verre éclairent les escaliers : le jour par les cages d’ascenseur, la nuit par une colonne lumineuse.",
+      "note": "presse, janv. 1935, reproduite par assayag.ma"
+    },
+    {
+      "title": "Gabarit",
+      "text": "La hauteur suit une oblique à 50 degrés tirée depuis l’alignement d’en face. Selon assayag.ma, la rue intérieure ouvrait le droit de monter plus haut. Jean-Louis Cohen note qu’à Paris on n’aurait pas toléré dix niveaux.",
+      "note": "assayag.ma ; Cohen et Eleb, 1998"
+    },
+    {
+      "title": "Intérieurs",
+      "text": "Marches de marbre, vingt et une par étage ; sols en granito à filets de mosaïque ; vestibule en marbre veiné ; vitraux géométriques d’une date encore inconnue.",
+      "note": "assayag.ma"
+    },
+    {
+      "title": "Équipements",
+      "text": "Ascenseurs, chaufferie, vide-ordures et incinérateur, réservoirs d’eau, colonne sèche ; une prise électrique dans la cuisine dès 1935.",
+      "note": "assayag.ma ; Gazette de l’Électricité, 1935"
+    },
+    {
+      "title": "Filiation",
+      "text": "Les gradins rappellent les immeubles d’Henri Sauvage à Paris.",
+      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32)"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "En décembre 1932, la revue Bâtir montre les façades encore prises dans les échafaudages, avec une tour de levage en bois. D’autres photos du chantier montrent les bâtiments D, E et F, le garage souterrain et des ouvriers sur les coffrages.",
+        "note": "Bâtir, n° 5, déc. 1932, p. 29 ; légendes reproduites par assayag.ma"
+      },
+      {
+        "p": "La parcelle se trouve entre le port et la ville, face à l’ancien cimetière de Sidi Belyout, visible au premier plan d’une vue prise vers 1934.",
+        "note": "assayag.ma"
+      },
+      {
+        "p": "Le coût du chantier n’est pas connu. Le nom de l’entreprise varie d’une revue à l’autre : Penet pour Bâtir, Perret pour Les Chantiers nord-africains.",
+        "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Terrain en 1916",
+        "value": "4 050 m²",
+        "note": "Bulletin officiel, 1916"
+      },
+      {
+        "label": "Pris par la voirie en 1918",
+        "value": "198 m², selon assayag.ma",
+        "note": "assayag.ma"
+      },
+      {
+        "label": "Pavés de verre de la cour",
+        "value": "192, comptés sur une vue aérienne",
+        "note": "assayag.ma"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Perspective de Boyer",
+      "content": "Tours coiffées de coupoles, boutiques ; version de projet, différente du bâtiment construit.",
+      "where": "Album « Casablanca, travaux d’architecture », 1933 ; reproduite par assayag.ma"
+    },
+    {
+      "title": "Plan d’un étage courant",
+      "content": "Tirage cyanotype : trois cages d’escalier et les appartements.",
+      "where": "Collection privée, reproduit par assayag.ma"
+    },
+    {
+      "title": "Plan général et plan du premier étage",
+      "content": "Redessinés par Cristiana Mazzoni.",
+      "where": "Cohen et Eleb, 1998"
+    },
+    {
+      "title": "Plans de la villa Assayag, Aïn Sebaa",
+      "content": "Datés des 2 et 6 février 1931 ; autre bâtiment du même commanditaire.",
+      "where": "Les Chantiers nord-africains, août 1932, p. 655-659"
+    }
+  ],
+  "life": [
+    {
+      "date": "1934-1950",
+      "text": "L’immeuble mêle appartements, logements de célibataires, bureaux, ateliers d’artistes et sièges de clubs : Touring-Club de France de 1934 à 1950, Office chérifien d’exportation en 1935, atelier du sculpteur François Cogné de 1936 à 1939, Union sportive marocaine en 1937, cabinet d’un chirurgien en 1948.",
+      "note": "annonces de presse, reproduites par assayag.ma"
+    },
+    {
+      "date": "23 janvier 1936",
+      "text": "Une voiture brûle au garage.",
+      "note": "presse, 1936"
+    },
+    {
+      "date": "5 janvier 1951",
+      "text": "Pendant un nettoyage à l’essence, une explosion au cinquième étage coûte la vie à une jeune fille de 18 ans.",
+      "note": "La Vigie marocaine, 9 janv. 1951"
+    },
+    {
+      "date": "21 septembre 1953",
+      "text": "Une bombe explose dans l’escalier A et blesse le gardien.",
+      "note": "Le Petit Marocain, 22 sept. 1953"
+    },
+    {
+      "date": "2023-2026",
+      "text": "Lieu « Chez Marius » au sous-sol, expositions en 2025, tournage d’une série dans la cour en janvier 2026.",
+      "note": "Le360, 2023 ; assayag.ma"
+    }
+  ],
+  "today": [
+    {
+      "text": "L’immeuble est habité et inscrit au patrimoine national. Le rez-de-chaussée reste commercial. Depuis 2023, le sous-sol accueille « Chez Marius », lieu culturel visité pendant les Journées du patrimoine.",
+      "note": "Le360, mai 2023 ; arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    },
+    {
+      "text": "Les façades sont en travaux en 2025-2026. Un syndicat de copropriétaires gère le bâtiment.",
+      "note": "assayag.ma ; arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "Quelle entreprise a construit l’immeuble : Ch. Penet, M. Perret, ou les deux pour des lots distincts ? Le permis de bâtir ou le cahier des charges le dirait.",
+    "Quand le chantier s’est-il achevé ? Plusieurs notices donnent 1932, mais la photo de décembre 1932 montre encore le gros œuvre, et les premiers habitants connus arrivent en mai 1934.",
+    "Combien de niveaux et de logements compte l’immeuble ? Un relevé sur place trancherait.",
+    "Quels sont les jours exacts de naissance et de mort de Marius Boyer ?",
+    "Qui détient l’original du plan cyanotype ?",
+    "Quelles sont la hauteur et la surface exactes du bâtiment ?"
+  ],
+  "archives": [
+    {
+      "holder": "Gallica (BnF)",
+      "items": [
+        "Le Petit Marocain, 31 janv. 1935",
+        "Le Courrier du Maroc, 31 janv. 1935",
+        "Les Chantiers nord-africains, 1933, p. 553"
+      ]
+    },
+    {
+      "holder": "Bulletin officiel",
+      "items": [
+        "Protectorat : 1916, 1918, 1929, 1932",
+        "Royaume : n° 5166, 2003"
+      ]
+    },
+    {
+      "holder": "Archives nationales, Paris",
+      "items": [
+        "AJ/52/416, dossier d’élève de Marius Boyer aux Beaux-Arts"
+      ]
+    },
+    {
+      "holder": "Habitants de l’immeuble",
+      "items": [
+        "Coupures de presse et plans, selon assayag.ma"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "*Bâtir*, n° 5, décembre 1932, p. 29",
+        "u": "https://assayag.ma/archives/batir-1932-02"
+      },
+      {
+        "t": "*Les Chantiers nord-africains*, 1933, p. 553"
+      },
+      {
+        "t": "*La Vigie marocaine*, 4 mai 1934, 31 janvier 1935, 26 décembre 1947"
+      },
+      {
+        "t": "*Le Petit Marocain* et *Le Courrier du Maroc*, 31 janvier 1935"
+      },
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, p. 86-90",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+      },
+      {
+        "t": "Le360, mai 2023, l’espace culturel du sous-sol"
+      }
+    ],
+    "livres": [
+      {
+        "t": "J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      },
+      {
+        "t": "*Guide des architectures du XXe siècle de Casablanca*, Casamémoire, 2011, p. 97"
+      },
+      {
+        "t": "J.-M. Zurfluh, *Casablanca. Portrait d’une ville Art déco*, 2009"
+      }
+    ],
+    "web": [
+      {
+        "t": "assayag.ma",
+        "u": "https://assayag.ma"
+      },
+      {
+        "t": "mariusboyer.ma",
+        "u": "https://mariusboyer.ma"
+      },
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 32",
+        "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/32"
+      },
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 118, Marius Boyer (copie de la Wayback Machine du 18 mai 2026)",
+        "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "assayag-01-commons-immeuble-assayag-1930-marius-boy.jpg",
+      "caption": "L’immeuble Assayag en 2024.",
+      "credit": "Soufiane erraoui, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "21 mai 2024",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "assayag-02-commons-immeuble-assayang-1813.jpg",
+      "caption": "L’immeuble Assayag en 2019.",
+      "credit": "C. Messier, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "15 juillet 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "assayag-03-commons-immeuble-assayang-1814.jpg",
+      "caption": "Les tours en gradins, 2019.",
+      "credit": "C. Messier, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "15 juillet 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "assayag-04-commons-immeuble-assayang-1816.jpg",
+      "caption": "L’immeuble en 2019.",
+      "credit": "C. Messier, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "15 juillet 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "assayag-05-commons-immeuble-assayang-1817.jpg",
+      "caption": "Les terrasses en gradins, 2019.",
+      "credit": "C. Messier, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "15 juillet 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "assayag-06-immeuble-assayag-batir-1932.jpg",
+      "caption": "Le chantier dans la revue Bâtir, décembre 1932.",
+      "credit": "Bâtir",
+      "date": "décembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-07-annuaire-1938-01.jpg",
+      "caption": "L’immeuble dans *Le Maroc en 1938*.",
+      "credit": "auteur inconnu",
+      "date": "1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-08-ce-1998-assayag-plans-mazzoni.jpg",
+      "caption": "Plan général et plan du premier étage, dessin de Cristiana Mazzoni.",
+      "credit": "Cristiana Mazzoni, dans Cohen et Eleb, 1998",
+      "date": "1998",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-09-ce-1998-assayag-superstructures-photo-19.jpg",
+      "caption": "Les superstructures, photo de 1991.",
+      "credit": "Cohen et Eleb",
+      "date": "1991",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-10-ce-1998-assayag-villas-garconnieres-phot.jpg",
+      "caption": "Villas et garçonnières en terrasses, photo de 1993.",
+      "credit": "Cohen et Eleb",
+      "date": "1993",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-11-ce-1998-carte-postale-1932-assayag-levy.jpg",
+      "caption": "Carte postale vers 1932 : l’Assayag et l’immeuble Lévy-Charbon.",
+      "credit": "auteur inconnu",
+      "date": "vers 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-12-immeuble-assayag-archive.jpg",
+      "caption": "Photographie ancienne de l’immeuble.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-13-assayag-chantier-1932.jpg",
+      "caption": "Page de Bâtir : immeubles Moses R. Assayag en chantier.",
+      "credit": "Bâtir",
+      "date": "décembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-14-batir-1932-03.jpg",
+      "caption": "Façades dans les échafaudages, tour de levage.",
+      "credit": "Bâtir",
+      "date": "décembre 1932",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-15-chantier-1932-01.jpg",
+      "caption": "Chantier : bâtiments D, E, F et garage souterrain.",
+      "credit": "auteur inconnu",
+      "date": "décembre 1932 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-16-chantier-1932-02.jpg",
+      "caption": "Chantier : tour de levage en bois.",
+      "credit": "auteur inconnu",
+      "date": "décembre 1932 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-17-chantier-1932-03.jpg",
+      "caption": "Chantier : trois ouvriers sur les coffrages.",
+      "credit": "auteur inconnu",
+      "date": "décembre 1932 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-18-assayag-1934-01.jpg",
+      "caption": "Les trois tours vues d’un toit, cimetière au premier plan.",
+      "credit": "auteur inconnu",
+      "date": "vers 1934 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-19-1935-assayag-facade.jpg",
+      "caption": "Façade, les trois tours.",
+      "credit": "Flandrin, selon assayag.ma",
+      "date": "1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-20-1935-assayag-cuisiniere.jpg",
+      "caption": "Cuisine avec cuisinière électrique.",
+      "credit": "auteur inconnu",
+      "date": "1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-21-oce-1935-photo-demeure.jpg",
+      "caption": "Rez-de-chaussée angle Poeymirau et Horloge.",
+      "credit": "Demeure",
+      "date": "février 1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-22-cartes-anciennes-04.jpg",
+      "caption": "Carte postale : immeuble à l’angle.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-23-cartes-anciennes-06.jpg",
+      "caption": "Carte postale : tours et immeuble à coupole.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-24-photos-anciennes-06.jpg",
+      "caption": "Vue aérienne, Assayag au premier plan.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-25-plan-etage-courant.jpg",
+      "caption": "Plan d’un étage courant (tirage cyanotype, collection privée).",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-26-escalier-circulaire-01.jpg",
+      "caption": "Escalier circulaire vu d’en haut.",
+      "credit": "assayag.ma",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-27-cogne-09.jpg",
+      "caption": "Cogné et le général Noguès sur le trottoir.",
+      "credit": "auteur inconnu",
+      "date": "février 1937",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-28-ce-1998-boyer-projet-immeuble-portique-d.jpg",
+      "caption": "Perspective de Boyer, 1930 : immeuble à portique, rues Danrémont et de Reims (autre projet).",
+      "credit": "Marius Boyer, dans Cohen et Eleb",
+      "date": "1930",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-29-vigie-1934-05-04-filleul-imm-assayag.jpg",
+      "caption": "Annonce J. Filleul, plus ancienne mention d’habitant.",
+      "credit": "La Vigie marocaine",
+      "date": "4 mai 1934",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-30-perspective-de-boyer-les-tours.webp",
+      "caption": "Perspective de Boyer : les tours coiffées de coupoles, version de projet.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-31-perspective-de-boyer-les-quartiers.webp",
+      "caption": "Perspective de Boyer : les quartiers du port.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-32-gazette-1935-immeuble-boyer-flandrin-240.webp",
+      "caption": "L’immeuble Boyer dans la Gazette de l’Électricité, janvier 1935. Photo Flandrin.",
+      "credit": "auteur inconnu",
+      "date": "janvier 1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-33-mh-fiche32.jpg",
+      "caption": "Photo de la notice du Guide des architectures du XXe siècle (fiche 32).",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-34-vue-ancienne-colorisee-avec-les.jpg",
+      "caption": "Vue ancienne colorisée avec les tours.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-35-limmeuble-en-2018-photo-emmanuel.jpg",
+      "caption": "L’immeuble en 2018. Photo Emmanuel Neiger.",
+      "credit": "Emmanuel Neiger, collection Adil Imad",
+      "date": "2018",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-36-le-cafe-ma-chaumiere-et.jpg",
+      "caption": "Le café Ma Chaumière et l’Assayag, 28 mars 1955. Photo Jacques Belin.",
+      "credit": "Jacques Belin, collection Adil Imad",
+      "date": "28 mars 1955",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-37-le-stade-philip-lassayag-au.jpg",
+      "caption": "Le stade Philip, l’Assayag au fond.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "1952 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-38-maquette-blanche-de-limmeuble.jpg",
+      "caption": "Maquette blanche de l’immeuble.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "2014 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-39-la-maquette-en-vitrine.jpg",
+      "caption": "La maquette en vitrine.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "2014 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-40-carte-postale-immeuble-moderne-a.jpg",
+      "caption": "Carte postale « Immeuble moderne à Casablanca » : les bureaux de l’O.C.E.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-41-la-foire-internationale-26-juin.jpg",
+      "caption": "La Foire internationale, 26 juin 1948.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "26 juin 1948",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-42-vue-aerienne-le-percement-de.jpg",
+      "caption": "Vue aérienne : le percement de l’avenue de la République.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-43-commons-immeuble-assayang-1936.jpg",
+      "caption": "L’immeuble en 2019.",
+      "credit": "C. Messier, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "15 juillet 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "assayag-44-sarrat-portrait-boyer.jpg",
+      "caption": "Portrait de Marius Boyer, architecte.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "assayag-45-sarrat-immeuble-benassayag.jpg",
+      "caption": "Immeuble Benassayag, avenue Poeymirau (légende d’origine).",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

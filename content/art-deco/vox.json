@@ -4,7 +4,7 @@
   "architect": "Marius Boyer",
   "years": "1935",
   "address": "Ancienne place de France. Démoli dans les années 1970",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "summary": "Deux mille places et un toit qui s’ouvre sur le ciel : le cinéma géant de Marius Boyer, aujourd’hui disparu.",
   "tags": [
     "Cinéma Vox"
@@ -23,7 +23,7 @@
     ],
     [
       "Ouverture",
-      "12 décembre 1935"
+      "décembre 1935 : le 11 selon l’affiche d’annonce, le 12 selon Sarrat, le 13 selon mariusboyer.ma"
     ],
     [
       "Salle",
@@ -47,8 +47,8 @@
     "cap": "Le Vox en 1936. Photo Denise Bellon.",
     "p": [
       "Boyer traite l’angle comme une affiche : des murs blancs à petites ouvertures et trois lettres géantes, VOX.",
-      "Le 12 décembre 1935, une soirée de gala ouvre la plus grande salle du Maroc : 2 000 places, sur trois niveaux.",
-      "La coupole s’ouvre en deux par le milieu et laisse voir le ciel. Le Vox peut ainsi jouer tout l’été."
+      "En décembre 1935, une générale officielle ouvre l’une des plus grandes salles d’Afrique du Nord : 2 000 places, sur trois niveaux. Sarrat la date du 12 décembre ; l’affiche d’annonce dit le 11, une autre source le 13.",
+      "La coupole s’ouvre en deux par le milieu et laisse voir le ciel. La salle reste fraîche en été."
     ]
   },
   "rows": [
@@ -66,7 +66,7 @@
       {
         "h": "Entrer au Vox",
         "p": [
-          "Des caisses de verre occupent le hall. À gauche, un ascenseur emmène trente-cinq personnes toutes les trois minutes vers les places les plus hautes et les moins chères.",
+          "Des caisses de verre occupent le hall. À gauche, un ascenseur monte vers les places les plus hautes et les moins chères : trente-cinq personnes toutes les trois minutes selon Sarrat, trente selon un article de 1936.",
           "L’escalier se divise bientôt. Un panneau de glaces de sept mètres et une baie vitrée, haute jusqu’au premier étage, prolongent ses courbes."
         ]
       },
@@ -88,7 +88,7 @@
         "h": "La lumière pour seul décor",
         "p": [
           "Aucun lustre dans la salle. Des gorges lumineuses, de chaque côté de la scène, s’allument peu à peu et changent de couleur.",
-          "La fosse accueille trente musiciens. La scène reçoit aussi le music-hall et la boxe : Marcel Cerdan y dispute un championnat de France."
+          "La fosse accueille trente musiciens. La scène reçoit aussi le music-hall et la boxe : Marcel Cerdan y dispute contre Kouldri un championnat de France des poids welters."
         ]
       }
     ],
@@ -104,14 +104,14 @@
       {
         "h": "Une usine à images",
         "p": [
-          "Le Vox produit son courant avec trois moteurs. Il tourne aussi ses propres actualités : la pellicule est développée et sous-titrée dans un laboratoire du bâtiment, et parfois projetée le soir même."
+          "Le Vox produit son courant avec trois moteurs National, installés par les établissements Hamelle. Il tourne aussi ses propres actualités : un laboratoire du bâtiment développe et sous-titre les « Vox Actualités marocaines »."
         ]
       }
     ],
     [
       {
         "img": "vox_square",
-        "cap": "Le Vox et la pergola du square, fin des années 1930."
+        "cap": "Le Vox et la colonnade du square."
       },
       {
         "img": "vox_avion",
@@ -121,12 +121,12 @@
     [
       {
         "img": "vox_1943",
-        "cap": "La salle devenue American Red Cross Theater, 1943."
+        "cap": "La salle devenue American Red Cross Theater, 1943 selon la légende de la photographie."
       },
       {
         "h": "Un théâtre pour les soldats",
         "p": [
-          "Les troupes américaines débarquent au Maroc en novembre 1942. L’année suivante, la Croix-Rouge américaine met son nom sur la façade, et des militaires attendent devant l’entrée."
+          "Les troupes américaines débarquent au Maroc en novembre 1942. Pendant leur présence, la Croix-Rouge américaine met son nom sur la façade, et des militaires attendent devant l’entrée."
         ]
       }
     ]
@@ -167,14 +167,14 @@
     {
       "img": "vox_affiche",
       "title": "« … Métropole du spectacle, 2.000 places… »",
-      "date": "Publicité, vers 1937",
+      "date": "Publicité, 1937 selon la légende de l’image",
       "text": "Le dessinateur étire l’enseigne vers le ciel. En bas, les trois lettres de VOX forment à elles seules la marque du cinéma."
     },
     {
       "img": "courrier_1936",
       "title": "Courrier des spectacles",
       "date": "La Vigie marocaine, avril 1936",
-      "text": "Le Vox ouvre la page : le chanteur Georgel sur scène, *Miss Barrett* à l’écran, avec Norma Shearer et Charles Laughton."
+      "text": "Le Vox ouvre la page : le diseur fantaisiste Georgel sur scène, *Miss Barrett* à l’écran, avec Norma Shearer et Charles Laughton."
     }
   ],
   "sources": [
@@ -187,8 +187,16 @@
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Vox-Casablanca.pdf"
     },
     {
-      "t": "Université de Tours, Mutual Heritage Casablanca : Marius Boyer. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
-      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      "t": "mariusboyer.ma, Cinéma Vox",
+      "u": "https://mariusboyer.ma/oeuvres/cinema-vox"
+    },
+    {
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 118 : Marius Boyer, notice biographique d’après J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998, p. 462, copie de la Wayback Machine du 18 mai 2026",
+      "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+    },
+    {
+      "t": "Blog Papyrandonneur, « Le cinéma Vox », cinq billets",
+      "u": "https://papyrandonneur.wordpress.com/2015/01/23/le-cinema-vox/"
     },
     {
       "t": "Casamémoire, architectes emblématiques",
@@ -199,6 +207,978 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "Vox, « Vox Cinéma », « le Vox »",
+      "note": "photographies d’époque ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "label": "Devise",
+      "value": "« Métropole du spectacle »",
+      "note": "publicités d’époque ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "label": "Adresse d’époque",
+      "value": "place Louis-Gentil (square Gentil), près de la place de France",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935 ; Cohen et Eleb, 1998"
+    },
+    {
+      "label": "Emplacement actuel",
+      "value": "secteur de la place des Nations-Unies, selon mariusboyer.ma",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "label": "Architecte",
+      "value": "Marius Boyer",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "label": "Collaborateurs",
+      "value": "G. Basciano, Pierre Chassagne, R. Schmidt, selon mariusboyer.ma, qui cite la presse de décembre 1935",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "label": "Décorateurs",
+      "value": "L. Medgyès, J. Ohana, selon mariusboyer.ma, qui cite la presse de décembre 1935",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "label": "Entreprises",
+      "value": "P. Grospas, Specioso, Stigler pour l’ascenseur, Théodore Cueilleron, selon mariusboyer.ma, qui cite la presse de décembre 1935",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "label": "Centrale électrique",
+      "value": "établissements Hamelle, trois moteurs National",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "label": "Chantier",
+      "value": "huit mois de travaux en 1935, selon mariusboyer.ma",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "label": "Ouverture",
+      "value": "les sources divergent : 11 décembre 1935 (affiche d’annonce), 12 décembre (générale officielle, selon Sarrat), 13 décembre (mariusboyer.ma)",
+      "note": "affiche « VOX arrive !! » ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "label": "Directeur",
+      "value": "Fernand Michelon, à partir du 1er mai 1936",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; article « Le Vox Cinéma, à Casablanca », 1936"
+    },
+    {
+      "label": "Capacité",
+      "value": "2 000 places",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; article « Le Vox Cinéma, à Casablanca », 1936 ; publicités"
+    },
+    {
+      "label": "Niveaux de salle",
+      "value": "orchestre, mezzanine, balcon",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; photographies"
+    },
+    {
+      "label": "Scène",
+      "value": "14 m sur 12 m selon un article de 1936 ; fosse pour trente musiciens",
+      "note": "article « Le Vox Cinéma, à Casablanca », 1936 ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "label": "Toit",
+      "value": "coupole ouvrante en deux parties",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; photographie Demeure, 1935"
+    },
+    {
+      "label": "Ascenseur",
+      "value": "les sources divergent : trente-cinq personnes toutes les trois minutes selon Sarrat, trente selon un article de 1936",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; article « Le Vox Cinéma, à Casablanca », 1936"
+    },
+    {
+      "label": "Style",
+      "value": "moderne, Art déco : volume cubique, grand pylône à enseigne",
+      "note": "photographies ; Wikipédia (en), Cinema Vox"
+    },
+    {
+      "label": "Usages",
+      "value": "cinéma, music-hall, théâtre, boxe, actualités filmées",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "label": "Protection",
+      "value": "aucune",
+      "note": "liste du ministère de la Culture"
+    },
+    {
+      "label": "État",
+      "value": "démoli dans les années 1970 ; l’année exacte reste à établir",
+      "note": "Wikipédia (en) ; Cinema Treasures ; blog Papyrandonneur, billets sur le Vox, 2015-2019"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "1935",
+      "text": "Selon mariusboyer.ma, le chantier dure huit mois.",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "date": "11 décembre 1935",
+      "text": "L’affiche annonce une séance à 21 h 15 avec *La Veuve joyeuse*, places à 5 et 12 francs, vestiaire gratuit et garderie.",
+      "note": "affiche « VOX arrive !! »"
+    },
+    {
+      "date": "12 décembre 1935",
+      "text": "Générale officielle devant les autorités, selon Sarrat.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "date": "15 mars 1936",
+      "text": "Marguerite Moreno ouvre le livre d’or de la brasserie Vox.",
+      "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019, page reproduite"
+    },
+    {
+      "date": "1er mai 1936",
+      "text": "Fernand Michelon prend la direction.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; article « Le Vox Cinéma, à Casablanca », 1936"
+    },
+    {
+      "date": "été 1936",
+      "text": "Programmation de films inédits ; la saison suivante ajoute des attractions sur scène et des actualités marocaines.",
+      "note": "La Cinématographie française n° 934, p. 207"
+    },
+    {
+      "date": "novembre 1938",
+      "text": "Sarrat annonce pour novembre 1938 l’ouverture du Lux, 900 places.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "date": "5 août 1939",
+      "text": "Montherlant signe le livre d’or de la brasserie.",
+      "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019"
+    },
+    {
+      "date": "1942-1945",
+      "text": "La façade porte l’enseigne « American Red Cross Theater » ; une légende date la photographie de 1943.",
+      "note": "photographie, collection Adil Imad"
+    },
+    {
+      "date": "juin 1955",
+      "text": "Une vue aérienne montre le Vox au premier plan.",
+      "note": "photographie, collection Adil Imad"
+    },
+    {
+      "date": "11 août 1976",
+      "text": "Les Galeries marocaines voisines sont en ruines.",
+      "note": "photographie datée, collection Adil Imad"
+    },
+    {
+      "date": "années 1970",
+      "text": "Démolition du Vox ; l’année exacte reste à établir.",
+      "note": "Wikipédia (en) ; Cinema Treasures ; blog Papyrandonneur, billets sur le Vox, 2015-2019"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Marius Boyer",
+      "text": "Né à Marseille en 1885, fils du député Antide Boyer, élève des Beaux-Arts de Paris en 1904, officier du génie pendant la guerre. Il arrive au Maroc à la fin de 1917 ou en 1918 selon mariusboyer.ma et assayag.ma ; la fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca. Il meurt à Casablanca en décembre 1947. Selon mariusboyer.ma, qui cite la presse de 1935, l’idée des colonnes de lumière vient de lui.",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935 ; Mutual Heritage, fiche 118, Marius Boyer"
+    },
+    {
+      "role": "Directeur",
+      "name": "Fernand Michelon",
+      "text": "Directeur de l’agence Tobis pendant six ans, il prend la direction du Vox le 1er mai 1936. Il dirige aussi France-Afrique-Films, distributeur à Casablanca.",
+      "note": "article « Le Vox Cinéma, à Casablanca », 1936 ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "role": "Brasserie Vox",
+      "name": "Louis Berthier",
+      "text": "Patron de la brasserie, il tient un livre d’or signé par des artistes et des écrivains : Marguerite Moreno, Montherlant, Georgius, Damia.",
+      "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019"
+    },
+    {
+      "role": "Décorateurs",
+      "name": "L. Medgyès, J. Ohana",
+      "text": "Selon mariusboyer.ma, ils décorent la salle et Medgyès reprend l’idée des colonnes de lumière de Boyer.",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "Le site",
+      "text": "Une parcelle d’angle sur une place très passante, face à la gare des autocars.",
+      "note": "coupure de presse, photo Demeure, vers 1936"
+    },
+    {
+      "title": "Le volume",
+      "text": "Un bloc clair presque aveugle, percé de petites ouvertures carrées. Dans l’angle, un pylône à redans porte les trois lettres VOX ; balcons et loggias sur les côtés.",
+      "note": "photographies de Denise Bellon, 1936"
+    },
+    {
+      "title": "Le rez-de-chaussée",
+      "text": "L’entrée de la salle, la brasserie Vox, la pâtisserie Vox et des commerces sous auvent.",
+      "note": "photographies d’époque"
+    },
+    {
+      "title": "L’entrée",
+      "text": "Hall aux caisses de verre ; ascenseur à gauche pour les places hautes ; escalier qui se divise ; panneau de glaces de 7 m ; baie vitrée jusqu’au premier étage.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "title": "La salle",
+      "text": "Orchestre en pente douce jusqu’à la fosse ; mezzanine dont les deux premiers rangs sont des fauteuils clubs ; grand balcon très pentu, à prix réduit.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "title": "La lumière",
+      "text": "Éclairage indirect seulement : des gorges lumineuses changent de couleur, sans aucun lustre. Des foyers ouvrent à chaque étage sur des loggias.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "title": "Le toit",
+      "text": "Une coupole en deux moitiés qui s’ouvrent ; la salle reste fraîche en été.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; photographie Demeure, 1935"
+    },
+    {
+      "title": "La technique",
+      "text": "Centrale électrique, projecteurs Simplex, son Western Electric, laboratoire pour développer et sous-titrer les actualités, grandes surfaces de mosaïque lavable.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "title": "La nuit",
+      "text": "Néons sur le pylône et grandes figures publicitaires, comme un Robin des Bois géant.",
+      "note": "photographies de nuit, vers 1938"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "Selon mariusboyer.ma, le chantier dure huit mois en 1935, et la presse de décembre 1935 publie la liste des entreprises et signale des essais de charge des planchers. Sarrat décrit une construction entièrement neuve.",
+        "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935 ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+      },
+      {
+        "p": "Aucune photographie du chantier n’est connue. Le coût et le permis restent inconnus ; la charpente métallique est attribuée à l’entreprise Specioso.",
+        "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935 ; É. Sarrat, Le Maroc en 1938, p. 172-173"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Durée des travaux",
+        "value": "huit mois, selon mariusboyer.ma",
+        "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+      },
+      {
+        "label": "Places",
+        "value": "2 000",
+        "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+      },
+      {
+        "label": "Scène",
+        "value": "14 m sur 12 m",
+        "note": "article « Le Vox Cinéma, à Casablanca », 1936"
+      },
+      {
+        "label": "Fosse",
+        "value": "30 musiciens",
+        "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+      },
+      {
+        "label": "Panneau de glaces",
+        "value": "7 m",
+        "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Plans et coupes",
+      "content": "Aucun document publié en ligne.",
+      "where": "Relevé de 2013 sur Marius Boyer par Emmanuel Neiger et Pascal Plaza, disponible sur demande selon mariusboyer.ma ; permis à la ville de Casablanca"
+    },
+    {
+      "title": "Élévation publicitaire",
+      "content": "Dessins publicitaires stylisés de la façade, « Métropole du spectacle, 2.000 places ».",
+      "where": "Publicités d’époque, collection Adil Imad"
+    }
+  ],
+  "life": [
+    {
+      "date": "1935-1939",
+      "text": "Films inédits, actualités locales, music-hall, théâtre, orchestre.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "date": "date inconnue",
+      "text": "Un ring sur la scène accueille le championnat de France des poids welters entre Marcel Cerdan et Kouldri.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
+    },
+    {
+      "date": "1936-1939",
+      "text": "Le livre d’or de la brasserie reçoit les signatures de Marguerite Moreno, Montherlant, Georgius et Damia.",
+      "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019"
+    },
+    {
+      "date": "date inconnue",
+      "text": "Une publicité annonce une première de Charles Trenet au Vox.",
+      "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019, publicité reproduite"
+    },
+    {
+      "date": "1942-1945",
+      "text": "Après le débarquement de novembre 1942, la Croix-Rouge américaine utilise la salle.",
+      "note": "photographie de la façade ; films de l’armée américaine"
+    },
+    {
+      "date": "1950-1960",
+      "text": "Le Vox reste le repère de la place : cartes postales, vues aériennes, affiche « Vox aujourd’hui » dans un café de la gare en 1955.",
+      "note": "photographies datées, collection Adil Imad"
+    },
+    {
+      "date": "années 1970",
+      "text": "La salle reste debout pendant que les bâtiments voisins tombent, puis elle est démolie à son tour.",
+      "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019"
+    }
+  ],
+  "today": [
+    {
+      "text": "Le bâtiment n’existe plus. Selon mariusboyer.ma, son emplacement se trouve dans le secteur de la place des Nations-Unies ; la parcelle exacte reste à relever sur un plan ancien.",
+      "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
+    },
+    {
+      "text": "Il en reste des photographies, des publicités, les pages de Sarrat et le livre d’or de la brasserie, conservé dans une collection privée.",
+      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; blog Papyrandonneur, billets sur le Vox, 2015-2019"
+    }
+  ],
+  "memories": [
+    "Les spectateurs se souviennent de balcons si hauts et si pentus qu’on avait l’impression de pouvoir tomber."
+  ],
+  "open_questions": [
+    "Quel jour la salle a-t-elle ouvert : le 11, le 12 ou le 13 décembre 1935 ?",
+    "En quelle année le Vox a-t-il été démoli : au milieu des années 1970, à la fin des années 1970 ou en 1979, dates que donnent Wikipédia (anglais), Cinema Treasures et le blog Papyrandonneur ? Qui l’a autorisé ?",
+    "Qui a commandé la salle, et quelle société la possédait ?",
+    "Où se trouvent les plans : relevé de 2013, permis de bâtir ?",
+    "Quelle entreprise a exécuté le gros œuvre ?",
+    "Où se trouvait exactement la parcelle ?",
+    "Quand Marcel Cerdan y a-t-il boxé, et quand Charles Trenet y a-t-il chanté ?",
+    "Qu’est devenu le mobilier, les projecteurs, le livre d’or ?",
+    "Marius Boyer arrive-t-il au Maroc à la fin de 1917 ou en 1918, comme l’écrivent mariusboyer.ma et assayag.ma ? La fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca."
+  ],
+  "archives": [
+    {
+      "holder": "Gallica (BnF)",
+      "items": [
+        "Le Petit Marocain, 8 décembre 1935",
+        "Journal général des travaux publics et du bâtiment, 13 décembre 1935",
+        "La Cinématographie française, 28 décembre 1935",
+        "La Vigie marocaine, 14 décembre 1935 et 4 janvier 1936"
+      ]
+    },
+    {
+      "holder": "Ville de Casablanca",
+      "items": [
+        "Permis de bâtir et de démolir"
+      ]
+    },
+    {
+      "holder": "Collection privée",
+      "items": [
+        "Livre d’or de la brasserie Vox"
+      ]
+    },
+    {
+      "holder": "Photothèque Bernard Rouget",
+      "items": [
+        "Vues aériennes du centre"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "É. Sarrat, *Le Maroc en 1938*, p. 79-80, et *La Cinématographie française* n° 934",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Cinema_Vox-Casablanca.pdf"
+      },
+      {
+        "t": "*L’Opinion*, « Lever de rideau sur l’histoire du cinéma Vox », 17 octobre 2023",
+        "u": "https://www.lopinion.ma/Retro-Verso-Lever-de-rideau-sur-l-Histoire-du-cinema-VOX-de-Casablanca_a45283.html"
+      },
+      {
+        "t": "*La Vie éco*, « Pleurez, ô cinémas bien-aimés »",
+        "u": "https://www.lavieeco.com/influences/culture/pleurez-o-cinemas-bien-aimes/"
+      },
+      {
+        "t": "*Le Matin*, les salles de cinéma, 2009",
+        "u": "https://lematin.ma/journal/2009/Les-salles-de-cinema_Un-patrimoine-architectural-et-culturel-disparu/119358.html"
+      },
+      {
+        "t": "*Hespress*, le triste sort de la place de France",
+        "u": "https://fr.hespress.com/48709-le-triste-sort-de-la-place-de-france-de-casablanca.html"
+      }
+    ],
+    "livres": [
+      {
+        "t": "J.-L. Cohen et M. Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      }
+    ],
+    "web": [
+      {
+        "t": "mariusboyer.ma, Cinéma Vox",
+        "u": "https://mariusboyer.ma/oeuvres/cinema-vox"
+      },
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 118, Marius Boyer (copie de la Wayback Machine du 18 mai 2026)",
+        "u": "https://web.archive.org/web/20260518220138/https://mutualheritage-casablanca.univ-tours.fr/items/show/118"
+      },
+      {
+        "t": "Wikipédia (en), Cinema Vox (Casablanca)",
+        "u": "https://en.wikipedia.org/wiki/Cinema_Vox_(Casablanca)"
+      },
+      {
+        "t": "Blog Papyrandonneur, « Le cinéma Vox »",
+        "u": "https://papyrandonneur.wordpress.com/2015/01/23/le-cinema-vox/"
+      },
+      {
+        "t": "Blog Papyrandonneur, les personnalités du Vox et de sa brasserie",
+        "u": "https://papyrandonneur.wordpress.com/2016/12/22/cinema-vox-4eme-partie-les-personnalites-qui-y-sont-passees-et-aussi-a-la-brasserie-du-vox/"
+      },
+      {
+        "t": "Blog Papyrandonneur, l’intérieur du Vox",
+        "u": "https://papyrandonneur.wordpress.com/2019/03/02/cinema-vox-de-casablanca-documentation-sur-son-interieur/"
+      },
+      {
+        "t": "Cinema Treasures, salle 21505",
+        "u": "https://cinematreasures.org/theaters/21505"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "vox-01-facade1936.jpg",
+      "caption": "Façade d’angle colorisée, enseigne VOX verticale, affiche « Rose »",
+      "credit": "auteur inconnu",
+      "date": "26 juin 1936 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-02-bellon.jpg",
+      "caption": "Façade d’angle en couleur.",
+      "credit": "Denise Bellon (d’après la légende de la photographie)",
+      "date": "1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-03-demeure-rondpoint.jpg",
+      "caption": "Coupure « La circulation à Casablanca » : rond-point du Vox.",
+      "credit": "Photo Demeure",
+      "date": "vers 1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-04-bellon-nb.jpg",
+      "caption": "Façade d’angle en noir et blanc.",
+      "credit": "Denise Bellon (d’après la légende de la photographie)",
+      "date": "1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-05-bellon-detail.jpg",
+      "caption": "Détail des balcons et de l’enseigne.",
+      "credit": "Denise Bellon (d’après la légende de la photographie)",
+      "date": "1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-06-coupole.jpg",
+      "caption": "La coupole à toit ouvrant.",
+      "credit": "Photo Demeure",
+      "date": "1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-07-ecran.jpg",
+      "caption": "Cadre de scène et écran, lettres VOX.",
+      "credit": "Photo Demeure",
+      "date": "1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-08-nuit.jpg",
+      "caption": "Vue de nuit, enseigne au néon et figure « Robin des Bois »",
+      "credit": "auteur inconnu",
+      "date": "vers 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-09-pub1937.jpg",
+      "caption": "Publicité « Métropole du spectacle, 2.000 places »",
+      "credit": "auteur inconnu",
+      "date": "1937 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-10-pub-couleur.jpg",
+      "caption": "Affiche couleur « Métropole du spectacle 2.000 places »",
+      "credit": "auteur inconnu",
+      "date": "1935 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-11-affiche-ouverture.jpg",
+      "caption": "Affiche « VOX arrive !! » avec La Veuve joyeuse, mercredi 11 décembre 1935.",
+      "credit": "auteur inconnu",
+      "date": "1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-12-article1936.jpg",
+      "caption": "Article « Le Vox Cinéma, à Casablanca »",
+      "credit": "journal non identifié",
+      "date": "1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-13-croixrouge1943.jpg",
+      "caption": "Façade : « American Red Cross Theater », des militaires, la pâtisserie Vox.",
+      "credit": "auteur inconnu",
+      "date": "1943 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-14-cohen-eleb.jpg",
+      "caption": "Page de livre : « cinéma Vox, square Louis Gentil, vue aérienne », photo de 1936.",
+      "credit": "reproduction Cohen & Eleb (selon la page)",
+      "date": "1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-15-bistrot1955.jpg",
+      "caption": "Affiche VOX dans un café de la gare CTM.",
+      "credit": "Jacques Belin (d’après la légende de la photographie)",
+      "date": "1955",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-16-presse1954.jpg",
+      "caption": "Coupure 1954 : place de France, Vox.",
+      "credit": "auteur inconnu",
+      "date": "1954 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-17-rondpoint1951.jpg",
+      "caption": "Rond-point et enseigne VOX.",
+      "credit": "Flandrin (d’après la légende de la photographie)",
+      "date": "1951",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-18-aerienne-flandrin.jpg",
+      "caption": "Vue sur les Magasins modernes et le Vox.",
+      "credit": "Flandrin (d’après la légende de la photographie)",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-19-aerienne1955.jpg",
+      "caption": "Vue aérienne du centre, Vox au premier plan.",
+      "credit": "auteur inconnu",
+      "date": "juin 1955",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-20-rouget-aerienne.jpg",
+      "caption": "Vue aérienne du centre.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-21-rouget-place.jpg",
+      "caption": "La place de France et le Vox depuis une échoppe.",
+      "credit": "Bernard Rouget (d’après la légende de la photographie)",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-22-place.jpg",
+      "caption": "Le Vox vu du square, colonnade.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-23-place1950.jpg",
+      "caption": "Place de France et Vox.",
+      "credit": "auteur inconnu",
+      "date": "1950",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-24-place1952.jpg",
+      "caption": "Place de France, Vox, drapeaux.",
+      "credit": "auteur inconnu",
+      "date": "1952",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-25-place1960.jpg",
+      "caption": "Place Mohamed V, Vox à gauche.",
+      "credit": "auteur inconnu",
+      "date": "1960",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-26-panorama.jpg",
+      "caption": "Panorama avec le Vox.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-27-square-gentil.jpg",
+      "caption": "Square Gentil et façade Vox.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-28-ruines1976.jpg",
+      "caption": "Galeries Marocaines en ruines (voisines du Vox).",
+      "credit": "auteur inconnu",
+      "date": "11 août 1976 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-29-sarrat-salle.png",
+      "caption": "La salle vue de la scène : orchestre, mezzanine, balcon.",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-30-sarrat-fauteuils.png",
+      "caption": "Les fauteuils.",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-31-sarrat-escaliers.png",
+      "caption": "Foyer, poteaux et escaliers vers les balcons.",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-32-sarrat-centrale.png",
+      "caption": "Centrale électrique (groupes électrogènes).",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-33-sarrat-projection.png",
+      "caption": "Cabine de projection.",
+      "credit": "dans É. Sarrat, Le Maroc en 1938",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-34-papyr-p1-00-montage-blog.jpg",
+      "caption": "Montage du blog (enseigne de nuit et démolition).",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-35-papyr-p1-01-facade-square.jpg",
+      "caption": "Le Vox et les Galeries depuis le square.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-36-papyr-p1-02-acces-balcons.jpg",
+      "caption": "« L’accès aux balcons »",
+      "credit": "auteur inconnu",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-37-papyr-p1-04-projection.jpg",
+      "caption": "« La salle de projection »",
+      "credit": "auteur inconnu",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-38-papyr-p1-06-fauteuils.jpg",
+      "caption": "« Les fauteuils »",
+      "credit": "auteur inconnu",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-39-papyr-p1-08-demolition-voisins.jpg",
+      "caption": "Démolition à côté (îlot voisin).",
+      "credit": "auteur inconnu",
+      "date": "années 1970",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-40-papyr-p1-09-vox-debout-demolition.jpg",
+      "caption": "Le Vox encore debout, lettres effacées, pendant des démolitions voisines.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-41-papyr-p1-12-plan-situation.jpg",
+      "caption": "Vue aérienne annotée : situation du Vox.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-42-papyr-p1-15-cohen-fig341.jpg",
+      "caption": "Fig. 3.41 : le Vox et les Galeries marocaines dans les années 1960.",
+      "credit": "auteur inconnu",
+      "date": "années 1960",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-43-papyr-p2-18-menu-brasserie.jpg",
+      "caption": "Menu de la brasserie Vox.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-44-papyr-p2-22-carte-1948.jpg",
+      "caption": "Carte postale « Un coin de la place de France en 1948 »",
+      "credit": "auteur inconnu",
+      "date": "1948",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-45-papyr-p2-25-pub-trenet.jpg",
+      "caption": "Publicité : première de Trenet au Vox.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-46-papyr-p2-26-salle-scene.jpg",
+      "caption": "« Vue générale de la salle, près de la scène »",
+      "credit": "auteur inconnu",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-47-papyr-p3-28-nuit-neon.jpg",
+      "caption": "Façade de nuit, néon VOX.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-48-papyr-p3-31-carte-colonnade.jpg",
+      "caption": "Carte postale : Vox et colonnade.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-49-papyr-p3-33-carte-couleur.jpg",
+      "caption": "Carte postale couleur, enseigne effacée.",
+      "credit": "auteur inconnu",
+      "date": "années 1960",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-50-papyr-p4-38-livre-or-moreno.jpg",
+      "caption": "Livre d’or de la brasserie : Marguerite Moreno.",
+      "credit": "auteur inconnu",
+      "date": "15 mars 1936",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-51-papyr-p4-44-livre-or-montherlant.jpg",
+      "caption": "Livre d’or : Montherlant.",
+      "credit": "auteur inconnu",
+      "date": "5 août 1939",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-52-papyr-p4-46-livre-or-georgius.jpg",
+      "caption": "Livre d’or : Georgius.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-53-papyr-p4-49-livre-or-damia.jpg",
+      "caption": "Livre d’or : Damia.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-54-papyr-p4-50-livre-or-1939.jpg",
+      "caption": "Livre d’or : page du 12 septembre 1939 (Laprade).",
+      "credit": "auteur inconnu",
+      "date": "12 septembre 1939",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-55-papyr-p4-51-livre-or-caricatures.jpg",
+      "caption": "Livre d’or : page de caricatures.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-56-papyr-p4-52-berthier.jpg",
+      "caption": "Portrait présenté comme celui de Louis Berthier, patron de la brasserie.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-57-papyr-p5-65-carte-galeries.jpg",
+      "caption": "Le Vox et les Galeries Lafayette.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-58-papyr-p5-66-carte-cathedrale.jpg",
+      "caption": "Le Vox, les Galeries et la cathédrale.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-59-papyr-p5-68-groupes.jpg",
+      "caption": "« Salle des groupes électrogènes »",
+      "credit": "auteur inconnu",
+      "date": "avant 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-60-saffar-1935.jpg",
+      "caption": "Photo publiée par La Cinématographie française, 28 décembre 1935.",
+      "credit": "Paul Saffar",
+      "date": "1935",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-61-nuit-robin.jpg",
+      "caption": "Vue de nuit : figure géante « Robin des Bois », brasserie Vox.",
+      "credit": "auteur inconnu",
+      "date": "vers 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-62-vue-du-vox-petit-format.jpg",
+      "caption": "Vue du Vox (petit format).",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-63-carte-aerienne.jpg",
+      "caption": "Carte postale aérienne.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-64-commons-vox-c1950.jpg",
+      "caption": "Vue du cinéma Vox, vers 1950.",
+      "credit": "auteur inconnu",
+      "date": "vers 1950",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-65-sarrat-portrait-boyer.jpg",
+      "caption": "Portrait de Marius Boyer, architecte.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "vox-66-vue-panoramique-au-premier-plan.jpg",
+      "caption": "Vue panoramique : au premier plan les Magasins modernes et le cinéma Vox.",
+      "credit": "auteur inconnu, collection Adil Imad",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

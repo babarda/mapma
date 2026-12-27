@@ -38,6 +38,56 @@ export interface Paper {
   date: string;
   text: string;
 }
+/** A sourced line: the note gives the short source (author, title, year, page). */
+export interface Sourced {
+  note: string;
+}
+export interface IdentityRow extends Sourced {
+  label: string;
+  value: string;
+}
+/** A dated event. The date stays free French text: "vers 1932", "années 1970". */
+export interface DatedRow extends Sourced {
+  date: string;
+  text: string;
+}
+export interface Person extends Sourced {
+  role: string;
+  name: string;
+  text: string;
+}
+export interface ArchiBlock extends Sourced {
+  title: string;
+  text: string;
+}
+export interface Site {
+  text: ({ p: string } & Sourced)[];
+  figures: ({ label: string; value: string } & Sourced)[];
+}
+export interface Drawing {
+  title: string;
+  content: string;
+  where: string;
+}
+export interface Archive {
+  holder: string;
+  items: string[];
+}
+export type Ref = { t: string; u?: string };
+export interface Bibliography {
+  presse: Ref[];
+  livres: Ref[];
+  web: Ref[];
+}
+/** Inventory of every picture found. Only public=true pictures are shown. */
+export interface ImageEntry {
+  file: string;
+  caption: string;
+  credit: string;
+  date: string;
+  rights: string;
+  public: boolean;
+}
 export interface Building {
   slug: string;
   name: string;
@@ -53,7 +103,21 @@ export interface Building {
   rows: (Figure | TextBlock)[][];
   look: Look[];
   documents: Paper[];
-  sources: { t: string; u?: string }[];
+  sources: Ref[];
+  // Reference dossier (27 Dec 2026). Optional: a building without them keeps the short page.
+  identity?: IdentityRow[];
+  chronology?: DatedRow[];
+  people?: Person[];
+  architecture?: ArchiBlock[];
+  site?: Site;
+  drawings?: Drawing[];
+  life?: DatedRow[];
+  today?: ({ text: string } & Sourced)[];
+  memories?: string[];
+  open_questions?: string[];
+  archives?: Archive[];
+  bibliography?: Bibliography;
+  images?: ImageEntry[];
 }
 export interface ArtDecoIndex {
   intro: string;
@@ -77,6 +141,8 @@ export const getSizes = cache(() => read<Record<string, [number, number]>>("imag
 export const getBuildings = cache(() => getSection().buildings.map((s) => read<Building>(s)));
 
 export const imageUrl = (name: string) => `/images/art-deco/${name}.jpg`;
+/** Name of an inventory picture in public/images/art-deco/ (always saved as .jpg). */
+export const imageKey = (file: string) => file.replace(/\.[a-z0-9]+$/i, "");
 export const plain = (s: string) => s.replace(/\*/g, "");
 
 const tagKey = (s: string) => slugify(s.replace(/[œŒ]/g, "oe"));

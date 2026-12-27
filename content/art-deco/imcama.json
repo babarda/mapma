@@ -4,7 +4,7 @@
   "architect": "Albert Greslin",
   "years": "1928",
   "address": "Place Saint-Exupéry (ancien rond-point Lyautey)",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "summary": "Une façade courbe, une galerie d’arcades et deux coupoles de zellige sur l’ancien rond-point Lyautey.",
   "tags": [
     "Immeuble Imcama"
@@ -26,8 +26,12 @@
       "dessin de 1926, immeuble de 1928"
     ],
     [
+      "Coût",
+      "8 000 000 francs selon Sarrat (1938)"
+    ],
+    [
       "Logements",
-      "une soixantaine d’appartements"
+      "une soixantaine d’appartements selon la fiche Mutual Heritage 30"
     ],
     [
       "Confort",
@@ -35,7 +39,7 @@
     ],
     [
       "Décor",
-      "zellige, marbre, granito, fer forgé"
+      "zellige, marbre, fer forgé ; granito selon la fiche Mutual Heritage 30"
     ]
   ],
   "lead": {
@@ -43,8 +47,8 @@
     "cap": "La façade sur le rond-point.",
     "p": [
       "Greslin courbe toute la façade pour tenir le rond-point. Deux coupoles revêtues de zellige ferment la composition.",
-      "Une galerie d’arcades couronne le dernier étage, côté parc. Le zellige encadre aussi les fenêtres des quatre façades.",
-      "En 1938, l’architecte a son adresse dans l’immeuble, au 2, rond-point Lyautey."
+      "Une galerie d’arcades couronne le dernier étage, sous une corniche très saillante. Le zellige encadre aussi les fenêtres.",
+      "En 1938, Sarrat donne à l’architecte l’adresse du 2, rond-point Lyautey, sur ce même carrefour."
     ]
   },
   "rows": [
@@ -56,7 +60,7 @@
       {
         "h": "Du dessin au bâtiment",
         "p": [
-          "La feuille porte le titre « Façade sur rond-point » et la signature de Greslin. Deux ans la séparent de l’immeuble achevé. L’architecte a gardé la symétrie, les coupoles et la galerie : on lit encore son dessin sur la façade actuelle."
+          "La feuille porte le titre « Façade sur rond-point », la mention « Propriété de la Sté IMCAMA » et la signature de Greslin. Deux ans la séparent de l’immeuble achevé. L’architecte a gardé la symétrie, les coupoles, la galerie haute et la porte à auvent : on lit encore son dessin sur la façade actuelle."
         ]
       }
     ],
@@ -84,8 +88,8 @@
       {
         "h": "Le confort moderne",
         "p": [
-          "En 1938, chaque appartement a son réfrigérateur. Des ascenseurs, une buanderie, des escaliers de service et des boxes de parking dans les cours complètent l’équipement.",
-          "Dans les parties communes, Greslin pose des sols en granito, du marbre et des rampes en fer forgé."
+          "Selon Sarrat, en 1938, les appartements ont leur réfrigérateur, et l’immeuble ses ascenseurs et sa buanderie. La fiche Mutual Heritage 30 ajoute des escaliers de service et des boxes de parking dans les cours.",
+          "Dans les parties communes, Greslin pose un escalier de marbre et des rampes en fer forgé ; la fiche Mutual Heritage 30 cite aussi des sols en granito."
         ]
       }
     ]
@@ -125,12 +129,16 @@
   "documents": [],
   "sources": [
     {
-      "t": "Université de Tours, Mutual Heritage Casablanca : Immeuble IMCAMA. Notice établie d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire, 2011)",
-      "u": "https://mutualheritage-casablanca.univ-tours.fr/items/show/30"
+      "t": "Université de Tours, Mutual Heritage Casablanca, fiche 30 : Immeuble IMCAMA, notice de Jacqueline Alluchon d’après le *Guide des architectures du XXe siècle de Casablanca* (Casamémoire et Mutual Heritage, 2011, p. 61), copie de la Wayback Machine du 20 mai 2017",
+      "u": "https://web.archive.org/web/20170520191950/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/30"
     },
     {
-      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, p. 89",
+      "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938, architectes, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca",
       "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+    },
+    {
+      "t": "Blog Papyrandonneur, « L’immeuble IMCAMA à Casablanca, construit en 1928 », 2018",
+      "u": "https://papyrandonneur.wordpress.com/2018/01/07/l-immeuble-imcama-a-casablanca-construit-en-1928/"
     },
     {
       "t": "Casamémoire, architectes emblématiques",
@@ -141,6 +149,587 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    }
+  ],
+  "identity": [
+    {
+      "label": "Nom",
+      "value": "immeuble de la société IMCAMA",
+      "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926 ; plan reproduit par J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998, p. 127 selon Wikipédia"
+    },
+    {
+      "label": "Graphies anciennes",
+      "value": "« I.N.C.A.M.A. » dans une notice d’époque, « I.M.C.A.N.A. » dans une légende de Sarrat",
+      "note": "notice d’époque reproduite par blog Papyrandonneur, « L’immeuble IMCAMA à Casablanca », 2018 ; É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 14 du PDF Architectes de Casablanca"
+    },
+    {
+      "label": "Surnom",
+      "value": "« immeuble Sony », selon L’Economiste (2017)",
+      "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
+    },
+    {
+      "label": "Adresse d’époque",
+      "value": "boulevard de Lorraine et rue de Commercy, sur le rond-point Lyautey",
+      "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926 ; É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca"
+    },
+    {
+      "label": "Adresse actuelle",
+      "value": "place Saint-Exupéry, à l’angle de la rue d’Agadir (ancienne rue de Commercy)",
+      "note": "Wikipédia (en), Immeuble IMCAMA, d’après J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998, p. 127 selon Wikipédia"
+    },
+    {
+      "label": "Architecte",
+      "value": "Albert Greslin, né en 1888, mort en 1966 selon le CEACAP",
+      "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926 ; É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca ; CEACAP, billet 147"
+    },
+    {
+      "label": "Maître d’ouvrage",
+      "value": "société IMCAMA",
+      "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926, cartouche « Propriété de la Sté IMCAMA »"
+    },
+    {
+      "label": "Dessin",
+      "value": "juin 1926, lot D, dessin n° 9",
+      "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
+    },
+    {
+      "label": "Achèvement",
+      "value": "1928",
+      "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61 ; blog Papyrandonneur, « L’immeuble IMCAMA à Casablanca », 2018 ; CEACAP, billet 147"
+    },
+    {
+      "label": "Coût",
+      "value": "8 000 000 francs, « d’une valeur de 8.000.000 de francs »",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12 du PDF Architectes de Casablanca ; notice d’époque"
+    },
+    {
+      "label": "Décor",
+      "value": "zellige autour des fenêtres et sur les deux coupoles, escalier de marbre, fer forgé ; granito selon la fiche Mutual Heritage 30",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 14 du PDF Architectes de Casablanca ; Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61 ; photographies"
+    },
+    {
+      "label": "Confort",
+      "value": "ascenseurs, réfrigération, buanderie ; escaliers de service et boxes dans les cours selon la fiche Mutual Heritage 30",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12 et 14 du PDF Architectes de Casablanca ; Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
+    },
+    {
+      "label": "Logements",
+      "value": "une soixantaine d’appartements, selon la fiche Mutual Heritage 30",
+      "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
+    },
+    {
+      "label": "Usage",
+      "value": "immeuble de rapport, logements, selon la fiche Mutual Heritage 30",
+      "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
+    },
+    {
+      "label": "Protection",
+      "value": "inscrit par l’arrêté n° 1386/05 du 7 juillet 2005 (Bulletin officiel n° 5345 du 22 août 2005), selon un blog de 2014 ; le Bulletin officiel reste à lire",
+      "note": "blog savecasablanca, janvier 2014"
+    },
+    {
+      "label": "État",
+      "value": "debout et habité ; L’Economiste (2017) le cite parmi le patrimoine Art déco qu’AXA restaure à partir de 2013",
+      "note": "photographies de 2019, Wikimedia Commons ; L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
+    }
+  ],
+  "chronology": [
+    {
+      "date": "3 janvier 1917",
+      "text": "Albert Greslin s’installe au Maroc.",
+      "note": "notice d’époque, portrait de Greslin"
+    },
+    {
+      "date": "juin 1926",
+      "text": "Greslin signe l’élévation « Façade sur rond-point » pour la société IMCAMA.",
+      "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
+    },
+    {
+      "date": "1928",
+      "text": "L’immeuble est achevé ; ses plans d’étages sont publiés.",
+      "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61 ; J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998, p. 127 selon Wikipédia"
+    },
+    {
+      "date": "1929",
+      "text": "Le photographe Flandrin saisit l’immeuble sur le rond-point, selon la légende d’origine de la photographie.",
+      "note": "photographie Flandrin, collection Adil Imad"
+    },
+    {
+      "date": "1938",
+      "text": "Sarrat décrit l’immeuble, son coût de 8 000 000 francs et son confort.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca"
+    },
+    {
+      "date": "octobre 1946",
+      "text": "Des maisons préfabriquées occupent le terrain vague voisin.",
+      "note": "photographie, collection Adil Imad, d’après La Vigie marocaine du 28 octobre 1946"
+    },
+    {
+      "date": "février 1949",
+      "text": "La tour voisine de l’Abeille monte à côté de l’IMCAMA.",
+      "note": "photographie datée, collection Adil Imad"
+    },
+    {
+      "date": "2005",
+      "text": "L’immeuble est inscrit, selon un blog de 2014.",
+      "note": "blog savecasablanca, janvier 2014"
+    },
+    {
+      "date": "à partir de 2013",
+      "text": "AXA engage la restauration de son patrimoine Art déco ; l’article cite « l’immeuble Sony ».",
+      "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
+    }
+  ],
+  "people": [
+    {
+      "role": "Architecte",
+      "name": "Albert Greslin",
+      "text": "Né à Versailles le 24 mars 1888, membre de la Société des architectes modernes. Au Maroc à partir de 1917, il collabore avec Desmarest aux abattoirs municipaux de Casablanca, selon Sarrat ; la fiche Mutual Heritage 30 date cette collaboration de 1922. Il construit aussi les immeubles Fayolle, Demeure, Comte et Anginot, et l’institution Charles-de-Foucauld en 1935. Il meurt en 1966 selon le CEACAP.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca ; notice d’époque ; Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61 ; CEACAP, billet 147"
+    },
+    {
+      "role": "Maître d’ouvrage",
+      "name": "Société IMCAMA",
+      "text": "Propriétaire de l’immeuble en 1926. Ses dirigeants, son histoire et le sens exact de son sigle restent inconnus.",
+      "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
+    },
+    {
+      "role": "Restauration",
+      "name": "AXA",
+      "text": "AXA engage la restauration de son patrimoine Art déco à partir de 2013 ; l’article de L’Economiste cite « l’immeuble Sony ».",
+      "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
+    }
+  ],
+  "architecture": [
+    {
+      "title": "L’implantation",
+      "text": "Selon la fiche Mutual Heritage 30, l’immeuble occupe un îlot imposant et domine de sa façade principale incurvée le rond-point, dans l’axe du boulevard Moulay-Youssef. Face au parc, une galerie à arcades souligne le dernier étage.",
+      "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
+    },
+    {
+      "title": "La composition",
+      "text": "Deux tourelles arrondies encadrent la partie centrale ; chacune porte une petite coupole de zellige. Au dernier étage, une galerie d’arcs sur colonnettes court sous une corniche très saillante, au-dessus d’une frise en relief.",
+      "note": "photographies, Wikimedia Commons ; blog Papyrandonneur, « L’immeuble IMCAMA à Casablanca », 2018"
+    },
+    {
+      "title": "Du bas vers le haut",
+      "text": "Un soubassement de pierre ocre ; une porte de fer forgé sous une marquise portée par deux colonnettes ; des bandes à damier entre les fenêtres ; des baies cintrées ; des balcons.",
+      "note": "photographies de 2019, Wikimedia Commons"
+    },
+    {
+      "title": "Les plans",
+      "text": "Côté rond-point, un escalier central doublé d’un escalier de service dessert des appartements dont la salle à manger occupe la tourelle. Sur l’aile, un escalier polygonal et une galerie couverte bordent les cours.",
+      "note": "plans de 1928 reproduits par J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998, p. 127 selon Wikipédia"
+    },
+    {
+      "title": "Le hall",
+      "text": "Deux volées symétriques à rampes de fer forgé encadrent les boîtes aux lettres ; carreaux bleus, marbre, appliques.",
+      "note": "blog Papyrandonneur, « L’immeuble IMCAMA à Casablanca », 2018 ; É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 14 du PDF Architectes de Casablanca"
+    },
+    {
+      "title": "Ce qu’il faut regarder",
+      "text": "La courbe depuis le carrefour, les deux coupoles, la galerie haute, les damiers entre les fenêtres, la porte, puis l’angle arrière et sa tourelle.",
+      "note": "photographies"
+    }
+  ],
+  "site": {
+    "text": [
+      {
+        "p": "Aucune photographie du chantier n’est connue. L’entreprise, l’ingénieur et la durée des travaux restent inconnus.",
+        "note": "recherche du 26 décembre 2026"
+      },
+      {
+        "p": "Le dessin de juin 1926 porte le numéro 9 du lot D : d’autres dessins ont existé.",
+        "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Coût",
+        "value": "8 000 000 francs",
+        "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12 du PDF Architectes de Casablanca"
+      },
+      {
+        "label": "Logements",
+        "value": "une soixantaine, selon la fiche Mutual Heritage 30",
+        "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
+      },
+      {
+        "label": "Du dessin à l’achèvement",
+        "value": "1926 à 1928",
+        "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926 ; Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "title": "« Façade sur rond-point »",
+      "content": "Élévation signée par Greslin, juin 1926, lot D, dessin n° 9, propriété de la société IMCAMA.",
+      "where": "Reproduction diffusée par la collection Adil Imad ; original non localisé"
+    },
+    {
+      "title": "Plans des étages",
+      "content": "Plans de 1928, côté rond-point et côté aile.",
+      "where": "Cohen et Eleb, Casablanca, 1998, p. 127 selon Wikipédia"
+    },
+    {
+      "title": "Autres dessins du lot",
+      "content": "Au moins neuf dessins numérotés.",
+      "where": "Non localisés ; permis aux archives de la commune de Casablanca"
+    }
+  ],
+  "life": [
+    {
+      "date": "1938",
+      "text": "Les appartements offrent un confort rare : réfrigération, ascenseurs, buanderie.",
+      "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca"
+    },
+    {
+      "date": "1946-1949",
+      "text": "Le quartier se construit autour : maisons préfabriquées en 1946, tour de l’Abeille en 1949.",
+      "note": "photographies datées, collection Adil Imad"
+    },
+    {
+      "date": "2017",
+      "text": "L’Economiste désigne le bâtiment sous le nom d’« immeuble Sony ».",
+      "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
+    }
+  ],
+  "today": [
+    {
+      "text": "L’immeuble donne sur la place Saint-Exupéry et la ligne de tramway, avec des panneaux publicitaires au pied.",
+      "note": "photographies de 2012 et 2019, Wikimedia Commons ; blog savecasablanca, janvier 2014"
+    },
+    {
+      "text": "Le hall est privé : la façade se regarde depuis la place.",
+      "note": "recherche du 26 décembre 2026"
+    }
+  ],
+  "memories": [],
+  "open_questions": [
+    "Qui dirigeait la société IMCAMA, et son sigle signifie-t-il « société immobilière de Casablanca et Maroc », comme le dit la légende d’une photographie publiée en ligne ?",
+    "Quelle entreprise et quel ingénieur ont bâti l’immeuble ?",
+    "Où se trouvent le permis et les autres dessins du lot D ?",
+    "Combien l’immeuble compte-t-il de niveaux d’après les plans ?",
+    "Le Bulletin officiel de 2005 confirme-t-il l’inscription ?",
+    "Le surnom « immeuble Sony » vient-il d’un panneau publicitaire posé sur le toit, et de quand à quand ce panneau est-il resté ?"
+  ],
+  "archives": [
+    {
+      "holder": "Commune de Casablanca",
+      "items": [
+        "Permis de construire et plans"
+      ]
+    },
+    {
+      "holder": "Archives du Maroc, Rabat",
+      "items": [
+        "Dossiers du Protectorat"
+      ]
+    },
+    {
+      "holder": "Gallica (BnF)",
+      "items": [
+        "Le Petit Marocain, 20 mars 1940",
+        "Les Chantiers nord-africains",
+        "La Vigie marocaine, 28 octobre 1946"
+      ]
+    },
+    {
+      "holder": "Fondation Banque Populaire",
+      "items": [
+        "Fonds Flandrin, vues anciennes"
+      ]
+    },
+    {
+      "holder": "Casamémoire",
+      "items": [
+        "Dossier de l’immeuble"
+      ]
+    }
+  ],
+  "bibliography": {
+    "presse": [
+      {
+        "t": "*L’Economiste*, « AXA restaure son patrimoine Art déco », 2017",
+        "u": "https://www.leconomiste.com/article/1012624-axa-restaure-son-patrimoine-art-deco"
+      },
+      {
+        "t": "Blog savecasablanca, affichage public et bâtiment inscrit, 2014",
+        "u": "https://savecasablanca.blogspot.com/2014/01/affichage-public-excessif-et-batiment.html"
+      }
+    ],
+    "livres": [
+      {
+        "t": "Édouard Sarrat, *Le Maroc en 1938*, Casablanca, 1938",
+        "u": "https://www.entreprises-coloniales.fr/afrique-du-nord/Architectes_de_Casablanca.pdf"
+      },
+      {
+        "t": "Jean-Louis Cohen et Monique Eleb, *Casablanca. Mythes et figures d’une aventure urbaine*, Hazan, 1998"
+      },
+      {
+        "t": "*Guide des architectures du XXe siècle de Casablanca*, Casamémoire, 2011, p. 61"
+      }
+    ],
+    "web": [
+      {
+        "t": "Mutual Heritage, université de Tours, fiche 30, Immeuble IMCAMA (copie de la Wayback Machine du 20 mai 2017)",
+        "u": "https://web.archive.org/web/20170520191950/http://mutualheritage-casablanca.univ-tours.fr:80/items/show/30"
+      },
+      {
+        "t": "Blog Papyrandonneur, l’immeuble IMCAMA, 2018",
+        "u": "https://papyrandonneur.wordpress.com/2018/01/07/l-immeuble-imcama-a-casablanca-construit-en-1928/"
+      },
+      {
+        "t": "Blog Papyrandonneur, l’immeuble IMCAMA (suite), 2018",
+        "u": "https://papyrandonneur.wordpress.com/2018/01/09/immeuble-imcama-de-casablanca-construit-en-1928-suite/"
+      },
+      {
+        "t": "CEACAP, billet 147",
+        "u": "https://www.ceacap.org/billet-n147-architecture-moderne-en-algerie-5-larchitecture-apres-lindependance/"
+      },
+      {
+        "t": "Casamémoire, architectes emblématiques",
+        "u": "https://casamemoire.org/architectes-emblematiques/"
+      },
+      {
+        "t": "Wikimedia Commons, catégorie IMCAMA Building",
+        "u": "https://commons.wikimedia.org/wiki/Category:IMCAMA_Building"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "imcama-01-dessin-facade-1926.jpg",
+      "caption": "Élévation « Façade sur rond-point », propriété de la société IMCAMA, boulevard de Lorraine et rue de Commercy, lot D, dessin n° 9, signée, Casablanca, juin 1926.",
+      "credit": "Albert Greslin, collection Adil Imad",
+      "date": "juin 1926, daté sur le dessin",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-02-photo-facade-petite.jpg",
+      "caption": "Façade sur le rond-point, immeuble achevé.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue, après 1928",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-03-flandrin-1929.jpg",
+      "caption": "L’immeuble sur le rond-point Lyautey, automobiles (colorisé).",
+      "credit": "Flandrin, collection Adil Imad",
+      "date": "1929 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-04-parc-lyautey-carte.jpg",
+      "caption": "« Immeubles au parc Lyautey, Casablanca » (carte colorisée).",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-05-facade-ancienne.jpg",
+      "caption": "La façade courbe et les deux dômes (tirage ancien).",
+      "credit": "auteur inconnu",
+      "date": "date inconnue, après 1928",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-06-allee-parc.jpg",
+      "caption": "L’allée du parc menant à l’immeuble au fond (colorisé).",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-07-aerien-annees30.jpg",
+      "caption": "L’immeuble vu des toits, avec une tour plus récente derrière.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-08-angle-commercy-neiger.jpg",
+      "caption": "L’angle arrière, rue d’Agadir.",
+      "credit": "Emmanuel Neiger",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-09-voisin-1949.jpg",
+      "caption": "La tour voisine de l’Abeille en chantier ; à droite, la coupole de l’IMCAMA.",
+      "credit": "auteur inconnu",
+      "date": "février 1949 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-10-abeille-imcama.jpg",
+      "caption": "La tour de l’Abeille et, à droite, l’angle de l’IMCAMA.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-11-aerien-flandrin-1949.jpg",
+      "caption": "Vue aérienne : IMCAMA et l’immeuble voisin, rond-point.",
+      "credit": "Flandrin, collection Adil Imad",
+      "date": "vers 1949",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-12-prefabriques-1946.jpg",
+      "caption": "Maisons préfabriquées sur le terrain voisin, l’angle de l’IMCAMA à droite.",
+      "credit": "auteur inconnu",
+      "date": "octobre 1946 (date de la légende de la photographie)",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-13-hall-escaliers.jpg",
+      "caption": "Hall d’entrée : double volée, rampes en fer forgé, boîtes aux lettres, porte centrale (photo d’ouvrage).",
+      "credit": "auteur inconnu, reproduit par le blog Papyrandonneur",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-14-plan-etage-rondpoint.jpg",
+      "caption": "Plan d’étage côté rond-point, reproduit de Cohen et Eleb.",
+      "credit": "Albert Greslin, reproduit dans Cohen et Eleb",
+      "date": "plan de 1928 selon la légende de Cohen et Eleb",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-15-plan-etage-aile.jpg",
+      "caption": "Plan d’étage d’une aile, escalier polygonal et galerie couverte, reproduit de Cohen et Eleb.",
+      "credit": "Albert Greslin, reproduit dans Cohen et Eleb",
+      "date": "plan de 1928",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-16-portrait-greslin.jpg",
+      "caption": "Portrait et notice « M. Greslin Albert, architecte S.A.M. ».",
+      "credit": "auteur inconnu",
+      "date": "date inconnue",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-17-notice-epoque.jpg",
+      "caption": "Photographie et notice d’époque sur l’immeuble de l’IMCAMA.",
+      "credit": "auteur inconnu",
+      "date": "date inconnue, avant 1940",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-18-facade-2008-blog.jpg",
+      "caption": "La façade sur le rond-point, état récent.",
+      "credit": "Papyrandonneur",
+      "date": "publié en 2018",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-19-detail-loggia.jpg",
+      "caption": "Détail : loggia à arcs sur colonnettes et frise en relief sous la corniche.",
+      "credit": "Papyrandonneur",
+      "date": "publié en 2018",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-20-detail-baie.jpg",
+      "caption": "Détail : baie cintrée, décor en relief et garde-corps.",
+      "credit": "Papyrandonneur",
+      "date": "publié en 2018",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-21-angle-arriere.jpg",
+      "caption": "Angle arrière à tourelle et coupole.",
+      "credit": "Papyrandonneur",
+      "date": "publié en 2018",
+      "rights": "à obtenir",
+      "public": false
+    },
+    {
+      "file": "imcama-22-commons-01.jpg",
+      "caption": "Façade depuis le carrefour.",
+      "credit": "إيان, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "2 février 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "imcama-23-commons-02.jpg",
+      "caption": "Travée centrale et porte d’entrée.",
+      "credit": "إيان, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "16 février 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "imcama-24-commons-03.jpg",
+      "caption": "La façade courbe.",
+      "credit": "إيان, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "16 février 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "imcama-25-commons-porte.jpg",
+      "caption": "La porte d’entrée : marquise, colonnettes, ferronnerie.",
+      "credit": "C. Messier, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "14 juillet 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "imcama-26-commons-rondpoint.jpg",
+      "caption": "L’immeuble sur la place Saint-Exupéry.",
+      "credit": "C. Messier, Wikimedia Commons, CC BY-SA 4.0",
+      "date": "14 juillet 2019",
+      "rights": "CC BY-SA 4.0",
+      "public": true
+    },
+    {
+      "file": "imcama-27-commons-coupole.jpg",
+      "caption": "Tourelle et coupole en zellige.",
+      "credit": "Mustapha Ennaimi, Wikimedia Commons, CC BY 2.0",
+      "date": "25 octobre 2008",
+      "rights": "CC BY 2.0",
+      "public": true
+    },
+    {
+      "file": "imcama-28-commons-2012.jpg",
+      "caption": "Vue d’ensemble en 2012.",
+      "credit": "Mustapha Ennaimi, Wikimedia Commons, CC BY 2.0",
+      "date": "3 juin 2012",
+      "rights": "CC BY 2.0",
+      "public": true
+    },
+    {
+      "file": "imcama-29-sarrat-escalier-marbre.jpg",
+      "caption": "Cage d’escalier revêtue de marbre et ferronnerie de la porte d’ascenseur.",
+      "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
+      "date": "au plus tard 1938",
+      "rights": "à obtenir",
+      "public": false
     }
   ]
 }

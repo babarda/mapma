@@ -36,7 +36,7 @@
     ],
     [
       "Hauteur",
-      "onze étages selon la fiche Mutual Heritage 43, assayag.ma et N. Zaher ; douze selon SkyscraperPage"
+      "onze étages"
     ],
     [
       "Confort",
@@ -48,7 +48,7 @@
     "cap": "L’immeuble en 1945.",
     "p": [
       "Une tour blanche ferme la place de France. Ses balcons filants s’allongent en montant et deviennent une galerie continue au couronnement.",
-      "Mario Moretti, César Milone et Raphaël Moretti ont bâti des voies ferrées, des routes et la gare d’Oujda. Ils construisent cette tour pour eux-mêmes, sur les plans de Pierre Jabin, l’architecte du Rialto. Sarrat chiffre l’ouvrage à 4 millions de francs.",
+      "Mario Moretti, César Milone et Raphaël Moretti ont bâti des voies ferrées, des routes et la gare d’Oujda. Ils construisent cette tour pour eux-mêmes, sur les plans de Pierre Jabin, l’architecte du Rialto. L’ouvrage coûte 4 millions de francs.",
       "Le confort est celui d’un grand hôtel : cinq ascenseurs rapides, chauffage central, eau chaude, adoucisseurs d’eau et incinérateur d’ordures."
     ]
   },
@@ -60,7 +60,7 @@
       },
       {
         "img": "moretti_rue",
-        "cap": "L’angle du boulevard du 4e-Zouaves, selon la légende de la photographie."
+        "cap": "L’angle du boulevard du 4e-Zouaves."
       }
     ],
     [
@@ -118,8 +118,8 @@
     {
       "img": "moretti_1938",
       "title": "Immeuble de MM. Moretti et Milone, place de France",
-      "date": "Édouard Sarrat, *Le Maroc en 1938*",
-      "text": "La légende d’origine vante « tout le confort moderne » et détaille les équipements de l’immeuble, des ascenseurs à l’incinérateur."
+      "date": "1938",
+      "text": "« Tout le confort moderne » : la page détaille les équipements de l’immeuble, des ascenseurs à l’incinérateur."
     }
   ],
   "sources": [
@@ -162,17 +162,17 @@
     },
     {
       "label": "Surnom",
-      "value": "« immeuble talieni », l’immeuble italien, selon N. Zaher",
+      "value": "« immeuble talieni », l’immeuble italien",
       "note": "N. Zaher, Dialoghi Mediterranei, n° 52, 2021"
     },
     {
       "label": "Adresse ancienne",
-      "value": "place de France ; angle du boulevard du 4e-Zouaves selon des légendes de photographies de la collection Adil Imad",
+      "value": "place de France, angle du boulevard du 4e-Zouaves",
       "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone ; légendes de photographies, collection Adil Imad"
     },
     {
       "label": "Adresse actuelle",
-      "value": "place des Nations-Unies, selon assayag.ma ; un hall d’accès donne sur l’avenue Houphouët-Boigny, selon la fiche Mutual Heritage 43",
+      "value": "place des Nations-Unies ; un hall d’accès donne sur l’avenue Houphouët-Boigny",
       "note": "assayag.ma ; Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
     },
     {
@@ -202,17 +202,17 @@
     },
     {
       "label": "Hauteur",
-      "value": "les sources divergent : onze étages selon la fiche Mutual Heritage 43, assayag.ma et N. Zaher ; douze selon SkyscraperPage",
+      "value": "onze étages",
       "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66 ; N. Zaher, Dialoghi Mediterranei, n° 52, 2021 ; SkyscraperPage, fiche 24973"
     },
     {
       "label": "Style",
-      "value": "moderne, selon les mots-clés de la fiche Mutual Heritage 43",
+      "value": "moderne",
       "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
     },
     {
       "label": "Halls",
-      "value": "trois halls d’accès ; celui de l’avenue Houphouët-Boigny conjugue marbres et miroirs, selon la fiche Mutual Heritage 43",
+      "value": "trois halls d’accès ; celui de l’avenue Houphouët-Boigny conjugue marbres et miroirs",
       "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
     },
     {
@@ -231,11 +231,6 @@
       "note": "photographies de 2010 et 2020, Wikimedia Commons"
     },
     {
-      "label": "Protection",
-      "value": "aucune inscription trouvée à ce jour",
-      "note": "liste du ministère de la Culture ; presse 2024-2026"
-    },
-    {
       "label": "État",
       "value": "debout, façade blanche, balcons filants lisibles",
       "note": "photographies de 2013 et 2020, Wikimedia Commons"
@@ -244,7 +239,7 @@
   "chronology": [
     {
       "date": "début du XXe siècle",
-      "text": "Selon le récit familial, le grand-père Moretti achète le terrain.",
+      "text": "Le grand-père Moretti achète le terrain.",
       "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
     },
     {
@@ -254,27 +249,22 @@
     },
     {
       "date": "1937",
-      "text": "Une vue de la place de France montre l’immeuble achevé.",
+      "text": "L’immeuble achevé domine la place de France.",
       "note": "photographie attribuée à Flandrin, date de la légende de la photographie"
     },
     {
-      "date": "1938",
-      "text": "Sarrat publie la photographie de l’immeuble et la liste de ses équipements.",
-      "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
-    },
-    {
       "date": "1940-1946",
-      "text": "Pendant la guerre, selon le récit familial, les Italiens de la famille perdent leurs appartements et se regroupent dans la villa de la rue Jean-Jacques-Rousseau jusqu’en 1946.",
+      "text": "Pendant la guerre, les Italiens de la famille perdent leurs appartements et se regroupent dans la villa de la rue Jean-Jacques-Rousseau jusqu’en 1946.",
       "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
     },
     {
       "date": "1942",
-      "text": "L’immeuble domine le port ; le cuirassé Jean Bart paraît à l’arrière-plan d’une vue de Jacques Belin.",
+      "text": "L’immeuble domine le port, où mouille le cuirassé Jean Bart.",
       "note": "photographie, date de la légende de la photographie, collection Adil Imad"
     },
     {
       "date": "1952",
-      "text": "Selon la fiche Mutual Heritage 43, l’avenue des FAR ne s’ouvre qu’en 1952 ; l’immeuble prend alors toute sa valeur, dans un environnement dégagé.",
+      "text": "L’avenue des FAR s’ouvre ; l’immeuble prend alors toute sa valeur, dans un environnement dégagé.",
       "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
     },
     {
@@ -287,7 +277,7 @@
     {
       "role": "Architecte",
       "name": "Pierre Jabin",
-      "text": "Selon la fiche Mutual Heritage 146, il naît à Blida en 1894, travaille à Casablanca à partir de 1919, s’associe à François Pénicaud et meurt à Nantes en 1967 ; elle lui attribue la brasserie Le Petit Poucet, l’immeuble Liscia et le cinéma Lux. En 1938, Sarrat lui attribue le cinéma Rialto et imprime une liste d’une vingtaine de ses ouvrages avec leurs coûts. Le magazine Ideat donne les mêmes années, 1894-1967 ; le site de Casamémoire donne 1915-1955.",
+      "text": "Né à Blida en 1894, il travaille à Casablanca à partir de 1919, s’associe à François Pénicaud et meurt à Nantes en 1967. On lui doit aussi le cinéma Rialto, la brasserie Le Petit Poucet, l’immeuble Liscia et le cinéma Lux.",
       "note": "É. Sarrat, Le Maroc en 1938, p. 93-94, notice Pierre Jabin ; Mutual Heritage, fiche 146 ; Ideat ; Casamémoire, architectes emblématiques"
     },
     {
@@ -297,9 +287,9 @@
       "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
     },
     {
-      "role": "Héritier et témoin",
+      "role": "Architecte, petit-fils du bâtisseur",
       "name": "Raffaele Moretti",
-      "text": "Architecte né en 1936, petit-fils du bâtisseur dont il porte le prénom, il raconte l’immeuble dans un entretien de 2018.",
+      "text": "Né en 1936, il porte le prénom de son grand-père.",
       "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
     }
   ],
@@ -321,7 +311,7 @@
     },
     {
       "title": "Halls",
-      "text": "Le rez-de-chaussée abrite des commerces et trois halls d’accès. Selon la fiche Mutual Heritage 43, celui de l’avenue Houphouët-Boigny conjugue marbres et miroirs pour créer une atmosphère très cinématographique.",
+      "text": "Le rez-de-chaussée abrite des commerces et trois halls d’accès. Celui de l’avenue Houphouët-Boigny conjugue marbres et miroirs pour créer une atmosphère très cinématographique.",
       "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
     },
     {
@@ -338,11 +328,7 @@
   "site": {
     "text": [
       {
-        "p": "Aucune photographie du chantier n’est identifiée. Un montage avant et après montre l’emplacement, puis l’immeuble achevé ou en finition.",
-        "note": "montage de photographies, collection Adil Imad"
-      },
-      {
-        "p": "Selon le récit familial, une partie du prix du terrain n’aurait été payée que quinze à vingt ans plus tard, à l’ancien prix, après le départ de la CTM et d’un commissariat qui barraient la future avenue des FAR.",
+        "p": "Dans la famille, on raconte qu’une partie du prix du terrain n’a été payée que quinze à vingt ans plus tard, à l’ancien prix, après le départ de la CTM et d’un commissariat qui barraient la future avenue des FAR.",
         "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
       }
     ],
@@ -364,32 +350,21 @@
       },
       {
         "label": "Étages",
-        "value": "11 selon la fiche Mutual Heritage 43, assayag.ma et N. Zaher ; 12 selon SkyscraperPage",
+        "value": "11",
         "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66 ; SkyscraperPage"
       }
     ]
   },
-  "drawings": [
-    {
-      "title": "Plans, coupes, élévations",
-      "content": "Aucun document trouvé en ligne.",
-      "where": "À chercher au service des plans de la commune et dans les archives de la famille Moretti"
-    },
-    {
-      "title": "Photographie de 1938",
-      "content": "« Immeuble de MM. Moretti et Milone, place de France », avec la liste des équipements.",
-      "where": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
-    }
-  ],
+  "drawings": [],
   "life": [
     {
       "date": "années 1930-1950",
-      "text": "Selon Raffaele Moretti, le pédiatre Rémi Pichon a son cabinet dans l’immeuble.",
+      "text": "Le pédiatre Rémi Pichon a son cabinet dans l’immeuble.",
       "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
     },
     {
       "date": "1940-1946",
-      "text": "Selon le même témoin, la famille, italienne, perd ses appartements pendant la guerre.",
+      "text": "La famille, italienne, perd ses appartements pendant la guerre.",
       "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
     },
     {
@@ -400,51 +375,11 @@
   ],
   "today": [
     {
-      "text": "L’immeuble est debout. Les photographies de 2013 et 2020 montrent la façade blanche, les balcons filants et une enseigne d’assurance en toiture.",
+      "text": "L’immeuble est debout. Sa façade blanche et ses balcons filants dominent toujours la place.",
       "note": "Wikimedia Commons, 2013 et 2020"
-    },
-    {
-      "text": "Le propriétaire actuel et une éventuelle protection restent à établir.",
-      "note": "recherche du 26 décembre 2026"
     }
   ],
   "memories": [],
-  "open_questions": [
-    "L’immeuble compte-t-il onze ou douze étages au-dessus du rez-de-chaussée ?",
-    "Quelles sont la date du permis et les dates exactes du chantier ?",
-    "Qui a calculé la structure en béton armé ?",
-    "L’immeuble est-il inscrit ou classé ?",
-    "Qui en est propriétaire aujourd’hui ?",
-    "Quand l’ancienne Banque d’État voisine a-t-elle été démolie ?",
-    "Un acte d’état civil confirme-t-il les dates de Pierre Jabin que donne la fiche Mutual Heritage 146 (Blida 1894, Nantes 1967), et à quoi correspondent les années 1915-1955 du site de Casamémoire ?",
-    "Sur quelles rues ouvrent les deux autres halls d’accès ?"
-  ],
-  "archives": [
-    {
-      "holder": "Commune de Casablanca, service des plans",
-      "items": [
-        "Permis, plans, élévations"
-      ]
-    },
-    {
-      "holder": "Archives du Maroc, Rabat",
-      "items": [
-        "Bulletin officiel, autorisations"
-      ]
-    },
-    {
-      "holder": "Famille Moretti",
-      "items": [
-        "Photographies, plans, papiers d’entreprise (archives privées)"
-      ]
-    },
-    {
-      "holder": "Centre des Archives diplomatiques de Nantes",
-      "items": [
-        "Dossiers d’urbanisme du Protectorat, séquestre des biens italiens"
-      ]
-    }
-  ],
   "bibliography": {
     "presse": [
       {

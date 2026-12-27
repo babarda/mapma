@@ -4,7 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import "@/components/artdeco/art-deco.css";
 import Zoom from "@/components/artdeco/Zoom";
-import { Band, Note } from "@/components/artdeco/dossier";
+import { Band } from "@/components/artdeco/dossier";
 import { artDecoFonts } from "@/components/artdeco/fonts";
 import { Fig, Img, Rich } from "@/components/artdeco/parts";
 import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
@@ -91,13 +91,18 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
   const life = b.life ?? [];
   const today = b.today ?? [];
   const memories = b.memories ?? [];
-  const questions = b.open_questions ?? [];
-  const archives = b.archives ?? [];
   const bib = b.bibliography;
-  const bibAll = bib ? [...bib.presse, ...bib.livres, ...bib.web] : [];
-  const inBib = new Set([...bibAll.map((r) => r.t), ...bibAll.map((r) => r.u).filter(Boolean)]);
-  const otherSources = bib ? b.sources.filter((s) => !inBib.has(s.t) && !(s.u && inBib.has(s.u))) : b.sources;
-  const inventory = b.images ?? [];
+  // One list at the foot of the page: names of papers, books and sites never appear in the text itself.
+  const seen = new Set<string>();
+  const refs = [...(bib ? [...bib.presse, ...bib.livres, ...bib.web] : []), ...b.sources].filter((r) => {
+    if (seen.has(r.t) || (r.u && seen.has(r.u))) return false;
+    seen.add(r.t);
+    if (r.u) seen.add(r.u);
+    return true;
+  });
+  const freePhotos = [b.lead, ...figs].filter((f) => f.credit);
+  const linked = new Set(freePhotos.map((f) => f.credit!.who));
+  const wallCredits = [...new Set(wall.map((m) => m.credit))].filter((c) => ![...linked].some((w) => c.startsWith(w)));
   const years = chrono.map((c) => c.date.match(/\b(1[89]\d\d|20\d\d)\b/)?.[1]).filter(Boolean) as string[];
 
   const tabs: [string, string, boolean][] = [
@@ -112,8 +117,7 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
     ["regarder", t("look"), b.look.length > 0],
     ["documents", t("documents"), b.documents.length > 0],
     ["archives", t("archive"), photos.length > 0],
-    ["recherche", t("bibliography"), true],
-    ["inventaire", t("inventory"), inventory.length > 0],
+    ["sources", t("sources"), true],
   ];
 
   return (
@@ -191,7 +195,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                         <dt>{r.label}</dt>
                         <dd>
                           <Rich>{r.value}</Rich>
-                          <Note>{r.note}</Note>
                         </dd>
                       </div>
                     ))}
@@ -238,7 +241,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                       <b>{c.date}</b>
                       <p>
                         <Rich>{c.text}</Rich>
-                        <Note>{c.note}</Note>
                       </p>
                     </div>
                   ))}
@@ -257,7 +259,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                       <p>
                         <Rich>{p.text}</Rich>
                       </p>
-                      <Note>{p.note}</Note>
                     </div>
                   ))}
                 </div>
@@ -275,7 +276,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                         <p>
                           <Rich>{a.text}</Rich>
                         </p>
-                        <Note>{a.note}</Note>
                       </div>
                     </div>
                   ))}
@@ -291,7 +291,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                     {site.text.map((s) => (
                       <p key={s.p} className="ad-par">
                         <Rich>{s.p}</Rich>
-                        <Note>{s.note}</Note>
                       </p>
                     ))}
                     {site.figures.length > 0 && (
@@ -301,7 +300,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                             <dt>{f.label}</dt>
                             <dd>
                               <Rich>{f.value}</Rich>
-                              <Note>{f.note}</Note>
                             </dd>
                           </div>
                         ))}
@@ -312,30 +310,16 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                 {drawings.length > 0 && (
                   <div>
                     <h2 lang={locale}>{t("drawings")}</h2>
-                    <table className="ad-tbl">
-                      <thead>
-                        <tr lang={locale}>
-                          <th>{t("drawingCol")}</th>
-                          <th>{t("whereCol")}</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {drawings.map((d) => (
-                          <tr key={d.title + d.where}>
-                            <td>
-                              <b>
-                                <Rich>{d.title}</Rich>
-                              </b>
-                              <br />
-                              <Rich>{d.content}</Rich>
-                            </td>
-                            <td className="s">
-                              <Rich>{d.where}</Rich>
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
+                    <ul className="ad-dr">
+                      {drawings.map((d) => (
+                        <li key={d.title}>
+                          <b>
+                            <Rich>{d.title}</Rich>
+                          </b>
+                          <Rich>{d.content}</Rich>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 )}
               </section>
@@ -355,7 +339,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                         </a>
                         <figcaption>
                           <Rich>{m.caption}</Rich>
-                          <span className="ad-note">{m.credit}</span>
                         </figcaption>
                       </figure>
                     );
@@ -372,7 +355,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                     {life.map((l) => (
                       <p key={l.date + l.text} className="ad-par">
                         <b className="ad-date">{l.date}</b> <Rich>{l.text}</Rich>
-                        <Note>{l.note}</Note>
                       </p>
                     ))}
                   </div>
@@ -383,7 +365,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                     {today.map((x) => (
                       <p key={x.text} className="ad-par">
                         <Rich>{x.text}</Rich>
-                        <Note>{x.note}</Note>
                       </p>
                     ))}
                   </div>
@@ -472,109 +453,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
               </section>
             )}
 
-            <section className="ad-sec ad-three" id="recherche">
-              {questions.length > 0 && (
-                <div>
-                  <h2 lang={locale}>{t("questions")}</h2>
-                  <ol className="ad-list2 ad-qs">
-                    {questions.map((q) => (
-                      <li key={q}>
-                        <Rich>{q}</Rich>
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-              )}
-              {archives.length > 0 && (
-                <div>
-                  <h2 lang={locale}>{t("archives")}</h2>
-                  <ul className="ad-list2">
-                    {archives.map((a) => (
-                      <li key={a.holder}>
-                        <b>{a.holder}</b>
-                        {a.items.map((it) => (
-                          <span key={it}>
-                            <Rich>{it}</Rich>
-                          </span>
-                        ))}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-              <div>
-                <h2 lang={locale}>{bib ? t("bibliography") : t("sources")}</h2>
-                {bib &&
-                  (
-                    [
-                      ["press", bib.presse],
-                      ["books", bib.livres],
-                      ["web", bib.web],
-                    ] as const
-                  )
-                    .filter(([, l]) => l.length > 0)
-                    .map(([k, l]) => (
-                      <div key={k}>
-                        <h4 lang={locale}>{t(k)}</h4>
-                        <ul className="ad-src">
-                          {l.map((r) => (
-                            <li key={r.t}>
-                              <RefLink r={r} />
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    ))}
-                {otherSources.length > 0 && (
-                  <div>
-                    {bib && <h4 lang={locale}>{t("other")}</h4>}
-                    <ul className="ad-src">
-                      {otherSources.map((r) => (
-                        <li key={r.t}>
-                          <RefLink r={r} />
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            </section>
-
-            {inventory.length > 0 && (
-              <section className="ad-blk" id="inventaire">
-                <h2 lang={locale}>{t("inventory")}</h2>
-                <p className="ad-note ad-invnote" lang={locale} dir="auto">
-                  {t("inventoryNote")}
-                </p>
-                <div className="ad-scroll">
-                  <table className="ad-inv">
-                    <thead>
-                      <tr lang={locale}>
-                        <th className="n">{t("invNo")}</th>
-                        <th>{t("invContent")}</th>
-                        <th>{t("invDate")}</th>
-                        <th>{t("invCredit")}</th>
-                        <th>{t("invRights")}</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {inventory.map((m, n) => (
-                        <tr key={m.file}>
-                          <td>{n + 1}</td>
-                          <td>
-                            <Rich>{m.caption}</Rich>
-                          </td>
-                          <td>{m.date}</td>
-                          <td>{m.credit}</td>
-                          <td>{m.rights}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-            )}
-
             <div className="ad-more ad-share" lang={locale} dir="auto">
               <p>
                 {t("share")} <Link href="/contribute">{t("shareLink")}</Link>
@@ -591,6 +469,36 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                 <b>{next.name}</b>
               </Link>
             </nav>
+
+            <section className="ad-refs" id="sources">
+              <h2 lang={locale}>{t("sources")}</h2>
+              <ul>
+                {refs.map((r) => (
+                  <li key={r.t}>
+                    <RefLink r={r} />
+                  </li>
+                ))}
+              </ul>
+              {(freePhotos.length > 0 || wallCredits.length > 0 || !!b.photo_credits?.length) && (
+                <>
+                  <h2 lang={locale}>{t("photoCredits")}</h2>
+                  <ul>
+                    {b.photo_credits?.map((c) => (
+                      <li key={c}>{c}</li>
+                    ))}
+                    {freePhotos.map((f) => (
+                      <li key={f.img}>
+                        {plain(f.cap).replace(/\.$/, "")} : <a href={f.credit!.url}>{f.credit!.who}</a>,{" "}
+                        <a href={f.credit!.licenceUrl}>{f.credit!.licence}</a>
+                      </li>
+                    ))}
+                    {wallCredits.map((c) => (
+                      <li key={c}>{c}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </section>
           </article>
         </Zoom>
       </main>

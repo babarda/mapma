@@ -28,3 +28,5 @@ The block "Dans les archives de MAPMA" reads the photo archive by tag (`tags` in
 - Articles are in French. Only facts found in a document are published; a claim from a single comment is not.
 - `*title*` puts a film or book title in italics.
 - Colourised photos are shown in black and white. Free-licence photos carry their author and licence (`credit`).
+- No name of a newspaper, book, website or researcher in the visible text. Sources and photo credits (`sources`, `bibliography`, `photo_credits`) appear only in the small grey block at the bottom of the page.
+- No open question on a page: what is not known is left out.

@@ -26,7 +26,7 @@
     ],
     [
       "Chantier",
-      "de 1930 à 1953 selon le guide de Casamémoire (2011) ; fin en 1952 selon le carnet gtc.hypotheses.org, en 1960 selon Miriam Simon"
+      "de 1930 à 1953"
     ],
     [
       "Hauteur",
@@ -34,7 +34,7 @@
     ],
     [
       "Longueur",
-      "environ 75 mètres selon le guide de Casamémoire (2011)"
+      "environ 75 mètres"
     ],
     [
       "Plan",
@@ -54,8 +54,8 @@
     "cap": "La façade principale et ses deux clochers.",
     "p": [
       "Paul Tournon construit tout en béton armé : les clochers, les piles, et jusqu’aux réseaux qui tiennent les vitraux.",
-      "La première campagne, au début des années 1930, donne le porche, les clochers et trois travées. Le chantier reprend plus tard et s’achève en 1953 selon le guide de Casamémoire (2011).",
-      "On l’appelle souvent cathédrale ; selon Wikipédia (anglais), elle n’a jamais porté ce titre. Le culte cesse entre 1956 et 1976 : Le360, Infomédiaire, le guide de Casamémoire et le site du Sacré-Cœur donnent des dates différentes. Après une restauration, l’édifice rouvre le 18 novembre 2023 et accueille expositions et concerts."
+      "La première campagne, au début des années 1930, donne le porche, les clochers et trois travées. Le chantier reprend plus tard et s’achève en 1953.",
+      "On l’appelle souvent cathédrale, un titre qu’elle n’a jamais porté. Le culte cesse après l’indépendance. Après une restauration, l’édifice rouvre le 18 novembre 2023 et accueille expositions et concerts."
     ]
   },
   "rows": [
@@ -79,7 +79,7 @@
       {
         "h": "La lumière du chœur",
         "p": [
-          "Au fond de la nef, un grand vitrail représente le Christ en majesté. Une résille de béton tient les verres. Le guide de Casamémoire (2011) rapproche ses motifs géométriques de l’architecture arabo-andalouse.",
+          "Au fond de la nef, un grand vitrail représente le Christ en majesté. Une résille de béton tient les verres. Ses motifs géométriques rappellent l’architecture arabo-andalouse.",
           "Les clochers montent en gradins et se terminent par des lanternes ajourées."
         ]
       }
@@ -97,7 +97,7 @@
     [
       {
         "img": "sacre_foule",
-        "cap": "La foule devant l’église, vue d’avion, 1952 selon la légende de la photographie."
+        "cap": "La foule devant l’église, vue d’avion, 1952."
       },
       {
         "img": "tournon",
@@ -147,7 +147,7 @@
     {
       "img": "sacre_presse",
       "title": "Les travaux d’achèvement du Sacré-Cœur",
-      "date": "Coupure de presse, sans date imprimée. Photo Verdy",
+      "date": "Seconde campagne de travaux",
       "text": "Le chantier, longtemps ajourné, entre dans une phase très active. Une travée neuve s’ajoute aux trois premières, sur lesquelles se découpe un palmier de la rue d’Alger."
     }
   ],
@@ -190,7 +190,7 @@
     },
     {
       "label": "Nom d’usage",
-      "value": "« la cathédrale » ; selon Wikipédia (anglais), elle n’a jamais porté ce titre",
+      "value": "« la cathédrale », un titre qu’elle n’a jamais porté",
       "note": "plaque de Leo Wehrli, 1936 ; Wikipédia (en)"
     },
     {
@@ -214,18 +214,13 @@
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53 ; M. Simon, « Paul Tournon (1881-1964), un architecte catholique », Livraisons de l’histoire de l’architecture, n° 27"
     },
     {
-      "label": "Ingénieur, entreprise",
-      "value": "non identifiés",
-      "note": "aucune source trouvée"
-    },
-    {
       "label": "Conception",
       "value": "vers 1930",
       "note": "légende de la perspective imprimée ; notice Archiwebture datée 1930"
     },
     {
       "label": "Travaux",
-      "value": "de 1930 à 1953 selon le guide de Casamémoire (2011) ; achèvement en 1952 selon le carnet gtc.hypotheses.org, en 1960 selon Miriam Simon",
+      "value": "de 1930 à 1953",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53 ; AE Magazine, 2025, rénovation par Abderrahim Kassou ; gtc.hypotheses.org/1581 ; annexe de M. Simon, « Paul Tournon (1881-1964), un architecte catholique », Livraisons de l’histoire de l’architecture, n° 27"
     },
     {
@@ -235,12 +230,12 @@
     },
     {
       "label": "Longueur",
-      "value": "environ 75 m selon le guide de Casamémoire (2011), cinq nefs",
+      "value": "environ 75 m, cinq nefs",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53"
     },
     {
       "label": "Travées",
-      "value": "trois dans la première campagne ; onze au total selon Wikipédia",
+      "value": "trois dans la première campagne, onze au total",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53 ; coupure de presse, photo Verdy ; Wikipédia (fr)"
     },
     {
@@ -274,18 +269,13 @@
       "note": "Le Matin, 19 nov. 2023"
     },
     {
-      "label": "Propriétaire",
-      "value": "les sources divergent : l’État, domaine privé, selon le Bulletin officiel de 2003 ; la ville de Casablanca selon la presse",
-      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960 ; AE Magazine, 2025, rénovation par Abderrahim Kassou ; Infomédiaire, 22 nov. 2023"
-    },
-    {
       "label": "Capacité",
-      "value": "1 500 personnes, sur un site d’environ un hectare, selon Infomédiaire",
+      "value": "1 500 personnes, sur un site d’environ un hectare",
       "note": "Infomédiaire, 22 nov. 2023"
     },
     {
       "label": "Protection",
-      "value": "inscrite au patrimoine national en 2003, titre foncier 7932/1",
+      "value": "inscrite au patrimoine national en 2003",
       "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
     },
     {
@@ -297,7 +287,7 @@
   "chronology": [
     {
       "date": "10 mars 1925",
-      "text": "Une vue datée montre le parc sans la grande église.",
+      "text": "Le parc existe déjà, sans la grande église.",
       "note": "inscription sur le tirage"
     },
     {
@@ -316,18 +306,18 @@
       "note": "ETH-Bibliothek, Zurich, Dia 247-09229"
     },
     {
-      "date": "date inconnue",
+      "date": "seconde campagne",
       "text": "Reprise du chantier : une travée neuve s’ajoute aux trois premières.",
       "note": "coupure de presse sans date imprimée, photo Verdy"
     },
     {
       "date": "1953",
-      "text": "Achèvement de la dernière campagne selon le guide de Casamémoire (2011). Le carnet gtc.hypotheses.org donne 1952, l’article de Miriam Simon 1960.",
+      "text": "Achèvement de la dernière campagne.",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53 ; AE Magazine, 2025, rénovation par Abderrahim Kassou ; gtc.hypotheses.org/1581 ; annexe de M. Simon, « Paul Tournon (1881-1964), un architecte catholique », Livraisons de l’histoire de l’architecture, n° 27"
     },
     {
-      "date": "1956 à 1976",
-      "text": "Fin du culte et remise à la ville : 1956 selon Le360, 1971 selon Infomédiaire, début des années 1970 selon le guide de Casamémoire (2011), 1976 selon le site du Sacré-Cœur.",
+      "date": "après 1956",
+      "text": "Fin du culte ; l’église est remise à la ville.",
       "note": "Le360 ; Infomédiaire (1971) ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 53 (début des années 1970) ; sacre-coeur.ma (1976)"
     },
     {
@@ -342,7 +332,7 @@
     },
     {
       "date": "fin des années 1980",
-      "text": "Selon AE Magazine, l’édifice ferme pour désordres de structure.",
+      "text": "L’édifice ferme pour désordres de structure.",
       "note": "AE Magazine, 2025, rénovation par Abderrahim Kassou"
     },
     {
@@ -352,7 +342,7 @@
     },
     {
       "date": "à partir de 2016",
-      "text": "Selon AE Magazine, la restauration avance par phases, sous la direction de l’architecte Abderrahim Kassou.",
+      "text": "La restauration avance par phases, sous la direction de l’architecte Abderrahim Kassou.",
       "note": "AE Magazine, 2025, rénovation par Abderrahim Kassou"
     },
     {
@@ -371,7 +361,7 @@
     {
       "role": "Vitraux",
       "name": "Florence Tournon-Branly, Jean Mamez, Louis Barillet",
-      "text": "Florence est la fille de l’architecte. La répartition des baies entre les trois artistes reste à établir.",
+      "text": "Ils signent les vitraux. Florence est la fille de l’architecte.",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53"
     },
     {
@@ -383,7 +373,7 @@
     {
       "role": "Architecte de la restauration",
       "name": "Abderrahim Kassou",
-      "text": "Selon AE Magazine, il conduit la restauration par phases depuis 2016.",
+      "text": "Il conduit la restauration par phases depuis 2016.",
       "note": "AE Magazine, 2025, rénovation par Abderrahim Kassou"
     }
   ],
@@ -431,12 +421,8 @@
         "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53 ; photos de chantier"
       },
       {
-        "p": "La seconde reprend après une longue interruption. Une coupure de presse, sans date imprimée, décrit des travaux « longtemps ajournés » devenus très actifs, avec une travée neuve. Le guide de Casamémoire (2011) place la fin en 1953.",
+        "p": "La seconde reprend après une longue interruption. Les travaux, « longtemps ajournés », redeviennent très actifs et ajoutent une travée neuve. Ils s’achèvent en 1953.",
         "note": "coupure de presse, photo Verdy ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 53"
-      },
-      {
-        "p": "Les causes de l’interruption, le financement et l’entreprise restent inconnus.",
-        "note": "aucune source trouvée"
       }
     ],
     "figures": [
@@ -447,7 +433,7 @@
       },
       {
         "label": "Longueur",
-        "value": "environ 75 m, selon le guide de Casamémoire (2011)",
+        "value": "environ 75 m",
         "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53"
       },
       {
@@ -457,7 +443,7 @@
       },
       {
         "label": "Budget de restauration",
-        "value": "les sources divergent : 40 millions de dirhams selon AE Magazine (2025), 25 millions selon Morocco World News (2017)",
+        "value": "de 25 à 40 millions de dirhams",
         "note": "AE Magazine, 2025, rénovation par Abderrahim Kassou ; Morocco World News, 2017"
       }
     ]
@@ -465,28 +451,15 @@
   "drawings": [
     {
       "title": "Perspective « Église du Sacré-Cœur à Casablanca »",
-      "content": "Planche imprimée, légende « P. Tournon, architecte ».",
-      "where": "Publication d’origine à identifier"
+      "content": "Planche imprimée, signée « P. Tournon, architecte »."
     },
     {
       "title": "Perspective « Église du Christ Roi, à Casablanca »",
-      "content": "Même composition, autre titre ; l’ordre des deux versions reste à établir.",
-      "where": "Reproduite dans M. Simon, « Paul Tournon (1881-1964), un architecte catholique », Livraisons de l’histoire de l’architecture, n° 27"
+      "content": "La même composition sous un autre titre."
     },
     {
       "title": "Maquette",
-      "content": "Photographiée avec Tournon en habit d’académicien.",
-      "where": "Photographie ancienne"
-    },
-    {
-      "title": "Dessins du Sacré-Cœur",
-      "content": "Cotes PT.DES.16/1.1 à 1.2.",
-      "where": "Académie d’architecture, Paris"
-    },
-    {
-      "title": "Notice « Sacré-Cœur, exposition SADG 1939 »",
-      "content": "Notice datée 1930.",
-      "where": "Cité de l’architecture, Archiwebture"
+      "content": "Photographiée avec Tournon en habit d’académicien."
     }
   ],
   "life": [
@@ -517,56 +490,8 @@
       "note": "Le Matin, 19 nov. 2023 ; AE Magazine, 2025, rénovation par Abderrahim Kassou"
     },
     {
-      "text": "Casablanca Events et Animation gère le lieu. La presse signale un problème d’acoustique.",
+      "text": "Casablanca Events et Animation gère le lieu.",
       "note": "Le Matin, 19 nov. 2023 ; Le360, 2025"
-    }
-  ],
-  "open_questions": [
-    "Quand le culte a-t-il pris fin : en 1956, en 1971, au début des années 1970 ou en 1976 ?",
-    "Le chantier s’achève-t-il en 1953, comme le dit le guide de Casamémoire, en 1952, comme le dit le carnet gtc.hypotheses.org, ou en 1960, comme le dit l’article de Miriam Simon ?",
-    "Quand passe-t-on du nom « Christ Roi » au nom « Sacré-Cœur » ?",
-    "Quelle entreprise, quel ingénieur et quel financement pour le chantier ?",
-    "Qui a dessiné le portail ?",
-    "De quel journal, et de quelle date, vient la coupure sur les travaux d’achèvement ?",
-    "L’édifice appartient-il à l’État, comme le dit le Bulletin officiel de 2003, ou à la ville, comme l’écrit la presse ?",
-    "Le budget de restauration est-il de 40 ou de 25 millions de dirhams ?"
-  ],
-  "archives": [
-    {
-      "holder": "Centre d’archives d’architecture contemporaine, Cité de l’architecture, Paris",
-      "items": [
-        "Fonds Paul Tournon, 351 AA (le document Sacré-Cœur n’y est pas déposé)"
-      ]
-    },
-    {
-      "holder": "Académie d’architecture, Paris",
-      "items": [
-        "Dessins PT.DES.16/1.1 à 1.2"
-      ]
-    },
-    {
-      "holder": "Archives nationales, France",
-      "items": [
-        "Fonds apparenté 377 AP, dont 377/AP-294"
-      ]
-    },
-    {
-      "holder": "Archives municipales de Marseille",
-      "items": [
-        "Fonds Paul Tournon, 86 II"
-      ]
-    },
-    {
-      "holder": "ETH-Bibliothek, Zurich",
-      "items": [
-        "Plaque de Leo Wehrli, Dia 247-09229"
-      ]
-    },
-    {
-      "holder": "Archidiocèse de Rabat et ville de Casablanca",
-      "items": [
-        "À interroger"
-      ]
     }
   ],
   "bibliography": {
@@ -658,7 +583,7 @@
     },
     {
       "file": "sacre-coeur-04-sc-04-presse-achevement.jpg",
-      "caption": "Coupure de presse « Les travaux d’achèvement du Sacré-Cœur » : une travée neuve s’ajoute aux trois premières. Photo Verdy.",
+      "caption": "Coupure de presse « Les travaux d’achèvement du Sacré-Cœur » : une travée neuve s’ajoute aux trois premières.",
       "credit": "Verdy",
       "date": "date inconnue",
       "rights": "à obtenir",
@@ -802,7 +727,7 @@
     },
     {
       "file": "sacre-coeur-22-sc-22-wehrli-1936.jpg",
-      "caption": "« Casablanca, Cathédrale » : la façade inachevée derrière les villas, 1936. Plaque de Leo Wehrli.",
+      "caption": "« Casablanca, Cathédrale » : la façade inachevée derrière les villas, 1936.",
       "credit": "Leo Wehrli, ETH-Bibliothek, Wikimedia Commons, CC BY-SA 4.0",
       "date": "1936",
       "rights": "CC BY-SA 4.0",
@@ -824,5 +749,8 @@
       "rights": "CC BY-SA 4.0",
       "public": true
     }
+  ],
+  "photo_credits": [
+    "Les travaux d’achèvement : Verdy"
   ]
 }

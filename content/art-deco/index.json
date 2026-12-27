@@ -5,7 +5,7 @@
     { "slug": "imcama", "img": "imcama_dessin", "title": "La façade de l’IMCAMA", "date": "Dessin d’Albert Greslin, juin 1926" },
     { "slug": "vox", "img": "vox_affiche", "title": "Le Vox, « Métropole du spectacle »", "date": "Publicité, 1937" },
     { "slug": "sacre-coeur", "img": "tournon_dessin", "title": "L’église du Christ Roi", "date": "Dessin de Paul Tournon" },
-    { "slug": "rialto", "img": "courrier_1936", "title": "Le courrier des spectacles", "date": "La Vigie marocaine, avril 1936" },
-    { "slug": "rialto", "img": "rialto_presse", "title": "Les quatre ans du Rialto", "date": "Presse de Casablanca, 1934" }
+    { "slug": "rialto", "img": "courrier_1936", "title": "Le courrier des spectacles", "date": "Avril 1936" },
+    { "slug": "rialto", "img": "rialto_presse", "title": "Les quatre ans du Rialto", "date": "1934" }
   ]
 }

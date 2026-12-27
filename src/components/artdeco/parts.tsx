@@ -32,12 +32,6 @@ export function Fig({ f, eager, tall = 680 }: { f: Figure; eager?: boolean; tall
       </a>
       <figcaption>
         <Rich>{f.cap}</Rich>
-        {f.credit && (
-          <>
-            {" "}
-            Photo <a href={f.credit.url}>{f.credit.who}</a>, <a href={f.credit.licenceUrl}>{f.credit.licence}</a>.
-          </>
-        )}
       </figcaption>
     </figure>
   );

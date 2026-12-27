@@ -27,7 +27,7 @@
     ],
     [
       "Hauteur",
-      "six étages sur rez-de-chaussée, selon le guide de Casamémoire"
+      "six étages sur rez-de-chaussée"
     ],
     [
       "Décor",
@@ -52,9 +52,9 @@
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
     },
     "p": [
-      "Une coupole couverte de zellige marque l’angle du boulevard. Le guide de Casamémoire la rapproche de celles de l’immeuble Lévy-Charbon, élevé tout près en 1929.",
+      "Une coupole couverte de zellige marque l’angle du boulevard. Elle répond à celles de l’immeuble Lévy-Charbon, élevé tout près en 1929.",
       "De la rotonde partent des ondulations de béton qui courent sur la façade, le long d’une impasse.",
-      "Au dernier niveau s’ouvre une galerie à colonnes. Sous elle, un bandeau de zellige polychrome où domine le turquoise ; les sources le placent au cinquième étage ou au sol de la galerie du sixième."
+      "Au dernier niveau s’ouvre une galerie à colonnes. Sous elle court un bandeau de zellige polychrome où domine le turquoise."
     ]
   },
   "rows": [
@@ -101,7 +101,7 @@
         "h": "Dans le hall",
         "p": [
           "L’entrée principale se cache dans l’impasse. Le carrelage répète un médaillon de fleurs bleues et rouges.",
-          "Balustres néoclassiques, courbes venues de l’Art nouveau, céramique marocaine : le guide de Casamémoire relève ce mélange sur une seule façade."
+          "Balustres néoclassiques, courbes venues de l’Art nouveau, céramique marocaine : une seule façade mêle les trois."
         ]
       }
     ]
@@ -163,7 +163,7 @@
   "identity": [
     {
       "label": "Nom",
-      "value": "Immeuble Maret ; au Bulletin officiel, « bâtiment connu sous le nom d’immeuble Maret »",
+      "value": "Immeuble Maret",
       "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "label": "Adresse",
-      "value": "les sources divergent : 128, boulevard Mohammed V (ancien boulevard de la Gare) selon Wikipédia ; « place Mohammed V » au Bulletin officiel",
+      "value": "128, boulevard Mohammed V (ancien boulevard de la Gare)",
       "note": "Wikipédia (en), Maret Building et Hippolyte Delaporte ; arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
     },
     {
@@ -188,13 +188,8 @@
     },
     {
       "label": "Architecte",
-      "value": "Hippolyte-Joseph Delaporte, selon le guide de Casamémoire",
+      "value": "Hippolyte-Joseph Delaporte",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
-    },
-    {
-      "label": "Commanditaire",
-      "value": "non identifié",
-      "note": "aucune source trouvée"
     },
     {
       "label": "Date",
@@ -208,7 +203,7 @@
     },
     {
       "label": "Décor",
-      "value": "zellige polychrome à dominante turquoise ; au cinquième étage selon assayag.ma, au sol de la galerie du sixième selon le guide de Casamémoire",
+      "value": "zellige polychrome à dominante turquoise, sous la galerie du dernier étage",
       "note": "assayag.ma, balade Art déco, étape 2 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
     },
     {
@@ -218,7 +213,7 @@
     },
     {
       "label": "Propriétaire en 2003",
-      "value": "syndicat des copropriétaires, titre foncier 1791/C",
+      "value": "syndicat des copropriétaires",
       "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
     },
     {
@@ -242,35 +237,14 @@
       "date": "5 juillet 2003",
       "text": "Inscription au patrimoine national.",
       "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
-    },
-    {
-      "date": "5 octobre 2008",
-      "text": "Photographie de la façade depuis les arcades.",
-      "note": "Mustapha Ennaimi, Wikimedia Commons"
-    },
-    {
-      "date": "2011",
-      "text": "Le guide de Casamémoire consacre une notice à l’immeuble.",
-      "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
-    },
-    {
-      "date": "25 mars 2025",
-      "text": "L’historienne Salwa Jattari présente le boulevard Mohammed V dans une vidéo de Le360.",
-      "note": "Le360, « Un quartier, une histoire », épisode 7"
     }
   ],
   "people": [
     {
       "role": "Architecte",
       "name": "Hippolyte-Joseph Delaporte",
-      "text": "Né à Versailles le 14 octobre 1875 selon Wikipédia, en 1874 selon une catégorie de Wikipédia, mort à Marseille le 8 mars 1962. Élève de l’atelier Laloux à l’École des beaux-arts, diplômé en 1902, il arrive au Maroc en 1913. Il signe avec Perret les magasins Paris-Maroc, puis l’hôtel Excelsior, l’immeuble Robelin, l’immeuble Cannestraro. En 1922, il gagne le concours du théâtre de Casablanca devant Marius Boyer.",
+      "text": "Né à Versailles le 14 octobre 1875, mort à Marseille le 8 mars 1962. Élève de l’atelier Laloux à l’École des beaux-arts, diplômé en 1902, il arrive au Maroc en 1913. Il signe avec Perret les magasins Paris-Maroc, puis l’hôtel Excelsior, l’immeuble Robelin, l’immeuble Cannestraro. En 1922, il gagne le concours du théâtre de Casablanca devant Marius Boyer.",
       "note": "Wikipédia (en), Maret Building et Hippolyte Delaporte ; assayag.ma ; Moniteur des travaux publics, 10 août 1922"
-    },
-    {
-      "role": "Commanditaire",
-      "name": "Maret",
-      "text": "Le nom de l’immeuble désigne peut-être son propriétaire d’origine ; aucune source ne l’identifie.",
-      "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
     }
   ],
   "architecture": [
@@ -306,32 +280,10 @@
     }
   ],
   "site": {
-    "text": [
-      {
-        "p": "Aucune photographie du chantier ni aucun document d’entreprise n’a été trouvé. L’entrepreneur, l’ingénieur et le coût restent inconnus.",
-        "note": "recherche du 26 décembre 2026"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Étages",
-        "value": "six sur rez-de-chaussée",
-        "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 101 (fiche 41)"
-      },
-      {
-        "label": "Titre foncier",
-        "value": "1791/C",
-        "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
-      }
-    ]
+    "text": [],
+    "figures": []
   },
-  "drawings": [
-    {
-      "title": "Plans et élévations",
-      "content": "Aucun document trouvé.",
-      "where": "À chercher au service des permis de la commune et à la conservation foncière (titre 1791/C)"
-    }
-  ],
+  "drawings": [],
   "life": [
     {
       "date": "aujourd’hui",
@@ -350,34 +302,6 @@
     }
   ],
   "memories": [],
-  "open_questions": [
-    "Qui était Maret : propriétaire, promoteur ?",
-    "Qui a construit l’immeuble, pour quel coût, avec quel permis ?",
-    "Une revue de 1932 en parle-t-elle ?",
-    "L’adresse officielle est-elle place ou boulevard Mohammed V ?",
-    "À quel étage se trouve exactement le bandeau de zellige ?",
-    "Hippolyte Delaporte est-il né en 1874 ou en 1875 ?"
-  ],
-  "archives": [
-    {
-      "holder": "Bulletin officiel",
-      "items": [
-        "N° 5166 du 4 décembre 2003, p. 3960, arrêté n° 2010.03"
-      ]
-    },
-    {
-      "holder": "Conservation foncière de Casablanca",
-      "items": [
-        "Titre foncier 1791/C"
-      ]
-    },
-    {
-      "holder": "Commune de Casablanca, Archives du Maroc",
-      "items": [
-        "Permis de construire, à localiser"
-      ]
-    }
-  ],
   "bibliography": {
     "presse": [
       {

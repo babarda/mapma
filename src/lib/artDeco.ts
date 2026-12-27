@@ -67,11 +67,6 @@ export interface Site {
 export interface Drawing {
   title: string;
   content: string;
-  where: string;
-}
-export interface Archive {
-  holder: string;
-  items: string[];
 }
 export type Ref = { t: string; u?: string };
 export interface Bibliography {
@@ -114,10 +109,10 @@ export interface Building {
   life?: DatedRow[];
   today?: ({ text: string } & Sourced)[];
   memories?: string[];
-  open_questions?: string[];
-  archives?: Archive[];
   bibliography?: Bibliography;
   images?: ImageEntry[];
+  /** Photographers of pictures that carry no free licence, shown with the sources. */
+  photo_credits?: string[];
 }
 export interface ArtDecoIndex {
   intro: string;

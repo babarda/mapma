@@ -3,16 +3,6 @@ import type { DatedRow } from "@/lib/artDeco";
 
 // Parts of the reference dossier of a building (layout B, chosen 27 Dec 2026).
 
-/** Short source under a sourced line. */
-export function Note({ children }: { children?: string }) {
-  if (!children) return null;
-  return (
-    <span className="ad-note">
-      <Rich>{children}</Rich>
-    </span>
-  );
-}
-
 const yearOf = (d: string) => {
   const m = d.match(/\b(1[89]\d\d|20\d\d)\b/);
   return m ? Number(m[1]) : null;

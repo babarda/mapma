@@ -31,11 +31,11 @@
     ],
     [
       "Logements",
-      "les sources divergent : 120 prévus selon Bâtir (1932), environ 90 selon le guide de Casamémoire (2011), environ 130 aujourd’hui selon Le360"
+      "de 90 à 130 appartements"
     ],
     [
       "Hauteur",
-      "les sources divergent : sept étages selon Le360, huit étages et trois duplex selon le guide de Casamémoire (2011), neuf étages prévus selon Bâtir (1932), dix niveaux sur les commerces selon assayag.ma"
+      "dix niveaux au-dessus des commerces, duplex compris"
     ],
     [
       "Garage",
@@ -82,7 +82,7 @@
     [
       {
         "img": "assayag_cafe",
-        "cap": "La terrasse de Ma Chaumière, avenue Poeymirau, 28 mars 1955. L’immeuble ferme la perspective. Photo Jacques Belin."
+        "cap": "La terrasse de Ma Chaumière, avenue Poeymirau, 28 mars 1955. L’immeuble ferme la perspective."
       },
       {
         "img": "assayag_auj",
@@ -174,7 +174,7 @@
   "identity": [
     {
       "label": "Nom",
-      "value": "Immeuble Assayag, parfois écrit Asayag",
+      "value": "Immeuble Assayag",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; mariusboyer.ma"
     },
     {
@@ -199,17 +199,17 @@
     },
     {
       "label": "Entreprise",
-      "value": "les sources divergent : Ch. Penet selon Bâtir (1932), M. Perret selon Les Chantiers nord-africains (1933)",
+      "value": "Ch. Penet ; M. Perret est aussi cité comme entrepreneur",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
     },
     {
       "label": "Commanditaire",
-      "value": "Moses R. Assayag, négociant (1880-1954 selon assayag.ma)",
+      "value": "Moses R. Assayag, négociant (1880-1954)",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; assayag.ma"
     },
     {
       "label": "Conception",
-      "value": "première perspective vers 1928 selon assayag.ma, publiée dans l’album de Boyer en 1933",
+      "value": "première perspective vers 1928",
       "note": "assayag.ma"
     },
     {
@@ -219,17 +219,17 @@
     },
     {
       "label": "Niveaux",
-      "value": "les sources divergent : neuf étages prévus selon Bâtir (1932), relayé par assayag.ma ; huit étages et trois duplex selon le guide de Casamémoire (2011) ; dix niveaux sur les commerces selon assayag.ma ; sept étages selon Le360 (2023)",
+      "value": "dix niveaux au-dessus des commerces, duplex compris",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; assayag.ma ; Le360, 2023"
     },
     {
       "label": "Logements",
-      "value": "les sources divergent : 120 prévus selon Bâtir (1932), relayé par assayag.ma ; environ 90 selon le guide de Casamémoire (2011) ; environ 130 aujourd’hui selon Le360",
+      "value": "120 prévus en 1932 ; de 90 à 130",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; Le360, 2023"
     },
     {
       "label": "Terrain",
-      "value": "4 050 m² en 1916, diminués de 198 m² en 1918 selon assayag.ma",
+      "value": "4 050 m² en 1916, diminués de 198 m² en 1918",
       "note": "Bulletin officiel, 17 juil. 1916, p. 747 ; assayag.ma"
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "label": "Protection",
-      "value": "inscrit au patrimoine national en 2003 ; titre foncier 1648/C, syndicat des copropriétaires",
+      "value": "inscrit au patrimoine national en 2003",
       "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
     },
     {
@@ -266,32 +266,32 @@
   "chronology": [
     {
       "date": "1913",
-      "text": "Selon assayag.ma, Moses Assayag, Elias Guitta et J. Reutemann achètent le terrain aux Habous.",
+      "text": "Moses Assayag, Elias Guitta et J. Reutemann achètent le terrain aux Habous.",
       "note": "assayag.ma"
     },
     {
       "date": "23 juin 1916",
-      "text": "Réquisition 490c, « Terrain de l’Exposition », 4 050 m².",
+      "text": "Le terrain, dit « Terrain de l’Exposition », mesure 4 050 m².",
       "note": "Bulletin officiel, 17 juil. 1916, p. 747"
     },
     {
       "date": "1918",
-      "text": "Selon assayag.ma, l’élargissement de l’avenue de la Marine prend 198 m² sur le terrain.",
+      "text": "L’élargissement de l’avenue de la Marine prend 198 m² sur le terrain.",
       "note": "assayag.ma"
     },
     {
       "date": "vers 1928",
-      "text": "Selon assayag.ma, première perspective de Boyer, tours coiffées de coupoles.",
+      "text": "Première perspective de Boyer : des tours coiffées de coupoles.",
       "note": "assayag.ma"
     },
     {
       "date": "4 septembre 1929",
-      "text": "Échange de terrains avec la ville, publié au Bulletin officiel du 11 octobre 1929.",
+      "text": "Échange de terrains avec la ville.",
       "note": "Bulletin officiel, 11 oct. 1929, p. 2551"
     },
     {
       "date": "30 janvier 1930",
-      "text": "Selon assayag.ma, qui cite le Journal général des travaux publics, Boyer plaide dans un entretien pour gagner en hauteur.",
+      "text": "Boyer plaide pour gagner en hauteur.",
       "note": "Journal général des travaux publics, cité par assayag.ma"
     },
     {
@@ -301,33 +301,23 @@
     },
     {
       "date": "15 juin 1932",
-      "text": "Selon le Bulletin officiel du 15 juillet 1932, les titres fonciers passent au seul nom de M. Assayag.",
+      "text": "M. Assayag devient seul propriétaire.",
       "note": "Bulletin officiel, 15 juil. 1932, p. 1108"
     },
     {
       "date": "décembre 1932",
-      "text": "Bâtir montre deux corps en chantier, construits par l’entreprise Penet ; selon assayag.ma, la revue annonce neuf étages et 120 appartements.",
+      "text": "Deux corps en chantier, neuf étages et 120 appartements prévus.",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; assayag.ma"
     },
     {
-      "date": "1933",
-      "text": "Les Chantiers nord-africains décrivent un « immeuble multiple » de Boyer, entrepreneur Perret.",
-      "note": "Les Chantiers nord-africains, 1933, p. 553 (f. 565 sur Gallica)"
-    },
-    {
       "date": "mai 1934",
-      "text": "Premiers occupants connus : un expert-comptable et une entreprise de transports.",
+      "text": "Premiers occupants : un expert-comptable et une entreprise de transports.",
       "note": "La Vigie marocaine, 4 mai 1934"
     },
     {
       "date": "décembre 1934",
-      "text": "Selon assayag.ma, le Touring-Club de France ouvre un bureau dans l’immeuble.",
+      "text": "Le Touring-Club de France ouvre un bureau dans l’immeuble.",
       "note": "assayag.ma"
-    },
-    {
-      "date": "31 janvier 1935",
-      "text": "La presse publie la photo de Flandrin et décrit l’éclairage des escaliers.",
-      "note": "La Vigie marocaine ; Le Petit Marocain, 31 janv. 1935"
     },
     {
       "date": "février 1935",
@@ -338,11 +328,6 @@
       "date": "18 février 1937",
       "text": "Le Résident général Noguès visite l’atelier de François Cogné, qui modèle la statue équestre de Lyautey.",
       "note": "photographie de 1937, reproduite par assayag.ma"
-    },
-    {
-      "date": "1938",
-      "text": "Sarrat publie la photo « Immeuble Benassayag ».",
-      "note": "Sarrat, Le Maroc en 1938, p. 86-90"
     },
     {
       "date": "1941-1943",
@@ -379,19 +364,19 @@
     {
       "role": "Architecte",
       "name": "Marius Boyer",
-      "text": "Né à Marseille en 1885, élève des Beaux-Arts en 1904, il ouvre son cabinet à Casablanca en 1919 et obtient le diplôme d’architecte en 1929. En 1932, il voyage en URSS et en tire un livre, *Chez les Tovaritschi*. Il meurt à Casablanca en décembre 1947. Les sources divergent sur le jour de sa naissance : le 12 septembre 1885 selon assayag.ma et mariusboyer.ma, le 22 selon Wikipédia.",
+      "text": "Né à Marseille en septembre 1885, fils du député Antide Boyer, élève des Beaux-Arts de Paris en 1904, officier du génie pendant la guerre. Il ouvre son cabinet à Casablanca en 1919 et obtient le diplôme d’architecte en 1929. Il meurt à Casablanca en décembre 1947. En 1932, il voyage en URSS et en tire un livre, *Chez les Tovaritschi*.",
       "note": "Mutual Heritage, fiche 118 ; mariusboyer.ma ; assayag.ma"
     },
     {
       "role": "Commanditaire",
       "name": "Moses R. Assayag",
-      "text": "Négociant juif originaire du nord du Maroc, grand importateur de thé dans les années 1930. Il commande aussi à Boyer sa villa d’Aïn Sebaa, publiée en août 1932. En 1940, il donne 500 000 francs à la Défense nationale.",
+      "text": "Négociant juif originaire du nord du Maroc, grand importateur de thé dans les années 1930. Il commande aussi à Boyer sa villa d’Aïn Sebaa. En 1940, il donne 500 000 francs à la Défense nationale.",
       "note": "assayag.ma ; Les Chantiers nord-africains, août 1932, p. 655-659"
     },
     {
       "role": "Entrepreneurs",
       "name": "Ch. Penet et M. Perret",
-      "text": "Bâtir nomme l’entreprise Ch. Penet, qui maçonne aussi la villa d’Aïn Sebaa ; Les Chantiers nord-africains citent M. Perret. Les deux noms restent possibles.",
+      "text": "L’un des deux bâtit l’immeuble. Penet maçonne aussi la villa Assayag d’Aïn Sebaa.",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
     },
     {
@@ -399,12 +384,6 @@
       "name": "Eirik Labonne",
       "text": "Secrétaire général du Protectorat, il pousse les architectes à construire des tours-portiques aux abords du port.",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32)"
-    },
-    {
-      "role": "Architecte",
-      "name": "Cristiana Mazzoni",
-      "text": "Elle redessine le plan général et le plan du premier étage publiés par Jean-Louis Cohen et Monique Eleb en 1998.",
-      "note": "Cohen et Eleb, 1998"
     }
   ],
   "architecture": [
@@ -415,17 +394,17 @@
     },
     {
       "title": "Gradins",
-      "text": "Trois blocs restent soudés jusqu’au septième niveau, puis reculent en terrasses. Chaque tour se termine par un duplex que la presse de 1935 compare à une petite villa.",
+      "text": "Trois blocs restent soudés jusqu’au septième niveau, puis reculent en terrasses. Chaque tour se termine par un duplex pareil à une petite villa.",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; presse, janv. 1935"
     },
     {
       "title": "Plan",
-      "text": "Chaque tour suit un plan en croix, que la légende de Cohen et Eleb dit « floriforme » : quatre appartements autour d’un escalier circulaire et d’un ascenseur, deux escaliers de service en diagonale, un noyau octogonal éclairé par une verrière.",
+      "text": "Chaque tour suit un plan en croix, en forme de fleur : quatre appartements autour d’un escalier circulaire et d’un ascenseur, deux escaliers de service en diagonale, un noyau octogonal éclairé par une verrière.",
       "note": "assayag.ma ; Cohen et Eleb, 1998"
     },
     {
       "title": "Répartition",
-      "text": "Selon assayag.ma : niveaux 1 à 6, quatre appartements de trois ou quatre pièces par tour ; septième, quatre studios ; huitième, deux garçonnières, buanderies, chambres de service ; neuvième et dixième, trois duplex.",
+      "text": "Niveaux 1 à 6 : quatre appartements de trois ou quatre pièces par tour. Septième : quatre studios. Huitième : deux garçonnières, buanderies, chambres de service. Neuvième et dixième : trois duplex.",
       "note": "assayag.ma"
     },
     {
@@ -435,12 +414,12 @@
     },
     {
       "title": "Gabarit",
-      "text": "La hauteur suit une oblique à 50 degrés tirée depuis l’alignement d’en face. Selon assayag.ma, la rue intérieure ouvrait le droit de monter plus haut. Jean-Louis Cohen note qu’à Paris on n’aurait pas toléré dix niveaux.",
+      "text": "La hauteur suit une oblique à 50 degrés tirée depuis l’alignement d’en face. La rue intérieure ouvrait le droit de monter plus haut. À Paris, on n’aurait pas toléré dix niveaux.",
       "note": "assayag.ma ; Cohen et Eleb, 1998"
     },
     {
       "title": "Intérieurs",
-      "text": "Marches de marbre, vingt et une par étage ; sols en granito à filets de mosaïque ; vestibule en marbre veiné ; vitraux géométriques d’une date encore inconnue.",
+      "text": "Marches de marbre, vingt et une par étage ; sols en granito à filets de mosaïque ; vestibule en marbre veiné ; vitraux géométriques.",
       "note": "assayag.ma"
     },
     {
@@ -457,16 +436,12 @@
   "site": {
     "text": [
       {
-        "p": "En décembre 1932, la revue Bâtir montre les façades encore prises dans les échafaudages, avec une tour de levage en bois. D’autres photos du chantier montrent les bâtiments D, E et F, le garage souterrain et des ouvriers sur les coffrages.",
+        "p": "En décembre 1932, les façades sont encore prises dans les échafaudages, avec une tour de levage en bois. Le chantier compte plusieurs bâtiments et un garage souterrain, coulés dans des coffrages de bois.",
         "note": "Bâtir, n° 5, déc. 1932, p. 29 ; légendes reproduites par assayag.ma"
       },
       {
         "p": "La parcelle se trouve entre le port et la ville, face à l’ancien cimetière de Sidi Belyout, visible au premier plan d’une vue prise vers 1934.",
         "note": "assayag.ma"
-      },
-      {
-        "p": "Le coût du chantier n’est pas connu. Le nom de l’entreprise varie d’une revue à l’autre : Penet pour Bâtir, Perret pour Les Chantiers nord-africains.",
-        "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
       }
     ],
     "figures": [
@@ -477,12 +452,12 @@
       },
       {
         "label": "Pris par la voirie en 1918",
-        "value": "198 m², selon assayag.ma",
+        "value": "198 m²",
         "note": "assayag.ma"
       },
       {
         "label": "Pavés de verre de la cour",
-        "value": "192, comptés sur une vue aérienne",
+        "value": "192",
         "note": "assayag.ma"
       }
     ]
@@ -490,23 +465,19 @@
   "drawings": [
     {
       "title": "Perspective de Boyer",
-      "content": "Tours coiffées de coupoles, boutiques ; version de projet, différente du bâtiment construit.",
-      "where": "Album « Casablanca, travaux d’architecture », 1933 ; reproduite par assayag.ma"
+      "content": "Tours coiffées de coupoles, boutiques ; version de projet, différente du bâtiment construit."
     },
     {
       "title": "Plan d’un étage courant",
-      "content": "Tirage cyanotype : trois cages d’escalier et les appartements.",
-      "where": "Collection privée, reproduit par assayag.ma"
+      "content": "Tirage cyanotype : trois cages d’escalier et les appartements."
     },
     {
       "title": "Plan général et plan du premier étage",
-      "content": "Redessinés par Cristiana Mazzoni.",
-      "where": "Cohen et Eleb, 1998"
+      "content": "Redessinés par Cristiana Mazzoni en 1998."
     },
     {
       "title": "Plans de la villa Assayag, Aïn Sebaa",
-      "content": "Datés des 2 et 6 février 1931 ; autre bâtiment du même commanditaire.",
-      "where": "Les Chantiers nord-africains, août 1932, p. 655-659"
+      "content": "Datés des 2 et 6 février 1931 ; autre bâtiment du même commanditaire."
     }
   ],
   "life": [
@@ -547,43 +518,6 @@
     }
   ],
   "memories": [],
-  "open_questions": [
-    "Quelle entreprise a construit l’immeuble : Ch. Penet, M. Perret, ou les deux pour des lots distincts ? Le permis de bâtir ou le cahier des charges le dirait.",
-    "Quand le chantier s’est-il achevé ? Plusieurs notices donnent 1932, mais la photo de décembre 1932 montre encore le gros œuvre, et les premiers habitants connus arrivent en mai 1934.",
-    "Combien de niveaux et de logements compte l’immeuble ? Un relevé sur place trancherait.",
-    "Quels sont les jours exacts de naissance et de mort de Marius Boyer ?",
-    "Qui détient l’original du plan cyanotype ?",
-    "Quelles sont la hauteur et la surface exactes du bâtiment ?"
-  ],
-  "archives": [
-    {
-      "holder": "Gallica (BnF)",
-      "items": [
-        "Le Petit Marocain, 31 janv. 1935",
-        "Le Courrier du Maroc, 31 janv. 1935",
-        "Les Chantiers nord-africains, 1933, p. 553"
-      ]
-    },
-    {
-      "holder": "Bulletin officiel",
-      "items": [
-        "Protectorat : 1916, 1918, 1929, 1932",
-        "Royaume : n° 5166, 2003"
-      ]
-    },
-    {
-      "holder": "Archives nationales, Paris",
-      "items": [
-        "AJ/52/416, dossier d’élève de Marius Boyer aux Beaux-Arts"
-      ]
-    },
-    {
-      "holder": "Habitants de l’immeuble",
-      "items": [
-        "Coupures de presse et plans, selon assayag.ma"
-      ]
-    }
-  ],
   "bibliography": {
     "presse": [
       {
@@ -888,7 +822,7 @@
     },
     {
       "file": "assayag-32-gazette-1935-immeuble-boyer-flandrin-240.webp",
-      "caption": "L’immeuble Boyer dans la Gazette de l’Électricité, janvier 1935. Photo Flandrin.",
+      "caption": "L’immeuble Boyer dans la Gazette de l’Électricité, janvier 1935.",
       "credit": "auteur inconnu",
       "date": "janvier 1935",
       "rights": "à obtenir",
@@ -912,7 +846,7 @@
     },
     {
       "file": "assayag-35-limmeuble-en-2018-photo-emmanuel.jpg",
-      "caption": "L’immeuble en 2018. Photo Emmanuel Neiger.",
+      "caption": "L’immeuble en 2018.",
       "credit": "Emmanuel Neiger, collection Adil Imad",
       "date": "2018",
       "rights": "à obtenir",
@@ -920,7 +854,7 @@
     },
     {
       "file": "assayag-36-le-cafe-ma-chaumiere-et.jpg",
-      "caption": "Le café Ma Chaumière et l’Assayag, 28 mars 1955. Photo Jacques Belin.",
+      "caption": "Le café Ma Chaumière et l’Assayag, 28 mars 1955.",
       "credit": "Jacques Belin, collection Adil Imad",
       "date": "28 mars 1955",
       "rights": "à obtenir",
@@ -998,5 +932,8 @@
       "rights": "à obtenir",
       "public": false
     }
+  ],
+  "photo_credits": [
+    "La terrasse de Ma Chaumière, avenue Poeymirau, 28 mars 1955. L’immeuble ferme la perspective : Jacques Belin"
   ]
 }

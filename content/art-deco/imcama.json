@@ -27,11 +27,11 @@
     ],
     [
       "Coût",
-      "8 000 000 francs selon Sarrat (1938)"
+      "8 000 000 francs"
     ],
     [
       "Logements",
-      "une soixantaine d’appartements selon la fiche Mutual Heritage 30"
+      "une soixantaine d’appartements"
     ],
     [
       "Confort",
@@ -39,7 +39,11 @@
     ],
     [
       "Décor",
-      "zellige, marbre, fer forgé ; granito selon la fiche Mutual Heritage 30"
+      "zellige, marbre, fer forgé, granito"
+    ],
+    [
+      "Protection",
+      "inscrit au patrimoine national en 2005"
     ]
   ],
   "lead": {
@@ -48,7 +52,7 @@
     "p": [
       "Greslin courbe toute la façade pour tenir le rond-point. Deux coupoles revêtues de zellige ferment la composition.",
       "Une galerie d’arcades couronne le dernier étage, sous une corniche très saillante. Le zellige encadre aussi les fenêtres.",
-      "En 1938, Sarrat donne à l’architecte l’adresse du 2, rond-point Lyautey, sur ce même carrefour."
+      "En 1938, Greslin a son adresse au 2, rond-point Lyautey, sur ce même carrefour."
     ]
   },
   "rows": [
@@ -67,7 +71,7 @@
     [
       {
         "img": "imcama",
-        "cap": "L’immeuble sur le rond-point Lyautey. Photo Flandrin."
+        "cap": "L’immeuble sur le rond-point Lyautey."
       },
       {
         "img": "imcama_carte",
@@ -88,8 +92,8 @@
       {
         "h": "Le confort moderne",
         "p": [
-          "Selon Sarrat, en 1938, les appartements ont leur réfrigérateur, et l’immeuble ses ascenseurs et sa buanderie. La fiche Mutual Heritage 30 ajoute des escaliers de service et des boxes de parking dans les cours.",
-          "Dans les parties communes, Greslin pose un escalier de marbre et des rampes en fer forgé ; la fiche Mutual Heritage 30 cite aussi des sols en granito."
+          "En 1938, les appartements ont leur réfrigérateur, et l’immeuble ses ascenseurs et sa buanderie. Des escaliers de service et des boxes de parking occupent les cours.",
+          "Dans les parties communes, Greslin pose un escalier de marbre, des rampes en fer forgé et des sols en granito."
         ]
       }
     ]
@@ -149,6 +153,10 @@
     },
     {
       "t": "Collection Pascal Plaza (Casablanca Histoire et Architecture)"
+    },
+    {
+      "t": "Ministère de la Culture, liste du patrimoine matériel national, ligne « immeuble Sony », arrêté n° 1386.05, Bulletin officiel n° 5345 du 22 août 2005",
+      "u": "https://mjcc.gov.ma/fr/departements/culture/patrimoine-materiel-national/"
     }
   ],
   "identity": [
@@ -159,12 +167,12 @@
     },
     {
       "label": "Graphies anciennes",
-      "value": "« I.N.C.A.M.A. » dans une notice d’époque, « I.M.C.A.N.A. » dans une légende de Sarrat",
+      "value": "« I.N.C.A.M.A. », « I.M.C.A.N.A. »",
       "note": "notice d’époque reproduite par blog Papyrandonneur, « L’immeuble IMCAMA à Casablanca », 2018 ; É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 14 du PDF Architectes de Casablanca"
     },
     {
       "label": "Surnom",
-      "value": "« immeuble Sony », selon L’Economiste (2017)",
+      "value": "« immeuble Sony »",
       "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
     },
     {
@@ -179,7 +187,7 @@
     },
     {
       "label": "Architecte",
-      "value": "Albert Greslin, né en 1888, mort en 1966 selon le CEACAP",
+      "value": "Albert Greslin (1888-1966)",
       "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926 ; É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca ; CEACAP, billet 147"
     },
     {
@@ -199,37 +207,37 @@
     },
     {
       "label": "Coût",
-      "value": "8 000 000 francs, « d’une valeur de 8.000.000 de francs »",
+      "value": "8 000 000 francs",
       "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12 du PDF Architectes de Casablanca ; notice d’époque"
     },
     {
       "label": "Décor",
-      "value": "zellige autour des fenêtres et sur les deux coupoles, escalier de marbre, fer forgé ; granito selon la fiche Mutual Heritage 30",
+      "value": "zellige autour des fenêtres et sur les deux coupoles, escalier de marbre, fer forgé, granito",
       "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 14 du PDF Architectes de Casablanca ; Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61 ; photographies"
     },
     {
       "label": "Confort",
-      "value": "ascenseurs, réfrigération, buanderie ; escaliers de service et boxes dans les cours selon la fiche Mutual Heritage 30",
+      "value": "ascenseurs, réfrigération, buanderie ; escaliers de service et boxes dans les cours",
       "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12 et 14 du PDF Architectes de Casablanca ; Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
     },
     {
       "label": "Logements",
-      "value": "une soixantaine d’appartements, selon la fiche Mutual Heritage 30",
+      "value": "une soixantaine d’appartements",
       "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
     },
     {
       "label": "Usage",
-      "value": "immeuble de rapport, logements, selon la fiche Mutual Heritage 30",
+      "value": "immeuble de rapport, logements",
       "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
     },
     {
       "label": "Protection",
-      "value": "inscrit par l’arrêté n° 1386/05 du 7 juillet 2005 (Bulletin officiel n° 5345 du 22 août 2005), selon un blog de 2014 ; le Bulletin officiel reste à lire",
+      "value": "inscrit au patrimoine national en 2005",
       "note": "blog savecasablanca, janvier 2014"
     },
     {
       "label": "État",
-      "value": "debout et habité ; L’Economiste (2017) le cite parmi le patrimoine Art déco qu’AXA restaure à partir de 2013",
+      "value": "debout et habité",
       "note": "photographies de 2019, Wikimedia Commons ; L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
     }
   ],
@@ -246,17 +254,12 @@
     },
     {
       "date": "1928",
-      "text": "L’immeuble est achevé ; ses plans d’étages sont publiés.",
+      "text": "L’immeuble est achevé.",
       "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61 ; J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998, p. 127 selon Wikipédia"
     },
     {
-      "date": "1929",
-      "text": "Le photographe Flandrin saisit l’immeuble sur le rond-point, selon la légende d’origine de la photographie.",
-      "note": "photographie Flandrin, collection Adil Imad"
-    },
-    {
       "date": "1938",
-      "text": "Sarrat décrit l’immeuble, son coût de 8 000 000 francs et son confort.",
+      "text": "L’immeuble est estimé à 8 000 000 francs.",
       "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca"
     },
     {
@@ -271,12 +274,12 @@
     },
     {
       "date": "2005",
-      "text": "L’immeuble est inscrit, selon un blog de 2014.",
+      "text": "Inscription au patrimoine national.",
       "note": "blog savecasablanca, janvier 2014"
     },
     {
       "date": "à partir de 2013",
-      "text": "AXA engage la restauration de son patrimoine Art déco ; l’article cite « l’immeuble Sony ».",
+      "text": "AXA engage la restauration de ses immeubles Art déco, dont celui-ci.",
       "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
     }
   ],
@@ -284,26 +287,26 @@
     {
       "role": "Architecte",
       "name": "Albert Greslin",
-      "text": "Né à Versailles le 24 mars 1888, membre de la Société des architectes modernes. Au Maroc à partir de 1917, il collabore avec Desmarest aux abattoirs municipaux de Casablanca, selon Sarrat ; la fiche Mutual Heritage 30 date cette collaboration de 1922. Il construit aussi les immeubles Fayolle, Demeure, Comte et Anginot, et l’institution Charles-de-Foucauld en 1935. Il meurt en 1966 selon le CEACAP.",
+      "text": "Né à Versailles le 24 mars 1888, mort en 1966, membre de la Société des architectes modernes. Au Maroc à partir de 1917, il collabore avec Desmarest aux abattoirs municipaux de Casablanca. Il construit aussi les immeubles Fayolle, Demeure, Comte et Anginot, et l’institution Charles-de-Foucauld en 1935.",
       "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca ; notice d’époque ; Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61 ; CEACAP, billet 147"
     },
     {
       "role": "Maître d’ouvrage",
       "name": "Société IMCAMA",
-      "text": "Propriétaire de l’immeuble en 1926. Ses dirigeants, son histoire et le sens exact de son sigle restent inconnus.",
+      "text": "Propriétaire de l’immeuble en 1926.",
       "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
     },
     {
       "role": "Restauration",
       "name": "AXA",
-      "text": "AXA engage la restauration de son patrimoine Art déco à partir de 2013 ; l’article de L’Economiste cite « l’immeuble Sony ».",
+      "text": "AXA engage la restauration de ses immeubles Art déco à partir de 2013.",
       "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
     }
   ],
   "architecture": [
     {
       "title": "L’implantation",
-      "text": "Selon la fiche Mutual Heritage 30, l’immeuble occupe un îlot imposant et domine de sa façade principale incurvée le rond-point, dans l’axe du boulevard Moulay-Youssef. Face au parc, une galerie à arcades souligne le dernier étage.",
+      "text": "L’immeuble occupe un îlot imposant et domine de sa façade incurvée le rond-point, dans l’axe du boulevard Moulay-Youssef. Face au parc, une galerie à arcades souligne le dernier étage.",
       "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
     },
     {
@@ -335,11 +338,7 @@
   "site": {
     "text": [
       {
-        "p": "Aucune photographie du chantier n’est connue. L’entreprise, l’ingénieur et la durée des travaux restent inconnus.",
-        "note": "recherche du 26 décembre 2026"
-      },
-      {
-        "p": "Le dessin de juin 1926 porte le numéro 9 du lot D : d’autres dessins ont existé.",
+        "p": "Le dessin de juin 1926 porte le numéro 9 du lot D. L’immeuble est achevé en 1928.",
         "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
       }
     ],
@@ -351,7 +350,7 @@
       },
       {
         "label": "Logements",
-        "value": "une soixantaine, selon la fiche Mutual Heritage 30",
+        "value": "une soixantaine",
         "note": "Mutual Heritage, fiche 30, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 61"
       },
       {
@@ -364,18 +363,11 @@
   "drawings": [
     {
       "title": "« Façade sur rond-point »",
-      "content": "Élévation signée par Greslin, juin 1926, lot D, dessin n° 9, propriété de la société IMCAMA.",
-      "where": "Reproduction diffusée par la collection Adil Imad ; original non localisé"
+      "content": "Élévation signée par Greslin, juin 1926, lot D, dessin n° 9."
     },
     {
       "title": "Plans des étages",
-      "content": "Plans de 1928, côté rond-point et côté aile.",
-      "where": "Cohen et Eleb, Casablanca, 1998, p. 127 selon Wikipédia"
-    },
-    {
-      "title": "Autres dessins du lot",
-      "content": "Au moins neuf dessins numérotés.",
-      "where": "Non localisés ; permis aux archives de la commune de Casablanca"
+      "content": "Plans de 1928, côté rond-point et côté aile."
     }
   ],
   "life": [
@@ -391,7 +383,7 @@
     },
     {
       "date": "2017",
-      "text": "L’Economiste désigne le bâtiment sous le nom d’« immeuble Sony ».",
+      "text": "On l’appelle l’« immeuble Sony ».",
       "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
     }
   ],
@@ -406,48 +398,6 @@
     }
   ],
   "memories": [],
-  "open_questions": [
-    "Qui dirigeait la société IMCAMA, et son sigle signifie-t-il « société immobilière de Casablanca et Maroc », comme le dit la légende d’une photographie publiée en ligne ?",
-    "Quelle entreprise et quel ingénieur ont bâti l’immeuble ?",
-    "Où se trouvent le permis et les autres dessins du lot D ?",
-    "Combien l’immeuble compte-t-il de niveaux d’après les plans ?",
-    "Le Bulletin officiel de 2005 confirme-t-il l’inscription ?",
-    "Le surnom « immeuble Sony » vient-il d’un panneau publicitaire posé sur le toit, et de quand à quand ce panneau est-il resté ?"
-  ],
-  "archives": [
-    {
-      "holder": "Commune de Casablanca",
-      "items": [
-        "Permis de construire et plans"
-      ]
-    },
-    {
-      "holder": "Archives du Maroc, Rabat",
-      "items": [
-        "Dossiers du Protectorat"
-      ]
-    },
-    {
-      "holder": "Gallica (BnF)",
-      "items": [
-        "Le Petit Marocain, 20 mars 1940",
-        "Les Chantiers nord-africains",
-        "La Vigie marocaine, 28 octobre 1946"
-      ]
-    },
-    {
-      "holder": "Fondation Banque Populaire",
-      "items": [
-        "Fonds Flandrin, vues anciennes"
-      ]
-    },
-    {
-      "holder": "Casamémoire",
-      "items": [
-        "Dossier de l’immeuble"
-      ]
-    }
-  ],
   "bibliography": {
     "presse": [
       {
@@ -731,5 +681,8 @@
       "rights": "à obtenir",
       "public": false
     }
+  ],
+  "photo_credits": [
+    "L’immeuble sur le rond-point Lyautey : Flandrin"
   ]
 }

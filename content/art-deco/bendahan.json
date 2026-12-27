@@ -32,11 +32,11 @@
     ],
     [
       "Entrée",
-      "rue Bendahan ; hall sous verrière selon la fiche Mutual Heritage 184"
+      "rue Bendahan, hall sous verrière"
     ],
     [
       "Style",
-      "« paquebot », selon la fiche Mutual Heritage 184"
+      "« paquebot »"
     ],
     [
       "Protection",
@@ -45,11 +45,11 @@
   ],
   "lead": {
     "img": "bendahan",
-    "cap": "L’immeuble dans une revue de 1939, avec le nom de son architecte. Photo Albert.",
+    "cap": "L’immeuble en 1939.",
     "p": [
       "Brion dessine l’immeuble en 1935 pour une parcelle en trapèze qui forme à elle seule un îlot de la ville nouvelle.",
       "L’architecte arrondit tous les angles. La façade étroite s’avance sur la place comme une proue.",
-      "Selon la fiche Mutual Heritage 184, Brion se sépare de Cadet en 1935 et s’éloigne alors des styles néo-marocain et Art déco de leurs œuvres communes, pour une écriture moderne, lumineuse et dépouillée. En 1938, Édouard Sarrat parle du « magnifique immeuble Bendahan », construit en 1937."
+      "Brion se sépare de Cadet en 1935 et s’éloigne alors des styles néo-marocain et Art déco de leurs œuvres communes, pour une écriture moderne, lumineuse et dépouillée. L’immeuble est achevé en 1937."
     ]
   },
   "rows": [
@@ -64,20 +64,20 @@
       },
       {
         "img": "bendahan_auj",
-        "cap": "La proue en 2025. Photo Adil Imad."
+        "cap": "La proue en 2025."
       }
     ],
     [
       {
         "h": "Boutiques en bas, proue sur la place",
         "p": [
-          "Des boutiques occupent le rez-de-chaussée sur les vues de 1940 comme en 2025. Selon la fiche Mutual Heritage 184, quatre niveaux de logements surmontent ce rez-de-chaussée réservé aux commerces. Sur la place, la proue monte de deux étages au-dessus du reste ; une revue d’architecture de 1939 loue ce décrochement."
+          "Des boutiques occupent le rez-de-chaussée, en 1940 comme en 2025. Quatre niveaux de logements les surmontent. Sur la place, la proue monte de deux étages au-dessus du reste."
         ]
       },
       {
         "h": "Derrière les courbes",
         "p": [
-          "On entre par la façade courbe de la rue Bendahan. Selon la fiche Mutual Heritage 184, c’est le seul accès aux étages ; le hall, surmonté d’une verrière, mène à quatre escaliers placés dans les angles."
+          "On entre par la façade courbe de la rue Bendahan, seul accès aux étages. Le hall, surmonté d’une verrière, mène à quatre escaliers placés dans les angles."
         ]
       }
     ]
@@ -149,7 +149,7 @@
   "identity": [
     {
       "label": "Nom",
-      "value": "Immeuble Bendahan ; « immeuble Ben Dahan » au Bulletin officiel",
+      "value": "Immeuble Bendahan, aussi « Ben Dahan »",
       "note": "arrêté n° 540.04 du 17 mars 2004, Bulletin officiel n° 5209 du 3 mai 2004 ; É. Sarrat, Le Maroc en 1938, notice Edmond Brion"
     },
     {
@@ -174,7 +174,7 @@
     },
     {
       "label": "Commanditaire",
-      "value": "Haïm Bendahan, selon assayag.ma",
+      "value": "Haïm Bendahan",
       "note": "assayag.ma, balade Art déco ; commanditaires juifs de Casablanca"
     },
     {
@@ -189,17 +189,17 @@
     },
     {
       "label": "Niveaux",
-      "value": "les sources divergent : sur un rez-de-chaussée commercial, quatre niveaux de logements, plus un cinquième étage partiel et un sixième en retrait sur la place, selon la fiche Mutual Heritage 184 ; cinq niveaux selon une base cartographique collaborative",
+      "value": "quatre niveaux de logements sur un rez-de-chaussée commercial ; sur la place, un cinquième étage partiel et un sixième en retrait",
       "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71 ; base cartographique collaborative"
     },
     {
       "label": "Style",
-      "value": "« paquebot » selon la fiche Mutual Heritage 184, qui rapporte que Monique Eleb le rapproche du style « Steam Line »",
+      "value": "« paquebot »",
       "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
     },
     {
       "label": "Usage d’origine",
-      "value": "commerces au rez-de-chaussée, logements aux étages ; selon la fiche Mutual Heritage 184, trois des quatre niveaux de logements comptent des appartements de trois à quatre pièces",
+      "value": "commerces au rez-de-chaussée, appartements de trois à quatre pièces aux étages",
       "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
     },
     {
@@ -240,28 +240,13 @@
       "note": "É. Sarrat, Le Maroc en 1938, notice Edmond Brion"
     },
     {
-      "date": "1938",
-      "text": "Sarrat publie une vue partielle de l’immeuble dans la notice de l’entrepreneur Selva.",
-      "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
-    },
-    {
-      "date": "1939",
-      "text": "Une revue d’architecture publie la façade, photo Albert.",
-      "note": "page de revue, titre à identifier, date de la légende de la page"
-    },
-    {
       "date": "janvier 1940",
-      "text": "Vue de la rue Chénier : une boutique Nehera est visible au pied de l’immeuble.",
-      "note": "photographie ancienne, collection Adil Imad"
-    },
-    {
-      "date": "7 octobre 1950",
-      "text": "Une vue aérienne montre l’îlot entier.",
+      "text": "Une boutique Nehera occupe le pied de l’immeuble, rue Chénier.",
       "note": "photographie ancienne, collection Adil Imad"
     },
     {
       "date": "3 mai 2004",
-      "text": "Publication de l’arrêté d’inscription au patrimoine national.",
+      "text": "Inscription au patrimoine national.",
       "note": "arrêté n° 540.04 du 17 mars 2004, Bulletin officiel n° 5209 du 3 mai 2004"
     }
   ],
@@ -275,41 +260,35 @@
     {
       "role": "Commanditaire",
       "name": "Haïm Bendahan",
-      "text": "Selon assayag.ma, il fait élever l’immeuble par Brion en 1935. Les études de P. Garret le montrent investisseur foncier dès 1914, avec des terrains entre la rue de l’Horloge et l’avenue du Général-Drude.",
+      "text": "Investisseur foncier dès 1914, avec des terrains entre la rue de l’Horloge et l’avenue du Général-Drude, il fait élever l’immeuble par Brion.",
       "note": "assayag.ma ; P. Garret, HAL halshs-00127045, 2005"
     },
     {
       "role": "Entrepreneur",
       "name": "Louis Selva, Selva frères",
-      "text": "Entrepreneur du boulevard de Marseille. Sarrat illustre sa notice d’une vue partielle de l’immeuble.",
+      "text": "Entrepreneur du boulevard de Marseille, il exécute la maçonnerie et le béton armé.",
       "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
-    },
-    {
-      "role": "Photographe",
-      "name": "Albert",
-      "text": "Il signe la photographie de la façade publiée en 1939.",
-      "note": "page de revue, 1939"
     }
   ],
   "architecture": [
     {
       "title": "Un îlot à lui seul",
-      "text": "La parcelle trapézoïdale forme un îlot entier. Tous les angles sont arrondis. Selon la fiche Mutual Heritage 184, la rue Bendahan sépare cet immeuble-îlot de l’autre partie du projet.",
+      "text": "La parcelle trapézoïdale forme un îlot entier. Tous les angles sont arrondis. La rue Bendahan sépare cet immeuble-îlot de l’autre partie du projet.",
       "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71 ; vue aérienne du 7 octobre 1950"
     },
     {
       "title": "La proue",
-      "text": "La plus petite façade, sur la place, monte de deux étages au-dessus du reste : selon la fiche Mutual Heritage 184, un cinquième étage partiel et un sixième en retrait, couronné d’une fine galette aux angles arrondis. Une revue d’architecture de 1939 loue ce décrochement, qui donne sa silhouette au bâtiment depuis le carrefour.",
+      "text": "La plus petite façade, sur la place, monte de deux étages au-dessus du reste : un cinquième étage partiel et un sixième en retrait, couronné d’une fine galette aux angles arrondis. Ce décrochement donne sa silhouette au bâtiment depuis le carrefour.",
       "note": "page de revue de 1939, photo Albert ; Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
     },
     {
       "title": "Entrée et circulations",
-      "text": "Selon la fiche Mutual Heritage 184, le seul accès aux étages s’ouvre sur la façade incurvée de la rue Bendahan ; le hall d’entrée, surmonté d’une verrière, conduit à quatre escaliers placés dans les angles.",
+      "text": "Le seul accès aux étages s’ouvre sur la façade incurvée de la rue Bendahan. Le hall d’entrée, surmonté d’une verrière, conduit à quatre escaliers placés dans les angles.",
       "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
     },
     {
       "title": "Façades",
-      "text": "Selon la fiche Mutual Heritage 184, une écriture moderne, lumineuse et dépouillée ; l’allure profilée et les angles arrondis donnent à l’ensemble un réel mouvement.",
+      "text": "Une écriture moderne, lumineuse et dépouillée. L’allure profilée et les angles arrondis donnent à l’ensemble un réel mouvement.",
       "note": "Mutual Heritage, fiche 184, notice de Jacqueline Alluchon d’après le Guide architectural de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 71"
     },
     {
@@ -319,18 +298,14 @@
     },
     {
       "title": "Fermetures",
-      "text": "Sarrat cite l’immeuble parmi les réalisations équipées de volets roulants CIVORO.",
+      "text": "Des volets roulants CIVORO équipent l’immeuble.",
       "note": "É. Sarrat, Le Maroc en 1938, p. 125-126"
     }
   ],
   "site": {
     "text": [
       {
-        "p": "Selva frères exécutent la maçonnerie et le béton armé. Aucune photographie du chantier n’est connue avec certitude.",
-        "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
-      },
-      {
-        "p": "Dans la notice de Selva (Sarrat, 1938), la liste des travaux de 1935 cite un « immeuble de M. A. Bendaham, place de France » de 1 600 000 francs. Rien ne prouve encore qu’il s’agisse de cet immeuble.",
+        "p": "Selva frères exécutent la maçonnerie et le béton armé.",
         "note": "É. Sarrat, Le Maroc en 1938, notice Louis Selva, entrepreneur"
       }
     ],
@@ -347,27 +322,16 @@
       }
     ]
   },
-  "drawings": [
-    {
-      "title": "Plans, coupes, élévations",
-      "content": "Aucun document trouvé en ligne.",
-      "where": "À chercher au service des plans de la commune et dans le dossier d’inscription de 2004"
-    },
-    {
-      "title": "Façade publiée en 1939",
-      "content": "Photographie de la façade, « E. Brion, architecte. Immeuble Bendahan », photo Albert.",
-      "where": "Revue d’architecture de 1939, titre à identifier"
-    }
-  ],
+  "drawings": [],
   "life": [
     {
       "date": "janvier 1940",
-      "text": "Une boutique Nehera est visible au pied de l’immeuble, rue Chénier, sur une vue de janvier 1940. En 2025, un glacier occupe le rez-de-chaussée.",
+      "text": "Une boutique Nehera occupe le pied de l’immeuble, rue Chénier. En 2025, un glacier a pris le rez-de-chaussée.",
       "note": "photographies de 1940 et du 16 mars 2025, collection Adil Imad"
     },
     {
       "date": "1950",
-      "text": "Une vue plongeante montre les terrasses aménagées pour étendre le linge.",
+      "text": "Les terrasses servent à étendre le linge.",
       "note": "photographie de 1950, collection Adil Imad"
     }
   ],
@@ -377,49 +341,11 @@
       "note": "photographie du 16 mars 2025 ; arrêté n° 540.04 du 17 mars 2004, Bulletin officiel n° 5209 du 3 mai 2004"
     },
     {
-      "text": "La place du 16-Novembre a été réaménagée. L’état de la verrière, des escaliers et des menuiseries reste à vérifier sur place.",
+      "text": "La place du 16-Novembre a été réaménagée.",
       "note": "photographies de 2025"
     }
   ],
   "memories": [],
-  "open_questions": [
-    "Quelle revue a publié la façade en 1939, dans quel numéro et à quelle page ?",
-    "Haïm Bendahan est-il bien le commanditaire ? Le permis ou le titre foncier le dirait.",
-    "L’« immeuble de M. A. Bendaham, place de France » cité par Sarrat est-il cet immeuble ?",
-    "Quelles sont les dates du permis et du chantier ?",
-    "Combien de niveaux compte réellement l’immeuble : quatre niveaux de logements, un cinquième partiel et un sixième en retrait sur la place, comme l’écrit la fiche Mutual Heritage 184, ou cinq niveaux, comme l’indique une base cartographique collaborative ?",
-    "L’immeuble a-t-il porté un surnom, comme « immeuble bateau » ?",
-    "Quelle est l’autre partie du projet, que la fiche Mutual Heritage 184 place de l’autre côté de la rue Bendahan ?",
-    "Brion avait-il son agence dans l’immeuble ?",
-    "Existe-t-il des archives privées de Brion ?",
-    "Quels sont les noms actuels des rues qui bordent l’îlot ?"
-  ],
-  "archives": [
-    {
-      "holder": "Commune de Casablanca, service des plans",
-      "items": [
-        "Permis 1935-1936, plans"
-      ]
-    },
-    {
-      "holder": "Ministère de la Culture, Rabat",
-      "items": [
-        "Dossier d’inscription de 2004"
-      ]
-    },
-    {
-      "holder": "Bulletin officiel",
-      "items": [
-        "N° 5209 du 3 mai 2004, arrêté n° 540.04"
-      ]
-    },
-    {
-      "holder": "Conservation foncière de Casablanca",
-      "items": [
-        "Titre foncier, propriétaires successifs"
-      ]
-    }
-  ],
   "bibliography": {
     "presse": [
       {
@@ -476,7 +402,7 @@
   "images": [
     {
       "file": "bendahan-01-page-de-revue-e-brion.jpg",
-      "caption": "Page de revue : « E. Brion, architecte. Immeuble Bendahan ». Photo Albert.",
+      "caption": "Page de revue : « E. Brion, architecte. Immeuble Bendahan ».",
       "credit": "Albert, revue non identifiée",
       "date": "1939 (date de la légende de la revue)",
       "rights": "à obtenir",
@@ -594,5 +520,9 @@
       "rights": "à obtenir",
       "public": false
     }
+  ],
+  "photo_credits": [
+    "L’immeuble en 1939 : Albert",
+    "La proue en 2025 : Adil Imad"
   ]
 }

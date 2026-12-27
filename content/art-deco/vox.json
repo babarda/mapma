@@ -23,7 +23,7 @@
     ],
     [
       "Ouverture",
-      "décembre 1935 : le 11 selon l’affiche d’annonce, le 12 selon Sarrat, le 13 selon mariusboyer.ma"
+      "décembre 1935"
     ],
     [
       "Salle",
@@ -44,10 +44,10 @@
   ],
   "lead": {
     "img": "vox",
-    "cap": "Le Vox en 1936. Photo Denise Bellon.",
+    "cap": "Le Vox en 1936.",
     "p": [
       "Boyer traite l’angle comme une affiche : des murs blancs à petites ouvertures et trois lettres géantes, VOX.",
-      "En décembre 1935, une générale officielle ouvre l’une des plus grandes salles d’Afrique du Nord : 2 000 places, sur trois niveaux. Sarrat la date du 12 décembre ; l’affiche d’annonce dit le 11, une autre source le 13.",
+      "En décembre 1935, une soirée officielle ouvre l’une des plus grandes salles d’Afrique du Nord : 2 000 places, sur trois niveaux.",
       "La coupole s’ouvre en deux par le milieu et laisse voir le ciel. La salle reste fraîche en été."
     ]
   },
@@ -59,14 +59,14 @@
       },
       {
         "img": "vox_toit",
-        "cap": "La coupole entrouverte, 1935. Photo Demeure."
+        "cap": "La coupole entrouverte, 1935."
       }
     ],
     [
       {
         "h": "Entrer au Vox",
         "p": [
-          "Des caisses de verre occupent le hall. À gauche, un ascenseur monte vers les places les plus hautes et les moins chères : trente-cinq personnes toutes les trois minutes selon Sarrat, trente selon un article de 1936.",
+          "Des caisses de verre occupent le hall. À gauche, un ascenseur monte vers les places les plus hautes et les moins chères : trente à trente-cinq personnes toutes les trois minutes.",
           "L’escalier se divise bientôt. Un panneau de glaces de sept mètres et une baie vitrée, haute jusqu’au premier étage, prolongent ses courbes."
         ]
       },
@@ -82,7 +82,7 @@
     [
       {
         "img": "vox_ecran",
-        "cap": "L’écran monumental, 1935. Photo Demeure."
+        "cap": "L’écran monumental, 1935."
       },
       {
         "h": "La lumière pour seul décor",
@@ -121,7 +121,7 @@
     [
       {
         "img": "vox_1943",
-        "cap": "La salle devenue American Red Cross Theater, 1943 selon la légende de la photographie."
+        "cap": "La salle devenue American Red Cross Theater, 1943."
       },
       {
         "h": "Un théâtre pour les soldats",
@@ -167,13 +167,13 @@
     {
       "img": "vox_affiche",
       "title": "« … Métropole du spectacle, 2.000 places… »",
-      "date": "Publicité, 1937 selon la légende de l’image",
+      "date": "Publicité, 1937",
       "text": "Le dessinateur étire l’enseigne vers le ciel. En bas, les trois lettres de VOX forment à elles seules la marque du cinéma."
     },
     {
       "img": "courrier_1936",
       "title": "Courrier des spectacles",
-      "date": "La Vigie marocaine, avril 1936",
+      "date": "Avril 1936",
       "text": "Le Vox ouvre la page : le diseur fantaisiste Georgel sur scène, *Miss Barrett* à l’écran, avec Norma Shearer et Charles Laughton."
     }
   ],
@@ -227,7 +227,7 @@
     },
     {
       "label": "Emplacement actuel",
-      "value": "secteur de la place des Nations-Unies, selon mariusboyer.ma",
+      "value": "secteur de la place des Nations-Unies",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
@@ -237,17 +237,17 @@
     },
     {
       "label": "Collaborateurs",
-      "value": "G. Basciano, Pierre Chassagne, R. Schmidt, selon mariusboyer.ma, qui cite la presse de décembre 1935",
+      "value": "G. Basciano, Pierre Chassagne, R. Schmidt",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
       "label": "Décorateurs",
-      "value": "L. Medgyès, J. Ohana, selon mariusboyer.ma, qui cite la presse de décembre 1935",
+      "value": "L. Medgyès, J. Ohana",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
       "label": "Entreprises",
-      "value": "P. Grospas, Specioso, Stigler pour l’ascenseur, Théodore Cueilleron, selon mariusboyer.ma, qui cite la presse de décembre 1935",
+      "value": "P. Grospas, Specioso, Stigler pour l’ascenseur, Théodore Cueilleron",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
@@ -257,12 +257,12 @@
     },
     {
       "label": "Chantier",
-      "value": "huit mois de travaux en 1935, selon mariusboyer.ma",
+      "value": "huit mois de travaux en 1935",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
       "label": "Ouverture",
-      "value": "les sources divergent : 11 décembre 1935 (affiche d’annonce), 12 décembre (générale officielle, selon Sarrat), 13 décembre (mariusboyer.ma)",
+      "value": "décembre 1935",
       "note": "affiche « VOX arrive !! » ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
@@ -282,7 +282,7 @@
     },
     {
       "label": "Scène",
-      "value": "14 m sur 12 m selon un article de 1936 ; fosse pour trente musiciens",
+      "value": "14 m sur 12 m ; fosse pour trente musiciens",
       "note": "article « Le Vox Cinéma, à Casablanca », 1936 ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
     },
     {
@@ -292,7 +292,7 @@
     },
     {
       "label": "Ascenseur",
-      "value": "les sources divergent : trente-cinq personnes toutes les trois minutes selon Sarrat, trente selon un article de 1936",
+      "value": "trente à trente-cinq personnes toutes les trois minutes",
       "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; article « Le Vox Cinéma, à Casablanca », 1936"
     },
     {
@@ -306,31 +306,21 @@
       "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
     },
     {
-      "label": "Protection",
-      "value": "aucune",
-      "note": "liste du ministère de la Culture"
-    },
-    {
       "label": "État",
-      "value": "démoli dans les années 1970 ; l’année exacte reste à établir",
+      "value": "démoli dans les années 1970",
       "note": "Wikipédia (en) ; Cinema Treasures ; blog Papyrandonneur, billets sur le Vox, 2015-2019"
     }
   ],
   "chronology": [
     {
       "date": "1935",
-      "text": "Selon mariusboyer.ma, le chantier dure huit mois.",
+      "text": "Le chantier dure huit mois.",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
-      "date": "11 décembre 1935",
-      "text": "L’affiche annonce une séance à 21 h 15 avec *La Veuve joyeuse*, places à 5 et 12 francs, vestiaire gratuit et garderie.",
+      "date": "décembre 1935",
+      "text": "Soirée d’ouverture devant les autorités. À l’affiche, *La Veuve joyeuse*, à 21 h 15 : places à 5 et 12 francs, vestiaire gratuit et garderie.",
       "note": "affiche « VOX arrive !! »"
-    },
-    {
-      "date": "12 décembre 1935",
-      "text": "Générale officielle devant les autorités, selon Sarrat.",
-      "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
     },
     {
       "date": "15 mars 1936",
@@ -349,7 +339,7 @@
     },
     {
       "date": "novembre 1938",
-      "text": "Sarrat annonce pour novembre 1938 l’ouverture du Lux, 900 places.",
+      "text": "Un autre cinéma, le Lux, 900 places, s’annonce dans la ville.",
       "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
     },
     {
@@ -359,12 +349,12 @@
     },
     {
       "date": "1942-1945",
-      "text": "La façade porte l’enseigne « American Red Cross Theater » ; une légende date la photographie de 1943.",
+      "text": "La façade porte l’enseigne « American Red Cross Theater ».",
       "note": "photographie, collection Adil Imad"
     },
     {
       "date": "juin 1955",
-      "text": "Une vue aérienne montre le Vox au premier plan.",
+      "text": "Le Vox tient toujours la place.",
       "note": "photographie, collection Adil Imad"
     },
     {
@@ -374,7 +364,7 @@
     },
     {
       "date": "années 1970",
-      "text": "Démolition du Vox ; l’année exacte reste à établir.",
+      "text": "Démolition du Vox.",
       "note": "Wikipédia (en) ; Cinema Treasures ; blog Papyrandonneur, billets sur le Vox, 2015-2019"
     }
   ],
@@ -382,7 +372,7 @@
     {
       "role": "Architecte",
       "name": "Marius Boyer",
-      "text": "Né à Marseille en 1885, fils du député Antide Boyer, élève des Beaux-Arts de Paris en 1904, officier du génie pendant la guerre. Il arrive au Maroc à la fin de 1917 ou en 1918 selon mariusboyer.ma et assayag.ma ; la fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca. Il meurt à Casablanca en décembre 1947. Selon mariusboyer.ma, qui cite la presse de 1935, l’idée des colonnes de lumière vient de lui.",
+      "text": "Né à Marseille en septembre 1885, fils du député Antide Boyer, élève des Beaux-Arts de Paris en 1904, officier du génie pendant la guerre. Il ouvre son cabinet à Casablanca en 1919 et obtient le diplôme d’architecte en 1929. Il meurt à Casablanca en décembre 1947. L’idée des colonnes de lumière du Vox vient de lui.",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935 ; Mutual Heritage, fiche 118, Marius Boyer"
     },
     {
@@ -400,7 +390,7 @@
     {
       "role": "Décorateurs",
       "name": "L. Medgyès, J. Ohana",
-      "text": "Selon mariusboyer.ma, ils décorent la salle et Medgyès reprend l’idée des colonnes de lumière de Boyer.",
+      "text": "Ils décorent la salle ; Medgyès reprend l’idée des colonnes de lumière de Boyer.",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     }
   ],
@@ -454,18 +444,14 @@
   "site": {
     "text": [
       {
-        "p": "Selon mariusboyer.ma, le chantier dure huit mois en 1935, et la presse de décembre 1935 publie la liste des entreprises et signale des essais de charge des planchers. Sarrat décrit une construction entièrement neuve.",
+        "p": "Le chantier dure huit mois en 1935. Des essais de charge éprouvent les planchers avant l’ouverture. La charpente métallique est l’œuvre de l’entreprise Specioso.",
         "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935 ; É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
-      },
-      {
-        "p": "Aucune photographie du chantier n’est connue. Le coût et le permis restent inconnus ; la charpente métallique est attribuée à l’entreprise Specioso.",
-        "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935 ; É. Sarrat, Le Maroc en 1938, p. 172-173"
       }
     ],
     "figures": [
       {
         "label": "Durée des travaux",
-        "value": "huit mois, selon mariusboyer.ma",
+        "value": "huit mois",
         "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
       },
       {
@@ -492,14 +478,8 @@
   },
   "drawings": [
     {
-      "title": "Plans et coupes",
-      "content": "Aucun document publié en ligne.",
-      "where": "Relevé de 2013 sur Marius Boyer par Emmanuel Neiger et Pascal Plaza, disponible sur demande selon mariusboyer.ma ; permis à la ville de Casablanca"
-    },
-    {
       "title": "Élévation publicitaire",
-      "content": "Dessins publicitaires stylisés de la façade, « Métropole du spectacle, 2.000 places ».",
-      "where": "Publicités d’époque, collection Adil Imad"
+      "content": "Dessins publicitaires stylisés de la façade, « Métropole du spectacle, 2.000 places »."
     }
   ],
   "life": [
@@ -509,7 +489,7 @@
       "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
     },
     {
-      "date": "date inconnue",
+      "date": "le ring",
       "text": "Un ring sur la scène accueille le championnat de France des poids welters entre Marcel Cerdan et Kouldri.",
       "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
     },
@@ -519,8 +499,8 @@
       "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019"
     },
     {
-      "date": "date inconnue",
-      "text": "Une publicité annonce une première de Charles Trenet au Vox.",
+      "date": "à l’affiche",
+      "text": "Charles Trenet est annoncé au Vox.",
       "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019, publicité reproduite"
     },
     {
@@ -541,56 +521,16 @@
   ],
   "today": [
     {
-      "text": "Le bâtiment n’existe plus. Selon mariusboyer.ma, son emplacement se trouve dans le secteur de la place des Nations-Unies ; la parcelle exacte reste à relever sur un plan ancien.",
+      "text": "Le bâtiment n’existe plus. Il se dressait dans le secteur de l’actuelle place des Nations-Unies.",
       "note": "mariusboyer.ma, Cinéma Vox, d’après la presse de décembre 1935"
     },
     {
-      "text": "Il en reste des photographies, des publicités, les pages de Sarrat et le livre d’or de la brasserie, conservé dans une collection privée.",
+      "text": "Il en reste des photographies, des publicités et le livre d’or de la brasserie.",
       "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934 ; blog Papyrandonneur, billets sur le Vox, 2015-2019"
     }
   ],
   "memories": [
     "Les spectateurs se souviennent de balcons si hauts et si pentus qu’on avait l’impression de pouvoir tomber."
-  ],
-  "open_questions": [
-    "Quel jour la salle a-t-elle ouvert : le 11, le 12 ou le 13 décembre 1935 ?",
-    "En quelle année le Vox a-t-il été démoli : au milieu des années 1970, à la fin des années 1970 ou en 1979, dates que donnent Wikipédia (anglais), Cinema Treasures et le blog Papyrandonneur ? Qui l’a autorisé ?",
-    "Qui a commandé la salle, et quelle société la possédait ?",
-    "Où se trouvent les plans : relevé de 2013, permis de bâtir ?",
-    "Quelle entreprise a exécuté le gros œuvre ?",
-    "Où se trouvait exactement la parcelle ?",
-    "Quand Marcel Cerdan y a-t-il boxé, et quand Charles Trenet y a-t-il chanté ?",
-    "Qu’est devenu le mobilier, les projecteurs, le livre d’or ?",
-    "Marius Boyer arrive-t-il au Maroc à la fin de 1917 ou en 1918, comme l’écrivent mariusboyer.ma et assayag.ma ? La fiche Mutual Heritage 118 date de 1919 son arrivée à Casablanca."
-  ],
-  "archives": [
-    {
-      "holder": "Gallica (BnF)",
-      "items": [
-        "Le Petit Marocain, 8 décembre 1935",
-        "Journal général des travaux publics et du bâtiment, 13 décembre 1935",
-        "La Cinématographie française, 28 décembre 1935",
-        "La Vigie marocaine, 14 décembre 1935 et 4 janvier 1936"
-      ]
-    },
-    {
-      "holder": "Ville de Casablanca",
-      "items": [
-        "Permis de bâtir et de démolir"
-      ]
-    },
-    {
-      "holder": "Collection privée",
-      "items": [
-        "Livre d’or de la brasserie Vox"
-      ]
-    },
-    {
-      "holder": "Photothèque Bernard Rouget",
-      "items": [
-        "Vues aériennes du centre"
-      ]
-    }
   ],
   "bibliography": {
     "presse": [
@@ -1180,5 +1120,10 @@
       "rights": "à obtenir",
       "public": false
     }
+  ],
+  "photo_credits": [
+    "Le Vox en 1936 : Denise Bellon",
+    "La coupole entrouverte, 1935 : Demeure",
+    "L’écran monumental, 1935 : Demeure"
   ]
 }

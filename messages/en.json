@@ -378,6 +378,7 @@
     "turn": "Turn the view",
     "fromAbove": "Top",
     "whole": "All",
+    "city": "City",
     "volumesLead": "{n} buildings of the centre. Drag to move, tap a building to read about it.",
     "others": "The other buildings",
     "planLead": "Three walks, {n} buildings. Tap a number to read about the building.",

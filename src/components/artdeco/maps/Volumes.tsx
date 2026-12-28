@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { MapData } from "@/lib/artDeco";
 import type { EngineLabel, View } from "../map3d/engine";
 import { fit, useEngine } from "../map3d/useEngine";
+import { CITY, Places, placeLabels } from "./places";
 import { Loading, Osm, Row, Sheet, thumb, useChoice, useDir, useScrollToSheet } from "./shared";
 
 const HOME: View = { x: 175, y: 190, az: 192, el: 35, dist: 1080 };
@@ -66,14 +67,14 @@ export default function Volumes({ data }: { data: MapData }) {
           prio: mine ? 99 : i.slug ? 20 : 10,
           stem: true,
           far: !!i.slug || mine,
-          near: i.slug || shown || mine ? undefined : 640,
+          near: mine ? undefined : i.slug || shown ? 2500 : 640,
         });
       }
       streets.forEach((s, n) => {
         const el = els.current.get(`st${n}`);
-        if (el) list.push({ id: `st${n}`, el, at: [s.a[0], s.a[1], 1], to: [s.b[0], s.b[1], 1], prio: 1 });
+        if (el) list.push({ id: `st${n}`, el, at: [s.a[0], s.a[1], 1], to: [s.b[0], s.b[1], 1], prio: 1, near: 2500 });
       });
-      engine.setLabels(list);
+      engine.setLabels([...list, ...placeLabels(els.current)]);
     };
     put();
     let w = window.innerWidth;
@@ -94,7 +95,7 @@ export default function Volumes({ data }: { data: MapData }) {
     if (i) engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 1.5 }, 1700);
   }, [engine, k, by]);
 
-  const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(2100, Math.max(75, engine.view().dist * f)) }, 380);
+  const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(engine.max(), Math.max(75, engine.view().dist * f)) }, 380);
   const turn = (v: Partial<View>) => engine?.flyTo({ ...engine.view(), ...v }, 900);
   const tab = (m: Mode, label: string) => (
     <button
@@ -127,6 +128,7 @@ export default function Volumes({ data }: { data: MapData }) {
               {s.n}
             </span>
           ))}
+          <Places els={els} onQuarter={() => engine?.flyTo(HOME, 1800)} />
           {items.map((i) => (
             <button
               key={i.k}
@@ -199,6 +201,15 @@ export default function Volumes({ data }: { data: MapData }) {
                 }}
               >
                 {t("whole")}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  pick(null);
+                  engine.flyTo({ ...CITY, dist: Math.min(CITY.dist, engine.max()) }, 2200);
+                }}
+              >
+                {t("city")}
               </button>
             </div>
           </>

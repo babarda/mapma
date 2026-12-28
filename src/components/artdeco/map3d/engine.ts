@@ -23,6 +23,10 @@ export interface EngineLabel {
   to?: [number, number, number];
   /** Shown only when the camera is nearer than this. */
   near?: number;
+  /** First place tried round the point (see SLOTS). */
+  slot?: number;
+  /** Shown only when the camera is further than this. */
+  from?: number;
   stem?: boolean;
   /** Told to onAway when the point is out of the screen. */
   far?: boolean;
@@ -58,6 +62,8 @@ export interface EngineOptions {
 }
 
 const CENTER = new THREE.Vector2(-50, -60);
+/** Square covered by the map of the distance to the edge of the quarter. */
+const ZONE = { x: -50, y: -60, size: 3600, n: 256 };
 const PALETTE =
   "e6d6b6 ebe2cd f0e9d8 33454a 7f8f7c 3c4440 cfc6b2 2c6b50 3b8a88 a5352b cdb993 2f3a39 3b7a58 93a19b 7a5236 a9c3bd e9e2d0 a8654c".split(" ");
 const lin = (h: string) =>
@@ -65,10 +71,18 @@ const lin = (h: string) =>
 
 const COMMON = /* glsl */ `
 uniform vec3 uSunDir,uSunCol,uSky,uHor,uBg,uCam;uniform float uNight,uTexel;uniform mat4 uShadowM;uniform highp sampler2DShadow uShadow;
+uniform mat4 uShadowM2;uniform highp sampler2DShadow uShadow2;uniform float uTexel2,uWide,uFar;uniform sampler2D uZone;uniform vec4 uBox;uniform vec3 uPale,uWarm;
 varying vec3 vW;varying vec3 vN;
+float shadowCity(vec3 n){
+  if(uWide<.01)return 1.;
+  vec4 p=uShadowM2*vec4(vW+n*uTexel2*1.4+uSunDir*uTexel2*.8,1.);vec3 q=p.xyz*.5+.5;
+  if(q.x<0.||q.y<0.||q.x>1.||q.y>1.||q.z>1.)return 1.;
+  float s=0.,r=.75/float(textureSize(uShadow2,0).x);
+  for(int i=0;i<4;i++)s+=textureLod(uShadow2,vec3(q.xy+vec2(i<2?-r:r,(i&1)==0?-r:r),q.z),0.);
+  return mix(1.,s*.25,uWide);}
 float shadowAt(vec3 n){
   vec4 p=uShadowM*vec4(vW+n*uTexel*1.6+uSunDir*uTexel*.8,1.);vec3 q=p.xyz*.5+.5;
-  if(q.x<0.||q.y<0.||q.x>1.||q.y>1.||q.z>1.)return 1.;
+  if(q.x<0.||q.y<0.||q.x>1.||q.y>1.||q.z>1.)return shadowCity(n);
   float s=0.,r=1.15/float(textureSize(uShadow,0).x);
   for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++)s+=textureLod(uShadow,vec3(q.xy+vec2(float(i),float(j))*r,q.z),0.);
   return s/9.;}
@@ -76,7 +90,12 @@ vec3 light(vec3 c,vec3 n,float ao,float sh){
   float g=max(dot(n,uSunDir),0.);vec3 a=mix(uHor*vec3(1.,.9,.76),mix(uHor,uSky,.35+.4*n.z),smoothstep(.1,.9,ao));
   return c*(a*ao+uSunCol*g*sh);}
 vec3 tone(vec3 c){c*=.62;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);return pow(c,vec3(1./2.2));}
-vec4 done(vec3 c){float d=distance(vW.xy,vec2(${CENTER.x.toFixed(1)},${CENTER.y.toFixed(1)}));return vec4(mix(tone(c),uBg,smoothstep(850.,1070.,d)),1.);}
+vec3 edge(vec3 o){float d=distance(vW.xy,vec2(${CENTER.x.toFixed(1)},${CENTER.y.toFixed(1)}));vec2 e=min(vW.xy-uBox.xy,uBox.zw-vW.xy);
+  return mix(o,uBg,mix(smoothstep(850.,1070.,d),1.-smoothstep(0.,1500.,min(e.x,e.y)),uWide));}
+// the quarter keeps its colours, everything round it turns grey; the more so from afar
+vec4 done(vec3 c){vec3 o=tone(c);float z=texture2D(uZone,(vW.xy-vec2(${ZONE.x},${ZONE.y}))/${ZONE.size.toFixed(1)}+.5).r;
+  float away=smoothstep(-8.,70.,z)*uWide;vec3 g=mix(vec3(dot(o,vec3(.3,.59,.11))),uPale,.42);
+  o=mix(o,g,away*mix(.6,.95,uFar));o=mix(o,o*uWarm,(1.-away)*uFar*uWide);return vec4(edge(o),1.);}
 float hash(float n){return fract(sin(n*12.9898)*43758.5453);}
 `;
 
@@ -134,7 +153,18 @@ void main(){
 const GROUND_VERT = /* glsl */ `varying vec3 vW;varying vec3 vN;varying vec2 vT;void main(){vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vN=vec3(0.,0.,1.);vT=uv;gl_Position=projectionMatrix*viewMatrix*w;}`;
 const GROUND_FRAG = /* glsl */ `${COMMON}
 varying vec2 vT;uniform sampler2D uMap;
-void main(){vec3 c=pow(texture2D(uMap,vT).rgb,vec3(2.2));float g=dot(c,vec3(.3,.6,.1));c*=mix(1.,smoothstep(.1,.72,g)*.62+.38,.85);float sh=shadowAt(vec3(0.,0.,1.));gl_FragColor=done(c*vec3(.93,.95,.92)*(mix(uHor,uSky,.5)*1.02+uSunCol*uSunDir.z*sh));}`;
+void main(){vec3 c=pow(texture2D(uMap,vT).rgb,vec3(2.2));float g=dot(c,vec3(.3,.6,.1));c*=mix(1.,smoothstep(.1,.72,g)*.62+.38,.85);float sh=shadowAt(vec3(0.,0.,1.));gl_FragColor=done(c*vec3(.93,.95,.92)*(mix(uHor,uSky,.5)*1.02+uSunCol*uSunDir.z*sh));
+  vec2 e=min(vT,1.-vT)*vec2(2050.,1620.);gl_FragColor.a=mix(1.,smoothstep(0.,130.,min(e.x,e.y)),uWide);}`;
+
+// ---------- the rest of the city, up to 7 km away ----------
+const FARG_FRAG = /* glsl */ `${COMMON}
+varying vec2 vT;uniform sampler2D uMap;
+void main(){vec3 c=texture2D(uMap,vT).rgb;float sh=shadowAt(vec3(0.,0.,1.));c*=mix(.74,1.,sh);c=mix(c,(c-.4)*vec3(.46,.47,.49),uNight);gl_FragColor=vec4(edge(c),uWide);}`;
+const FAR_VERT = /* glsl */ `attribute vec2 aux;varying vec3 vW;varying vec3 vN;varying vec2 vA;
+void main(){vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vN=normal;vA=aux;gl_Position=projectionMatrix*viewMatrix*w;}`;
+const FAR_FRAG = /* glsl */ `${COMMON}
+varying vec2 vA;uniform vec3 uCity;
+void main(){vec3 n=normalize(vN);gl_FragColor=done(light(uCity*(1.+(vA.y-.5)*.1),n,vA.x*1.05,shadowAt(n)));}`;
 
 const TREE_VERT = /* glsl */ `attribute float tint;varying vec3 vW;varying vec3 vN;varying float vH;flat varying float vT;
 void main(){vec4 w=instanceMatrix*vec4(position,1.);vW=w.xyz;vN=normalize(normal*vec3(1.,1.,.8));vH=position.z;vT=tint;gl_Position=projectionMatrix*viewMatrix*w;}`;
@@ -428,6 +458,106 @@ function readCity(buf: ArrayBuffer, lite: boolean) {
   return { tiles: Array.from(tiles.values(), (t) => t.geo()), trees: T };
 }
 
+/** The city round the quarter: plain volumes, a quarter of a metre per unit, in tiles of 1500 m. */
+async function readFar(buf: ArrayBuffer, lite: boolean, dead: () => boolean) {
+  const r = new Reader(buf);
+  const { hd, pts, zone, box } = r.head as { hd: number; pts: number; zone: number[]; box: number[] };
+  const H = r.i16(hd);
+  const X = r.i16(pts);
+  const Y = r.i16(pts);
+  for (let i = 1; i < pts; i++) {
+    X[i] += X[i - 1];
+    Y[i] += Y[i - 1];
+  }
+  type Tile = { P: number[]; N: number[]; A: number[]; I: number[] };
+  const tiles = new Map<string, Tile>();
+  let p = 0;
+  let q = 0;
+  let n = 0;
+  while (p < hd) {
+    // the page stays alive while the file is read
+    if (++n % 1500 === 0) {
+      await new Promise((f) => setTimeout(f, 0));
+      if (dead()) return null;
+    }
+    const nr = H[p++];
+    const h = Math.round(H[p++] * 0.4);
+    const seed = H[p++] & 255;
+    const rings: THREE.Vector2[][] = [];
+    for (let i = 0; i < nr; i++) {
+      const c: THREE.Vector2[] = [];
+      for (let j = H[p++]; j > 0; j--, q++) c.push(new THREE.Vector2(X[q], Y[q]));
+      rings.push(c);
+    }
+    const o = rings[0][0];
+    if (lite) {
+      const d = Math.hypot(o.x, o.y) / 4;
+      if (d > 2200 && h < 80 && THREE.ShapeUtils.area(rings[0]) / 16 < (d > 4200 ? 500 : 240)) continue;
+      if (d > 2200) rings.length = 1;
+    }
+    const key = `${Math.floor(o.x / 6000)},${Math.floor(o.y / 6000)}`;
+    let m = tiles.get(key);
+    if (!m) tiles.set(key, (m = { P: [], N: [], A: [], I: [] }));
+    for (const c of rings) {
+      for (let j = 0; j < c.length; j++) {
+        const a = c[j];
+        const b = c[(j + 1) % c.length];
+        const l = 127 / (Math.hypot(b.x - a.x, b.y - a.y) || 1);
+        const nx = Math.round((b.y - a.y) * l);
+        const ny = Math.round((a.x - b.x) * l);
+        const v = m.P.length / 4;
+        m.P.push(a.x, a.y, 0, 0, b.x, b.y, 0, 0, b.x, b.y, h, 0, a.x, a.y, h, 0);
+        m.N.push(nx, ny, 0, 0, nx, ny, 0, 0, nx, ny, 0, 0, nx, ny, 0, 0);
+        m.A.push(105, seed, 105, seed, 225, seed, 225, seed);
+        m.I.push(v, v + 1, v + 2, v, v + 2, v + 3);
+      }
+    }
+    const v = m.P.length / 4;
+    for (const c of rings)
+      for (const b of c) {
+        m.P.push(b.x, b.y, h, 0);
+        m.N.push(0, 0, 127, 0);
+        m.A.push(243, seed);
+      }
+    for (const f of THREE.ShapeUtils.triangulateShape(rings[0], rings.slice(1))) m.I.push(v + f[0], v + f[1], v + f[2]);
+  }
+  const geos = Array.from(tiles.values(), (t) => {
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(new Int16Array(t.P), 4));
+    g.setAttribute("normal", new THREE.BufferAttribute(new Int8Array(t.N), 4, true));
+    g.setAttribute("aux", new THREE.BufferAttribute(new Uint8Array(t.A), 2, true));
+    g.setIndex(new THREE.BufferAttribute(new Uint32Array(t.I), 1));
+    g.computeBoundingSphere();
+    return g;
+  });
+  const ring = Array.from({ length: zone.length / 2 }, (_, i) => [zone[2 * i], zone[2 * i + 1]]);
+  return { geos, ring, box };
+}
+
+/** Distance in metres to the outline, negative inside. */
+function zoneMap(ring: number[][]) {
+  const { n, size, x: cx, y: cy } = ZONE;
+  const a = new Uint16Array(n * n);
+  for (let j = 0; j < n; j++)
+    for (let i = 0; i < n; i++) {
+      const x = cx + ((i + 0.5) / n - 0.5) * size;
+      const y = cy + ((j + 0.5) / n - 0.5) * size;
+      let d = 1e9;
+      let ins = false;
+      for (let k = 0, l = ring.length - 1; k < ring.length; l = k++) {
+        const [x0, y0] = ring[l];
+        const [x1, y1] = ring[k];
+        const ux = x1 - x0;
+        const uy = y1 - y0;
+        const t = Math.max(0, Math.min(1, ((x - x0) * ux + (y - y0) * uy) / (ux * ux + uy * uy || 1)));
+        d = Math.min(d, (x - x0 - t * ux) ** 2 + (y - y0 - t * uy) ** 2);
+        if (y1 > y !== y0 > y && x < ((x0 - x1) * (y - y1)) / (y0 - y1) + x1) ins = !ins;
+      }
+      a[j * n + i] = THREE.DataUtils.toHalfFloat((ins ? -1 : 1) * Math.sqrt(d));
+    }
+  return a;
+}
+
 const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 const DEG = Math.PI / 180;
 
@@ -458,6 +588,15 @@ export function createEngine(o: EngineOptions) {
   const target = new THREE.WebGLRenderTarget(size, size, { depthTexture: depth, format: THREE.RedFormat, generateMipmaps: false });
   const sunCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 10, 3200);
   sunCam.up.set(0, 0, 1);
+  // second shadow map, drawn once, for the whole city
+  const size2 = lite ? 2048 : 4096;
+  const depth2 = new THREE.DepthTexture(size2, size2, THREE.UnsignedIntType);
+  depth2.compareFunction = THREE.LessEqualCompare;
+  depth2.minFilter = depth2.magFilter = THREE.LinearFilter;
+  const target2 = new THREE.WebGLRenderTarget(size2, size2, { depthTexture: depth2, format: THREE.RedFormat, generateMipmaps: false });
+  const zoneTex = new THREE.DataTexture(new Uint16Array(ZONE.n * ZONE.n), ZONE.n, ZONE.n, THREE.RedFormat, THREE.HalfFloatType);
+  zoneTex.minFilter = zoneTex.magFilter = THREE.LinearFilter;
+  zoneTex.needsUpdate = true;
   const depthMat = new THREE.ShaderMaterial({
     vertexShader: `void main(){vec4 p=vec4(position,1.);
 #ifdef USE_INSTANCING
@@ -480,13 +619,22 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     uTexel: { value: 0.5 },
     uShadowM: { value: new THREE.Matrix4() },
     uShadow: { value: depth },
+    uShadowM2: { value: new THREE.Matrix4() },
+    uShadow2: { value: depth2 },
+    uTexel2: { value: 2 },
+    uWide: { value: 0 },
+    uFar: { value: 0 },
+    uZone: { value: zoneTex },
+    uBox: { value: new THREE.Vector4(-7450, -5950, 7450, 5500) },
+    uPale: { value: night ? new THREE.Vector3(0.2, 0.195, 0.188) : new THREE.Vector3(0.84, 0.855, 0.845) },
+    uWarm: { value: night ? new THREE.Vector3(1.9, 1.6, 1.15) : new THREE.Vector3(1.06, 0.985, 0.84) },
   };
   const city = { value: lin(night ? "a59b89" : "c3c4bb") };
   const roof = { value: lin(night ? "ada38f" : "cdcfc8") };
   const pal = { value: PALETTE.map(lin) };
   const ringW = { value: 2.7 };
   const gold = { value: new THREE.Vector3(1.5, 0.72, 0.16) };
-  const owned: { dispose(): void }[] = [renderer, target, depth, depthMat];
+  const owned: { dispose(): void }[] = [renderer, target, depth, target2, depth2, zoneTex, depthMat];
   const mat = (v: string, f: string, u: object, x: object = {}) => {
     const m = new THREE.ShaderMaterial({ vertexShader: v, fragmentShader: f, uniforms: { ...sh, ...u }, ...x });
     owned.push(m);
@@ -622,29 +770,40 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     camera.lookAt(controls.target);
   };
 
-  function castShadows(x: number, y: number, r: number) {
+  function castShadows(x: number, y: number, r: number, city = false) {
+    const far = city ? 7000 : 1600;
     sunCam.left = sunCam.bottom = -r;
     sunCam.right = sunCam.top = r;
-    sunCam.position.set(x, y, 0).addScaledVector(sun, 1600);
+    sunCam.far = far * 2;
+    sunCam.position.set(x, y, 0).addScaledVector(sun, far);
     sunCam.lookAt(x, y, 0);
     sunCam.updateMatrixWorld();
     sunCam.updateProjectionMatrix();
-    sh.uShadowM.value.multiplyMatrices(sunCam.projectionMatrix, sunCam.matrixWorldInverse);
-    sh.uTexel.value = (2 * r) / size;
+    (city ? sh.uShadowM2 : sh.uShadowM).value.multiplyMatrices(sunCam.projectionMatrix, sunCam.matrixWorldInverse);
+    (city ? sh.uTexel2 : sh.uTexel).value = (2 * r) / (city ? size2 : size);
     const hidden: THREE.Object3D[] = [];
-    lms.forEach((l) => [l.ring, l.scaff, l.glow].forEach((m) => m?.visible && (hidden.push(m), (m.visible = false))));
-    if (ground) ground.visible = false;
+    const hide = (m?: THREE.Object3D | null) => {
+      if (m?.visible) {
+        hidden.push(m);
+        m.visible = false;
+      }
+    };
+    lms.forEach((l) => [l.ring, l.scaff, l.glow].forEach(hide));
+    [ground, farGround, outline].forEach(hide);
     scene.overrideMaterial = depthMat;
-    renderer.setRenderTarget(target);
+    renderer.setRenderTarget(city ? target2 : target);
     renderer.clear();
     renderer.render(scene, sunCam);
     renderer.setRenderTarget(null);
     scene.overrideMaterial = null;
-    if (ground) ground.visible = true;
     hidden.forEach((m) => (m.visible = true));
-    shadowAt = { x, y, r };
+    if (!city) shadowAt = { x, y, r };
   }
 
+  let farGround: THREE.Mesh | null = null;
+  let outline: THREE.Mesh | null = null;
+  const lineW = { value: 10 };
+  const lineA = { value: 0 };
   let ground: THREE.Mesh | null = null;
 
   function dress(dt: number) {
@@ -695,7 +854,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
         const sx = z >= 1 ? W - x : x;
         gone += `${gone ? "," : ""}${l.id}:${sx < 0 ? "←" : sx > W ? "→" : z < 1 && y < 0 ? "↑" : "↓"}`;
       }
-      let on = z < 1 && x > -40 && x < W + 40 && y > -20 && y < H + 60 && (!l.near || dist < l.near || l.id === selected || l.id === hover);
+      let on = z < 1 && x > -40 && x < W + 40 && y > -20 && y < H + 60 && (!l.near || dist < l.near || l.id === selected || l.id === hover) && (!l.from || dist > l.from);
       if (on && l.to) {
         const [x1, y1, z1] = proj(l.to);
         const len = Math.hypot(x1 - x, y1 - y);
@@ -761,8 +920,11 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     } else {
       const c = controls.target;
       const d = Math.hypot(c.x - CENTER.x, c.y - CENTER.y);
-      if (d > 860) {
-        const s = 860 / d;
+      const lim = sh.uWide.value ? 5200 : 860;
+      // over the grey city the camera stays higher: there is nothing to read from close
+      controls.minDistance = 70 + Math.min(1100, Math.max(0, d - 1000) * 0.7);
+      if (d > lim) {
+        const s = lim / d;
         const x = CENTER.x + (c.x - CENTER.x) * s;
         const y = CENTER.y + (c.y - CENTER.y) * s;
         camera.position.x += x - c.x;
@@ -772,9 +934,23 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
       more = controls.update() || more;
     }
     const v = view();
+    const up = (a: number, b: number) => {
+      const t = Math.min(1, Math.max(0, (v.dist - a) / (b - a)));
+      return t * t * (3 - 2 * t);
+    };
+    if (farGround && sh.uWide.value < 1) {
+      sh.uWide.value = Math.min(1, sh.uWide.value + dt * 1.6);
+      more = true;
+    }
+    sh.uFar.value = up(1300, 3000);
+    lineA.value = up(1500, 2600) * sh.uWide.value;
+    lineW.value = v.dist / 330;
+    if (outline) outline.visible = lineA.value > 0.01;
+    // from high up the view turns towards a plan
+    controls.maxPolarAngle = (80 - 36 * up(2200, 8000)) * DEG;
     ringW.value = Math.max(1.6, Math.min(6, v.dist / 210));
     camera.near = Math.max(2, v.dist * 0.12);
-    camera.far = v.dist * 2.2 + 2600;
+    camera.far = v.dist * 2.2 + (farGround ? 14000 : 2600);
     camera.updateProjectionMatrix();
     more = dress(dt) || more;
     if (ready) {
@@ -892,9 +1068,84 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     owned.push(t);
     const g = new THREE.PlaneGeometry(2050, 1620);
     owned.push(g);
-    ground = new THREE.Mesh(g, mat(GROUND_VERT, GROUND_FRAG, { uMap: { value: t } }));
+    ground = new THREE.Mesh(g, mat(GROUND_VERT, GROUND_FRAG, { uMap: { value: t } }, { transparent: true }));
+    ground.renderOrder = -1;
     ground.position.set(-25, -50, 0);
     scene.add(ground);
+  };
+  /** The city and the sea round the quarter come last: the map works without them. */
+  const surroundings = async () => {
+    const [bmp, buf] = await Promise.all([
+      fetch(`${o.base}wide-v1.webp`)
+        .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
+        .then((b) => createImageBitmap(b, { imageOrientation: "flipY", ...(lite ? { resizeWidth: 2048, resizeHeight: 1574, resizeQuality: "high" as const } : {}) })),
+      load(`${o.base}wide-v1.bin`, () => {}),
+    ]);
+    const c = dead ? null : await readFar(buf, lite, () => dead);
+    if (!c || dead) return;
+    const t = new THREE.Texture(bmp);
+    t.flipY = false;
+    t.generateMipmaps = true;
+    t.minFilter = THREE.LinearMipmapLinearFilter;
+    t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+    t.needsUpdate = true;
+    const [x0, y0, x1, y1] = c.box;
+    // the open sea goes on north of the picture: its last row is repeated
+    const h = y1 - y0;
+    const sea = 9000;
+    sh.uBox.value.set(x0, y0, x1, y1 + sea);
+    (zoneTex.image.data as Uint16Array).set(zoneMap(c.ring));
+    zoneTex.needsUpdate = true;
+    const g = new THREE.PlaneGeometry(x1 - x0, h + sea);
+    const uv = g.getAttribute("uv");
+    for (let i = 0; i < uv.count; i++) uv.setY(i, (uv.getY(i) * (h + sea)) / h);
+    farGround = new THREE.Mesh(g, mat(GROUND_VERT, FARG_FRAG, { uMap: { value: t } }, { transparent: true }));
+    farGround.position.set((x0 + x1) / 2, (y0 + y1 + sea) / 2, -0.6);
+    farGround.renderOrder = -2;
+    scene.add(farGround);
+    owned.push(t, g);
+    const m = mat(FAR_VERT, FAR_FRAG, { uCity: { value: lin(night ? "8f8778" : "d2d3cd") } });
+    for (const q of c.geos) {
+      owned.push(q);
+      const e = new THREE.Mesh(q, m);
+      e.scale.setScalar(0.25);
+      scene.add(e);
+    }
+    // outline of the quarter
+    const a = inset(c.ring, 0);
+    const b = inset(c.ring, -1);
+    const n = a.length;
+    const P: number[] = [];
+    const E: number[] = [];
+    const I: number[] = [];
+    a.forEach((v, i) => {
+      P.push(v[0], v[1], 1, v[0], v[1], 1);
+      E.push(b[i][0] - v[0], b[i][1] - v[1], 0, b[i][0] - v[0], b[i][1] - v[1], 1);
+      const j = (i + 1) % n;
+      I.push(2 * i, 2 * i + 1, 2 * j + 1, 2 * i, 2 * j + 1, 2 * j);
+    });
+    const og = new THREE.BufferGeometry();
+    og.setAttribute("position", new THREE.BufferAttribute(new Float32Array(P), 3));
+    og.setAttribute("edge", new THREE.BufferAttribute(new Float32Array(E), 3));
+    og.setIndex(I);
+    const om = new THREE.ShaderMaterial({
+      vertexShader: "attribute vec3 edge;uniform float uW;void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position+vec3(edge.xy*edge.z*uW,0.),1.);}",
+      fragmentShader: "uniform vec3 uC;uniform float uA;void main(){gl_FragColor=vec4(uC,uA);}",
+      uniforms: { uW: lineW, uA: lineA, uC: { value: night ? new THREE.Vector3(1, 0.72, 0.29) : new THREE.Vector3(0.09, 0.27, 0.227) } },
+      transparent: true,
+      depthTest: false,
+      depthWrite: false,
+      side: THREE.DoubleSide,
+    });
+    outline = new THREE.Mesh(og, om);
+    outline.renderOrder = 3;
+    outline.frustumCulled = false;
+    scene.add(outline);
+    owned.push(og, om);
+    castShadows(-200, -200, 6200, true);
+    shadowDirty = true;
+    controls.maxDistance = 12500;
+    kick();
   };
   const place = (parts: Part[], key: "coarse" | "fine") => {
     for (const p of parts) {
@@ -952,6 +1203,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     place(readLandmarks(fine), "fine");
     shadowDirty = true;
     kick();
+    await surroundings().catch(() => {});
   };
   const done = start();
 
@@ -959,6 +1211,8 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     done,
     ready: () => ready,
     view,
+    /** Longest distance of the camera: it grows once the wider city is there. */
+    max: () => controls.maxDistance,
     pick,
     /** For the still pictures (review/art_deco_map_2026-12-27/3d). */
     raw: { scene, renderer },
@@ -985,7 +1239,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     },
     setLabels(list: EngineLabel[]) {
       const was = new Map(labels.map((l) => [l.id, l.slot]));
-      labels = [...list].sort((a, b) => b.prio - a.prio).map((l) => ({ ...l, w: l.el.offsetWidth, h: l.el.offsetHeight, slot: was.get(l.id) ?? 0, on: false }));
+      labels = [...list].sort((a, b) => b.prio - a.prio).map((l) => ({ ...l, w: l.el.offsetWidth, h: l.el.offsetHeight, slot: was.get(l.id) ?? l.slot ?? 0, on: false }));
       labels.forEach((l) => {
         l.el.style.visibility = "hidden";
       });

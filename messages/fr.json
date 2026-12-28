@@ -378,6 +378,7 @@
     "turn": "Tourner la vue",
     "fromAbove": "Plan",
     "whole": "Tout",
+    "city": "Ville",
     "volumesLead": "{n} immeubles du centre. Faites glisser pour vous déplacer, touchez un immeuble pour voir sa fiche.",
     "others": "Les autres immeubles",
     "planLead": "Trois circuits, {n} immeubles. Touchez un numéro pour ouvrir sa fiche.",

@@ -6,6 +6,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import type { MapBuilding, MapData } from "@/lib/artDeco";
 import type { EngineLabel, View } from "../map3d/engine";
 import { fit, useEngine } from "../map3d/useEngine";
+import { CITY, Places, placeLabels } from "./places";
 import { Loading, Osm, Row, Sheet, useChoice, useScrollToSheet } from "./shared";
 
 const A = 1915;
@@ -136,13 +137,13 @@ export default function Years({ data }: { data: MapData }) {
           el.style.visibility = "hidden";
           continue;
         }
-        list.push({ id: i.k, el, at: [i.tip[0], i.tip[1], i.top + 1], prio: i.k === k ? 99 : i.slug ? 20 : i.listed ? 12 : 10, stem: true });
+        list.push({ id: i.k, el, at: [i.tip[0], i.tip[1], i.top + 1], prio: i.k === k ? 99 : i.slug ? 20 : i.listed ? 12 : 10, stem: true, near: 2900 });
       }
       streets.forEach((s, n) => {
         const el = els.current.get(`st${n}`);
-        if (el) list.push({ id: `st${n}`, el, at: [s.a[0], s.a[1], 1], to: [s.b[0], s.b[1], 1], prio: 1 });
+        if (el) list.push({ id: `st${n}`, el, at: [s.a[0], s.a[1], 1], to: [s.b[0], s.b[1], 1], prio: 1, near: 2900 });
       });
-      engine.setLabels(list);
+      engine.setLabels([...list, ...placeLabels(els.current)]);
     };
     put();
     window.addEventListener("resize", put);
@@ -157,7 +158,7 @@ export default function Years({ data }: { data: MapData }) {
     engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 2 }, 1700);
   }, [engine, k, by]);
 
-  const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(2100, Math.max(75, engine.view().dist * f)) }, 380);
+  const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(engine.max(), Math.max(75, engine.view().dist * f)) }, 380);
   const done = [...status].filter((c) => c === "c").length;
   const work = [...status].filter((c) => c === "b").length;
   const now = dated.filter((i) => i.e === year && !i.about && state.get(i.k) === "c");
@@ -179,6 +180,7 @@ export default function Years({ data }: { data: MapData }) {
               {s.n}
             </span>
           ))}
+          <Places els={els} onQuarter={() => engine?.flyTo(HOME, 1800)} />
           {dated.map((i) => (
             <button
               key={i.k}
@@ -220,6 +222,15 @@ export default function Years({ data }: { data: MapData }) {
               }}
             >
               {t("whole")}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                choose(null);
+                engine.flyTo({ ...CITY, dist: Math.min(CITY.dist, engine.max()) }, 2200);
+              }}
+            >
+              {t("city")}
             </button>
           </div>
         )}

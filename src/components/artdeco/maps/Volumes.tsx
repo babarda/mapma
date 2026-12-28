@@ -24,7 +24,7 @@ export default function Volumes({ data }: { data: MapData }) {
   const stems = useRef<SVGPathElement>(null);
   const els = useRef(new Map<string, HTMLElement>());
   const side = useRef<HTMLElement>(null);
-  const { engine, failed, progress } = useEngine({ canvas, stems, items, view: HOME, onPick: pick, onAway: setAway });
+  const { engine, failed, progress } = useEngine({ canvas, stems, items, view: CITY, onPick: pick, onAway: setAway });
   useScrollToSheet(k, side);
 
   // lists of the panel: one, or one per architect or decade
@@ -92,7 +92,7 @@ export default function Volumes({ data }: { data: MapData }) {
     if (!engine) return;
     engine.select(k);
     const i = k ? by.get(k) : null;
-    if (i) engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 1.5 }, 1700);
+    if (i) engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 1.5 }, engine.view().dist > 2100 ? 2600 : 1700);
   }, [engine, k, by]);
 
   const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(engine.max(), Math.max(75, engine.view().dist * f)) }, 380);
@@ -117,7 +117,7 @@ export default function Volumes({ data }: { data: MapData }) {
     <div className="am" dir="ltr" data-ready={engine ? "" : undefined}>
       <div className="am-map">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {!engine && <img className="am-poster" src="/art-deco/map/carte.webp" alt={t("volumesAlt")} />}
+        {!engine && <img className="am-poster" src="/art-deco/map/carte-ville.webp" alt={t("volumesAlt")} />}
         <canvas ref={canvas} className={engine ? "am-cv on" : "am-cv"} aria-label={t("volumesAlt")} />
         <svg className="am-stems" aria-hidden>
           <path ref={stems} />

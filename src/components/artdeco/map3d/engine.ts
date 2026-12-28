@@ -93,8 +93,9 @@ vec3 tone(vec3 c){c*=.62;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);re
 vec3 edge(vec3 o){float d=distance(vW.xy,vec2(${CENTER.x.toFixed(1)},${CENTER.y.toFixed(1)}));vec2 e=min(vW.xy-uBox.xy,uBox.zw-vW.xy);
   return mix(o,uBg,mix(smoothstep(850.,1070.,d),1.-smoothstep(0.,1500.,min(e.x,e.y)),uWide));}
 // the quarter keeps its colours, everything round it turns grey; the more so from afar
+float soft=.42;
 vec4 done(vec3 c){vec3 o=tone(c);float z=texture2D(uZone,(vW.xy-vec2(${ZONE.x},${ZONE.y}))/${ZONE.size.toFixed(1)}+.5).r;
-  float away=smoothstep(-8.,70.,z)*uWide;vec3 g=mix(vec3(dot(o,vec3(.3,.59,.11))),uPale,.42);
+  float away=smoothstep(-8.,70.,z)*uWide;vec3 g=mix(vec3(dot(o,vec3(.3,.59,.11))),uPale,soft);
   o=mix(o,g,away*mix(.6,.95,uFar));o=mix(o,o*uWarm,(1.-away)*uFar*uWide);return vec4(edge(o),1.);}
 float hash(float n){return fract(sin(n*12.9898)*43758.5453);}
 `;
@@ -170,7 +171,7 @@ const TREE_VERT = /* glsl */ `attribute float tint;varying vec3 vW;varying vec3 
 void main(){vec4 w=instanceMatrix*vec4(position,1.);vW=w.xyz;vN=normalize(normal*vec3(1.,1.,.8));vH=position.z;vT=tint;gl_Position=projectionMatrix*viewMatrix*w;}`;
 const TREE_FRAG = /* glsl */ `${COMMON}
 varying float vH;flat varying float vT;
-void main(){vec3 n=normalize(vN);float g=hash(floor(vW.x*2.3)+floor(vW.y*2.3)*57.+floor(vW.z*2.3)*113.);vec3 c=mix(vec3(.115,.17,.075),vec3(.2,.25,.115),vT)*(.86+.28*g);float ao=.38+.5*clamp(vH*.5+.5,0.,1.);gl_FragColor=done(light(c,n,ao,.35+.65*shadowAt(n))+c*uSunCol*.1);}`;
+void main(){soft=mix(.42,.8,uFar);vec3 n=normalize(vN);float g=hash(floor(vW.x*2.3)+floor(vW.y*2.3)*57.+floor(vW.z*2.3)*113.);vec3 c=mix(vec3(.115,.17,.075),vec3(.2,.25,.115),vT)*(.86+.28*g);float ao=.38+.5*clamp(vH*.5+.5,0.,1.);gl_FragColor=done(light(c,n,ao,.35+.65*shadowAt(n))+c*uSunCol*.1);}`;
 
 async function load(url: string, onBytes: (n: number) => void): Promise<ArrayBuffer> {
   const r = await fetch(url);
@@ -594,6 +595,9 @@ export function createEngine(o: EngineOptions) {
   depth2.compareFunction = THREE.LessEqualCompare;
   depth2.minFilter = depth2.magFilter = THREE.LinearFilter;
   const target2 = new THREE.WebGLRenderTarget(size2, size2, { depthTexture: depth2, format: THREE.RedFormat, generateMipmaps: false });
+  // both must exist before the first picture: a missing shadow map stops all drawing
+  renderer.initRenderTarget(target);
+  renderer.initRenderTarget(target2);
   const zoneTex = new THREE.DataTexture(new Uint16Array(ZONE.n * ZONE.n), ZONE.n, ZONE.n, THREE.RedFormat, THREE.HalfFloatType);
   zoneTex.minFilter = zoneTex.magFilter = THREE.LinearFilter;
   zoneTex.needsUpdate = true;
@@ -920,7 +924,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     } else {
       const c = controls.target;
       const d = Math.hypot(c.x - CENTER.x, c.y - CENTER.y);
-      const lim = sh.uWide.value ? 5200 : 860;
+      const lim = controls.maxDistance > 2100 ? 5200 : 860;
       // over the grey city the camera stays higher: there is nothing to read from close
       controls.minDistance = 70 + Math.min(1100, Math.max(0, d - 1000) * 0.7);
       if (d > lim) {
@@ -1046,11 +1050,14 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
   };
   const ro = new ResizeObserver(resize);
   ro.observe(o.canvas.parentElement!);
+  /** The first view shows the whole city: it is loaded before the first picture. */
+  const wide = o.view.dist > 2100;
+  if (wide) controls.maxDistance = 12500;
   setView(o.view);
   resize();
 
   // ---------- files ----------
-  const TOTAL = 2_000_000;
+  const TOTAL = wide ? 2_800_000 : 2_000_000;
   let got = 0;
   const bytes = (n: number) => {
     got += n;
@@ -1073,13 +1080,16 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     ground.position.set(-25, -50, 0);
     scene.add(ground);
   };
-  /** The city and the sea round the quarter come last: the map works without them. */
+  /** The city and the sea round the quarter: the map works without them. */
   const surroundings = async () => {
     const [bmp, buf] = await Promise.all([
       fetch(`${o.base}wide-v1.webp`)
         .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
-        .then((b) => createImageBitmap(b, { imageOrientation: "flipY", ...(lite ? { resizeWidth: 2048, resizeHeight: 1574, resizeQuality: "high" as const } : {}) })),
-      load(`${o.base}wide-v1.bin`, () => {}),
+        .then((b) => {
+          if (!ready) bytes(b.size);
+          return createImageBitmap(b, { imageOrientation: "flipY", ...(lite ? { resizeWidth: 2048, resizeHeight: 1574, resizeQuality: "high" as const } : {}) });
+        }),
+      load(`${o.base}wide-v1.bin`, (n) => !ready && bytes(n)),
     ]);
     const c = dead ? null : await readFar(buf, lite, () => dead);
     if (!c || dead) return;
@@ -1142,11 +1152,20 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     outline.frustumCulled = false;
     scene.add(outline);
     owned.push(og, om);
-    castShadows(-200, -200, 6200, true);
+    // before the first picture the quarter may still be missing: start() draws these shadows
+    if (ready) castShadows(-200, -200, 6200, true);
+    else sh.uWide.value = 1;
     shadowDirty = true;
     controls.maxDistance = 12500;
     kick();
   };
+  const around = () =>
+    surroundings().catch(() => {
+      // without the city the camera stays near the quarter
+      controls.maxDistance = 2100;
+      if (wide) setView({ x: -45, y: 62, az: o.view.az, el: 42, dist: 1480 });
+      kick();
+    });
   const place = (parts: Part[], key: "coarse" | "fine") => {
     for (const p of parts) {
       owned.push(p.geo);
@@ -1191,8 +1210,10 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
         owned.push(g, im);
         scene.add(im);
       }),
+      wide && around(),
     ]);
     if (dead) return;
+    if (farGround) castShadows(-200, -200, 6200, true);
     ready = true;
     shadowDirty = true;
     o.onProgress?.(1);
@@ -1203,7 +1224,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     place(readLandmarks(fine), "fine");
     shadowDirty = true;
     kick();
-    await surroundings().catch(() => {});
+    if (!wide) await around();
   };
   const done = start();
 

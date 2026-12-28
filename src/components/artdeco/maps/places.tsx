@@ -3,8 +3,8 @@ import type { MutableRefObject } from "react";
 
 import type { EngineLabel, View } from "../map3d/engine";
 
-/** The whole city, from the sea front to Ain Sebaa. */
-export const CITY: View = { x: 100, y: 700, az: 183, el: 58, dist: 11200 };
+/** The whole city, from Anfa to Roches Noires, with the sea: both maps open on it. */
+export const CITY: View = { x: -816, y: 708, az: 188, el: 46.2, dist: 9685 };
 
 /** Names read from afar: position in metres, French, Arabic, English when it differs, distance from which they show. */
 const PLACES: { at: [number, number]; fr: string; ar: string; en?: string; from: number; slot?: number; kind?: "sea" | "quarter" }[] = [

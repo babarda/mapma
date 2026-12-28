@@ -47,26 +47,25 @@ export default function Years({ data }: { data: MapData }) {
   const t = useTranslations("ArtMap");
   const { items, streets } = data;
   const dated = useMemo(() => items.filter((i) => i.e).sort((p, q) => p.e! - q.e! || p.n - q.n), [items]);
-  const { k, pick, b, by } = useChoice(items, "glaoui");
+  const { k, pick, b, by } = useChoice(items);
   const [year, setYear] = useState(1935);
   const [status, setStatus] = useState(() => statusAt(dated, 1936));
   const [playing, setPlaying] = useState(false);
   const time = useRef(1936);
   const anim = useRef(0);
+  const glide = useRef(0);
   const canvas = useRef<HTMLCanvasElement>(null);
   const stems = useRef<SVGPathElement>(null);
   const els = useRef(new Map<string, HTMLElement>());
   const side = useRef<HTMLElement>(null);
   const track = useRef<HTMLDivElement>(null);
-  const still = useRef(true);
   const choose = (v: string | null) => {
-    still.current = false;
     if (playing) stop();
     const i = v ? by.get(v) : null;
     if (i?.e && i.e > yearAt(time.current)) goTo(i.e);
     pick(v);
   };
-  const { engine, failed, progress } = useEngine({ canvas, stems, items, night: true, view: HOME, onPick: choose });
+  const { engine, failed, progress } = useEngine({ canvas, stems, items, night: true, view: CITY, onPick: choose });
   useScrollToSheet(k, side);
 
   /** Shows the town at one moment. React only hears about a new year or a new state. */
@@ -86,6 +85,7 @@ export default function Years({ data }: { data: MapData }) {
   );
   const stop = () => {
     cancelAnimationFrame(anim.current);
+    clearTimeout(glide.current);
     setPlaying(false);
   };
   const run = (to: number, ms: number, linear = false, end?: () => void) => {
@@ -101,22 +101,34 @@ export default function Years({ data }: { data: MapData }) {
     anim.current = requestAnimationFrame(step);
   };
   const goTo = (y: number) => {
+    clearTimeout(glide.current);
     setPlaying(false);
     run(y + 1, 700);
   };
   const play = () => {
     if (playing) return stop();
-    still.current = false;
     pick(null);
     if (time.current > Z) show(A);
     const from = time.current >= Z - 1 ? A : time.current === 1936 ? A : time.current;
     show(from);
     setPlaying(true);
     const ms = (FILM * (Z + 1 - from)) / (Z + 1 - A);
-    engine?.flyTo({ x: 60, y: 60, az: 152, el: 34, dist: engine.view().dist < 900 ? 1250 : engine.view().dist * 0.86 }, Math.max(5200, ms));
+    const round = (left: number) => engine?.flyTo({ x: 60, y: 60, az: 152, el: 34, dist: engine.view().dist < 900 ? 1250 : engine.view().dist * 0.86 }, Math.max(5200, left));
+    clearTimeout(glide.current);
+    // from the whole city the film first comes down to the quarter
+    if (engine && engine.view().dist > 1700) {
+      engine.flyTo(HOME, 2600);
+      glide.current = window.setTimeout(() => round(ms - 2700), 2700);
+    } else round(ms);
     run(Z + 1, ms, true, () => setPlaying(false));
   };
-  useEffect(() => () => cancelAnimationFrame(anim.current), []);
+  useEffect(
+    () => () => {
+      cancelAnimationFrame(anim.current);
+      clearTimeout(glide.current);
+    },
+    [],
+  );
 
   useEffect(() => {
     if (!engine) return;
@@ -154,8 +166,8 @@ export default function Years({ data }: { data: MapData }) {
     if (!engine) return;
     engine.select(k);
     const i = k ? by.get(k) : null;
-    if (!i || (still.current && !window.location.hash)) return;
-    engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 2 }, 1700);
+    if (!i) return;
+    engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 2 }, engine.view().dist > 2100 ? 2600 : 1700);
   }, [engine, k, by]);
 
   const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(engine.max(), Math.max(75, engine.view().dist * f)) }, 380);
@@ -169,7 +181,7 @@ export default function Years({ data }: { data: MapData }) {
     <div className="am years" dir="ltr" data-ready={engine ? "" : undefined}>
       <div className="am-map">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {!engine && <img className="am-poster" src="/art-deco/map/temps.webp" alt={t("yearsAlt")} />}
+        {!engine && <img className="am-poster" src="/art-deco/map/temps-ville.webp" alt={t("yearsAlt")} />}
         <canvas ref={canvas} className={engine ? "am-cv on" : "am-cv"} aria-label={t("yearsAlt")} />
         <svg className="am-stems" aria-hidden>
           <path ref={stems} />
@@ -259,7 +271,6 @@ export default function Years({ data }: { data: MapData }) {
             value={year}
             aria-label={t("year")}
             onChange={(e) => {
-              still.current = false;
               goTo(+e.target.value);
             }}
           />

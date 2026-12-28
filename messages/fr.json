@@ -407,6 +407,23 @@
     "seeOnMap": "Voir sur la carte en 3D",
     "volumesName": "La carte en volumes",
     "planName": "Le plan des promenades",
-    "yearsName": "La ville de 1915 à 1955"
+    "yearsName": "La ville de 1915 à 1955",
+    "volumesH1": "Casablanca art déco en volumes",
+    "planH1": "Le plan du quartier art déco",
+    "yearsH1": "La ville nouvelle, année par année",
+    "volumesNote": "Volumes simplifiés, hauteurs estimées.",
+    "yearsNote": "Volumes simplifiés sur la ville actuelle. Le Vox a disparu dans les années 1970.",
+    "osm": "Fond © contributeurs OpenStreetMap",
+    "architect": "Architecte",
+    "architectsLabel": "Architectes",
+    "date": "Date",
+    "photos": "Photos :",
+    "model": "{name}, maquette",
+    "works": "chantier",
+    "metres": "{m} m",
+    "km": "{n} km",
+    "medina": "Ancienne médina",
+    "park": "Parc de la Ligue arabe",
+    "glaouiIn": "L’immeuble El Glaoui en {year}"
   }
 }

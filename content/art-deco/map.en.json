@@ -1,0 +1,423 @@
+{
+ "author": "Badr Abardazzou",
+ "names": {
+  "Joseph et Elias Suraqui": "Joseph and Elias Suraqui"
+ },
+ "streets": {},
+ "walks": [
+  "Boulevard Mohammed V",
+  "Place Mohammed V",
+  "Lalla Yacout and Rachidi"
+ ],
+ "items": {
+  "h18": {
+   "short": "Hôtel Excelsior",
+   "name": "Hôtel Excelsior",
+   "address": "Place des Nations-Unies, corner of rue Brahim El Amraoui and rue Allal Ben Abdellah",
+   "text": "One of the first buildings to go up outside the old medina."
+  },
+  "h40": {
+   "short": "BMCI",
+   "name": "BMCI building",
+   "address": "Place des Nations-Unies",
+   "text": "Built for the Banque nationale pour le commerce et l’industrie."
+  },
+  "vox": {
+   "short": "Vox cinema",
+   "name": "Vox cinema",
+   "address": "Former place de France. Demolished in the 1970s",
+   "text": "Two thousand seats and a roof that opened to the sky: Marius Boyer’s giant cinema, now gone.",
+   "alt": "The Vox in 1936.",
+   "facts": [
+    [
+     "Opened",
+     "December 1935"
+    ],
+    [
+     "Auditorium",
+     "2,000 seats, with stalls, mezzanine and balcony"
+    ],
+    [
+     "Roof",
+     "opening dome"
+    ],
+    [
+     "Motto",
+     "“Métropole du spectacle” (metropolis of entertainment)"
+    ]
+   ]
+  },
+  "moretti-milone": {
+   "short": "Moretti-Milone",
+   "name": "Moretti-Milone building",
+   "address": "Place des Nations-Unies (former place de France)",
+   "text": "Pierre Jabin’s white tower, put up by the contractors Moretti and Milone for themselves, rises above the place de France.",
+   "alt": "The building in 1945.",
+   "facts": [
+    [
+     "Dates",
+     "1934-1935"
+    ],
+    [
+     "Builders",
+     "Moretti and Milone, on their own account"
+    ],
+    [
+     "Cost",
+     "4,000,000 francs"
+    ],
+    [
+     "Height",
+     "eleven storeys"
+    ]
+   ]
+  },
+  "h34": {
+   "short": "Gallinari",
+   "name": "Gallinari building",
+   "address": "83, boulevard Mohammed V"
+  },
+  "bendahan": {
+   "short": "Bendahan",
+   "name": "Bendahan building",
+   "address": "Place du 16-Novembre (former place Edmond-Doutté)",
+   "text": "Edmond Brion’s white prow on the place du 16-Novembre, a model of the ocean liner style in Casablanca.",
+   "alt": "The building in 1939.",
+   "facts": [
+    [
+     "Dates",
+     "designed in 1935, completed in 1937"
+    ],
+    [
+     "Contractor",
+     "Selva frères, masonry and reinforced concrete"
+    ],
+    [
+     "Entrance",
+     "rue Bendahan, hall under a glass roof"
+    ],
+    [
+     "Style",
+     "“paquebot” (ocean liner)"
+    ]
+   ]
+  },
+  "glaoui": {
+   "short": "El Glaoui",
+   "name": "El Glaoui building",
+   "address": "Boulevard Mohammed V (former boulevard de la Gare)",
+   "text": "The large building of the pasha of Marrakech, with its colonnade, its openwork gallery and its shopping arcade under rotundas.",
+   "alt": "The corner on the boulevard, 1935.",
+   "facts": [
+    [
+     "Dates",
+     "1927-1928"
+    ],
+    [
+     "Client",
+     "Thami El Glaoui, pasha of Marrakech"
+    ],
+    [
+     "Height",
+     "four storeys above the ground floor, with duplexes on top"
+    ],
+    [
+     "Arcade",
+     "from the boulevard to rue Allal Ben Abdallah"
+    ]
+   ]
+  },
+  "h37": {
+   "short": "Crédit du Maroc",
+   "name": "Crédit du Maroc building",
+   "date": "from 1947",
+   "address": "58, boulevard Mohammed V",
+   "text": "Edmond Brion built it for the Crédit lyonnais."
+  },
+  "h32": {
+   "short": "Grand Bon Marché",
+   "name": "Grand Bon Marché building",
+   "address": "40, boulevard Mohammed V"
+  },
+  "h38": {
+   "short": "Société Générale",
+   "name": "Société Générale building",
+   "address": "84, boulevard Mohammed V"
+  },
+  "rialto": {
+   "short": "Rialto cinema",
+   "name": "Rialto cinema",
+   "address": "Rue Mohammed El Qorri, corner of rue Claude Bernard (former rue Roget)",
+   "text": "Pierre Jabin’s cinema and theatre, opened in March 1930: a rounded corner, a hall with stained glass and a dome.",
+   "alt": "The cinema’s fourth anniversary, 1934. The neon signs announce Maurice Chevalier in L’Amour guide.",
+   "facts": [
+    [
+     "Opened",
+     "March 1930"
+    ],
+    [
+     "Construction",
+     "Entreprise Baille, reinforced concrete except for the front walls"
+    ],
+    [
+     "Auditorium",
+     "about 1,350 seats"
+    ],
+    [
+     "Stage",
+     "250 m², 10 metres wide at the opening"
+    ]
+   ]
+  },
+  "h35": {
+   "short": "S. Lévy",
+   "name": "S. Lévy building",
+   "address": "97, boulevard Mohammed V",
+   "text": "The building cost 2 million francs, on the former boulevard de la Gare."
+  },
+  "h17": {
+   "short": "La Vigie marocaine",
+   "name": "La Vigie marocaine building (Maroc Soir)",
+   "address": "88, boulevard Mohammed V",
+   "text": "Carved panels and green-tiled canopies give it a neo-Moorish finish."
+  },
+  "h25": {
+   "short": "Hôtel Lincoln",
+   "name": "Façades of the Hôtel Lincoln (Bessonneau building)",
+   "address": "Boulevard Mohammed V",
+   "text": "Commissioned by Julien Bessonneau, it lost part of its façade in 2009."
+  },
+  "h36": {
+   "short": "Martinet",
+   "name": "Martinet building",
+   "address": "Boulevard Mohammed V",
+   "text": "Its architect, Pierre Bousquet, also designed the Central Market."
+  },
+  "h16": {
+   "short": "Central Market",
+   "name": "Central Market",
+   "address": "Boulevard Mohammed V",
+   "text": "Lyautey opened its first section on 16 May 1919. An octagonal rotunda stands at its centre."
+  },
+  "assayag": {
+   "short": "Assayag",
+   "name": "Assayag building",
+   "date": "from 1930",
+   "address": "14-18, boulevard Hassan Seghir (former avenue Poeymirau)",
+   "text": "Three white stepped towers, joined up to the seventh floor, by Marius Boyer.",
+   "alt": "The building then housed the offices of the O.C.E.",
+   "facts": [
+    [
+     "Client",
+     "Moses R. Assayag, merchant"
+    ],
+    [
+     "Works",
+     "begun in 1930, structure still under way in December 1932"
+    ],
+    [
+     "Homes",
+     "90 to 130 flats"
+    ],
+    [
+     "Height",
+     "ten levels above the shops, duplexes included"
+    ]
+   ]
+  },
+  "h39": {
+   "short": "Lévy et Charbon",
+   "name": "Lévy et Charbon building"
+  },
+  "maret": {
+   "short": "Maret",
+   "name": "Maret building",
+   "address": "128, boulevard Mohammed V (former boulevard de la Gare)",
+   "text": "A rotunda, a band of turquoise zellige and a dome on boulevard Mohammed V.",
+   "alt": "The corner on the boulevard, 2024.",
+   "facts": [
+    [
+     "Date",
+     "1932"
+    ],
+    [
+     "Height",
+     "six storeys above the ground floor"
+    ],
+    [
+     "Decoration",
+     "multicoloured zellige, mostly turquoise"
+    ],
+    [
+     "Entrance",
+     "in the cul-de-sac"
+    ]
+   ]
+  },
+  "h41": {
+   "short": "Wafasalaf",
+   "name": "Wafasalaf building",
+   "address": "Place des Nations-Unies"
+  },
+  "h22": {
+   "short": "Tazi building",
+   "name": "Tazi building"
+  },
+  "h15": {
+   "short": "Bank Al-Maghrib",
+   "name": "Bank Al-Maghrib",
+   "address": "Corner of rue Idriss Lahrizi and avenue Hassan II",
+   "text": "General Noguès opened this bank, designed by Edmond Brion, in October 1937."
+  },
+  "h12": {
+   "short": "Central post office",
+   "name": "Central post office",
+   "address": "Place Mohammed V",
+   "text": "Adrien Laforgue took the main post office of Algiers as his inspiration."
+  },
+  "h42": {
+   "short": "Café Le Biarritz",
+   "name": "Café Le Biarritz building",
+   "address": "Corner of rue Idriss Lahrizi and boulevard de Paris"
+  },
+  "h24": {
+   "short": "Comptoir métallurgique",
+   "name": "Comptoir métallurgique building"
+  },
+  "h43": {
+   "short": "Café national",
+   "name": "Café national building"
+  },
+  "h11": {
+   "short": "Courthouse",
+   "name": "Courthouse",
+   "date": "1920s",
+   "address": "Place Mohammed V"
+  },
+  "h48": {
+   "short": "Pappalardo",
+   "name": "Pappalardo building",
+   "address": "121, rue Prince Moulay Abdellah"
+  },
+  "h10": {
+   "short": "Former city hall",
+   "name": "Wilaya of Casablanca (former city hall)",
+   "date": "from 1928",
+   "address": "Place Mohammed V",
+   "text": "Its clock tower rises above the place Mohammed V."
+  },
+  "h45": {
+   "short": "La Nationale",
+   "name": "La Nationale building"
+  },
+  "h46": {
+   "short": "Pharmacie principale",
+   "name": "Pharmacie principale building"
+  },
+  "imcama": {
+   "short": "IMCAMA",
+   "name": "IMCAMA building",
+   "address": "Place Saint-Exupéry (former rond-point Lyautey)",
+   "text": "A curved façade, an arcaded gallery and two zellige domes on the former rond-point Lyautey.",
+   "alt": "The façade on the roundabout.",
+   "facts": [
+    [
+     "Dates",
+     "drawing of 1926, building of 1928"
+    ],
+    [
+     "Cost",
+     "8,000,000 francs"
+    ],
+    [
+     "Homes",
+     "about sixty flats"
+    ],
+    [
+     "Comfort",
+     "lifts, refrigerators, laundry room"
+    ]
+   ]
+  },
+  "h19": {
+   "short": "Hôtel Volubilis",
+   "name": "Hôtel Volubilis (Oualili)",
+   "address": "Corner of rue Abdelkrim Diouri and rue Chaouia",
+   "text": "One of the first works of Marius Boyer, who had reached Morocco a year earlier."
+  },
+  "h20": {
+   "short": "Hôtel Transatlantique",
+   "name": "Hôtel Transatlantique",
+   "address": "Rue Chaouia"
+  },
+  "h44": {
+   "short": "Banca Commerciale Italiana",
+   "name": "Banca Commerciale Italiana building"
+  },
+  "h26": {
+   "short": "Hôtel Majestic",
+   "name": "Hôtel Majestic",
+   "address": "Avenue Lalla Yacout"
+  },
+  "levy-bendayan": {
+   "short": "Lévy-Bendayan",
+   "name": "Lévy-Bendayan building",
+   "address": "Avenue Lalla Yacout, rue Ferhat Hachad, boulevard du 11 Janvier",
+   "text": "Two rounded blocks and a glazed staircase: Marius Boyer makes the corner façade ripple.",
+   "alt": "The corner façade at the end of the works.",
+   "facts": [
+    [
+     "Date",
+     "plan of March 1930, façades completed in February 1932"
+    ],
+    [
+     "Contractor",
+     "Selva frères"
+    ],
+    [
+     "Plan",
+     "two rounded blocks either side of a recess"
+    ],
+    [
+     "Staircase",
+     "glazed over its full height"
+    ]
+   ]
+  },
+  "h47": {
+   "short": "Ferrara",
+   "name": "Ferrara building",
+   "text": "The building cost 2 million francs, on boulevard de Paris."
+  },
+  "h28": {
+   "short": "Villa les Tourelles",
+   "name": "Villa les Tourelles",
+   "address": "Corner of rue d’Alger and boulevard Rachidi"
+  },
+  "sacre-coeur": {
+   "short": "Sacré-Cœur",
+   "name": "Church of the Sacré-Cœur",
+   "address": "Corner of rue d’Alger and boulevard Rachidi, parc de la Ligue arabe",
+   "text": "Paul Tournon’s great concrete church: openwork bell towers, five naves and walls of stained glass.",
+   "alt": "The main façade and its two bell towers.",
+   "facts": [
+    [
+     "Works",
+     "from 1930 to 1953"
+    ],
+    [
+     "Height",
+     "33 metres under the vault"
+    ],
+    [
+     "Length",
+     "about 75 metres"
+    ],
+    [
+     "Plan",
+     "five naves"
+    ]
+   ]
+  }
+ }
+}

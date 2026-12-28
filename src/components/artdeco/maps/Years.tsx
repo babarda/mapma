@@ -28,9 +28,9 @@ function BeforeAfter() {
   return (
     <div className="am-ab">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/art-deco/glaoui_auj.jpg" alt="L’immeuble El Glaoui en 2024" />
+      <img src="/images/art-deco/glaoui_auj.jpg" alt={t("glaouiIn", { year: "2024" })} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/art-deco/glaoui_1935.jpg" alt="L’immeuble El Glaoui en 1935" style={{ clipPath: `inset(0 ${100 - p}% 0 0)` }} />
+      <img src="/images/art-deco/glaoui_1935.jpg" alt={t("glaouiIn", { year: "1935" })} style={{ clipPath: `inset(0 ${100 - p}% 0 0)` }} />
       <b style={{ left: 12, opacity: p < 22 ? 0 : 1 }}>1935</b>
       <b style={{ right: 12, opacity: p > 78 ? 0 : 1 }}>2024</b>
       <i style={{ left: `${p}%` }} />
@@ -173,7 +173,7 @@ export default function Years({ data }: { data: MapData }) {
         <svg className="am-stems" aria-hidden>
           <path ref={stems} />
         </svg>
-        <div className="am-labels" lang="fr">
+        <div className="am-labels">
           {streets.map((s, n) => (
             <span key={n} className="am-st" ref={(e) => void (e ? els.current.set(`st${n}`, e) : els.current.delete(`st${n}`))}>
               {s.n}
@@ -191,12 +191,12 @@ export default function Years({ data }: { data: MapData }) {
               onPointerLeave={() => engine?.hover(null)}
             >
               <b className={i.listed ? "l" : undefined}>{i.short}</b>
-              {state.get(i.k) === "b" ? "chantier" : i.about ? i.date : i.e}
+              {state.get(i.k) === "b" ? t("works") : i.about ? i.date : i.e}
             </button>
           ))}
         </div>
         <div className="am-year" data-keep>
-          <h1 lang="fr">La ville nouvelle, année par année</h1>
+          <h1>{t("yearsH1")}</h1>
           <strong>{year}</strong>
           <p dir="auto">{t("yearLine", { done, work })}</p>
         </div>
@@ -224,10 +224,8 @@ export default function Years({ data }: { data: MapData }) {
           </div>
         )}
         <p className="am-credit" data-keep>
-          <span lang="fr">
-            Volumes simplifiés sur la ville actuelle. Le Vox a disparu dans les années 1970.
-            <br />
-          </span>
+          <span dir="auto">{t("yearsNote")}</span>
+          <br />
           <Osm />
         </p>
       </div>

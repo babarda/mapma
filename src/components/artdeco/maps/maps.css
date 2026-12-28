@@ -59,7 +59,7 @@
 .am-pics{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:16px}.am-pics img{width:100%;height:66px;object-fit:cover}
 .am-go{display:block;margin-top:14px;background:var(--gr);color:#fff;text-align:center;font-size:16.5px;padding:14px 10px 11px}.am-go:hover{background:#0f3229}
 .am-near button{display:flex;justify-content:space-between;gap:14px;width:100%;padding:8px 0 6px;border-bottom:1px solid #dfe6e0;font-size:15px;line-height:1.3}.am-near button:hover span:first-child{text-decoration:underline;text-underline-offset:3px}.am-near span:last-child{color:var(--cp);white-space:nowrap}
-.am-pn{display:flex;justify-content:space-between;gap:20px;margin-top:20px;font-size:15px;color:var(--cp)}.am-pn button:last-child{text-align:right}.am-pn button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.am-pn{display:flex;justify-content:space-between;gap:20px;margin-top:20px;font-size:15px;color:var(--cp)}.am-pn button:last-child{text-align:end}.am-pn button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 /* plan */
 .am.plan{--g1:#2f5d4c;grid-template-columns:minmax(0,1fr) 400px;background:#dde9e0}
 .am-pan{position:absolute;inset:0;cursor:grab;touch-action:none}.am-pan.drag{cursor:grabbing}
@@ -86,7 +86,7 @@
 .am-side .am-walk h2{margin:0 0 6px}.am-walk h2 button{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;width:100%;font:600 18px/1.2 var(--ser);color:var(--gr)}.am-walk h2 button:hover span:nth-of-type(1){text-decoration:underline;text-underline-offset:3px}
 .am-walk h2,.am-side h1,.am-sheet h2{text-wrap:balance}.am-walk h2 span:last-child{font:400 15px/1 var(--lbl);color:var(--cp)}.am-walk h2 svg{width:52px;height:10px}
 .am-walk ol{columns:2;column-gap:18px}.am-walk li button{display:grid;grid-template-columns:23px 1fr;gap:8px;width:100%;padding:4px 0 3px;font-size:14.8px;line-height:1.25;break-inside:avoid}.am-walk li{break-inside:avoid}
-.am-walk li i{font-style:normal;text-align:right;font-weight:600}.am-walk li button:hover span{text-decoration:underline;text-underline-offset:3px}.am-walk li .l{font-weight:600}.am-walk li .l::after{content:"\00a0◆";color:#e0591f;font-size:12px}
+.am-walk li i{font-style:normal;text-align:end;font-weight:600}.am-walk li button:hover span{text-decoration:underline;text-underline-offset:3px}.am-walk li .l{font-weight:600}.am-walk li .l::after{content:"\00a0◆";color:#e0591f;font-size:12px}
 .am-walk.off{opacity:.45}
 .am-key{border-top:2px solid var(--g1);margin-top:22px;padding-top:14px;display:grid;grid-template-columns:34px 1fr;gap:9px 12px;align-items:center;font-size:14.8px;line-height:1.3}.am-key svg{width:34px;height:20px}
 /* 1915-1955 */

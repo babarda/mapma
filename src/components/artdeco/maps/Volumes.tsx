@@ -6,13 +6,14 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { MapData } from "@/lib/artDeco";
 import type { EngineLabel, View } from "../map3d/engine";
 import { fit, useEngine } from "../map3d/useEngine";
-import { Loading, Osm, Row, Sheet, thumb, useChoice, useScrollToSheet } from "./shared";
+import { Loading, Osm, Row, Sheet, thumb, useChoice, useDir, useScrollToSheet } from "./shared";
 
 const HOME: View = { x: 175, y: 190, az: 192, el: 35, dist: 1080 };
 type Mode = "all" | "page" | "listed" | "architect" | "year";
 
 export default function Volumes({ data }: { data: MapData }) {
   const t = useTranslations("ArtMap");
+  const dir = useDir();
   const { items, streets } = data;
   const { k, pick, b, by } = useChoice(items);
   const [mode, setMode] = useState<Mode>("all");
@@ -120,7 +121,7 @@ export default function Volumes({ data }: { data: MapData }) {
         <svg className="am-stems" aria-hidden>
           <path ref={stems} />
         </svg>
-        <div className="am-labels" lang="fr">
+        <div className="am-labels">
           {streets.map((s, n) => (
             <span key={n} className="am-st" ref={(e) => void (e ? els.current.set(`st${n}`, e) : els.current.delete(`st${n}`))}>
               {s.n}
@@ -139,13 +140,13 @@ export default function Volumes({ data }: { data: MapData }) {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               {i.slug && <img src={thumb(i)} alt="" width={58} height={58} />}
-              <span>
+              <span dir={dir}>
                 <b>{i.short}</b>
                 {i.slug && (
                   <>
-                    <span>{i.architect.replace(/(Marius|Jean) /g, "")}</span>
+                    <span>{i.signed}</span>
                     <span>{i.date}</span>
-                    {i.listed && <span className="am-li">Patrimoine national</span>}
+                    {i.listed && <span className="am-li">{t("listed")}</span>}
                   </>
                 )}
               </span>
@@ -153,7 +154,7 @@ export default function Volumes({ data }: { data: MapData }) {
           ))}
         </div>
         <div className="am-head">
-          <h1 data-keep lang="fr">Casablanca art déco en volumes</h1>
+          <h1 data-keep>{t("volumesH1")}</h1>
           <div className="am-tabs" data-keep role="group" aria-label={t("filters")}>
             {tab("all", `${t("all")}, ${items.length}`)}
             {tab("page", `${t("withPage")}, ${items.filter((i) => i.slug).length}`)}
@@ -166,10 +167,10 @@ export default function Volumes({ data }: { data: MapData }) {
         {engine && (
           <>
             {chips.length > 0 && !k && (
-              <div className="am-away" data-keep lang="fr">
-                {chips.slice(0, 4).map(([id, dir]) => (
+              <div className="am-away" data-keep>
+                {chips.slice(0, 4).map(([id, arrow]) => (
                   <button key={id} type="button" onClick={() => pick(id)}>
-                    {dir} {by.get(id)?.short}
+                    {arrow} {by.get(id)?.short}
                   </button>
                 ))}
               </div>
@@ -202,8 +203,8 @@ export default function Volumes({ data }: { data: MapData }) {
             </div>
           </>
         )}
-        <p className="am-credit" data-keep>
-          <span lang="fr">Volumes simplifiés, hauteurs estimées. </span>
+        <p className="am-credit" data-keep dir={dir}>
+          <span dir="auto">{t("volumesNote")}</span>{" "}
           <Osm />
         </p>
       </div>

@@ -1,10 +1,10 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import type { MapBuilding, MapData } from "@/lib/artDeco";
-import { Osm, Row, Sheet, useChoice, useScrollToSheet } from "./shared";
+import { Osm, Row, Sheet, useChoice, useDir, useScrollToSheet } from "./shared";
 
 // The drawing: 1815 x 1441 points, 1.1 point per metre, north up. A point at
 // height z is drawn 0.44 z higher (review/art_deco_map_2026-12-27/3d/plan_ink.py).
@@ -67,7 +67,7 @@ const outline = (b: MapBuilding, z: number) =>
       return `${d}Z`;
     })
     .join("");
-const km = (m: number) => `${(m / 1000).toFixed(1).replace(".", ",")} km`;
+const km = (m: number, locale: string) => (m / 1000).toFixed(1).replace(".", locale === "en" ? "." : ",");
 
 type Filter = "all" | "listed" | "cinema" | "hotel" | "near" | "w0" | "w1" | "w2";
 interface Pose {
@@ -78,6 +78,8 @@ interface Pose {
 
 export default function Plan({ data }: { data: MapData }) {
   const t = useTranslations("ArtMap");
+  const locale = useLocale();
+  const dir = useDir();
   const { items, walks, streets } = data;
   const { k, pick, b, by } = useChoice(items);
   const [filter, setFilter] = useState<Filter>("all");
@@ -370,13 +372,13 @@ export default function Plan({ data }: { data: MapData }) {
               if (r > 90) r -= 180;
               if (r < -90) r += 180;
               return (
-                <span key={n} className="am-rue" lang="fr" style={{ "--x": X((s.a[0] + s.b[0]) / 2), "--y": Y((s.a[1] + s.b[1]) / 2), "--r": `${r.toFixed(1)}deg` } as React.CSSProperties}>
+                <span key={n} className="am-rue" style={{ "--x": X((s.a[0] + s.b[0]) / 2), "--y": Y((s.a[1] + s.b[1]) / 2), "--r": `${r.toFixed(1)}deg` } as React.CSSProperties}>
                   {s.n}
                 </span>
               );
             })}
-            {[["Ancienne médina", -420, 560], ["Parc de la Ligue arabe", -560, -330]].map(([n, x, y]) => (
-              <span key={n} className="am-rue am-zone" lang="fr" style={{ "--x": X(x as number), "--y": Y(y as number), "--r": "0deg" } as React.CSSProperties}>
+            {[[t("medina"), -420, 560], [t("park"), -560, -330]].map(([n, x, y]) => (
+              <span key={n} className="am-rue am-zone" style={{ "--x": X(x as number), "--y": Y(y as number), "--r": "0deg" } as React.CSSProperties}>
                 {n}
               </span>
             ))}
@@ -404,13 +406,13 @@ export default function Plan({ data }: { data: MapData }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {!ready && <img className="am-poster" src="/art-deco/map/plan.webp" alt="" />}
         {tip && hovered && (
-          <div className="am-tip" style={{ left: tip.x, top: tip.y, transform: tip.below ? undefined : "translateY(-100%)" }} lang="fr">
+          <div className="am-tip" style={{ left: tip.x, top: tip.y, transform: tip.below ? undefined : "translateY(-100%)" }} dir={dir}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={hovered.slug ? hovered.photo : `/art-deco/map/c/${hovered.k}.webp`} alt="" />
             <span>
               <b>{hovered.short}</b>
-              {[hovered.architect, hovered.date].filter(Boolean).join(", ")}
-              {hovered.listed && <span className="am-li">Patrimoine national</span>}
+              {hovered.line}
+              {hovered.listed && <span className="am-li">{t("listed")}</span>}
             </span>
           </div>
         )}
@@ -454,7 +456,7 @@ export default function Plan({ data }: { data: MapData }) {
           <Sheet b={b} items={items} onPick={pick} />
         ) : (
           <div className="am-list">
-            <h1 lang="fr">Le plan du quartier art déco</h1>
+            <h1 dir={dir}>{t("planH1")}</h1>
             <p className="am-lead" dir="auto">
               {t("planLead", { n: items.length })}
             </p>
@@ -463,7 +465,7 @@ export default function Plan({ data }: { data: MapData }) {
                 <h3>{t("nearest")}</h3>
                 <ul>
                   {near.map(({ i, m }) => (
-                    <Row key={i.k} b={i} onPick={pick} note={`${i.n}, ${m} m`} />
+                    <Row key={i.k} b={i} onPick={pick} note={`${i.n}${dir === "rtl" ? "،" : ","} ${t("metres", { m })}`} />
                   ))}
                 </ul>
               </>
@@ -482,12 +484,12 @@ export default function Plan({ data }: { data: MapData }) {
             )}
             {(filter === "all" || walkOn !== null || (filter === "near" && !near.length)) &&
               walks.map((w, n) => (
-                <section key={w.name} className={`am-walk${walkOn !== null && walkOn !== n ? " off" : ""}`} lang="fr">
+                <section key={w.name} className={`am-walk${walkOn !== null && walkOn !== n ? " off" : ""}`} dir={dir}>
                   <h2>
                     <button type="button" aria-pressed={walkOn === n} onClick={() => choose(walkOn === n ? "all" : (`w${n}` as Filter))}>
                       {line(n)}
                       <span>{w.name}</span>
-                      <span>{km(w.m)}</span>
+                      <span>{t("km", { n: km(w.m, locale) })}</span>
                     </button>
                   </h2>
                   <ol>

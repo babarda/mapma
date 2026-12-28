@@ -197,12 +197,35 @@ const creditsOf = (b: Building, shown: string[]) => {
   return [...by.values()];
 };
 
-export const getMap = cache(() => {
+/** English and Arabic wording of the maps, keyed like map.json. French has none. */
+interface MapWords {
+  names: Record<string, string>;
+  streets: Record<string, string>;
+  walks: string[];
+  items: Record<string, { short: string; name: string; date?: string; address?: string; text?: string; facts?: [string, string][]; alt?: string }>;
+}
+// A range such as 1934-1935 keeps its order inside an Arabic sentence.
+const isolate = <T>(x: T): T => JSON.parse(JSON.stringify(x).replace(/\d+-\d+/g, "\u2066$&\u2069")) as T;
+const wordsOf = (locale: string): MapWords | null => {
+  if (locale !== "en" && locale !== "ar") return null;
+  const w = JSON.parse(fs.readFileSync(path.join(DIR, `map.${locale}.json`), "utf-8")) as MapWords;
+  return locale === "ar" ? isolate(w) : w;
+};
+const AND: Record<string, [string, string]> = { fr: [", ", " et "], en: [", ", " and "], ar: ["، ", " و"] };
+
+export const getMap = cache((locale: string) => {
   const m = read<MapFile>("map");
+  const w = wordsOf(locale);
+  const [comma, and] = AND[locale] ?? AND.fr;
   const by = new Map(getBuildings().map((b) => [b.slug, b]));
   const items = m.items.map((i) => {
     const b = i.slug ? by.get(i.slug) : undefined;
-    const architect = b?.architect ?? i.architect ?? "";
+    const o = w?.items[i.k];
+    const signed = b?.architect ?? i.architect ?? "";
+    const architects = (signed ? architectsOf(signed) : []).map((a) => w?.names[a] ?? a);
+    const architect = architects.length > 1 ? architects.slice(0, -1).join(comma) + and + architects[architects.length - 1] : architects[0] ?? "";
+    const facts = b ? b.facts.filter(([l]) => !/^(Architectes?|Protection)$/.test(l)).slice(0, 4) : [];
+    const date = o?.date ?? (i.date && locale === "ar" ? isolate(i.date) : i.date);
     const pictures = b
       ? b.rows
           .flat()
@@ -213,19 +236,31 @@ export const getMap = cache(() => {
       : [];
     return {
       ...i,
-      name: b?.name ?? i.name ?? i.short,
+      short: o?.short ?? i.short,
+      name: o?.name ?? b?.name ?? i.name ?? i.short,
+      date,
       architect,
-      architects: architect ? architectsOf(architect) : [],
-      address: b?.address ?? i.address ?? "",
-      text: b?.summary ?? i.fact ?? "",
-      facts: b ? b.facts.filter(([l]) => !/^(Architectes?|Protection)$/.test(l)).slice(0, 4) : [],
+      architects,
+      /** Last names of the two who sign most often, for the small cards. */
+      signed: architect.replace(/(Marius|Jean|ماريوس|جان) /g, ""),
+      /** Architect and date on one line. */
+      line: [architect, date].filter(Boolean).join(comma),
+      address: o?.address ?? b?.address ?? i.address ?? "",
+      text: o?.text ?? b?.summary ?? i.fact ?? "",
+      facts: o?.facts ?? facts,
+      /** The facts already carry a date. */
+      dated: facts.some(([l]) => /^(Dates?|Chantier|Ouverture)$/.test(l)),
       photo: b ? imageUrl(b.lead.img) : "",
-      photoAlt: b ? plain(b.lead.cap) : "",
+      photoAlt: b ? plain(o?.alt ?? b.lead.cap) : "",
       pictures: pictures.map(imageUrl),
       credits: b ? creditsOf(b, [b.lead.img, ...pictures]) : [],
     };
   });
-  return { items, walks: m.walks, streets: m.streets };
+  return {
+    items,
+    walks: m.walks.map((x, n) => ({ ...x, name: w?.walks[n] ?? x.name })),
+    streets: m.streets.map((s) => ({ ...s, n: w?.streets[s.n] ?? s.n })),
+  };
 });
 
 export type MapBuilding = ReturnType<typeof getMap>["items"][number];

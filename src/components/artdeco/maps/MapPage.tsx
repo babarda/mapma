@@ -57,7 +57,7 @@ export async function MapPage({ locale, view, children }: { locale: string; view
           "@type": "Map",
           name: t(`${view}Title`),
           description: t(`${view}Description`),
-          inLanguage: "fr",
+          inLanguage: locale,
           url: absoluteUrl(locale, v.href),
           image: `${SITE_URL}/art-deco/map/${v.img}-og.jpg`,
           isPartOf: { "@type": "CollectionPage", url: absoluteUrl(locale, "/art-deco") },

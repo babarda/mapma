@@ -1,6 +1,6 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useState } from "react";
 
 import { Link } from "@/i18n/navigation";
@@ -8,7 +8,9 @@ import type { MapBuilding } from "@/lib/artDeco";
 
 export const thumb = (b: MapBuilding) => `/art-deco/map/t/${b.k}.webp`;
 export const render = (b: MapBuilding) => `/art-deco/map/c/${b.k}.webp`;
-export const LISTED = "Inscrit au patrimoine national";
+
+/** Direction of the building texts: the map itself always reads left to right. */
+export const useDir = () => (useLocale() === "ar" ? "rtl" : "ltr");
 
 /** The chosen building, kept in the address (#assayag) so a view can be shared. */
 export function useChoice(items: MapBuilding[], first: string | null = null) {
@@ -46,6 +48,7 @@ export function Sheet({
   top?: React.ReactNode;
 }) {
   const t = useTranslations("ArtMap");
+  const dir = useDir();
   const near = useMemo(
     () =>
       items
@@ -58,10 +61,9 @@ export function Sheet({
   const at = items.indexOf(b);
   const prev = items[(at + items.length - 1) % items.length];
   const next = items[(at + 1) % items.length];
-  const dated = b.facts.some(([l]) => /^(Dates?|Chantier|Ouverture)$/.test(l));
   const rows: [string, string][] = [];
-  if (b.architect) rows.push([b.architects.length > 1 ? "Architectes" : "Architecte", b.architect]);
-  if (b.date && !dated) rows.push(["Date", b.date]);
+  if (b.architect) rows.push([t(b.architects.length > 1 ? "architectsLabel" : "architect"), b.architect]);
+  if (b.date && !b.dated) rows.push([t("date"), b.date]);
   rows.push(...b.facts);
   return (
     <article className="am-sheet" key={b.k}>
@@ -70,12 +72,12 @@ export function Sheet({
       </button>
       {top ?? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img className="am-photo" src={b.photo || render(b)} alt={b.photo ? b.photoAlt : `${b.name}, maquette`} />
+        <img className="am-photo" src={b.photo || render(b)} alt={b.photo ? b.photoAlt : t("model", { name: b.name })} />
       )}
-      <div className="am-sheet-in" lang="fr" dir="ltr">
+      <div className="am-sheet-in" dir={dir}>
         <h2>{b.name}</h2>
         {b.address && <p className="am-ad">{b.address}</p>}
-        {b.listed && <p className="am-li">{LISTED}</p>}
+        {b.listed && <p className="am-li">{t("listedKey")}</p>}
         {b.text && <p className="am-tx">{b.text}</p>}
         {rows.length > 0 && (
           <dl>
@@ -96,7 +98,7 @@ export function Sheet({
           </Link>
         )}
         {b.slug && (
-          <Link href={`/art-deco/${b.slug}`} className="am-go" lang={undefined}>
+          <Link href={`/art-deco/${b.slug}`} className="am-go">
             {t("open")}
           </Link>
         )}
@@ -106,14 +108,14 @@ export function Sheet({
             <li key={x.k}>
               <button type="button" onClick={() => onPick(x.k)}>
                 <span>{x.name}</span>
-                <span>{m} m</span>
+                <span>{t("metres", { m })}</span>
               </button>
             </li>
           ))}
         </ul>
         {b.credits.length > 0 && (
           <p className="am-cr">
-            {"Photos : "}
+            {t("photos")}{" "}
             {b.credits.map((c, i) => (
               <span key={c.who}>
                 {i > 0 && ", "}
@@ -124,10 +126,10 @@ export function Sheet({
         )}
         <div className="am-pn">
           <button type="button" onClick={() => onPick(prev.k)}>
-            ← {prev.short}
+            {dir === "rtl" ? "→" : "←"} {prev.short}
           </button>
           <button type="button" onClick={() => onPick(next.k)}>
-            {next.short} →
+            {next.short} {dir === "rtl" ? "←" : "→"}
           </button>
         </div>
       </div>
@@ -137,15 +139,17 @@ export function Sheet({
 
 /** A line of the list, with its small picture. */
 export function Row({ b, onPick, note }: { b: MapBuilding; onPick: (k: string) => void; note?: string }) {
+  const t = useTranslations("ArtMap");
+  const dir = useDir();
   return (
     <li>
-      <button type="button" className="am-row" onClick={() => onPick(b.k)} lang="fr" dir="ltr">
+      <button type="button" className="am-row" onClick={() => onPick(b.k)} dir={dir}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={thumb(b)} alt="" width={56} height={56} loading="lazy" />
         <span>
           <b>{b.short}</b>
-          <span>{note ?? [b.architect, b.date].filter(Boolean).join(", ")}</span>
-          {b.listed && <span className="am-li">Patrimoine national</span>}
+          <span>{note ?? b.line}</span>
+          {b.listed && <span className="am-li">{t("listed")}</span>}
         </span>
       </button>
     </li>
@@ -160,11 +164,14 @@ export function useScrollToSheet(k: string | null, ref: React.RefObject<HTMLElem
   }, [k, ref]);
 }
 
-export const Osm = () => (
-  <a href="https://www.openstreetmap.org/copyright" lang="fr">
-    Fond © contributeurs OpenStreetMap
-  </a>
-);
+export function Osm() {
+  const t = useTranslations("ArtMap");
+  return (
+    <a href="https://www.openstreetmap.org/copyright" dir="auto">
+      {t("osm")}
+    </a>
+  );
+}
 
 export function Loading({ progress, failed }: { progress: number; failed: boolean }) {
   const t = useTranslations("ArtMap");

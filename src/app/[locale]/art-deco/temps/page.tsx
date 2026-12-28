@@ -13,7 +13,7 @@ export default function Page({ params: { locale } }: Props) {
   setRequestLocale(locale);
   return (
     <MapPage locale={locale} view="years">
-      <Years data={getMap()} />
+      <Years data={getMap(locale)} />
     </MapPage>
   );
 }

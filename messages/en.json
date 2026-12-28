@@ -363,7 +363,7 @@
     "planAlt": "Plan of the Art Deco district of Casablanca",
     "yearsAlt": "3D night view of Casablanca, finished buildings are lit",
     "back": "← Back to the list",
-    "open": "Open the full story",
+    "open": "Open the full story (in French)",
     "near": "Nearby",
     "no3d": "The 3D view does not work on this device. The list of buildings is still available.",
     "loading": "The city is loading,",
@@ -407,6 +407,23 @@
     "seeOnMap": "See it on the 3D map",
     "volumesName": "The 3D map",
     "planName": "The walking plan",
-    "yearsName": "The city from 1915 to 1955"
+    "yearsName": "The city from 1915 to 1955",
+    "volumesH1": "Art Deco Casablanca in 3D",
+    "planH1": "Map of the Art Deco district",
+    "yearsH1": "The new city, year by year",
+    "volumesNote": "Simplified shapes, estimated heights.",
+    "yearsNote": "Simplified shapes on today’s city. The Vox disappeared in the 1970s.",
+    "osm": "Base map © OpenStreetMap contributors",
+    "architect": "Architect",
+    "architectsLabel": "Architects",
+    "date": "Date",
+    "photos": "Photos:",
+    "model": "{name}, model",
+    "works": "under construction",
+    "metres": "{m} m",
+    "km": "{n} km",
+    "medina": "Old medina",
+    "park": "Parc de la Ligue arabe",
+    "glaouiIn": "The El Glaoui building in {year}"
   }
 }

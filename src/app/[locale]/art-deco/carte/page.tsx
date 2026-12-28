@@ -13,7 +13,7 @@ export default function Page({ params: { locale } }: Props) {
   setRequestLocale(locale);
   return (
     <MapPage locale={locale} view="volumes">
-      <Volumes data={getMap()} />
+      <Volumes data={getMap(locale)} />
     </MapPage>
   );
 }

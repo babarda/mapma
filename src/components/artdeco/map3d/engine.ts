@@ -28,6 +28,8 @@ export interface EngineLabel {
   /** Shown only when the camera is further than this. */
   from?: number;
   stem?: boolean;
+  /** Name of the quarter, or of a place round it: never written over the quarter. */
+  clear?: "quarter" | "place";
   /** Told to onAway when the point is out of the screen. */
   far?: boolean;
 }
@@ -753,7 +755,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
   let idle = 0;
   let last = 0;
   let fly: { t: number; ms: number; a: View; b: View } | null = null;
-  let labels: (EngineLabel & { w: number; h: number; slot: number; on: boolean })[] = [];
+  let labels: (EngineLabel & { w: number; h: number; slot: number; dir: number; on: boolean })[] = [];
   let away = "";
   let kept: number[][] = [];
   const tmp = new THREE.Vector3();
@@ -842,6 +844,37 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
   }
 
   const SLOTS = [[0, 26], [-0.42, 26], [0.42, 26], [0, 64], [-0.42, 78], [0.42, 78], [0, 118], [-0.45, 140], [0.45, 140], [0, 176], [0.64, -14], [-0.64, -14]];
+  // from afar a name stays outside the quarter, tied to it by a short line: directions tried, best first (0 = right, 90 = down)
+  const DIRS = [-62, -90, -118, -35, -145, -12, 192, 0, 180, 25, 155, 60, 120, 90].map((a) => [Math.cos(a * DEG), Math.sin(a * DEG)]);
+  const SIDES = [[0, -2], [-0.56, -2], [0.56, -2], [0, 1], [-0.56, 1], [0.56, 1]];
+  let ring: number[][] = [];
+  const meets = (u: number[], b: number[]) => u[0] < b[2] && u[2] > b[0] && u[1] < b[3] && u[3] > b[1];
+  /** Does the box touch the outline, or lie inside it? */
+  const over = (b: number[], r: number[][]) => {
+    let inside = false;
+    const mx = (b[0] + b[2]) / 2;
+    const my = (b[1] + b[3]) / 2;
+    for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+      const [px, py] = r[j];
+      const [qx, qy] = r[i];
+      if (py > my !== qy > my && mx < ((qx - px) * (my - py)) / (qy - py) + px) inside = !inside;
+      // part of the side of the outline that lies in the box
+      let t0 = 0;
+      let t1 = 1;
+      for (const [p, d, lo, hi] of [[px, qx - px, b[0], b[2]], [py, qy - py, b[1], b[3]]]) {
+        if (Math.abs(d) < 1e-6) {
+          if (p < lo || p > hi) t1 = -1;
+        } else {
+          const u = (lo - p) / d;
+          const v = (hi - p) / d;
+          t0 = Math.max(t0, Math.min(u, v));
+          t1 = Math.min(t1, Math.max(u, v));
+        }
+      }
+      if (t0 <= t1) return true;
+    }
+    return inside;
+  };
   function layout() {
     if (!labels.length) return;
     const used: number[][] = [...kept];
@@ -852,6 +885,17 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
       tmp.set(p[0], p[1], p[2]).project(camera);
       return [((tmp.x + 1) / 2) * W, ((1 - tmp.y) / 2) * H, tmp.z];
     };
+    // the quarter on the screen: its outline on the ground, and the roofs above it
+    const low = dist > 1500 ? ring.map((p) => proj([p[0], p[1], 0])) : [];
+    const all = low.length ? [...low, ...ring.map((p) => proj([p[0], p[1], 45]))] : [];
+    const seen = all.length > 0 && all.every((p) => p[2] < 1);
+    const names: number[][] = [];
+    if (seen)
+      for (const l of labels)
+        if (l.clear === "place" && l.from && dist > l.from) {
+          const [x, y] = proj(l.at);
+          names.push([x - l.w / 2 - 4, y - l.h - 6, x + l.w / 2 + 4, y + 2]);
+        }
     for (const l of labels) {
       const [x, y, z] = proj(l.at);
       if (l.far && (z >= 1 || x < 0 || x > W || y < 0 || y > H)) {
@@ -875,6 +919,60 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
         if (on) {
           used.push(b);
           l.el.style.transform = `translate(${mx.toFixed(1)}px,${my.toFixed(1)}px) translate(-50%,-50%) rotate(${a.toFixed(3)}rad)`;
+        }
+      } else if (on && seen && (l.clear === "quarter" || (l.stem && l.id === selected && dist > 2900))) {
+        on = false;
+        const gap = l.clear ? Math.min(30, W * 0.045) : 16;
+        // first free of the other names too, then only of what must stay
+        for (let i = 0; i < 2 * DIRS.length + 1 && !on; i++) {
+          const s = i ? (i - 1) % DIRS.length : l.dir;
+          if (s < 0) continue;
+          const [dx, dy] = DIRS[s];
+          let top = -1e9;
+          for (const p of all) top = Math.max(top, p[0] * dx + p[1] * dy);
+          // middle of the points furthest that way: it glides when the map turns
+          let sw = 0;
+          let px = 0;
+          let py = 0;
+          for (const p of low) {
+            const k = Math.exp((p[0] * dx + p[1] * dy - top) / 8);
+            sw += k;
+            px += p[0] * k;
+            py += p[1] * k;
+          }
+          if (sw < 1e-9) continue;
+          px /= sw;
+          py /= sw;
+          const ext = (Math.abs(dx) * l.w) / 2 + (Math.abs(dy) * l.h) / 2;
+          const go = top - px * dx - py * dy + gap + ext;
+          const cx = px + dx * go;
+          const cy = py + dy * go;
+          const b = [cx - l.w / 2 - 4, cy - l.h / 2 - 4, cx + l.w / 2 + 4, cy + l.h / 2 + 4];
+          if (b[0] < 6 || b[2] > W - 6 || b[1] < 6 || b[3] > H - 6 || used.some((u) => meets(u, b)) || (i <= DIRS.length && names.some((u) => meets(u, b)))) continue;
+          on = true;
+          l.dir = s;
+          used.push(b);
+          l.el.style.transform = `translate(${(cx - l.w / 2).toFixed(1)}px,${(cy - l.h / 2).toFixed(1)}px)`;
+          // the line goes from the quarter (or the building) to the edge of the name
+          const ax = l.clear ? px : x;
+          const ay = l.clear ? py : y;
+          const vx = ax - cx;
+          const vy = ay - cy;
+          const k = Math.min(1, Math.min((l.w / 2 + 3) / Math.max(1e-6, Math.abs(vx)), (l.h / 2 + 3) / Math.max(1e-6, Math.abs(vy))));
+          path += `M${ax.toFixed(1)} ${ay.toFixed(1)}L${(cx + vx * k).toFixed(1)} ${(cy + vy * k).toFixed(1)}`;
+        }
+      } else if (on && l.clear === "place") {
+        on = false;
+        for (let i = -1; i < SIDES.length && !on; i++) {
+          const s = i < 0 ? l.slot : i;
+          const cx = x + SIDES[s][0] * l.w;
+          const by = SIDES[s][1] < 0 ? y - 2 : y + l.h + 2;
+          const b = [cx - l.w / 2 - 4, by - l.h - 4, cx + l.w / 2 + 4, by + 4];
+          if (b[0] < 2 || b[2] > W - 2 || b[1] < 2 || b[3] > H - 2 || used.some((u) => meets(u, b)) || (seen && over(b, low))) continue;
+          on = true;
+          l.slot = s;
+          used.push(b);
+          l.el.style.transform = `translate(${(cx - l.w / 2).toFixed(1)}px,${(by - l.h).toFixed(1)}px)`;
         }
       } else if (on) {
         on = false;
@@ -1121,6 +1219,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
       e.scale.setScalar(0.25);
       scene.add(e);
     }
+    ring = c.ring as unknown as number[][];
     // outline of the quarter
     const a = inset(c.ring, 0);
     const b = inset(c.ring, -1);
@@ -1259,8 +1358,8 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
       kick();
     },
     setLabels(list: EngineLabel[]) {
-      const was = new Map(labels.map((l) => [l.id, l.slot]));
-      labels = [...list].sort((a, b) => b.prio - a.prio).map((l) => ({ ...l, w: l.el.offsetWidth, h: l.el.offsetHeight, slot: was.get(l.id) ?? l.slot ?? 0, on: false }));
+      const was = new Map(labels.map((l) => [l.id, l]));
+      labels = [...list].sort((a, b) => b.prio - a.prio).map((l) => ({ ...l, w: l.el.offsetWidth, h: l.el.offsetHeight, slot: was.get(l.id)?.slot ?? l.slot ?? 0, dir: was.get(l.id)?.dir ?? -1, on: false }));
       labels.forEach((l) => {
         l.el.style.visibility = "hidden";
       });

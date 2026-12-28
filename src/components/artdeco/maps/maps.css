@@ -167,7 +167,7 @@
 /* names of the city, read from afar */
 .am-pl{position:absolute;left:0;top:0;visibility:hidden;white-space:nowrap;pointer-events:none;font:400 15px/1.15 var(--lbl);color:#414c46;text-shadow:0 0 3px #e3e5e0,0 0 3px #e3e5e0,0 0 5px #e3e5e0,0 0 7px #e3e5e0;transition:opacity .25s}
 .am-pl.sea{font:italic 400 17px/1.15 var(--ser);color:#4b6470;text-shadow:none}
-.am-pl.quarter{pointer-events:auto;font:600 21px/1.15 var(--ser);color:var(--gr);background:#fff;padding:9px 14px 7px;box-shadow:0 1px 8px rgba(20,40,32,.3)}.am-pl.quarter:hover{background:var(--gr);color:#fff}
+.am-pl.quarter{pointer-events:auto;font:600 21px/1.15 var(--ser);color:var(--gr);padding:5px 3px;text-shadow:0 0 2px #eef0ea,0 0 3px #eef0ea,0 0 4px #eef0ea,0 0 6px #eef0ea,0 0 9px #eef0ea}.am-pl.quarter:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
 .am.years .am-pl{color:#a2988a;text-shadow:0 0 3px #1a1816,0 0 5px #1a1816}.am.years .am-pl.sea{color:#7f8a8c;text-shadow:none}
-.am.years .am-pl.quarter{color:#ffb84a;background:#24211e;box-shadow:none}.am.years .am-pl.quarter:hover{background:#ffb84a;color:#1a1816}
-@media(max-width:820px){.am-pl{font-size:13px}.am-pl.sea{font-size:14.5px}.am-pl.quarter{font-size:17px;padding:7px 10px 5px}}
+.am.years .am-pl.quarter{color:#ffb84a;text-shadow:0 0 2px #1a1816,0 0 4px #1a1816,0 0 6px #1a1816,0 0 9px #1a1816}
+@media(max-width:820px){.am-pl{font-size:13px}.am-pl.sea{font-size:14.5px}.am-pl.quarter{font-size:17px}}

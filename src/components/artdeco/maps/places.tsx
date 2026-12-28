@@ -7,8 +7,8 @@ import type { EngineLabel, View } from "../map3d/engine";
 export const CITY: View = { x: -816, y: 708, az: 188, el: 46.2, dist: 9685 };
 
 /** Names read from afar: position in metres, French, Arabic, English when it differs, distance from which they show. */
-const PLACES: { at: [number, number]; fr: string; ar: string; en?: string; from: number; slot?: number; kind?: "sea" | "quarter" }[] = [
-  { at: [728, 302], slot: 10, fr: "Quartier Art déco", ar: "حي الآرت ديكو", en: "Art Deco quarter", from: 2500, kind: "quarter" },
+const PLACES: { at: [number, number]; fr: string; ar: string; en?: string; from: number; kind?: "sea" | "quarter" }[] = [
+  { at: [-45, 62], fr: "Quartier Art déco", ar: "حي الآرت ديكو", en: "Art Deco quarter", from: 2500, kind: "quarter" },
   { at: [-3300, 3300], fr: "Océan Atlantique", ar: "المحيط الأطلسي", en: "Atlantic Ocean", from: 2300, kind: "sea" },
   { at: [1500, 1750], fr: "Port", ar: "الميناء", from: 1500, kind: "sea" },
   { at: [-355, 912], fr: "Ancienne médina", ar: "المدينة القديمة", en: "Old medina", from: 1500 },
@@ -37,7 +37,7 @@ type Els = MutableRefObject<Map<string, HTMLElement>>;
 export const placeLabels = (els: Map<string, HTMLElement>): EngineLabel[] =>
   PLACES.flatMap((p, n) => {
     const el = els.get(`pl${n}`);
-    return el ? [{ id: `pl${n}`, el, at: [p.at[0], p.at[1], p.kind === "sea" ? 0 : 25], prio: p.kind === "quarter" ? 98 : 9 - n / 10, from: p.from, stem: p.kind === "quarter", slot: p.slot }] : [];
+    return el ? [{ id: `pl${n}`, el, at: [p.at[0], p.at[1], p.kind === "sea" ? 0 : 25], prio: p.kind === "quarter" ? 98 : 9 - n / 10, from: p.from, clear: p.kind === "quarter" ? "quarter" : "place" }] : [];
   });
 
 export function Places({ els, onQuarter }: { els: Els; onQuarter: () => void }) {

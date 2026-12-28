@@ -4,6 +4,7 @@
   "exclude": [
     "/_next/*",
     "/_meta/*",
+    "/art-deco/map/*",
     "/*.txt",
     "/*.xml",
     "/*.svg",

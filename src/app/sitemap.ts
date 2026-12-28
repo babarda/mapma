@@ -39,6 +39,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   out.push(...entries("/art-deco", { changeFrequency: "weekly", priority: 0.9 }));
+  for (const p of ["/art-deco/carte", "/art-deco/plan", "/art-deco/temps"]) {
+    out.push(...entries(p, { changeFrequency: "monthly", priority: 0.8 }));
+  }
   for (const b of getBuildings()) {
     out.push(
       ...entries(`/art-deco/${b.slug}`, { lastModified: new Date(b.updated), changeFrequency: "weekly", priority: 0.8 }),

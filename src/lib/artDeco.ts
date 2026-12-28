@@ -152,3 +152,81 @@ export async function archivePhotosOf(b: Building): Promise<{ photos: Photo[]; t
   const topic = idx.topics.find((h) => keys.has(tagKey(h.name)))?.slug;
   return { photos, topic };
 }
+
+// ---------- the three maps (volumes, plan, 1915-1955) ----------
+// content/art-deco/map.json carries the 40 buildings of the district. The ten
+// with a dossier take their name, architect and text from their own file.
+
+interface MapItem {
+  k: string;
+  short: string;
+  listed: boolean;
+  c: [number, number];
+  top: number;
+  tip: [number, number];
+  az: number;
+  foot: number[][];
+  kind?: string;
+  s?: number;
+  e?: number;
+  date?: string;
+  /** The end of the works is not settled: `date` is printed instead of a year. */
+  about?: boolean;
+  name?: string;
+  architect?: string;
+  address?: string;
+  fact?: string;
+  slug?: string;
+  n: number;
+  walk: number;
+}
+interface MapFile {
+  items: MapItem[];
+  walks: { name: string; m: number; line: number[] }[];
+  streets: { n: string; a: [number, number]; b: [number, number] }[];
+}
+
+/** Two or more names on one line, except the brothers Suraqui who signed together. */
+const architectsOf = (s: string) =>
+  s === "Joseph et Elias Suraqui" ? [s] : s.split(/, | et /).map((x) => x.trim()).filter(Boolean);
+
+/** Licences of the pictures shown, one per photographer. */
+const creditsOf = (b: Building, shown: string[]) => {
+  const by = new Map<string, Credit>();
+  for (const f of [b.lead, ...b.rows.flat()]) if ("img" in f && f.credit && shown.includes(f.img)) by.set(f.credit.who, f.credit);
+  return [...by.values()];
+};
+
+export const getMap = cache(() => {
+  const m = read<MapFile>("map");
+  const by = new Map(getBuildings().map((b) => [b.slug, b]));
+  const items = m.items.map((i) => {
+    const b = i.slug ? by.get(i.slug) : undefined;
+    const architect = b?.architect ?? i.architect ?? "";
+    const pictures = b
+      ? b.rows
+          .flat()
+          .filter((r): r is Figure => "img" in r)
+          .map((r) => r.img)
+          .filter((x) => x !== b.lead.img)
+          .slice(0, 3)
+      : [];
+    return {
+      ...i,
+      name: b?.name ?? i.name ?? i.short,
+      architect,
+      architects: architect ? architectsOf(architect) : [],
+      address: b?.address ?? i.address ?? "",
+      text: b?.summary ?? i.fact ?? "",
+      facts: b ? b.facts.filter(([l]) => !/^(Architectes?|Protection)$/.test(l)).slice(0, 4) : [],
+      photo: b ? imageUrl(b.lead.img) : "",
+      photoAlt: b ? plain(b.lead.cap) : "",
+      pictures: pictures.map(imageUrl),
+      credits: b ? creditsOf(b, [b.lead.img, ...pictures]) : [],
+    };
+  });
+  return { items, walks: m.walks, streets: m.streets };
+});
+
+export type MapBuilding = ReturnType<typeof getMap>["items"][number];
+export type MapData = ReturnType<typeof getMap>;

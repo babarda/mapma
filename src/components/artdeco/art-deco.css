@@ -44,6 +44,7 @@
 .ad-pn span{display:block;font:400 15px/1.3 var(--ad-label),var(--font-arabic),sans-serif;color:var(--cp)}.ad-pn b{font:400 clamp(24px,3vw,40px)/1.15 var(--ad-title),serif;color:var(--gr)}.ad-pn a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 /* building dossier, layout B (27 Dec 2026) */
 .ad{--mute:#5f6f67;--paper:#f1f4ef}
+.ad-onmap{display:block;margin-top:4px;color:var(--gr);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .ad-upd{display:block;font-size:15px;color:var(--cp);margin-top:4px}
 .ad-top{display:grid;grid-template-columns:minmax(0,1fr) 480px;gap:36px;border-top:7px solid var(--gr);padding-top:28px;align-items:start}
 .ad-top.solo{grid-template-columns:1fr}

@@ -10,3 +10,5 @@
   Content-Type: image/png
 /twitter-image
   Content-Type: image/png
+/art-deco/map/*
+  Cache-Control: public, max-age=2592000

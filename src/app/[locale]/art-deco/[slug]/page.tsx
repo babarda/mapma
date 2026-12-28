@@ -69,6 +69,7 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
   const next = all[(i + 1) % all.length];
   const t = await getTranslations({ locale, namespace: "ArtDeco" });
   const tn = await getTranslations({ locale, namespace: "Nav" });
+  const tm = await getTranslations({ locale, namespace: "ArtMap" });
   const { photos, topic } = await archivePhotosOf(b);
   const updated = new Date(`${b.updated}T12:00:00Z`).toLocaleDateString(locale === "ar" ? "ar-MA" : locale, {
     day: "numeric",
@@ -139,6 +140,9 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                   {b.architect}, {b.years}
                 </b>
                 {b.address}
+                <Link href={`/art-deco/carte#${b.slug}`} className="ad-onmap" lang={locale} dir="auto">
+                  {tm("seeOnMap")}
+                </Link>
                 <span lang={locale} dir="auto" className="ad-upd">
                   {t("updated", { date: updated })}
                 </span>

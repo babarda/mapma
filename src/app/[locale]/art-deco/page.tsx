@@ -3,6 +3,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import "@/components/artdeco/art-deco.css";
 import { artDecoFonts } from "@/components/artdeco/fonts";
+import "@/components/artdeco/maps/maps.css";
+import { VIEWS } from "@/components/artdeco/maps/views";
 import { Img, Street } from "@/components/artdeco/parts";
 import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { Link } from "@/i18n/navigation";
@@ -28,6 +30,7 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
 export default async function ArtDecoPage({ params: { locale } }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "ArtDeco" });
+  const tm = await getTranslations({ locale, namespace: "ArtMap" });
   const tn = await getTranslations({ locale, namespace: "Nav" });
   const section = getSection();
   const buildings = getBuildings();
@@ -50,6 +53,18 @@ export default async function ArtDecoPage({ params: { locale } }: Props) {
             </h1>
             <p>{section.intro}</p>
           </div>
+          <nav className="ad-maps" aria-label={tm("views")} lang={locale}>
+            {VIEWS.map((v) => (
+              <Link key={v.key} href={v.href}>
+                <span>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/art-deco/map/${v.img}.webp`} alt="" width={1600} height={900} />
+                </span>
+                <b dir="auto">{tm(`${v.key}Name`)}</b>
+                <p dir="auto">{tm(`${v.key}Card`)}</p>
+              </Link>
+            ))}
+          </nav>
           {streets.map((s) => (
             <Street key={s[0].slug} buildings={s} />
           ))}

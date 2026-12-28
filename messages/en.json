@@ -426,5 +426,24 @@
     "medina": "Old medina",
     "park": "Parc de la Ligue arabe",
     "glaouiIn": "The El Glaoui building in {year}"
+  },
+  "Viewer": {
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "whole": "See the whole photo",
+    "full": "Full screen",
+    "exitFull": "Leave full screen",
+    "share": "Share",
+    "copied": "Link copied",
+    "details": "Photo details",
+    "hideDetails": "Hide details",
+    "close": "Close",
+    "loading": "Loading…",
+    "failed": "This photo did not load. Check your connection.",
+    "enlarge": "Enlarge the photo",
+    "hintTouch": "Double-tap or spread two fingers to zoom in. Swipe to change photo.",
+    "hintMouse": "Click the photo or use the wheel to zoom in. Press Esc to go back."
   }
 }

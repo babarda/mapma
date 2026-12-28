@@ -1,5 +1,6 @@
 "use client";
 
+import { memo } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { MapPin } from "lucide-react";
 
@@ -13,7 +14,7 @@ interface Props {
 
 // A responsive archival "contact sheet" of photo cards. Tapping a card opens
 // the full detail view (with related photos + comments).
-export default function GalleryGrid({ photos, onOpen }: Props) {
+function GalleryGrid({ photos, onOpen }: Props) {
   const t = useTranslations("Gallery");
   const locale = useLocale();
   if (photos.length === 0) {
@@ -30,13 +31,14 @@ export default function GalleryGrid({ photos, onOpen }: Props) {
         {photos.map((p) => (
           <a
             key={p.id}
+            id={`photo-${p.id}`}
             href={localePath(locale, photoPath(p))}
             onClick={(e) => {
               if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
               e.preventDefault();
               onOpen(p);
             }}
-            className="group flex flex-col overflow-hidden rounded-lg border border-sepia-200 bg-white text-left shadow-frame transition hover:border-sepia-300"
+            className="group flex flex-col overflow-hidden rounded-lg border border-sepia-200 bg-white text-left shadow-frame transition [contain-intrinsic-size:auto_240px] [content-visibility:auto] hover:border-sepia-300 focus:outline focus:outline-2 focus:outline-sepia-700"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -71,3 +73,6 @@ export default function GalleryGrid({ photos, onOpen }: Props) {
     </div>
   );
 }
+
+// Two thousand cards: not drawn again each time the viewer changes photo.
+export default memo(GalleryGrid);

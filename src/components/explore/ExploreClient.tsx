@@ -95,6 +95,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
   // Opening a photo pushes /photo/<slug> so it can be shared, bookmarked and
   // counted; the browser back button closes it.
   const pushedRef = useRef(false);
+  const lastSeen = useRef<string | null>(null);
 
   const openDetail = useCallback(
     (p: Photo) => {
@@ -128,6 +129,19 @@ export default function ExploreClient({ photos: built, since }: Props) {
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
   }, [photos]);
+
+  // Back in the gallery, the last photo seen is on screen and has the focus.
+  useEffect(() => {
+    if (detailPhoto) {
+      lastSeen.current = detailPhoto.id;
+      return;
+    }
+    const id = lastSeen.current;
+    lastSeen.current = null;
+    const card = id ? document.getElementById(`photo-${id}`) : null;
+    card?.scrollIntoView({ block: "nearest" });
+    card?.focus({ preventScroll: true });
+  }, [detailPhoto]);
 
   // Links from city, decade, theme and subject pages land here pre-filtered:
   // ?city= ?tag= ?theme= ?from=&to= ?q= and ?photo=<8 hex> (focus on the map).
@@ -259,10 +273,13 @@ export default function ExploreClient({ photos: built, since }: Props) {
 
   // When a marker is selected on the map, move the featured panel to that photo
   // so both sides of the page stay in sync.
-  function syncFeatured(photo: Photo) {
-    const idx = filtered.findIndex((p) => p.id === photo.id);
-    if (idx >= 0) setFeatured(idx);
-  }
+  const syncFeatured = useCallback(
+    (photo: Photo) => {
+      const idx = filtered.findIndex((p) => p.id === photo.id);
+      if (idx >= 0) setFeatured(idx);
+    },
+    [filtered],
+  );
 
   function browseBy(setter: (v: string) => void, value: string) {
     setter(value);
@@ -360,8 +377,9 @@ export default function ExploreClient({ photos: built, since }: Props) {
           </nav>
         )}
 
-        {/* Hero: short on phones so the map stays visible, full on desktop */}
-        <div className="px-4 pt-3 sm:px-6 lg:pt-4">
+        {/* Hero: short on phones so the map stays visible, full on desktop.
+            In the phone gallery it leaves the room to the photos. */}
+        <div className={cn("px-4 pt-3 sm:px-6 lg:block lg:pt-4", view === "gallery" && "hidden")}>
           <h1 className="font-display text-lg leading-tight text-ink lg:text-2xl">
             {t("heroTitle")}
           </h1>
@@ -372,7 +390,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
         </div>
 
         {/* Phones: a strip of real photo links, so a first visit sees photos */}
-        {filtered.length > 0 && (
+        {filtered.length > 0 && view === "map" && (
           <ul
             aria-label={t("recent")}
             className="flex gap-2 overflow-x-auto px-4 pt-3 sm:px-6 lg:hidden"
@@ -540,7 +558,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
         {featuredPhoto && (
           <div className="mt-auto hidden p-6 pt-2 lg:block">
             <figure className="overflow-hidden rounded-lg border border-sepia-200 bg-white shadow-frame">
-              <button onClick={() => openDetail(featuredPhoto)} className="block w-full">
+              <button onClick={() => openDetail(featuredPhoto)} className="block w-full cursor-zoom-in">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={featuredPhoto.imageUrl}

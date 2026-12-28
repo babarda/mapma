@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import MapGL, {
   Marker,
   Popup,
@@ -84,7 +84,7 @@ function popupDrop(mapHeight: number): number {
   return Math.max(0, Math.min(half - 16, Math.max(mapHeight * 0.22, 530 - half)));
 }
 
-export default function MoroccoMap({
+function MoroccoMap({
   photos,
   onOpenDetail,
   onSelectPhoto,
@@ -279,7 +279,8 @@ export default function MoroccoMap({
             <img
               src={selected.thumbnailUrl}
               alt={selected.title}
-              className="h-40 w-full object-cover"
+              onClick={onOpenDetail ? () => onOpenDetail(selected) : undefined}
+              className={`h-40 w-full object-cover ${onOpenDetail ? "cursor-zoom-in" : ""}`}
             />
             <div className="p-3">
               <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-sepia-600">
@@ -329,3 +330,5 @@ export default function MoroccoMap({
     </MapGL>
   );
 }
+
+export default memo(MoroccoMap);

@@ -426,5 +426,24 @@
     "medina": "Ancienne médina",
     "park": "Parc de la Ligue arabe",
     "glaouiIn": "L’immeuble El Glaoui en {year}"
+  },
+  "Viewer": {
+    "prev": "Photo précédente",
+    "next": "Photo suivante",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire",
+    "whole": "Voir la photo entière",
+    "full": "Plein écran",
+    "exitFull": "Quitter le plein écran",
+    "share": "Partager",
+    "copied": "Lien copié",
+    "details": "Détails de la photo",
+    "hideDetails": "Masquer les détails",
+    "close": "Fermer",
+    "loading": "Chargement…",
+    "failed": "Cette photo ne s'est pas chargée. Vérifiez la connexion.",
+    "enlarge": "Agrandir la photo",
+    "hintTouch": "Touchez deux fois ou écartez deux doigts pour agrandir. Glissez pour changer de photo.",
+    "hintMouse": "Cliquez sur la photo ou utilisez la molette pour agrandir. Échap pour revenir."
   }
 }

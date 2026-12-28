@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { MapPin } from "lucide-react";
+import { ChevronLeft, ChevronRight, MapPin } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import Comments from "@/components/photo/Comments";
+import PhotoStage from "@/components/photo/PhotoStage";
 import {
   Breadcrumbs,
   JsonLd,
@@ -95,13 +96,17 @@ export default async function PhotoPage({ params }: { params: Params }) {
   const decadeHub = decade != null ? idx.decades.find((h) => h.slug === decadeSlug(decade)) : undefined;
   const contributor = contributorOf(photo.source);
   const contributorSlug = contributor ? slugify(contributor) : null;
-  const y = yearText(photo, params.locale === "fr" ? "vers" : params.locale === "ar" ? "حوالي" : "c.");
+  const circa = params.locale === "fr" ? "vers" : params.locale === "ar" ? "حوالي" : "c.";
+  const y = yearText(photo, circa);
 
   // Earlier / later photograph of the same city, by date.
   const sequence = cityHub?.photos ?? [];
   const pos = sequence.findIndex((p) => p.id === photo.id);
   const earlier = pos > 0 ? sequence[pos - 1] : null;
   const later = pos >= 0 && pos < sequence.length - 1 ? sequence[pos + 1] : null;
+  // The viewer of this page holds the eight photos before and after.
+  const start = Math.max(0, pos - 8);
+  const near = pos >= 0 ? sequence.slice(start, pos + 9) : [photo];
 
   // Related: first a shared subject, then the same decade in the same city.
   const firstTopic = photo.tags.map(slugify).find((s) => idx.topicSlugs.has(s));
@@ -157,13 +162,20 @@ export default async function PhotoPage({ params }: { params: Params }) {
         />
 
         <article className="mt-4 grid gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-          <figure className="overflow-hidden rounded-xl border border-sepia-200 bg-ink/5 shadow-frame">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={photo.imageUrl}
+          <figure className="self-start overflow-hidden rounded-xl border border-sepia-200 bg-ink/5 shadow-frame">
+            <PhotoStage
+              items={near.map((p) => ({
+                key: p.id,
+                src: p.imageUrl,
+                thumb: p.thumbnailUrl,
+                title: p.title,
+                meta: [p.city, yearText(p, circa)].filter(Boolean).join(" · "),
+                path: photoPath(p),
+              }))}
+              at={Math.max(0, near.findIndex((p) => p.id === photo.id))}
+              offset={pos >= 0 ? start : 0}
+              total={pos >= 0 ? sequence.length : 1}
               alt={`${photo.title}, ${photo.city}${y ? `, ${y}` : ""}`}
-              className="max-h-[75vh] w-full object-contain"
-              fetchPriority="high"
             />
             {photo.source && (
               <figcaption className="border-t border-sepia-200 bg-parchment px-4 py-2 text-xs italic text-ink/60">
@@ -278,20 +290,30 @@ export default async function PhotoPage({ params }: { params: Params }) {
             </a>
 
             {(earlier || later) && (
-              <div className="mt-6 flex justify-between gap-4 border-t border-sepia-200 pt-4 text-sm">
+              <nav className="mt-6 grid grid-cols-2 gap-3 border-t border-sepia-200 pt-4 text-sm">
                 {earlier ? (
-                  <Link href={photoPath(earlier)} rel="prev" className="text-sepia-700 hover:text-ink">
-                    ← {t("earlier")}
+                  <Link href={photoPath(earlier)} rel="prev" className="group">
+                    <span className="flex items-center gap-1 text-sepia-700">
+                      <ChevronLeft className="h-4 w-4 shrink-0 rtl:rotate-180" /> {t("earlier")}
+                    </span>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={earlier.thumbnailUrl} alt="" loading="lazy" className="mt-2 aspect-[4/3] w-full rounded object-cover" />
+                    <span lang="fr" className="mt-1 line-clamp-2 text-ink group-hover:underline">{earlier.title}</span>
                   </Link>
                 ) : (
                   <span />
                 )}
                 {later && (
-                  <Link href={photoPath(later)} rel="next" className="text-end text-sepia-700 hover:text-ink">
-                    {t("later")} →
+                  <Link href={photoPath(later)} rel="next" className="group text-end">
+                    <span className="flex items-center justify-end gap-1 text-sepia-700">
+                      {t("later")} <ChevronRight className="h-4 w-4 shrink-0 rtl:rotate-180" />
+                    </span>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={later.thumbnailUrl} alt="" loading="lazy" className="mt-2 aspect-[4/3] w-full rounded object-cover" />
+                    <span lang="fr" className="mt-1 line-clamp-2 text-ink group-hover:underline">{later.title}</span>
                   </Link>
                 )}
-              </div>
+              </nav>
             )}
             <p className="sr-only">{tp("openPage")}</p>
           </div>

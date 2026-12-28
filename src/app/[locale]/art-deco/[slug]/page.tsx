@@ -131,7 +131,7 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
             items={[{ name: tn("map"), href: "/" }, { name: tn("artDeco"), href: "/art-deco" }, { name: b.name }]}
           />
         </div>
-        <Zoom labels={{ close: t("close"), prev: t("prevPhoto"), next: t("nextPhoto") }}>
+        <Zoom>
           <article className="ad-in" lang="fr" dir="ltr">
             <header className="ad-bh">
               <h1 className="ad-name">{b.name}</h1>

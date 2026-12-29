@@ -9,6 +9,7 @@ import { Img, Street } from "@/components/artdeco/parts";
 import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { Link } from "@/i18n/navigation";
 import { getBuildings, getSection, getSizes, imageUrl } from "@/lib/artDeco";
+import { getPlaces, placeName } from "@/lib/places";
 import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
 
 type Props = { params: { locale: string } };
@@ -32,7 +33,9 @@ export default async function ArtDecoPage({ params: { locale } }: Props) {
   const t = await getTranslations({ locale, namespace: "ArtDeco" });
   const tm = await getTranslations({ locale, namespace: "ArtMap" });
   const tn = await getTranslations({ locale, namespace: "Nav" });
+  const tb = await getTranslations({ locale, namespace: "Place" });
   const section = getSection();
+  const inPhotos = (await getPlaces()).list.filter((h) => h.k);
   const buildings = getBuildings();
   const sizes = getSizes();
   const streets = [];
@@ -79,6 +82,29 @@ export default async function ArtDecoPage({ params: { locale } }: Props) {
                       {b.architect}, {b.years}
                     </span>
                     <p>{b.summary}</p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+          <section className="ad-sec">
+            <h2 lang={locale} dir="auto">
+              {tb("district")}
+            </h2>
+            <ul className="ad-arch" lang={locale}>
+              {inPhotos.map((h) => (
+                <li key={h.slug}>
+                  <Link href={`/place/${h.slug}`} prefetch={false}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={h.cover.thumbnailUrl} alt="" loading="lazy" />
+                    <b dir="auto">{placeName(h, locale)}</b>
+                    <span dir="auto">
+                      {h.from == null
+                        ? tb("count", { count: h.photos.length })
+                        : h.from === h.to
+                          ? tb("ourPhotosOne", { count: h.photos.length, year: h.from })
+                          : tb("ourPhotos", { count: h.photos.length, from: h.from, to: h.to ?? "" })}
+                    </span>
                   </Link>
                 </li>
               ))}

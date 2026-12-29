@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useState } from "react";
 
 import { Link } from "@/i18n/navigation";
+import MapPhotos from "@/components/places/MapPhotos";
 import type { MapBuilding } from "@/lib/artDeco";
 
 export const thumb = (b: MapBuilding) => `/art-deco/map/t/${b.k}.webp`;
@@ -102,6 +103,7 @@ export function Sheet({
             {t("open")}
           </Link>
         )}
+        {b.place && <MapPhotos place={b.place} />}
         <h3>{t("near")}</h3>
         <ul className="am-near">
           {near.map(({ x, m }) => (

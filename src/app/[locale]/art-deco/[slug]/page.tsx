@@ -7,10 +7,10 @@ import Zoom from "@/components/artdeco/Zoom";
 import { Band } from "@/components/artdeco/dossier";
 import { artDecoFonts } from "@/components/artdeco/fonts";
 import { Fig, Img, Rich } from "@/components/artdeco/parts";
+import PlaceGrid from "@/components/places/PlaceGrid";
 import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { Link } from "@/i18n/navigation";
 import {
-  archivePhotosOf,
   getBuildings,
   getSection,
   imageKey,
@@ -20,11 +20,10 @@ import {
   type Ref,
   type TextBlock,
 } from "@/lib/artDeco";
-import { SITE_URL, absoluteUrl, alternatesFor, photoPath, yearText } from "@/lib/seo";
+import { getPlaces, placePhoto } from "@/lib/places";
+import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
 
 type Props = { params: { locale: string; slug: string } };
-
-const MAX_ARCHIVE = 12;
 
 export const dynamicParams = false;
 
@@ -70,7 +69,10 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
   const t = await getTranslations({ locale, namespace: "ArtDeco" });
   const tn = await getTranslations({ locale, namespace: "Nav" });
   const tm = await getTranslations({ locale, namespace: "ArtMap" });
-  const { photos, topic } = await archivePhotosOf(b);
+  // Every photo of the building in the archive, oldest first.
+  const place = (await getPlaces()).list.find((h) => h.k === slug);
+  const photos = place?.photos ?? [];
+  const tb = await getTranslations({ locale, namespace: "Place" });
   const updated = new Date(`${b.updated}T12:00:00Z`).toLocaleDateString(locale === "ar" ? "ar-MA" : locale, {
     day: "numeric",
     month: "long",
@@ -429,31 +431,15 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
               </section>
             )}
 
-            {photos.length > 0 && (
+            {place && (
               <section className="ad-sec" id="archives">
-                <h2 lang={locale}>{t("archive")}</h2>
-                <ul className="ad-arch">
-                  {photos.slice(0, MAX_ARCHIVE).map((p) => {
-                    const y = yearText(p, "vers");
-                    return (
-                      <li key={p.id}>
-                        <Link href={photoPath(p)} prefetch={false}>
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={p.thumbnailUrl} alt={p.title} loading="lazy" />
-                          <span className="ad-cap">
-                            {p.title}
-                            {y && !p.title.includes(String(p.year)) ? `, ${y}` : ""}
-                          </span>
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-                {topic && photos.length > MAX_ARCHIVE && (
-                  <p className="ad-more" lang={locale} dir="auto">
-                    <Link href={`/topic/${topic}`}>{t("allPhotos")}</Link>
-                  </p>
-                )}
+                <h2 lang={locale}>
+                  {t("archive")}, {tb("count", { count: photos.length })}
+                </h2>
+                <PlaceGrid slug={place.slug} photos={photos.map((p) => placePhoto(p))} className="ad-arch" />
+                <p className="ad-more" lang={locale} dir="auto">
+                  <Link href={`/place/${place.slug}`}>{tb("openPlace")}</Link>
+                </p>
               </section>
             )}
 

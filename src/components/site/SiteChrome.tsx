@@ -12,6 +12,7 @@ import type { Photo } from "@/lib/types";
 export const NAV_ITEMS = [
   { href: "/", key: "map" },
   { href: "/cities", key: "cities" },
+  { href: "/places", key: "places" },
   { href: "/decades", key: "decades" },
   { href: "/themes", key: "themes" },
   { href: "/topics", key: "topics" },
@@ -207,6 +208,7 @@ export async function SiteFooter({ locale }: { locale: string }) {
         <nav aria-label={t("browse")} className="flex flex-wrap gap-x-5 gap-y-2 text-sepia-700">
           <Link href="/" className="hover:text-ink">{t("map")}</Link>
           <Link href="/cities" className="hover:text-ink">{t("cities")}</Link>
+          <Link href="/places" className="hover:text-ink">{t("places")}</Link>
           <Link href="/decades" className="hover:text-ink">{t("decades")}</Link>
           <Link href="/themes" className="hover:text-ink">{t("themes")}</Link>
           <Link href="/topics" className="hover:text-ink">{t("topics")}</Link>

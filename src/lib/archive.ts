@@ -23,10 +23,14 @@ export const MIN_CONTRIBUTOR = 5;
 
 // The verified archive, shared by every page for 10 minutes. Falls back to a
 // direct read when the data cache refuses the entry (for example over 2 MB).
-const loadArchive = unstable_cache(() => listVerifiedPhotos(), ["mapma-archive-v1"], {
-  revalidate: 600,
-  tags: ["photos"],
-});
+// The development server stops on an entry over 2 MB, so it reads directly.
+const loadArchive =
+  process.env.NODE_ENV === "production"
+    ? unstable_cache(() => listVerifiedPhotos(), ["mapma-archive-v1"], {
+        revalidate: 600,
+        tags: ["photos"],
+      })
+    : listVerifiedPhotos;
 
 export const getArchive = cache(async (): Promise<Photo[]> => {
   try {

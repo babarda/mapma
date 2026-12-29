@@ -12,3 +12,5 @@
   Content-Type: image/png
 /art-deco/map/*
   Cache-Control: public, max-age=2592000
+/data/*
+  Cache-Control: public, max-age=600

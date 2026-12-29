@@ -1,19 +1,16 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
-// Social share card, 1200 x 630. The static export writes it once per locale
-// from src/app/_og/card.png (rendered from src/app/_og/card.html, same sepia
-// frame and words as the former ImageResponse card, which cannot run in a
-// static export on this build machine).
-export const alt = "MAPMA, Morocco's Photographic Memory";
+// Address of the share card used by links shared before 29 Dec 2026. Pages now
+// name their own card (lib/share.ts); this route returns the same picture.
 export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+export const contentType = "image/jpeg";
 
 export function generateStaticParams() {
   return [{ locale: "en" }, { locale: "fr" }, { locale: "ar" }];
 }
 
-export default async function Image() {
-  const png = await readFile(path.join(process.cwd(), "src/app/_og/card.png"));
-  return new Response(png, { headers: { "content-type": "image/png" } });
+export default async function Image({ params }: { params: { locale: string } }) {
+  const jpg = await readFile(path.join(process.cwd(), `public/og/home-${params.locale}.jpg`));
+  return new Response(new Uint8Array(jpg), { headers: { "content-type": "image/jpeg" } });
 }

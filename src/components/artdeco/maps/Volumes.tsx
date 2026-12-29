@@ -92,7 +92,7 @@ export default function Volumes({ data }: { data: MapData }) {
     if (!engine) return;
     engine.select(k);
     const i = k ? by.get(k) : null;
-    if (i) engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 1.5 }, engine.view().dist > 2100 ? 2600 : 1700);
+    if (i) engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: i.el ?? 34, dist: fit(i) * 1.5 }, engine.view().dist > 2100 ? 2600 : 1700);
   }, [engine, k, by]);
 
   const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(engine.max(), Math.max(75, engine.view().dist * f)) }, 380);
@@ -215,7 +215,6 @@ export default function Volumes({ data }: { data: MapData }) {
           </>
         )}
         <p className="am-credit" data-keep dir={dir}>
-          <span dir="auto">{t("volumesNote")}</span>{" "}
           <Osm />
         </p>
       </div>

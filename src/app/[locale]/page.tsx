@@ -15,7 +15,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "Home" });
   return {
-    description: t("heroBody"),
+    description: t("metaDescription"),
     alternates: alternatesFor(locale, "/"),
   };
 }

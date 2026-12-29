@@ -4,7 +4,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import Catalogue from "@/components/places/Catalogue";
 import { Breadcrumbs, PageShell, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { getPlaces, placeRef, searchText } from "@/lib/places";
-import { absoluteUrl, alternatesFor } from "@/lib/seo";
+import { alternatesFor } from "@/lib/seo";
+import { shareMeta } from "@/lib/share";
 
 type Props = { params: { locale: string } };
 
@@ -20,7 +21,7 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
     title,
     description: intro,
     alternates: alternatesFor(locale, "/places"),
-    openGraph: { title, description: intro, url: absoluteUrl(locale, "/places") },
+    ...shareMeta({ locale, path: "/places", title, description: intro }),
   };
 }
 

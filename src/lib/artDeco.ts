@@ -48,6 +48,8 @@ export interface IdentityRow extends Sourced {
 export interface DatedRow extends Sourced {
   date: string;
   text: string;
+  /** Wording for the time band (46 characters at most) when the text is longer. */
+  short?: string;
 }
 export interface Person extends Sourced {
   role: string;
@@ -150,6 +152,8 @@ interface MapItem {
   top: number;
   tip: [number, number];
   az: number;
+  /** Height of the camera, in degrees above the street. */
+  el?: number;
   foot: number[][];
   kind?: string;
   s?: number;

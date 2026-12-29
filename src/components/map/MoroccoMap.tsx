@@ -13,7 +13,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 
 import type { Photo } from "@/lib/types";
 import { getMapStyle, MOROCCO_FIT_BOUNDS } from "@/lib/mapStyle";
-import { categoryKey } from "@/lib/seo";
+import { categoryKey, storyOf } from "@/lib/seo";
 
 type PointProps = { photoId: string };
 type Cluster =
@@ -295,9 +295,9 @@ function MoroccoMap({
               <h3 className="mt-1 font-display text-base leading-snug text-ink">
                 {selected.title}
               </h3>
-              {selected.description && (
+              {storyOf(selected) && (
                 <p className="mt-1 line-clamp-3 text-sm text-ink/70">
-                  {selected.description}
+                  {storyOf(selected)}
                 </p>
               )}
               <div className="mt-2 flex flex-wrap gap-1">

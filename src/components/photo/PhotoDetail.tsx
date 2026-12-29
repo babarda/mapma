@@ -11,7 +11,7 @@ import Strip from "@/components/places/Strip";
 import { inSeries, usePlaceIndex } from "@/components/places/usePlaces";
 import { nameIn } from "@/lib/placeTypes";
 import Comments from "./Comments";
-import { categoryKey, localePath, photoPath } from "@/lib/seo";
+import { categoryKey, creditOf, localePath, photoPath, storyOf } from "@/lib/seo";
 
 interface Props {
   photo: Photo;
@@ -136,14 +136,14 @@ function Details({
       <h2 lang="fr" dir="auto" className="mt-1 rtl:text-right font-display text-2xl leading-snug text-ink">
         {photo.title}
       </h2>
-      {photo.description && (
+      {storyOf(photo) && (
         <p lang="fr" dir="auto" className="mt-3 text-[15px] rtl:text-right leading-relaxed text-ink/80">
-          {photo.description}
+          {storyOf(photo)}
         </p>
       )}
 
-      {photo.source && (
-        <p className="mt-3 text-sm italic text-ink/70">{t("source", { source: photo.source })}</p>
+      {creditOf(photo) && (
+        <p className="mt-3 text-sm italic text-ink/70">{t("source", { source: creditOf(photo) })}</p>
       )}
       <p className="mt-1 text-sm text-ink/70">
         {photo.uploaderName ? (

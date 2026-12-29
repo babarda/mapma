@@ -8,9 +8,10 @@ import { VIEWS } from "@/components/artdeco/maps/views";
 import { Img, Street } from "@/components/artdeco/parts";
 import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { Link } from "@/i18n/navigation";
-import { getBuildings, getSection, getSizes, imageUrl } from "@/lib/artDeco";
+import { getBuildings, getSection, getSizes } from "@/lib/artDeco";
 import { getPlaces, placeName } from "@/lib/places";
 import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
+import { shareCard, shareMeta } from "@/lib/share";
 
 type Props = { params: { locale: string } };
 
@@ -18,13 +19,11 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   const t = await getTranslations({ locale, namespace: "ArtDeco" });
   const title = t("metaTitle");
   const description = t("metaDescription");
-  const images = [imageUrl("assayag")];
   return {
     title: { absolute: title },
     description,
     alternates: alternatesFor(locale, "/art-deco"),
-    openGraph: { type: "website", siteName: "MAPMA", url: absoluteUrl(locale, "/art-deco"), title, description, images },
-    twitter: { card: "summary_large_image", title, description, images },
+    ...shareMeta({ locale, path: "/art-deco", title, description, image: shareCard("art-deco", locale) }),
   };
 }
 
@@ -142,7 +141,7 @@ export default async function ArtDecoPage({ params: { locale } }: Props) {
           description: section.intro,
           inLanguage: "fr",
           url: absoluteUrl(locale, "/art-deco"),
-          image: SITE_URL + imageUrl("assayag"),
+          image: SITE_URL + shareCard("art-deco", locale).url,
           hasPart: buildings.map((b) => ({
             "@type": "Article",
             headline: b.name,

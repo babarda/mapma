@@ -319,12 +319,13 @@
     },
     {
       "date": "décembre 1935",
-      "text": "Soirée d’ouverture devant les autorités. À l’affiche, *La Veuve joyeuse*, à 21 h 15 : places à 5 et 12 francs, vestiaire gratuit et garderie.",
+      "text": "Soirée d’ouverture devant les autorités. À l’affiche, *La Veuve joyeuse*, à 21 h 15 : places à 5 et 12 francs, vestiaire gratuit et garderie.", "short": "Soirée d’ouverture, *La Veuve joyeuse*.",
       "note": "affiche « VOX arrive !! »"
     },
     {
       "date": "15 mars 1936",
       "text": "Marguerite Moreno ouvre le livre d’or de la brasserie Vox.",
+      "short": "Marguerite Moreno ouvre le livre d’or.",
       "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019, page reproduite"
     },
     {
@@ -334,22 +335,25 @@
     },
     {
       "date": "été 1936",
-      "text": "Programmation de films inédits ; la saison suivante ajoute des attractions sur scène et des actualités marocaines.",
+      "text": "Programmation de films inédits ; la saison suivante ajoute des attractions sur scène et des actualités marocaines.", "short": "Des films inédits au programme.",
       "note": "La Cinématographie française n° 934, p. 207"
     },
     {
       "date": "novembre 1938",
       "text": "Un autre cinéma, le Lux, 900 places, s’annonce dans la ville.",
+      "short": "Le cinéma Lux s’annonce.",
       "note": "É. Sarrat, Le Maroc en 1938, p. 79-80, et La Cinématographie française n° 934"
     },
     {
       "date": "5 août 1939",
       "text": "Montherlant signe le livre d’or de la brasserie.",
+      "short": "Montherlant signe le livre d’or.",
       "note": "blog Papyrandonneur, billets sur le Vox, 2015-2019"
     },
     {
       "date": "1942-1945",
       "text": "La façade porte l’enseigne « American Red Cross Theater ».",
+      "short": "La salle de la Croix-Rouge américaine.",
       "note": "photographie, collection Adil Imad"
     },
     {
@@ -360,6 +364,7 @@
     {
       "date": "11 août 1976",
       "text": "Les Galeries marocaines voisines sont en ruines.",
+      "short": "Les Galeries marocaines en ruines.",
       "note": "photographie datée, collection Adil Imad"
     },
     {
@@ -510,7 +515,7 @@
     },
     {
       "date": "1950-1960",
-      "text": "Le Vox reste le repère de la place : cartes postales, vues aériennes, affiche « Vox aujourd’hui » dans un café de la gare en 1955.",
+      "text": "Le Vox reste le repère de la place. En 1955, un café de la gare porte l’affiche « Vox aujourd’hui ».",
       "note": "photographies datées, collection Adil Imad"
     },
     {
@@ -603,7 +608,7 @@
     {
       "file": "vox-02-bellon.jpg",
       "caption": "Façade d’angle en couleur.",
-      "credit": "Denise Bellon (d’après la légende de la photographie)",
+      "credit": "Denise Bellon",
       "date": "1936",
       "rights": "à obtenir",
       "public": false
@@ -619,7 +624,7 @@
     {
       "file": "vox-04-bellon-nb.jpg",
       "caption": "Façade d’angle en noir et blanc.",
-      "credit": "Denise Bellon (d’après la légende de la photographie)",
+      "credit": "Denise Bellon",
       "date": "1936",
       "rights": "à obtenir",
       "public": false
@@ -627,7 +632,7 @@
     {
       "file": "vox-05-bellon-detail.jpg",
       "caption": "Détail des balcons et de l’enseigne.",
-      "credit": "Denise Bellon (d’après la légende de la photographie)",
+      "credit": "Denise Bellon",
       "date": "1936",
       "rights": "à obtenir",
       "public": false
@@ -707,7 +712,7 @@
     {
       "file": "vox-15-bistrot1955.jpg",
       "caption": "Affiche VOX dans un café de la gare CTM.",
-      "credit": "Jacques Belin (d’après la légende de la photographie)",
+      "credit": "Jacques Belin",
       "date": "1955",
       "rights": "à obtenir",
       "public": false
@@ -723,7 +728,7 @@
     {
       "file": "vox-17-rondpoint1951.jpg",
       "caption": "Rond-point et enseigne VOX.",
-      "credit": "Flandrin (d’après la légende de la photographie)",
+      "credit": "Flandrin",
       "date": "1951",
       "rights": "à obtenir",
       "public": false
@@ -731,7 +736,7 @@
     {
       "file": "vox-18-aerienne-flandrin.jpg",
       "caption": "Vue sur les Magasins modernes et le Vox.",
-      "credit": "Flandrin (d’après la légende de la photographie)",
+      "credit": "Flandrin",
       "date": "date inconnue",
       "rights": "à obtenir",
       "public": false
@@ -755,7 +760,7 @@
     {
       "file": "vox-21-rouget-place.jpg",
       "caption": "La place de France et le Vox depuis une échoppe.",
-      "credit": "Bernard Rouget (d’après la légende de la photographie)",
+      "credit": "Bernard Rouget",
       "date": "date inconnue",
       "rights": "à obtenir",
       "public": false

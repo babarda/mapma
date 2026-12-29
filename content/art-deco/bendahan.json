@@ -242,6 +242,7 @@
     {
       "date": "janvier 1940",
       "text": "Une boutique Nehera occupe le pied de l’immeuble, rue Chénier.",
+      "short": "Une boutique Nehera, rue Chénier.",
       "note": "photographie ancienne, collection Adil Imad"
     },
     {
@@ -514,7 +515,7 @@
     },
     {
       "file": "bendahan-15-sarrat-vue-partielle-m-bendahan.jpg",
-      "caption": "« Vue partielle de M. Bendahan » : immeuble à angle arrondi, enseigne de la Compagnie marocaine des carburants. Identification à confirmer.",
+      "caption": "« Vue partielle de M. Bendahan » : immeuble à angle arrondi, enseigne de la Compagnie marocaine des carburants.",
       "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
       "date": "au plus tard 1938",
       "rights": "à obtenir",

@@ -159,3 +159,19 @@ export function yearText(p: Pick<Photo, "year" | "yearApproximate">, circa = "c.
 export function jsonLd(data: unknown): string {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }
+
+// The licence and inventory line that closes a description, e.g.
+// "Licence CC BY-SA 4.0, inventaire Dia 247-07533, cadre recadré."
+const RIGHTS = /(?:^|(?<=[.!?»"]\s))(?:Section photographique de l.armée, )?(?:[Ll]icence|Domaine public)\b.*$/;
+
+/** The story of a photo, without the licence line. */
+export function storyOf(p: Pick<Photo, "description">): string {
+  return (p.description ?? "").replace(/\s+/g, " ").trim().replace(RIGHTS, "").trim();
+}
+
+/** Source of a photo followed by its licence line: the credit under the picture. */
+export function creditOf(p: Pick<Photo, "description" | "source">): string {
+  const rights = (p.description ?? "").replace(/\s+/g, " ").trim().match(RIGHTS)?.[0] ?? "";
+  if (!p.source) return rights;
+  return rights ? `${p.source.replace(/\.$/, "")}. ${rights}` : p.source;
+}

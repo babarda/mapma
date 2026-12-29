@@ -45,7 +45,6 @@
 /* building dossier, layout B (27 Dec 2026) */
 .ad{--mute:#5f6f67;--paper:#f1f4ef}
 .ad-onmap{display:block;margin-top:4px;color:var(--gr);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.ad-upd{display:block;font-size:15px;color:var(--cp);margin-top:4px}
 .ad-top{display:grid;grid-template-columns:minmax(0,1fr) 480px;gap:36px;border-top:7px solid var(--gr);padding-top:28px;align-items:start}
 .ad-top.solo{grid-template-columns:1fr}
 .ad-main figure{max-width:none!important}.ad-main img{max-height:680px;object-fit:contain;object-position:left top;width:auto;max-width:100%}
@@ -82,7 +81,6 @@
 .ad-acts{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
 .ad-acts>div{border-top:1px solid var(--ln);padding-top:12px}.ad-acts h3{margin:0}
 .ad-role{font:400 14px var(--ad-label),sans-serif;color:var(--cp);margin-bottom:6px}.ad-acts p{font-size:16.5px;line-height:1.5}
-.ad-3d figure{margin:0;max-width:none}.ad-3d img{display:block;width:auto;height:auto;max-width:100%;max-height:820px}.ad-3d figcaption{margin-top:10px}
 .ad-pts{counter-reset:p;columns:2;column-gap:56px}
 .ad-pt{break-inside:avoid;display:grid;grid-template-columns:54px 1fr;padding:12px 0;border-top:1px solid var(--ln)}
 .ad-pt::before{counter-increment:p;content:counter(p,decimal-leading-zero);font:400 30px/1 var(--ad-title),serif;color:var(--gr)}

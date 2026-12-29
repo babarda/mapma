@@ -167,7 +167,7 @@ export default function Years({ data }: { data: MapData }) {
     engine.select(k);
     const i = k ? by.get(k) : null;
     if (!i) return;
-    engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: 34, dist: fit(i) * 2 }, engine.view().dist > 2100 ? 2600 : 1700);
+    engine.flyTo({ x: i.c[0], y: i.c[1], z: i.top * 0.5, az: i.az, el: i.el ?? 34, dist: fit(i) * 2 }, engine.view().dist > 2100 ? 2600 : 1700);
   }, [engine, k, by]);
 
   const zoom = (f: number) => engine?.flyTo({ ...engine.view(), dist: Math.min(engine.max(), Math.max(75, engine.view().dist * f)) }, 380);

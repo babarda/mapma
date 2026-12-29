@@ -31,7 +31,7 @@
     ],
     [
       "Salle",
-      "environ 1 350 places"
+      "environ 1 300 places"
     ],
     [
       "Scène",
@@ -266,16 +266,19 @@
     {
       "date": "1931-1933",
       "text": "Chaque anniversaire a son film : *Le Réquisitoire*, *Marius*, *Une heure près de toi*.",
+      "short": "Un film pour chaque anniversaire.",
       "note": "presse de Casablanca, 1934 (une seule coupure)"
     },
     {
       "date": "mars 1934",
       "text": "Quatrième anniversaire avec *L’Amour guide* ; les néons portent le nom de Maurice Chevalier.",
+      "short": "Quatrième anniversaire.",
       "note": "presse de 1934 ; photos de nuit"
     },
     {
       "date": "1935",
       "text": "Cinquième anniversaire, enseigne lumineuse « 1930-1935 ».",
+      "short": "Cinquième anniversaire.",
       "note": "Sarrat, Le Maroc en 1938, p. 80-81, photo"
     },
     {
@@ -285,12 +288,13 @@
     },
     {
       "date": "1er octobre 1936",
-      "text": "Jean Gautier et Hugo Tosi reprennent la salle : nouvel éclairage, peintures, loges remplacées par des fauteuils pullman.",
+      "text": "Jean Gautier et Hugo Tosi reprennent la salle : nouvel éclairage, peintures, loges remplacées par des fauteuils pullman.", "short": "Nouvelle direction, nouvel éclairage.",
       "note": "La Cinématographie française, n° 930, p. 14, et n° 934, p. 207"
     },
     {
       "date": "1937",
       "text": "Gala de solidarité : *Le Secret magnifique* au Rialto.",
+      "short": "Gala de solidarité.",
       "note": "affiche de 1937"
     },
     {
@@ -301,26 +305,30 @@
     {
       "date": "avril 1939",
       "text": "*La Voix du cœur*, *S.O.S. Sahara* et *Le Récif de corail* à l’affiche.",
+      "short": "Trois films à l’affiche.",
       "note": "page de publicités, avril 1939"
     },
     {
       "date": "13 avril 1943",
       "text": "Joséphine Baker chante au Rialto devant des officiers américains.",
+      "short": "Joséphine Baker chante au Rialto.",
       "note": "La Vie éco, « Pleurez, ô cinémas bien aimés »"
     },
     {
       "date": "2001",
       "text": "La salle est restaurée pour 4 millions de dirhams.",
+      "short": "La salle est restaurée.",
       "note": "coupure de presse, 2001"
     },
     {
       "date": "mars 2022",
       "text": "Une vente aux enchères est annoncée, autour de 13 millions de dirhams, puis reportée.",
+      "short": "Vente aux enchères annoncée, puis reportée.",
       "note": "Médias24, 14 mars 2022 ; Maroc Hebdo, 16 mars 2022 ; SNRT News, 15 mars 2022"
     },
     {
       "date": "mars 2022",
-      "text": "L’exploitant annonce une rénovation et une réouverture en avril 2022.",
+      "text": "L’exploitant annonce une rénovation et une réouverture en avril 2022.", "short": "Rénovation et réouverture annoncées.",
       "note": "Le360, 18 mars 2022"
     }
   ],
@@ -388,7 +396,7 @@
     },
     {
       "title": "Les changements",
-      "text": "1936 : nouvel éclairage, peintures, fauteuils à la place des loges. 2022 : peinture et sièges annoncés.",
+      "text": "1936 : nouvel éclairage, peintures, fauteuils à la place des loges.",
       "note": "La Cinématographie française, 1936 ; Le360, 2022 ; photo Adam Jones, 2010"
     }
   ],
@@ -611,7 +619,7 @@
     },
     {
       "file": "rialto-09-baker1943.jpg",
-      "caption": "Joséphine Baker en scène devant un public de militaires, avril 1943. La salle n’est pas identifiée.",
+      "caption": "Joséphine Baker en scène devant un public de militaires, avril 1943.",
       "credit": "auteur inconnu",
       "date": "14 avril 1943 (date de la légende de la photographie)",
       "rights": "à obtenir",
@@ -691,7 +699,7 @@
     },
     {
       "file": "rialto-19-commons-facade-2018.jpg",
-      "caption": "Le cinéma Rialto, état récent.",
+      "caption": "Le cinéma Rialto aujourd’hui.",
       "credit": "Naamanes7, Wikimedia Commons, CC BY-SA 4.0",
       "date": "12 avril 2018",
       "rights": "CC BY-SA 4.0",

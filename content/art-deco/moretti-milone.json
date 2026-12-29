@@ -187,7 +187,7 @@
     },
     {
       "label": "Maîtres d’ouvrage",
-      "value": "les entrepreneurs eux-mêmes, « immeuble de MM. Moretti et Milone »",
+      "value": "Moretti et Milone, pour leur propre compte",
       "note": "É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone ; F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "label": "État",
-      "value": "debout, façade blanche, balcons filants lisibles",
+      "value": "façade blanche et balcons filants conservés",
       "note": "photographies de 2013 et 2020, Wikimedia Commons"
     }
   ],
@@ -245,6 +245,7 @@
     {
       "date": "1934-1935",
       "text": "Moretti et Milone construisent l’immeuble sur les plans de Pierre Jabin.",
+      "short": "Construction, plans de Pierre Jabin.",
       "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66 ; É. Sarrat, Le Maroc en 1938, p. 95-96, notice Moretti et Milone"
     },
     {
@@ -255,21 +256,25 @@
     {
       "date": "1940-1946",
       "text": "Pendant la guerre, les Italiens de la famille perdent leurs appartements et se regroupent dans la villa de la rue Jean-Jacques-Rousseau jusqu’en 1946.",
+      "short": "La famille perd ses appartements.",
       "note": "F. Akalay, entretien avec Raffaele Moretti, A+E Magazine, 23 nov. 2018"
     },
     {
       "date": "1942",
       "text": "L’immeuble domine le port, où mouille le cuirassé Jean Bart.",
+      "short": "Le cuirassé Jean Bart dans le port.",
       "note": "photographie, date de la légende de la photographie, collection Adil Imad"
     },
     {
       "date": "1952",
       "text": "L’avenue des FAR s’ouvre ; l’immeuble prend alors toute sa valeur, dans un environnement dégagé.",
+      "short": "L’avenue des FAR s’ouvre.",
       "note": "Mutual Heritage, fiche 43, notice de Jacqueline Alluchon d’après le Guide des architectures du XXe siècle de Casablanca, Casamémoire et Mutual Heritage, 2011, p. 66"
     },
     {
       "date": "1982",
       "text": "Démolitions aux abords de l’immeuble et de l’hôtel Plaza.",
+      "short": "Démolitions aux abords.",
       "note": "photographie, date de la légende de la photographie, collection Adil Imad"
     }
   ],
@@ -321,7 +326,7 @@
     },
     {
       "title": "Voisinage",
-      "text": "Sur la même place se trouvent la Socifrance, le Café de France et le cinéma Vox. L’immeuble Assayag, commencé en 1930, le précède parmi les premières tours de la ville.",
+      "text": "Sur la même place se trouvaient la Socifrance, le Café de France et le cinéma Vox. L’immeuble Assayag, commencé en 1930, le précède parmi les premières tours de la ville.",
       "note": "assayag.ma"
     }
   ],
@@ -369,7 +374,7 @@
     },
     {
       "date": "1942-1955",
-      "text": "L’immeuble sert de toile de fond aux vues de la place de France : le port en 1942, la place en 1949, l’hôtel Plaza en 1954, la gare routière en 1955.",
+      "text": "L’immeuble domine la place de France, entre le port, l’hôtel Plaza et la gare routière.",
       "note": "photographies datées par leurs légendes, collection Adil Imad"
     }
   ],
@@ -469,7 +474,7 @@
     {
       "file": "moretti-milone-06-place-de-france-tour-de.jpg",
       "caption": "Place de France, tour de l’horloge et immeuble.",
-      "credit": "Flandrin (d’après la légende de la photographie)",
+      "credit": "Flandrin",
       "date": "1937 (date de la légende de la photographie)",
       "rights": "à obtenir",
       "public": false
@@ -485,7 +490,7 @@
     {
       "file": "moretti-milone-08-immeuble-port-et-cuirasse-jean.jpg",
       "caption": "Immeuble, port et cuirassé Jean Bart à l’arrière-plan.",
-      "credit": "Belin (d’après la légende de la photographie)",
+      "credit": "Belin",
       "date": "1942 (date de la légende de la photographie)",
       "rights": "à obtenir",
       "public": false
@@ -517,7 +522,7 @@
     {
       "file": "moretti-milone-12-boulevard-du-4e-zouaves-et.jpg",
       "caption": "Boulevard du 4e-Zouaves et l’immeuble.",
-      "credit": "Bernard Rouget (d’après la légende de la photographie)",
+      "credit": "Bernard Rouget",
       "date": "1952 (date de la légende de la photographie)",
       "rights": "à obtenir",
       "public": false

@@ -5,7 +5,7 @@ import path from "node:path";
 
 import { getArchive } from "./archive";
 import { getMap, type MapData } from "./artDeco";
-import { photoPath } from "./seo";
+import { creditOf, photoPath, storyOf } from "./seo";
 import { fold, nameIn, type PlaceFile, type PlaceIndexFile, type PlaceKind, type PlacePhoto, type PlaceRef } from "./placeTypes";
 import type { Photo } from "./types";
 
@@ -186,8 +186,8 @@ export function placePhoto(p: Photo, full?: { of: Places["of"]; self: string }):
     src: p.imageUrl,
     p: photoPath(p),
     c: p.city,
-    ...(full && p.description ? { d: p.description } : {}),
-    ...(full && p.source ? { so: p.source } : {}),
+    ...(full && storyOf(p) ? { d: storyOf(p) } : {}),
+    ...(full && creditOf(p) ? { so: creditOf(p) } : {}),
     ...(o?.length ? { o } : {}),
   };
 }

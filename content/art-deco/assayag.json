@@ -31,7 +31,7 @@
     ],
     [
       "Logements",
-      "de 90 à 130 appartements"
+      "120 appartements prévus en 1932"
     ],
     [
       "Hauteur",
@@ -48,7 +48,7 @@
   ],
   "lead": {
     "img": "assayag",
-    "cap": "L’immeuble abrite alors les bureaux de l’O.C.E.",
+    "cap": "L’immeuble abrite alors les bureaux de l’Office chérifien d’exportation.",
     "p": [
       "Eirik Labonne, secrétaire général du Protectorat, pousse les architectes à construire en hauteur aux abords du port. Boyer imagine alors des tours-portiques.",
       "Il dresse trois blocs blancs, soudés jusqu’au septième étage. Au-dessus, ils se séparent et reculent en larges terrasses. Trois duplex couronnent l’ensemble.",
@@ -189,7 +189,7 @@
     },
     {
       "label": "Anciennes adresses",
-      "value": "avenue Poeymirau, n° 52 puis 46, renumérotés entre 1941 et 1943 ; angle de la rue de l’Horloge",
+      "value": "avenue Poeymirau, n° 52 et 46 ; angle de la rue de l’Horloge",
       "note": "annonces de presse, reproduites par assayag.ma"
     },
     {
@@ -199,7 +199,7 @@
     },
     {
       "label": "Entreprise",
-      "value": "Ch. Penet ; M. Perret est aussi cité comme entrepreneur",
+      "value": "Ch. Penet ; M. Perret est aussi cité",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "label": "Logements",
-      "value": "120 prévus en 1932 ; de 90 à 130",
+      "value": "120 appartements prévus en 1932",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Guide des architectures du XXe siècle de Casablanca, 2011, p. 97 (fiche 32) ; Le360, 2023"
     },
     {
@@ -267,21 +267,25 @@
     {
       "date": "1913",
       "text": "Moses Assayag, Elias Guitta et J. Reutemann achètent le terrain aux Habous.",
+      "short": "Le terrain est acheté aux Habous.",
       "note": "assayag.ma"
     },
     {
       "date": "23 juin 1916",
       "text": "Le terrain, dit « Terrain de l’Exposition », mesure 4 050 m².",
+      "short": "Le terrain mesure 4 050 m².",
       "note": "Bulletin officiel, 17 juil. 1916, p. 747"
     },
     {
       "date": "1918",
       "text": "L’élargissement de l’avenue de la Marine prend 198 m² sur le terrain.",
+      "short": "L’avenue de la Marine s’élargit.",
       "note": "assayag.ma"
     },
     {
       "date": "vers 1928",
       "text": "Première perspective de Boyer : des tours coiffées de coupoles.",
+      "short": "Première perspective de Boyer.",
       "note": "assayag.ma"
     },
     {
@@ -306,27 +310,30 @@
     },
     {
       "date": "décembre 1932",
-      "text": "Deux corps en chantier, neuf étages et 120 appartements prévus.",
+      "text": "Deux corps en chantier, neuf étages et 120 appartements prévus.", "short": "Deux corps en chantier, 120 appartements.",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; assayag.ma"
     },
     {
       "date": "mai 1934",
       "text": "Premiers occupants : un expert-comptable et une entreprise de transports.",
+      "short": "Premiers occupants.",
       "note": "La Vigie marocaine, 4 mai 1934"
     },
     {
       "date": "décembre 1934",
-      "text": "Le Touring-Club de France ouvre un bureau dans l’immeuble.",
+      "text": "Le Touring-Club de France ouvre un bureau dans l’immeuble.", "short": "Le Touring-Club de France y ouvre un bureau.",
       "note": "assayag.ma"
     },
     {
       "date": "février 1935",
       "text": "Salles d’exposition de l’Office chérifien d’exportation à l’angle.",
+      "short": "Salles d’exposition à l’angle.",
       "note": "photo Demeure, reproduite par assayag.ma"
     },
     {
       "date": "18 février 1937",
       "text": "Le Résident général Noguès visite l’atelier de François Cogné, qui modèle la statue équestre de Lyautey.",
+      "short": "Visite du Résident général Noguès.",
       "note": "photographie de 1937, reproduite par assayag.ma"
     },
     {
@@ -337,11 +344,13 @@
     {
       "date": "5 janvier 1951",
       "text": "Explosion accidentelle au cinquième étage ; une jeune fille de 18 ans meurt des suites de l’explosion.",
+      "short": "Explosion au cinquième étage.",
       "note": "La Vigie marocaine, 9 janv. 1951, et quatre autres articles"
     },
     {
       "date": "21 septembre 1953",
       "text": "Une bombe explose dans l’escalier A et blesse le gardien.",
+      "short": "Une bombe blesse le gardien.",
       "note": "Le Petit Marocain, 22 sept. 1953"
     },
     {
@@ -352,11 +361,13 @@
     {
       "date": "mai 2023",
       "text": "Journées du patrimoine au sous-sol, hommage à l’historienne Monique Eleb ; naissance de « Chez Marius ».",
+      "short": "Journées du patrimoine au sous-sol.",
       "note": "Le360, mai 2023"
     },
     {
       "date": "2025-2026",
       "text": "Travaux de façade ; tournage d’une série dans la cour.",
+      "short": "Travaux de façade, tournage d’une série.",
       "note": "assayag.ma"
     }
   ],
@@ -375,8 +386,8 @@
     },
     {
       "role": "Entrepreneurs",
-      "name": "Ch. Penet et M. Perret",
-      "text": "L’un des deux bâtit l’immeuble. Penet maçonne aussi la villa Assayag d’Aïn Sebaa.",
+      "name": "Ch. Penet ; M. Perret est aussi cité",
+      "text": "Penet maçonne aussi la villa Assayag d’Aïn Sebaa.",
       "note": "Bâtir, n° 5, déc. 1932, p. 29 ; Les Chantiers nord-africains, 1933, p. 553"
     },
     {
@@ -440,7 +451,7 @@
         "note": "Bâtir, n° 5, déc. 1932, p. 29 ; légendes reproduites par assayag.ma"
       },
       {
-        "p": "La parcelle se trouve entre le port et la ville, face à l’ancien cimetière de Sidi Belyout, visible au premier plan d’une vue prise vers 1934.",
+        "p": "La parcelle se trouve entre le port et la ville, face à l’ancien cimetière de Sidi Belyout.",
         "note": "assayag.ma"
       }
     ],
@@ -465,7 +476,7 @@
   "drawings": [
     {
       "title": "Perspective de Boyer",
-      "content": "Tours coiffées de coupoles, boutiques ; version de projet, différente du bâtiment construit."
+      "content": "Un premier projet, avec des boutiques et des tours coiffées de coupoles."
     },
     {
       "title": "Plan d’un étage courant",
@@ -477,7 +488,7 @@
     },
     {
       "title": "Plans de la villa Assayag, Aïn Sebaa",
-      "content": "Datés des 2 et 6 février 1931 ; autre bâtiment du même commanditaire."
+      "content": "Plans de février 1931, dessinés pour le même commanditaire."
     }
   ],
   "life": [
@@ -806,7 +817,7 @@
     },
     {
       "file": "assayag-30-perspective-de-boyer-les-tours.webp",
-      "caption": "Perspective de Boyer : les tours coiffées de coupoles, version de projet.",
+      "caption": "Perspective de Boyer : le premier projet, avec des tours coiffées de coupoles.",
       "credit": "auteur inconnu",
       "date": "date inconnue",
       "rights": "à obtenir",
@@ -886,7 +897,7 @@
     },
     {
       "file": "assayag-40-carte-postale-immeuble-moderne-a.jpg",
-      "caption": "Carte postale « Immeuble moderne à Casablanca » : les bureaux de l’O.C.E.",
+      "caption": "Carte postale « Immeuble moderne à Casablanca » : les bureaux de l’Office chérifien d’exportation.",
       "credit": "auteur inconnu, collection Adil Imad",
       "date": "date inconnue",
       "rights": "à obtenir",
@@ -926,7 +937,7 @@
     },
     {
       "file": "assayag-45-sarrat-immeuble-benassayag.jpg",
-      "caption": "Immeuble Benassayag, avenue Poeymirau (légende d’origine).",
+      "caption": "Immeuble Benassayag, avenue Poeymirau.",
       "credit": "auteur inconnu, dans É. Sarrat, Le Maroc en 1938",
       "date": "au plus tard 1938",
       "rights": "à obtenir",

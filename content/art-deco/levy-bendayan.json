@@ -232,6 +232,7 @@
     {
       "date": "mars 1930",
       "text": "Boyer et les propriétaires signent le plan du 5e étage.",
+      "short": "Signature du plan du 5e étage.",
       "note": "Les Chantiers nord-africains, septembre 1932, p. 745-751, p. 750, lu par mariusboyer.ma, Immeuble Lévy-Bendayan"
     },
     {
@@ -241,12 +242,13 @@
     },
     {
       "date": "décembre 1932",
-      "text": "Les 48 appartements sont équipés de cuisinières Puritan.",
+      "text": "Les 48 appartements sont équipés de cuisinières Puritan.", "short": "Des cuisinières Puritan dans 48 appartements.",
       "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan) ; L’Architecture d’aujourd’hui, décembre 1932, p. 102"
     },
     {
       "date": "22 juin 1936",
       "text": "Le tribunal de Casablanca déboute les propriétaires dans leur procès contre Boyer.",
+      "short": "Les propriétaires perdent leur procès.",
       "note": "mariusboyer.ma, Immeuble Lévy-Bendayan"
     },
     {
@@ -331,7 +333,7 @@
     ],
     "figures": [
       {
-        "label": "Coût déclaré",
+        "label": "Coût",
         "value": "2 500 000 francs",
         "note": "É. Sarrat, Le Maroc en 1938, liste de l’entreprise Selva, p. 97"
       },
@@ -361,12 +363,12 @@
   "life": [
     {
       "date": "1932",
-      "text": "Des boutiques ouvrent au rez-de-chaussée ; une enseigne « Patti » et un panneau d’ascenseurs paraissent sur la façade latérale.",
+      "text": "Des boutiques ouvrent au rez-de-chaussée ; une enseigne « Patti » et un panneau d’ascenseurs apparaissent sur la façade latérale.",
       "note": "photographies de 1932"
     },
     {
       "date": "décembre 1932",
-      "text": "Des locataires se disent satisfaites de leurs cuisinières Puritan.",
+      "text": "Des locataires se disent satisfaits de leurs cuisinières Puritan.",
       "note": "Bâtir n° 5, décembre 1932, p. 8 (réclame Puritan)"
     },
     {

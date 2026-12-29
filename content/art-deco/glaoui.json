@@ -35,7 +35,7 @@
     ],
     [
       "Passage",
-      "du boulevard à la rue Allal Ben Abdallah"
+      "du boulevard à la rue Allal Ben Abdellah"
     ],
     [
       "Protection",
@@ -89,7 +89,7 @@
       {
         "h": "D’un style à l’autre",
         "p": [
-          "L’ordre classique tient encore la façade : un socle, des colonnes, un couronnement. Le décor, lui, est déjà géométrique. Les grandes surfaces de céramique lui donnent un caractère plus marocain."
+          "L’ordre classique tient encore la façade : un socle, des colonnes, un couronnement. Le décor, lui, est déjà géométrique. Les grandes surfaces de céramique lui donnent un caractère marocain."
         ]
       }
     ]
@@ -170,7 +170,7 @@
     },
     {
       "label": "Adresse",
-      "value": "boulevard Mohammed V, rue Brahim El Amraoui et rue Allal Ben Abdallah",
+      "value": "boulevard Mohammed V, rue Brahim El Amraoui et rue Allal Ben Abdellah",
       "note": "mariusboyer.ma ; boulevart-deco.ma"
     },
     {
@@ -195,7 +195,7 @@
     },
     {
       "label": "Demande d’autorisation",
-      "value": "juin 1927 : cinq étages, 7 000 000 francs estimés",
+      "value": "juin 1927 : cinq étages, 7 000 000 de francs estimés",
       "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "label": "Style",
-      "value": "Art déco, avec une céramique d’un caractère plus marocain",
+      "value": "Art déco, avec une céramique d’inspiration marocaine",
       "note": "Les Chantiers nord-africains, juillet 1931, paraphrasés par mariusboyer.ma"
     },
     {
@@ -247,7 +247,8 @@
   "chronology": [
     {
       "date": "juin 1927",
-      "text": "Demande d’autorisation de bâtir : cinq étages, 7 000 000 francs, pour le pacha El Glaoui.",
+      "text": "Demande d’autorisation de bâtir : cinq étages, 7 000 000 de francs, pour le pacha El Glaoui.",
+      "short": "Demande d’autorisation de bâtir.",
       "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927"
     },
     {
@@ -262,12 +263,13 @@
     },
     {
       "date": "août 1932",
-      "text": "Antoine de Saint-Exupéry habite l’immeuble, rue Nolly.",
+      "text": "Antoine de Saint-Exupéry habite l’immeuble, rue Nolly.", "short": "Saint-Exupéry habite l’immeuble.",
       "note": "P. Chevrier et M. Quesnel, Saint-Exupéry, 1971, cités par mariusboyer.ma"
     },
     {
       "date": "5 juillet 2003",
       "text": "Inscription au patrimoine national, avec quatorze autres bâtiments de la ville.",
+      "short": "Inscription au patrimoine national.",
       "note": "arrêté n° 2010.03 du 5 juillet 2003, Bulletin officiel n° 5166, 4 déc. 2003, p. 3960"
     }
   ],
@@ -325,7 +327,7 @@
     },
     {
       "title": "Les entrées",
-      "text": "Deux entrées rue Brahim El Amraoui. Les entrées du passage, sur le boulevard et sur la rue Allal Ben Abdallah, sont marquées par trois travées verticales.",
+      "text": "Deux entrées rue Brahim El Amraoui. Les entrées du passage, sur le boulevard et sur la rue Allal Ben Abdellah, sont marquées par trois travées verticales.",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 69"
     },
     {
@@ -339,7 +341,7 @@
     "figures": [
       {
         "label": "Coût estimé en 1927",
-        "value": "7 000 000 francs",
+        "value": "7 000 000 de francs",
         "note": "Journal général des travaux publics et du bâtiment, 30 juin 1927"
       },
       {
@@ -578,7 +580,7 @@
     {
       "file": "glaoui-17-le-boulevard-de-la-gare.jpg",
       "caption": "Le boulevard de la Gare.",
-      "credit": "Flandrin (d’après la légende de la photographie), collection Adil Imad",
+      "credit": "Flandrin, collection Adil Imad",
       "date": "date inconnue",
       "rights": "à obtenir",
       "public": false

@@ -6,6 +6,7 @@ import { ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import Logo from "@/components/Logo";
 import { alternatesFor } from "@/lib/seo";
+import { shareMeta } from "@/lib/share";
 
 export async function generateMetadata({
   params: { locale },
@@ -15,8 +16,9 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "Contribute" });
   return {
     title: t("title"),
-    description: t("intro1"),
+    description: t("metaDescription"),
     alternates: alternatesFor(locale, "/contribute"),
+    ...shareMeta({ locale, path: "/contribute", title: t("title"), description: t("metaDescription") }),
   };
 }
 

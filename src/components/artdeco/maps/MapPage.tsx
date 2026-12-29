@@ -7,6 +7,7 @@ import { artDecoFonts } from "@/components/artdeco/fonts";
 import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { Link } from "@/i18n/navigation";
 import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
+import { shareMeta } from "@/lib/share";
 import { VIEWS, type ViewKey } from "./views";
 
 const viewOf = (key: ViewKey) => VIEWS.find((v) => v.key === key)!;
@@ -16,13 +17,12 @@ export async function mapMetadata(locale: string, key: ViewKey): Promise<Metadat
   const v = viewOf(key);
   const title = `${t(`${key}Title`)} | MAPMA`;
   const description = t(`${key}Description`);
-  const images = [{ url: `/art-deco/map/${v.img}-og.jpg?v=3`, width: 1200, height: 630 }];
+  const image = { url: `/art-deco/map/${v.img}-og.jpg?v=3`, width: 1200, height: 630 };
   return {
     title: { absolute: title },
     description,
     alternates: alternatesFor(locale, v.href),
-    openGraph: { type: "website", siteName: "MAPMA", url: absoluteUrl(locale, v.href), title, description, images },
-    twitter: { card: "summary_large_image", title, description, images },
+    ...shareMeta({ locale, path: v.href, title, description, image }),
   };
 }
 

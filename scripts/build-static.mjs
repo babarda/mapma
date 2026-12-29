@@ -9,11 +9,18 @@
 //    Pages plan takes 20,000 files. A click on a photo loads its page in full.
 // 4. Writes out/_meta/photo-slugs.json (8-hex id -> current slug) for the
 //    photo redirect in functions/_middleware.js.
+// Before and after the build, check-public-text.mjs reads what visitors read:
+// a working note, a missing share card or a 3D picture on a building page stops it.
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
 const root = process.cwd();
+const checkText = (...args) => {
+  const r = spawnSync(process.execPath, [path.join(root, "scripts/check-public-text.mjs"), ...args], { stdio: "inherit" });
+  if (r.status !== 0) process.exit(5);
+};
+checkText();
 const aside = path.join(root, ".static-aside");
 const moves = [
   ["src/middleware.ts", "middleware.ts"],
@@ -131,3 +138,5 @@ if (n > 20000) {
   console.error("over the 20,000 file limit of a Pages deploy");
   process.exit(3);
 }
+
+checkText("--pages", "out");

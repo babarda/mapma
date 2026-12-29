@@ -16,6 +16,7 @@ import {
   photoPath,
   slugify,
 } from "@/lib/seo";
+import { shareMeta } from "@/lib/share";
 import {
   Breadcrumbs,
   HubList,
@@ -67,6 +68,7 @@ function texts(kind: HubKind, h: Hub, t: Tr, tcat: Tr) {
     count: h.photos.length,
     from: h.from ?? "?",
     to: h.to ?? "?",
+    one: h.from === h.to ? "yes" : "no",
   };
   switch (kind) {
     case "city":
@@ -149,12 +151,13 @@ export async function hubDetailMetadata(
     title: page > 1 ? `${title} (${t("page", { page, total: Math.ceil(h.photos.length / 48) })})` : title,
     description: intro.length > 158 ? `${intro.slice(0, 155).replace(/\s+\S*$/, "")}...` : intro,
     alternates: alternatesFor(locale, path),
-    openGraph: {
+    ...shareMeta({
+      locale,
+      path,
       title,
       description: intro,
-      url: absoluteUrl(locale, path),
-      images: h.photos[0] ? [{ url: h.photos[0].imageUrl, alt: h.photos[0].title }] : undefined,
-    },
+      image: h.photos[0] ? { url: h.photos[0].imageUrl, alt: h.photos[0].title } : undefined,
+    }),
   };
 }
 
@@ -345,7 +348,7 @@ export async function hubIndexMetadata(kind: HubKind, locale: string): Promise<M
     title,
     description: intro,
     alternates: alternatesFor(locale, KIND[kind].index),
-    openGraph: { title, description: intro, url: absoluteUrl(locale, KIND[kind].index) },
+    ...shareMeta({ locale, path: KIND[kind].index, title, description: intro }),
   };
 }
 

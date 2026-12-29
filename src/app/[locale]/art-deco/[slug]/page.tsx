@@ -12,6 +12,7 @@ import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/S
 import { Link } from "@/i18n/navigation";
 import {
   getBuildings,
+  getMap,
   getSection,
   imageKey,
   imageUrl,
@@ -22,6 +23,7 @@ import {
 } from "@/lib/artDeco";
 import { getPlaces, placePhoto } from "@/lib/places";
 import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
+import { shareCard, shareMeta } from "@/lib/share";
 
 type Props = { params: { locale: string; slug: string } };
 
@@ -35,30 +37,18 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
   const b = getBuildings().find((x) => x.slug === slug);
   if (!b) return {};
   const path = `/art-deco/${slug}`;
-  const title = `${b.name}, Casablanca Art déco | MAPMA`;
-  const images = [imageUrl(b.lead.img)];
+  // English and Arabic previews take the building's name and text in the page language.
+  const own = getMap(locale).items.find((x) => x.slug === slug);
+  const t = await getTranslations({ locale, namespace: "ArtDeco" });
+  const title = t("oneTitle", { name: own?.name ?? b.name });
+  const description = own?.text || b.summary;
   return {
     title: { absolute: title },
-    description: b.summary,
+    description,
     alternates: alternatesFor(locale, path),
-    openGraph: { type: "article", siteName: "MAPMA", url: absoluteUrl(locale, path), title, description: b.summary, images },
-    twitter: { card: "summary_large_image", title, description: b.summary, images },
+    ...shareMeta({ locale, path, title, description, type: "article", image: shareCard(slug, locale) }),
   };
 }
-
-/** Size of the 3D picture of each building (public/art-deco/3d). */
-const MODELS: Record<string, [number, number]> = {
-  assayag: [1600, 1066],
-  bendahan: [1600, 1066],
-  glaoui: [1600, 1066],
-  imcama: [1600, 1066],
-  "levy-bendayan": [1600, 1066],
-  maret: [1200, 1500],
-  "moretti-milone": [1200, 1500],
-  rialto: [1600, 1066],
-  "sacre-coeur": [1200, 1500],
-  vox: [1600, 1066],
-};
 
 const isFigure = (x: Figure | TextBlock): x is Figure => "img" in x;
 
@@ -87,11 +77,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
   const place = (await getPlaces()).list.find((h) => h.k === slug);
   const photos = place?.photos ?? [];
   const tb = await getTranslations({ locale, namespace: "Place" });
-  const updated = new Date(`${b.updated}T12:00:00Z`).toLocaleDateString(locale === "ar" ? "ar-MA" : locale, {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  });
   const path = `/art-deco/${slug}`;
 
   // Pictures of the story: the first three sit under the opening photo, the rest with the story text.
@@ -109,7 +94,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
   const today = b.today ?? [];
   const memories = b.memories ?? [];
   const bib = b.bibliography;
-  const model = MODELS[b.slug];
   // One list at the foot of the page: names of papers, books and sites never appear in the text itself.
   const seen = new Set<string>();
   const refs = [...(bib ? [...bib.presse, ...bib.livres, ...bib.web] : []), ...b.sources].filter((r) => {
@@ -125,7 +109,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
 
   const tabs: [string, string, boolean][] = [
     ["recit", t("story"), story.length > 0],
-    ["maquette", t("model3d"), !!model],
     ["chronologie", t("chronology"), chrono.length > 0],
     ["acteurs", t("people"), people.length > 0],
     ["architecture", t("architecture"), archi.length > 0],
@@ -161,9 +144,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                 <Link href={`/art-deco/carte#${b.slug}`} className="ad-onmap" lang={locale} dir="auto">
                   {tm("seeOnMap")}
                 </Link>
-                <span lang={locale} dir="auto" className="ad-upd">
-                  {t("updated", { date: updated })}
-                </span>
               </p>
             </header>
 
@@ -233,28 +213,6 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                 </dl>
               )}
             </div>
-
-            {model && (
-              <section className="ad-blk ad-3d" id="maquette">
-                <h2 lang={locale}>{t("model3d")}</h2>
-                <figure>
-                  <a href={`/art-deco/3d/${b.slug}.webp`} data-zoom="" data-cap={`${b.name}. ${t("model3dNote")}`}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={`/art-deco/3d/${b.slug}.webp`}
-                      width={model[0]}
-                      height={model[1]}
-                      alt={tm("model", { name: b.name })}
-                      loading="lazy"
-                    />
-                  </a>
-                  <figcaption lang={locale} dir="auto">
-                    {t("model3dNote")}{" "}
-                    <Link href={`/art-deco/carte#${b.slug}`}>{tm("seeOnMap")}</Link>
-                  </figcaption>
-                </figure>
-              </section>
-            )}
 
             {chrono.length > 2 && (
               <section className="ad-band">
@@ -483,7 +441,7 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
 
             <div className="ad-more ad-share" lang={locale} dir="auto">
               <p>
-                {t("share")} <Link href="/contribute">{t("shareLink")}</Link>
+                {t("shareOne")} <Link href="/contribute">{t("shareLink")}</Link>
               </p>
             </div>
 

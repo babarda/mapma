@@ -3,13 +3,13 @@
 /_meta/*
   Cache-Control: public, max-age=300
 /*/opengraph-image
-  Content-Type: image/png
+  Content-Type: image/jpeg
 /*/twitter-image
-  Content-Type: image/png
+  Content-Type: image/jpeg
 /opengraph-image
-  Content-Type: image/png
+  Content-Type: image/jpeg
 /twitter-image
-  Content-Type: image/png
+  Content-Type: image/jpeg
 /art-deco/map/*
   Cache-Control: public, max-age=2592000
 /data/*

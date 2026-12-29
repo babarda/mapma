@@ -27,7 +27,7 @@
     ],
     [
       "Coût",
-      "8 000 000 francs"
+      "8 000 000 de francs"
     ],
     [
       "Logements",
@@ -52,7 +52,7 @@
     "p": [
       "Greslin courbe toute la façade pour tenir le rond-point. Deux coupoles revêtues de zellige ferment la composition.",
       "Une galerie d’arcades couronne le dernier étage, sous une corniche très saillante. Le zellige encadre aussi les fenêtres.",
-      "En 1938, Greslin a son adresse au 2, rond-point Lyautey, sur ce même carrefour."
+      "En 1938, Greslin est installé au 2, rond-point Lyautey, sur ce même carrefour."
     ]
   },
   "rows": [
@@ -166,11 +166,6 @@
       "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926 ; plan reproduit par J.-L. Cohen et M. Eleb, Casablanca, Hazan, 1998, p. 127 selon Wikipédia"
     },
     {
-      "label": "Graphies anciennes",
-      "value": "« I.N.C.A.M.A. », « I.M.C.A.N.A. »",
-      "note": "notice d’époque reproduite par blog Papyrandonneur, « L’immeuble IMCAMA à Casablanca », 2018 ; É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 14 du PDF Architectes de Casablanca"
-    },
-    {
       "label": "Surnom",
       "value": "« immeuble Sony »",
       "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
@@ -197,7 +192,7 @@
     },
     {
       "label": "Dessin",
-      "value": "juin 1926, lot D, dessin n° 9",
+      "value": "juin 1926",
       "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
     },
     {
@@ -207,7 +202,7 @@
     },
     {
       "label": "Coût",
-      "value": "8 000 000 francs",
+      "value": "8 000 000 de francs",
       "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12 du PDF Architectes de Casablanca ; notice d’époque"
     },
     {
@@ -237,7 +232,7 @@
     },
     {
       "label": "État",
-      "value": "debout et habité",
+      "value": "habité",
       "note": "photographies de 2019, Wikimedia Commons ; L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
     }
   ],
@@ -250,6 +245,7 @@
     {
       "date": "juin 1926",
       "text": "Greslin signe l’élévation « Façade sur rond-point » pour la société IMCAMA.",
+      "short": "Greslin dessine la façade.",
       "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
     },
     {
@@ -259,17 +255,19 @@
     },
     {
       "date": "1938",
-      "text": "L’immeuble est estimé à 8 000 000 francs.",
+      "text": "L’immeuble est estimé à 8 000 000 de francs.",
       "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12-14 du PDF Architectes de Casablanca"
     },
     {
       "date": "octobre 1946",
       "text": "Des maisons préfabriquées occupent le terrain vague voisin.",
+      "short": "Des maisons préfabriquées à côté.",
       "note": "photographie, collection Adil Imad, d’après La Vigie marocaine du 28 octobre 1946"
     },
     {
       "date": "février 1949",
       "text": "La tour voisine de l’Abeille monte à côté de l’IMCAMA.",
+      "short": "La tour de l’Abeille monte à côté.",
       "note": "photographie datée, collection Adil Imad"
     },
     {
@@ -280,6 +278,7 @@
     {
       "date": "à partir de 2013",
       "text": "AXA engage la restauration de ses immeubles Art déco, dont celui-ci.",
+      "short": "AXA engage la restauration.",
       "note": "L’Economiste, « AXA restaure son patrimoine Art déco », 2017"
     }
   ],
@@ -338,14 +337,14 @@
   "site": {
     "text": [
       {
-        "p": "Le dessin de juin 1926 porte le numéro 9 du lot D. L’immeuble est achevé en 1928.",
+        "p": "Greslin dessine la façade en juin 1926. L’immeuble est achevé en 1928.",
         "note": "dessin « Façade sur rond-point », signé Greslin, juin 1926"
       }
     ],
     "figures": [
       {
         "label": "Coût",
-        "value": "8 000 000 francs",
+        "value": "8 000 000 de francs",
         "note": "É. Sarrat, Le Maroc en 1938, notice Albert Greslin, p. 12 du PDF Architectes de Casablanca"
       },
       {
@@ -363,7 +362,7 @@
   "drawings": [
     {
       "title": "« Façade sur rond-point »",
-      "content": "Élévation signée par Greslin, juin 1926, lot D, dessin n° 9."
+      "content": "Élévation signée par Greslin, juin 1926."
     },
     {
       "title": "Plans des étages",
@@ -451,7 +450,7 @@
   "images": [
     {
       "file": "imcama-01-dessin-facade-1926.jpg",
-      "caption": "Élévation « Façade sur rond-point », propriété de la société IMCAMA, boulevard de Lorraine et rue de Commercy, lot D, dessin n° 9, signée, Casablanca, juin 1926.",
+      "caption": "Élévation « Façade sur rond-point », propriété de la société IMCAMA, boulevard de Lorraine et rue de Commercy, signée, Casablanca, juin 1926.",
       "credit": "Albert Greslin, collection Adil Imad",
       "date": "juin 1926, daté sur le dessin",
       "rights": "à obtenir",
@@ -587,7 +586,7 @@
     },
     {
       "file": "imcama-18-facade-2008-blog.jpg",
-      "caption": "La façade sur le rond-point, état récent.",
+      "caption": "La façade sur le rond-point, aujourd’hui.",
       "credit": "Papyrandonneur",
       "date": "publié en 2018",
       "rights": "à obtenir",

@@ -8,14 +8,6 @@ const yearOf = (d: string) => {
   return m ? Number(m[1]) : null;
 };
 
-/** First words of an event, cut at a word, for the time band. */
-const short = (s: string, max = 46) => {
-  if (s.length <= max) return s;
-  const cut = s.slice(0, max);
-  const at = cut.lastIndexOf(" ");
-  return `${cut.slice(0, at > 20 ? at : max).replace(/[ ,;:]+$/, "")}…`;
-};
-
 const W = 1320; // design width of the band, the width of the article column
 const LW = 172; // label width
 const STEP = 52; // height of one label row
@@ -96,7 +88,7 @@ export function Band({ rows }: { rows: DatedRow[] }) {
             >
               <b>{p.r.date}</b>
               <span className="ad-evt">
-                <Rich>{short(p.r.text)}</Rich>
+                <Rich>{p.r.short ?? p.r.text}</Rich>
               </span>
             </div>
             <div className="ad-dot" style={{ left: pct(p.x), top: AX - 4 }} />

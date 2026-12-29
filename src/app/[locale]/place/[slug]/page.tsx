@@ -9,6 +9,7 @@ import { getIndex } from "@/lib/archive";
 import { getMap } from "@/lib/artDeco";
 import { getPlaces, placeName, placePhoto } from "@/lib/places";
 import { absoluteUrl, alternatesFor, localePath, photoPath, slugify } from "@/lib/seo";
+import { shareMeta } from "@/lib/share";
 
 type Props = { params: { locale: string; slug: string } };
 
@@ -38,12 +39,7 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
     title,
     description: x.intro,
     alternates: alternatesFor(locale, path),
-    openGraph: {
-      title,
-      description: x.intro,
-      url: absoluteUrl(locale, path),
-      images: [{ url: x.h.cover.imageUrl, alt: x.h.cover.title }],
-    },
+    ...shareMeta({ locale, path, title, description: x.intro, image: { url: x.h.cover.imageUrl, alt: x.h.cover.title } }),
   };
 }
 

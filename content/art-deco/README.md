@@ -11,13 +11,14 @@ Each building has one file here (`rialto.json`, `vox.json`, ...). The page is bu
    - `look`: the "À regarder" details. `box` is the part of the photo to show, in % (left, top, right, bottom).
    - `documents`: drawings, adverts, press articles.
    - `sources`: one line per source used.
-   - `updated`: today's date, shown on the page.
+   - `chronology`: a line of more than 46 characters also needs a `short` text for the time band.
+   - `updated`: today's date, kept in the file, not shown.
 3. Run `py -3 scripts/art_deco_images.py`. It cuts the thumbnails and stops if a picture is missing.
-4. Run `npm run typecheck`, look at the page, commit and push to `main`.
+4. Run `npm run check:text` (the build runs it too and stops on a working note) and `npm run typecheck`, look at the page, commit and push to `main`.
 
 ## Add a building
 
-Create its file, then add its name to `buildings` in `index.json`. The street, the list, the sitemap and `llms.txt` follow.
+Create its file, add its name to `buildings` in `index.json`, then run `node scripts/share_cards.mjs` for its three share pictures. The street, the list, the sitemap and `llms.txt` follow.
 
 ## What updates by itself
 
@@ -25,6 +26,8 @@ The block "Dans les archives de MAPMA" reads the photo archive by tag (`tags` in
 
 ## Rules
 
+- Every text speaks to the visitor. No working note, no doubt, no estimate, no count of our own pages, in any title, share text or page.
+- 3D stays in the maps. A building page shows photographs and documents only.
 - Articles are in French. Only facts found in a document are published; a claim from a single comment is not.
 - `*title*` puts a film or book title in italics.
 - Colourised photos are shown in black and white. Free-licence photos carry their author and licence (`credit`).

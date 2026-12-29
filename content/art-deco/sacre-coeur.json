@@ -194,7 +194,7 @@
       "note": "plaque de Leo Wehrli, 1936 ; Wikipédia (en)"
     },
     {
-      "label": "Autre nom sur un dessin",
+      "label": "Autre nom",
       "value": "« Église du Christ Roi, à Casablanca »",
       "note": "perspective de Tournon, reproduite dans M. Simon, « Paul Tournon (1881-1964), un architecte catholique », Livraisons de l’histoire de l’architecture, n° 27"
     },
@@ -287,7 +287,7 @@
   "chronology": [
     {
       "date": "10 mars 1925",
-      "text": "Le parc existe déjà, sans la grande église.",
+      "text": "Le parc est aménagé, l’église reste à construire.", "short": "Le parc est aménagé, sans l’église.",
       "note": "inscription sur le tirage"
     },
     {
@@ -297,12 +297,13 @@
     },
     {
       "date": "début des années 1930",
-      "text": "Première campagne : porche, clochers, trois travées, à côté de la chapelle provisoire.",
+      "text": "Première campagne : porche, clochers, trois travées, à côté de la chapelle provisoire.", "short": "Porche, clochers et trois premières travées.",
       "note": "Guide des architectures du XXe siècle de Casablanca, 2011, p. 53 ; coupure de presse, photo Verdy"
     },
     {
       "date": "1936",
-      "text": "Leo Wehrli photographie la façade inachevée sous le titre « Cathédrale ».",
+      "text": "Leo Wehrli photographie la façade encore inachevée.",
+      "short": "La façade encore inachevée.",
       "note": "ETH-Bibliothek, Zurich, Dia 247-09229"
     },
     {
@@ -343,6 +344,7 @@
     {
       "date": "à partir de 2016",
       "text": "La restauration avance par phases, sous la direction de l’architecte Abderrahim Kassou.",
+      "short": "La restauration avance par phases.",
       "note": "AE Magazine, 2025, rénovation par Abderrahim Kassou"
     },
     {
@@ -367,7 +369,7 @@
     {
       "role": "Photographes",
       "name": "Verdy, Jacques Belin, Bernard Rouget, Flandrin, Leo Wehrli",
-      "text": "Leurs vues anciennes documentent le chantier et l’édifice achevé.",
+      "text": "Ils photographient le chantier, puis l’église achevée.",
       "note": "légendes des photographies ; ETH-Bibliothek"
     },
     {
@@ -688,7 +690,7 @@
     {
       "file": "sacre-coeur-17-sc-17-aerien-rouget.jpg",
       "caption": "Vue aérienne : église, parc, place administrative, villa des Tourelles.",
-      "credit": "Bernard Rouget (d’après la légende de la photographie)",
+      "credit": "Bernard Rouget",
       "date": "date inconnue",
       "rights": "à obtenir",
       "public": false
@@ -696,7 +698,7 @@
     {
       "file": "sacre-coeur-18-sc-18-abside-1955.jpg",
       "caption": "Abside et flanc vus de la place (colorisé).",
-      "credit": "Jacques Belin (d’après la légende de la photographie)",
+      "credit": "Jacques Belin",
       "date": "6 mars 1955 (date de la légende de la photographie)",
       "rights": "à obtenir",
       "public": false
@@ -704,7 +706,7 @@
     {
       "file": "sacre-coeur-19-sc-19-place-mermoz-1955.jpg",
       "caption": "L’église vue depuis le boulevard, automobiles.",
-      "credit": "Jacques Belin (d’après la légende de la photographie)",
+      "credit": "Jacques Belin",
       "date": "6 mars 1955 (date de la légende de la photographie)",
       "rights": "à obtenir",
       "public": false

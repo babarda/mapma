@@ -21,14 +21,17 @@ import {
   alternatesFor,
   categoryKey,
   contributorOf,
+  creditOf,
   decadeOf,
   decadeSlug,
   localePath,
   photoPath,
   photoSlug,
   slugify,
+  storyOf,
   yearText,
 } from "@/lib/seo";
+import { shareMeta } from "@/lib/share";
 
 // Static export: one HTML file per verified photo and locale. Old slugs of a
 // renamed photo are redirected by functions/_middleware.js (id prefix map).
@@ -45,7 +48,7 @@ function describe(
   p: { description: string | null; city: string; year: number | null },
   fallback: string,
 ): string {
-  const d = (p.description ?? "").replace(/\s+/g, " ").trim();
+  const d = storyOf(p);
   if (d.length >= 60) return d.length > 158 ? `${d.slice(0, 155).replace(/\s+\S*$/, "")}...` : d;
   return d ? `${d} ${fallback}`.slice(0, 158) : fallback;
 }
@@ -65,14 +68,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     title,
     description,
     alternates: alternatesFor(params.locale, path),
-    openGraph: {
-      type: "article",
-      title,
-      description,
-      url: absoluteUrl(params.locale, path),
-      images: [{ url: photo.imageUrl, alt: photo.title }],
-    },
-    twitter: { card: "summary_large_image", title, description, images: [photo.imageUrl] },
+    ...shareMeta({ locale: params.locale, path, title, description, type: "article", image: { url: photo.imageUrl, alt: photo.title } }),
   };
 }
 
@@ -127,6 +123,8 @@ export default async function PhotoPage({ params }: { params: Params }) {
     .filter((p) => (seen.has(p.id) ? false : (seen.add(p.id), true)))
     .slice(0, 8);
 
+  const story = storyOf(photo);
+  const credit = creditOf(photo);
   const url = absoluteUrl(params.locale, photoPath(photo));
   const ld = {
     "@context": "https://schema.org",
@@ -134,14 +132,14 @@ export default async function PhotoPage({ params }: { params: Params }) {
     "@id": url,
     url,
     name: photo.title,
-    ...(photo.description ? { description: photo.description } : {}),
+    ...(story ? { description: story } : {}),
     inLanguage: "fr",
     ...(photo.year != null ? { dateCreated: String(photo.year) } : {}),
     image: {
       "@type": "ImageObject",
       contentUrl: photo.imageUrl,
       thumbnailUrl: photo.thumbnailUrl,
-      ...(photo.source ? { creditText: photo.source } : {}),
+      ...(credit ? { creditText: credit } : {}),
     },
     contentLocation: {
       "@type": "Place",
@@ -178,9 +176,9 @@ export default async function PhotoPage({ params }: { params: Params }) {
           <article className="mt-4 grid gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
             <figure className="self-start overflow-hidden rounded-xl border border-sepia-200 bg-ink/5 shadow-frame">
               <SeriesStage alt={`${photo.title}, ${photo.city}${y ? `, ${y}` : ""}`} />
-              {photo.source && (
+              {credit && (
                 <figcaption className="border-t border-sepia-200 bg-parchment px-4 py-2 text-xs italic text-ink/60">
-                  {photo.source}
+                  {credit}
                 </figcaption>
               )}
             </figure>
@@ -189,9 +187,9 @@ export default async function PhotoPage({ params }: { params: Params }) {
               <h1 className="font-display text-3xl leading-tight text-ink" lang="fr">
                 {photo.title}
               </h1>
-              {photo.description && (
+              {story && (
                 <p className="mt-3 text-sm leading-relaxed text-ink/80" lang="fr">
-                  {photo.description}
+                  {story}
                 </p>
               )}
 

@@ -110,6 +110,7 @@ export function PhotoGrid({ photos, eager = 0 }: { photos: Photo[]; eager?: numb
           <li key={p.id}>
             <Link
               href={photoPath(p)}
+              prefetch={false}
               className="group flex h-full flex-col overflow-hidden rounded-lg border border-sepia-200 bg-white shadow-frame transition hover:border-sepia-400"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}

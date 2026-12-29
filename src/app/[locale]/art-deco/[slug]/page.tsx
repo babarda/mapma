@@ -437,7 +437,7 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                     const y = yearText(p, "vers");
                     return (
                       <li key={p.id}>
-                        <Link href={photoPath(p)}>
+                        <Link href={photoPath(p)} prefetch={false}>
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img src={p.thumbnailUrl} alt={p.title} loading="lazy" />
                           <span className="ad-cap">

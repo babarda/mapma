@@ -5,7 +5,9 @@
 //    STATIC_EXPORT=1, then puts them back, even on failure.
 // 2. Moves the English pages from out/en/ to the root, so English keeps its
 //    unprefixed URLs (/cities, /photo/...), as next-intl "as-needed" did.
-// 3. Writes out/_meta/photo-slugs.json (8-hex id -> current slug) for the
+// 3. Drops the .txt router files of the photo pages (3 per photo): the free
+//    Pages plan takes 20,000 files. A click on a photo loads its page in full.
+// 4. Writes out/_meta/photo-slugs.json (8-hex id -> current slug) for the
 //    photo redirect in functions/_middleware.js.
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
@@ -90,6 +92,20 @@ for (const [s, d] of [["en.html", "index.html"], ["en.txt", "index.txt"]]) {
     fs.renameSync(sp, path.join(out, d));
   }
 }
+
+// Photo pages: keep the HTML, drop the router payload next to it. Without it
+// the client router loads the page in full (links to photos set prefetch={false}).
+let dropped = 0;
+for (const dir of ["photo", "fr/photo", "ar/photo"]) {
+  const d = path.join(out, dir);
+  if (!fs.existsSync(d)) continue;
+  for (const f of fs.readdirSync(d)) {
+    if (!f.endsWith(".txt") || !fs.existsSync(path.join(d, `${f.slice(0, -4)}.html`))) continue;
+    fs.rmSync(path.join(d, f));
+    dropped++;
+  }
+}
+console.log(`photo pages: ${dropped} .txt files dropped`);
 
 // Photo slug map from the exported English photo pages.
 const slugs = {};

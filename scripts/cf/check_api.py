@@ -1,7 +1,7 @@
 """Check every MAPMA API route and key page of a deployment. Read only: no write reaches the database.
 
 Author: Badr Abardazzou, 2026-12-22.
-Usage: py -3 scripts/cf/check_api.py [https://www.mapma.org]      exit 1 when a check fails
+Usage: py -3 scripts/cf/check_api.py [https://mapma.org]      exit 1 when a check fails
 """
 import time
 import concurrent.futures as cf
@@ -9,7 +9,7 @@ import sys
 
 import requests
 
-BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://www.mapma.org").rstrip("/")
+BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://mapma.org").rstrip("/")
 ZERO = "00000000-0000-0000-0000-000000000000"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) mapma-check", "Accept-Language": "en"}
 J = "json"

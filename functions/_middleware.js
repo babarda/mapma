@@ -1,6 +1,7 @@
 // Cloudflare Pages middleware for the static MAPMA site. It reproduces what
 // the next-intl middleware and the Next server did on Vercel, so every URL,
 // redirect and header stays as before:
+//   - www.mapma.org/<page> -> 301 to mapma.org/<page>. Files and /api stay on both hosts.
 //   - /en/... -> 307 to the unprefixed English URL; trailing slash -> 308.
 //   - unprefixed page + NEXT_LOCALE cookie or Accept-Language fr/ar -> 307 to /fr or /ar.
 //   - NEXT_LOCALE cookie set to the locale of the page served (1 year, lax).
@@ -14,6 +15,8 @@ import { hasVerifiedPrefix } from "./_lib/db";
 
 const LOCALES = ["en", "fr", "ar"];
 const HUBS = new Set(["city", "decade", "theme", "topic", "contributor"]);
+const WWW_HOST = "www.mapma.org";
+const SITE_ORIGIN = "https://mapma.org";
 const COOKIE = "NEXT_LOCALE";
 const COOKIE_ATTR = "Path=/; Max-Age=31536000; SameSite=lax";
 
@@ -123,6 +126,14 @@ export async function onRequest(context) {
     return next();
   }
   if (request.method !== "GET" && request.method !== "HEAD") return next();
+
+  // One public address: every page on www goes to the same page on mapma.org.
+  if (url.hostname === WWW_HOST) {
+    return new Response(null, {
+      status: 301,
+      headers: { location: `${SITE_ORIGIN}${path}${url.search}` },
+    });
+  }
 
   // Trailing slash -> 308 without it (Next default).
   if (path.length > 1 && path.endsWith("/")) {

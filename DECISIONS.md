@@ -55,3 +55,7 @@ Why: Badr rejected the first 12 buildings as not the iconic ones (25 Dec).
 Rule: the section lives at /art-deco. Each building has its own page, fed by content/art-deco/<slug>.json. When a new photo, drawing, advert, press article or study turns up, the file is completed and pushed; the page address never changes. The update steps are in content/art-deco/README.md.
 Rule: every page shows what exists beyond photos: architect drawings, adverts, posters, press pages. "A regarder" shows thumbnails; one click opens the full picture. The introduction informs about the period and never describes the page itself.
 Why: Badr approved the section on 25 Dec and asked for pages that grow as research goes on, with rich content.
+
+## 2026-12-29 One public address, and fewer files per photo
+Rule: pages on www.mapma.org answer 301 to the same page on mapma.org (functions/_middleware.js); files and /api answer on both hosts. Run scripts/cf/check_api.py on mapma.org. The static build drops the .txt router file of every photo page, and links to photo pages carry prefetch={false}.
+Why: Google saw two copies of the site. The build of 29 Dec had 19,358 files out of the 20,000 the free Pages plan takes, about 100 photos from the point where every build stops.

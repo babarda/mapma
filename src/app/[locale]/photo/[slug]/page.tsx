@@ -292,7 +292,7 @@ export default async function PhotoPage({ params }: { params: Params }) {
             {(earlier || later) && (
               <nav className="mt-6 grid grid-cols-2 gap-3 border-t border-sepia-200 pt-4 text-sm">
                 {earlier ? (
-                  <Link href={photoPath(earlier)} rel="prev" className="group">
+                  <Link href={photoPath(earlier)} prefetch={false} rel="prev" className="group">
                     <span className="flex items-center gap-1 text-sepia-700">
                       <ChevronLeft className="h-4 w-4 shrink-0 rtl:rotate-180" /> {t("earlier")}
                     </span>
@@ -304,7 +304,7 @@ export default async function PhotoPage({ params }: { params: Params }) {
                   <span />
                 )}
                 {later && (
-                  <Link href={photoPath(later)} rel="next" className="group text-end">
+                  <Link href={photoPath(later)} prefetch={false} rel="next" className="group text-end">
                     <span className="flex items-center justify-end gap-1 text-sepia-700">
                       {t("later")} <ChevronRight className="h-4 w-4 shrink-0 rtl:rotate-180" />
                     </span>

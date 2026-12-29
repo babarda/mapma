@@ -404,11 +404,11 @@ export default function Plan({ data }: { data: MapData }) {
           </div>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {!ready && <img className="am-poster" src="/art-deco/map/plan.webp?v=2" alt="" />}
+        {!ready && <img className="am-poster" src="/art-deco/map/plan.webp?v=3" alt="" />}
         {tip && hovered && (
           <div className="am-tip" style={{ left: tip.x, top: tip.y, transform: tip.below ? undefined : "translateY(-100%)" }} dir={dir}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={hovered.slug ? hovered.photo : `/art-deco/map/c/${hovered.k}.webp?v=2`} alt="" />
+            <img src={hovered.slug ? hovered.photo : `/art-deco/map/c/${hovered.k}.webp?v=3`} alt="" />
             <span>
               <b>{hovered.short}</b>
               {hovered.line}

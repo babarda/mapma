@@ -181,7 +181,7 @@ export default function Years({ data }: { data: MapData }) {
     <div className="am years" dir="ltr" data-ready={engine ? "" : undefined}>
       <div className="am-map">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {!engine && <img className="am-poster" src="/art-deco/map/temps-ville.webp?v=2" alt={t("yearsAlt")} />}
+        {!engine && <img className="am-poster" src="/art-deco/map/temps-ville.webp?v=3" alt={t("yearsAlt")} />}
         <canvas ref={canvas} className={engine ? "am-cv on" : "am-cv"} aria-label={t("yearsAlt")} />
         <svg className="am-stems" aria-hidden>
           <path ref={stems} />

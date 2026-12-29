@@ -7,8 +7,8 @@ import { Link } from "@/i18n/navigation";
 import MapPhotos from "@/components/places/MapPhotos";
 import type { MapBuilding } from "@/lib/artDeco";
 
-export const thumb = (b: MapBuilding) => `/art-deco/map/t/${b.k}.webp?v=2`;
-export const render = (b: MapBuilding) => `/art-deco/map/c/${b.k}.webp?v=2`;
+export const thumb = (b: MapBuilding) => `/art-deco/map/t/${b.k}.webp?v=3`;
+export const render = (b: MapBuilding) => `/art-deco/map/c/${b.k}.webp?v=3`;
 
 /** Direction of the building texts: the map itself always reads left to right. */
 export const useDir = () => (useLocale() === "ar" ? "rtl" : "ltr");

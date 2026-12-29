@@ -343,9 +343,9 @@ export default function Plan({ data }: { data: MapData }) {
         <div className="am-pan" ref={pan}>
           <div className="am-sheet-map" ref={sheet}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/art-deco/map/plan-s-v1.webp" alt={t("planAlt")} draggable={false} />
+            <img src="/art-deco/map/plan-s-v2.webp" alt={t("planAlt")} draggable={false} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            {fine && <img src="/art-deco/map/plan-v1.webp" alt="" draggable={false} />}
+            {fine && <img src="/art-deco/map/plan-v2.webp" alt="" draggable={false} />}
             <svg viewBox={`0 0 ${W0} ${H0}`} aria-hidden>
               {kept && (
                 <>
@@ -404,11 +404,11 @@ export default function Plan({ data }: { data: MapData }) {
           </div>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {!ready && <img className="am-poster" src="/art-deco/map/plan.webp" alt="" />}
+        {!ready && <img className="am-poster" src="/art-deco/map/plan.webp?v=2" alt="" />}
         {tip && hovered && (
           <div className="am-tip" style={{ left: tip.x, top: tip.y, transform: tip.below ? undefined : "translateY(-100%)" }} dir={dir}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={hovered.slug ? hovered.photo : `/art-deco/map/c/${hovered.k}.webp`} alt="" />
+            <img src={hovered.slug ? hovered.photo : `/art-deco/map/c/${hovered.k}.webp?v=2`} alt="" />
             <span>
               <b>{hovered.short}</b>
               {hovered.line}

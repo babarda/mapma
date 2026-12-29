@@ -61,7 +61,7 @@ export default async function ArtDecoPage({ params: { locale } }: Props) {
               <Link key={v.key} href={v.href}>
                 <span>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/art-deco/map/${v.img}.webp`} alt="" width={1600} height={900} />
+                  <img src={`/art-deco/map/${v.img}.webp?v=2`} alt="" width={1600} height={900} />
                 </span>
                 <b dir="auto">{tm(`${v.key}Name`)}</b>
                 <p dir="auto">{tm(`${v.key}Card`)}</p>

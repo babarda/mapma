@@ -117,7 +117,7 @@ export default function Volumes({ data }: { data: MapData }) {
     <div className="am" dir="ltr" data-ready={engine ? "" : undefined}>
       <div className="am-map">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {!engine && <img className="am-poster" src="/art-deco/map/carte-ville.webp" alt={t("volumesAlt")} />}
+        {!engine && <img className="am-poster" src="/art-deco/map/carte-ville.webp?v=2" alt={t("volumesAlt")} />}
         <canvas ref={canvas} className={engine ? "am-cv on" : "am-cv"} aria-label={t("volumesAlt")} />
         <svg className="am-stems" aria-hidden>
           <path ref={stems} />

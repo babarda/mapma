@@ -46,6 +46,20 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
   };
 }
 
+/** Size of the 3D picture of each building (public/art-deco/3d). */
+const MODELS: Record<string, [number, number]> = {
+  assayag: [1600, 1066],
+  bendahan: [1600, 1066],
+  glaoui: [1600, 1066],
+  imcama: [1600, 1066],
+  "levy-bendayan": [1600, 1066],
+  maret: [1200, 1500],
+  "moretti-milone": [1200, 1500],
+  rialto: [1600, 1066],
+  "sacre-coeur": [1200, 1500],
+  vox: [1600, 1066],
+};
+
 const isFigure = (x: Figure | TextBlock): x is Figure => "img" in x;
 
 function RefLink({ r }: { r: Ref }) {
@@ -95,6 +109,7 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
   const today = b.today ?? [];
   const memories = b.memories ?? [];
   const bib = b.bibliography;
+  const model = MODELS[b.slug];
   // One list at the foot of the page: names of papers, books and sites never appear in the text itself.
   const seen = new Set<string>();
   const refs = [...(bib ? [...bib.presse, ...bib.livres, ...bib.web] : []), ...b.sources].filter((r) => {
@@ -110,6 +125,7 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
 
   const tabs: [string, string, boolean][] = [
     ["recit", t("story"), story.length > 0],
+    ["maquette", t("model3d"), !!model],
     ["chronologie", t("chronology"), chrono.length > 0],
     ["acteurs", t("people"), people.length > 0],
     ["architecture", t("architecture"), archi.length > 0],
@@ -217,6 +233,28 @@ export default async function BuildingPage({ params: { locale, slug } }: Props) 
                 </dl>
               )}
             </div>
+
+            {model && (
+              <section className="ad-blk ad-3d" id="maquette">
+                <h2 lang={locale}>{t("model3d")}</h2>
+                <figure>
+                  <a href={`/art-deco/3d/${b.slug}.webp`} data-zoom="" data-cap={`${b.name}. ${t("model3dNote")}`}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`/art-deco/3d/${b.slug}.webp`}
+                      width={model[0]}
+                      height={model[1]}
+                      alt={tm("model", { name: b.name })}
+                      loading="lazy"
+                    />
+                  </a>
+                  <figcaption lang={locale} dir="auto">
+                    {t("model3dNote")}{" "}
+                    <Link href={`/art-deco/carte#${b.slug}`}>{tm("seeOnMap")}</Link>
+                  </figcaption>
+                </figure>
+              </section>
+            )}
 
             {chrono.length > 2 && (
               <section className="ad-band">

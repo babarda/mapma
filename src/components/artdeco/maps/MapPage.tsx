@@ -16,7 +16,7 @@ export async function mapMetadata(locale: string, key: ViewKey): Promise<Metadat
   const v = viewOf(key);
   const title = `${t(`${key}Title`)} | MAPMA`;
   const description = t(`${key}Description`);
-  const images = [{ url: `/art-deco/map/${v.img}-og.jpg`, width: 1200, height: 630 }];
+  const images = [{ url: `/art-deco/map/${v.img}-og.jpg?v=2`, width: 1200, height: 630 }];
   return {
     title: { absolute: title },
     description,
@@ -59,7 +59,7 @@ export async function MapPage({ locale, view, children }: { locale: string; view
           description: t(`${view}Description`),
           inLanguage: locale,
           url: absoluteUrl(locale, v.href),
-          image: `${SITE_URL}/art-deco/map/${v.img}-og.jpg`,
+          image: `${SITE_URL}/art-deco/map/${v.img}-og.jpg?v=2`,
           isPartOf: { "@type": "CollectionPage", url: absoluteUrl(locale, "/art-deco") },
         }}
       />

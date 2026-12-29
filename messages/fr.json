@@ -251,6 +251,8 @@
     "browse": "Parcourir les archives"
   },
   "ArtDeco": {
+    "model3d": "En 3D",
+    "model3dNote": "Reconstitution en 3D d’après les photographies. Hauteurs et couleurs estimées.",
     "metaTitle": "Casablanca Art déco : dix bâtiments en photos et en documents | MAPMA",
     "metaDescription": "Rialto, Assayag, El Glaoui, Sacré-Cœur, Vox : dix bâtiments Art déco de Casablanca, avec leurs photographies anciennes, leurs dessins et leurs publicités.",
     "buildings": "Les bâtiments",

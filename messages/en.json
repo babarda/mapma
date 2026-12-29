@@ -251,6 +251,8 @@
     "browse": "Browse the archive"
   },
   "ArtDeco": {
+    "model3d": "In 3D",
+    "model3dNote": "3D reconstruction based on photographs. Heights and colours are estimates.",
     "metaTitle": "Casablanca Art Deco: ten buildings in photos and documents | MAPMA",
     "metaDescription": "Rialto, Assayag, El Glaoui, Sacré-Cœur, Vox: ten Art Deco landmarks of Casablanca, with old photographs, drawings and adverts. Articles in French.",
     "buildings": "The buildings",

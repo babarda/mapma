@@ -171,3 +171,10 @@
 .am.years .am-pl{color:#a2988a;text-shadow:0 0 3px #1a1816,0 0 5px #1a1816}.am.years .am-pl.sea{color:#7f8a8c;text-shadow:none}
 .am.years .am-pl.quarter{color:#ffb84a;text-shadow:0 0 2px #1a1816,0 0 4px #1a1816,0 0 6px #1a1816,0 0 9px #1a1816}
 @media(max-width:820px){.am-pl{font-size:13px}.am-pl.sea{font-size:14.5px}.am-pl.quarter{font-size:17px}}
+/* all our photos of the building, oldest first (29 Dec 2026) */
+.am-side .am-ours h3{margin-top:24px}
+.am-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 6px;margin-top:10px;align-items:start}
+.am-grid img,.am-grid .wait{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;background:var(--ln)}.am-grid .wait{opacity:.5;margin-bottom:20px}
+.am-grid b{display:block;font:400 14px/1.2 var(--lbl);color:var(--ink);text-align:center;margin-top:4px;font-variant-numeric:tabular-nums}
+.am-grid a:hover b{text-decoration:underline;text-underline-offset:3px}.am-grid a:hover img{opacity:.88}
+.am-all{display:inline-block;margin-top:10px;padding:6px 0;font-size:15.5px;color:var(--gr);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.am-all:hover{text-decoration-thickness:2px}

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { getIndex } from "@/lib/archive";
 import { getBuildings } from "@/lib/artDeco";
+import { getPlaces } from "@/lib/places";
 import { SITE_LOCALES, absoluteUrl, photoPath } from "@/lib/seo";
 
 // Every public page in English, French and Arabic, each entry carrying its
@@ -31,7 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const out: MetadataRoute.Sitemap = [];
 
   out.push(...entries("/", { lastModified: now, changeFrequency: "daily", priority: 1 }));
-  for (const p of ["/cities", "/decades", "/themes", "/topics", "/contributors"]) {
+  for (const p of ["/cities", "/places", "/decades", "/themes", "/topics", "/contributors"]) {
     out.push(...entries(p, { lastModified: now, changeFrequency: "weekly", priority: 0.8 }));
   }
   for (const p of ["/about", "/contribute"]) {
@@ -59,6 +60,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const h of hubs) {
       out.push(...entries(`${base}${h.slug}`, { lastModified: now, changeFrequency: "weekly", priority }));
     }
+  }
+
+  for (const h of (await getPlaces()).list) {
+    out.push(...entries(`/place/${h.slug}`, { lastModified: now, changeFrequency: "weekly", priority: 0.8 }));
   }
 
   for (const photo of idx.photos) {

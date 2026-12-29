@@ -1,0 +1,3762 @@
+[
+ {
+  "slug": "hotel-excelsior",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Excelsior",
+  "en": "Hôtel Excelsior",
+  "ar": "فندق إكسلسيور",
+  "alias": [
+   "cafe excelsior",
+   "excelsior",
+   "hotel excelsior",
+   "immeuble excelsior"
+  ],
+  "k": "h18",
+  "without": [
+   "garage excelsior"
+  ],
+  "add": [
+   "6865a8f4-cc59-452f-b226-863c7c49c13a",
+   "9580ac6e-4ea8-4b76-8b4a-3dee4f047094",
+   "958bba4f-ed33-4a24-9a83-a52060e258ef",
+   "196f9785-a63c-4e60-9209-91535e4cee45",
+   "e8a31c51-33b6-4465-acbc-2ffabb327262",
+   "cd897146-5365-4da7-ac8e-f97c191338e0"
+  ]
+ },
+ {
+  "slug": "hotel-lincoln",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Lincoln",
+  "en": "Hôtel Lincoln",
+  "ar": "فندق لينكولن",
+  "old": "Immeuble Bessonneau",
+  "alias": [
+   "bessonneau",
+   "du lincoln",
+   "grand bessonneau",
+   "grand hotel moderne",
+   "hotel lincoln",
+   "immeuble bessonneau",
+   "immeuble du grand bessonneau",
+   "immeubles bessonneau",
+   "le lincoln",
+   "magasin bessonneau"
+  ],
+  "k": "h25"
+ },
+ {
+  "slug": "hotel-volubilis",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Volubilis",
+  "en": "Hôtel Volubilis",
+  "ar": "فندق وليلي",
+  "alias": [
+   "hotel oualili",
+   "hotel volubilis"
+  ],
+  "k": "h19"
+ },
+ {
+  "slug": "hotel-transatlantique",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Transatlantique",
+  "en": "Hôtel Transatlantique",
+  "ar": "فندق ترانزاتلانتيك",
+  "alias": [
+   "hotel transatlantique"
+  ],
+  "k": "h20"
+ },
+ {
+  "slug": "hotel-majestic",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Majestic",
+  "en": "Hôtel Majestic",
+  "ar": "فندق ماجستيك",
+  "alias": [
+   "hotel majestic"
+  ],
+  "k": "h26"
+ },
+ {
+  "slug": "hotel-el-mansour",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel El Mansour",
+  "en": "Hôtel El Mansour",
+  "ar": "فندق المنصور",
+  "alias": [
+   "hotel el mansour"
+  ]
+ },
+ {
+  "slug": "hotel-marhaba",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Marhaba",
+  "en": "Hôtel Marhaba",
+  "ar": "فندق مرحبا",
+  "alias": [
+   "hotel marhaba"
+  ]
+ },
+ {
+  "slug": "anfa-hotel",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel d’Anfa",
+  "en": "Anfa Hotel",
+  "ar": "فندق أنفا",
+  "alias": [
+   "anfa hotel",
+   "hotel anfa",
+   "hotel d anfa"
+  ]
+ },
+ {
+  "slug": "hotel-bristol",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Bristol",
+  "en": "Hôtel Bristol",
+  "ar": "فندق بريستول",
+  "alias": [
+   "hotel bristol"
+  ]
+ },
+ {
+  "slug": "hotel-de-paris",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel de Paris",
+  "en": "Hôtel de Paris",
+  "ar": "فندق باريس",
+  "alias": [
+   "hotel de paris"
+  ]
+ },
+ {
+  "slug": "hotel-de-lausanne",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel de Lausanne",
+  "en": "Hôtel de Lausanne",
+  "ar": "فندق لوزان",
+  "alias": [
+   "hotel de lausanne"
+  ]
+ },
+ {
+  "slug": "hotel-central",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Central",
+  "en": "Hôtel Central",
+  "ar": "الفندق المركزي",
+  "alias": [
+   "grand hotel central",
+   "hotel central"
+  ],
+  "add": [
+   "a22aeb84-6386-474c-86ae-ef30773c5012"
+  ]
+ },
+ {
+  "slug": "hotel-plaza",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Plaza",
+  "en": "Hôtel Plaza",
+  "ar": "فندق بلازا",
+  "alias": [
+   "hotel le plaza",
+   "hotel plaza"
+  ]
+ },
+ {
+  "slug": "hotel-de-noailles",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel de Noailles",
+  "en": "Hôtel de Noailles",
+  "ar": "فندق نواي",
+  "alias": [
+   "hotel de noailles"
+  ]
+ },
+ {
+  "slug": "hotel-washington",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Washington",
+  "en": "Hôtel Washington",
+  "ar": "فندق واشنطن",
+  "alias": [
+   "hotel washington"
+  ]
+ },
+ {
+  "slug": "immeuble-liberte",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Liberté",
+  "en": "Liberté building",
+  "ar": "عمارة الحرية",
+  "old": "Le 17e étage",
+  "alias": [
+   "17 etages",
+   "17e etage",
+   "dix sept etages",
+   "immeuble liberte",
+   "le 17e etage"
+  ]
+ },
+ {
+  "slug": "immeuble-moretti-milone",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Moretti-Milone",
+  "en": "Moretti-Milone building",
+  "ar": "عمارة موريتي ميلون",
+  "alias": [
+   "immeuble moretti milone",
+   "le moretti",
+   "moretti milone"
+  ],
+  "k": "moretti-milone"
+ },
+ {
+  "slug": "immeuble-el-glaoui",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble El Glaoui",
+  "en": "El Glaoui building",
+  "ar": "عمارة الكلاوي",
+  "alias": [
+   "immeuble el glaoui",
+   "immeuble glaoui",
+   "passage glaoui"
+  ],
+  "k": "glaoui"
+ },
+ {
+  "slug": "immeuble-assayag",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Assayag",
+  "en": "Assayag building",
+  "ar": "عمارة السياغ",
+  "alias": [
+   "assayag",
+   "immeuble assayag"
+  ],
+  "k": "assayag"
+ },
+ {
+  "slug": "immeuble-maret",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Maret",
+  "en": "Maret building",
+  "ar": "عمارة ماري",
+  "alias": [
+   "immeuble maret"
+  ],
+  "k": "maret"
+ },
+ {
+  "slug": "immeuble-imcama",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Imcama",
+  "en": "Imcama building",
+  "ar": "عمارة إيمكاما",
+  "alias": [
+   "imcama",
+   "immeuble imcama"
+  ],
+  "k": "imcama"
+ },
+ {
+  "slug": "immeuble-bendahan",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Bendahan",
+  "en": "Bendahan building",
+  "ar": "عمارة بنداهان",
+  "alias": [
+   "immeuble bendahan"
+  ],
+  "k": "bendahan"
+ },
+ {
+  "slug": "immeuble-levy-bendayan",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Lévy-Bendayan",
+  "en": "Lévy-Bendayan building",
+  "ar": "عمارة ليفي بنديان",
+  "alias": [
+   "bendayan",
+   "immeuble levy bendayan",
+   "levy bendayan"
+  ],
+  "k": "levy-bendayan"
+ },
+ {
+  "slug": "immeuble-tazi",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble et passage Tazi",
+  "en": "Tazi building and arcade",
+  "ar": "عمارة وممر التازي",
+  "alias": [
+   "immeuble et passage tazi",
+   "immeuble tazi",
+   "passage tazi"
+  ],
+  "k": "h22",
+  "without": [
+   "omar tazi"
+  ]
+ },
+ {
+  "slug": "immeuble-omar-tazi",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Omar Tazi",
+  "en": "Omar Tazi building",
+  "ar": "عمارة عمر التازي",
+  "alias": [
+   "immeuble omar tazi"
+  ]
+ },
+ {
+  "slug": "immeuble-baille",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Baille (La Chope)",
+  "en": "Baille building (La Chope)",
+  "ar": "عمارة باي (لا شوب)",
+  "alias": [
+   "immeuble baille",
+   "immeuble baille la chope",
+   "la chope"
+  ],
+  "without": [
+   "cafe la chope"
+  ]
+ },
+ {
+  "slug": "immeuble-paris-maroc",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Immeuble Paris-Maroc (Magasins Modernes)",
+  "en": "Paris-Maroc building (Magasins Modernes)",
+  "ar": "عمارة باريس المغرب (المتاجر العصرية)",
+  "old": "Galeries Lafayette",
+  "alias": [
+   "galeries lafayette",
+   "immeuble paris maroc",
+   "les magasins modernes",
+   "magasins modernes",
+   "magasins paris maroc",
+   "paris maroc"
+  ],
+  "without": [
+   "docks paris maroc"
+  ]
+ },
+ {
+  "slug": "grand-bon-marche",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Immeuble du Grand Bon Marché",
+  "en": "Grand Bon Marché building",
+  "ar": "عمارة غران بون مارشي",
+  "alias": [
+   "bon marche",
+   "grand bon marche",
+   "immeuble du grand bon marche"
+  ],
+  "k": "h32",
+  "add": [
+   "e00b6be4-8502-482f-9234-185c331183ed"
+  ]
+ },
+ {
+  "slug": "immeuble-bennarosh",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Bennarosh",
+  "en": "Bennarosh building",
+  "ar": "عمارة بنعروش",
+  "alias": [
+   "benarrosh",
+   "bennarosh",
+   "immeuble bennarosh"
+  ]
+ },
+ {
+  "slug": "immeuble-lebascle",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Lebascle",
+  "en": "Lebascle building",
+  "ar": "عمارة لوباسكل",
+  "alias": [
+   "immeuble lebascle",
+   "lebascle"
+  ]
+ },
+ {
+  "slug": "immeuble-liscia",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Liscia",
+  "en": "Liscia building",
+  "ar": "عمارة ليسيا",
+  "alias": [
+   "immeuble liscia",
+   "liscia"
+  ]
+ },
+ {
+  "slug": "immeuble-la-fonciere",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble de La Foncière",
+  "en": "La Foncière building",
+  "ar": "عمارة لا فونسيير",
+  "alias": [
+   "immeuble de la fonciere",
+   "immeuble la fonciere"
+  ]
+ },
+ {
+  "slug": "immeuble-l-abeille",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble L’Abeille",
+  "en": "L’Abeille building",
+  "ar": "عمارة لابيي",
+  "alias": [
+   "immeuble de l abeille",
+   "immeuble l abeille",
+   "l abeille"
+  ]
+ },
+ {
+  "slug": "immeuble-la-princiere",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "La Princière",
+  "en": "La Princière",
+  "ar": "لا برانسيير",
+  "alias": [
+   "la princiere"
+  ]
+ },
+ {
+  "slug": "immeuble-socifrance",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Socifrance",
+  "en": "Socifrance building",
+  "ar": "عمارة سوسيفرانس",
+  "alias": [
+   "immeuble socifrance",
+   "socifrance"
+  ]
+ },
+ {
+  "slug": "immeuble-gallinari",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Gallinari",
+  "en": "Gallinari building",
+  "ar": "عمارة غاليناري",
+  "alias": [
+   "immeuble gallinari"
+  ],
+  "k": "h34"
+ },
+ {
+  "slug": "immeuble-martinet",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Martinet",
+  "en": "Martinet building",
+  "ar": "عمارة مارتيني",
+  "alias": [
+   "immeuble martinet"
+  ],
+  "k": "h36"
+ },
+ {
+  "slug": "immeuble-bnci-bmci",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Immeuble BMCI (ancienne BNCI)",
+  "en": "BMCI building (former BNCI)",
+  "ar": "عمارة البنك المغربي للتجارة والصناعة",
+  "old": "Immeuble de la BNCI",
+  "alias": [
+   "bmci",
+   "bnci",
+   "comptoir lorrain du maroc",
+   "immeuble bmci ancienne bnci",
+   "immeuble bnci",
+   "immeuble de la bnci"
+  ],
+  "k": "h40",
+  "add": [
+   "424d1b61-1f5c-4aef-84ae-e05411a9f3aa",
+   "3b7de10f-f6c3-42be-8b5c-d100f84fe665",
+   "a7525f47-5a77-4c71-81bc-192186b18521",
+   "6518324f-48bf-414a-8482-41db20c35884",
+   "d8f848a3-53ca-4fe5-8d6d-c512bd308cd5",
+   "c6da214f-609d-4186-a16e-da1e22143d4d",
+   "93defd17-2e32-4905-8fb7-a5aa222dda2b"
+  ]
+ },
+ {
+  "slug": "societe-generale",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Société Générale",
+  "en": "Société Générale",
+  "ar": "الشركة العامة",
+  "alias": [
+   "immeuble de la societe generale",
+   "societe generale",
+   "societe generale du maroc"
+  ]
+ },
+ {
+  "slug": "vigie-marocaine",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "La Vigie marocaine",
+  "en": "La Vigie marocaine",
+  "ar": "مقر لا فيجي ماروكان",
+  "alias": [
+   "la vigie",
+   "la vigie marocaine",
+   "vigie marocaine"
+  ],
+  "k": "h17"
+ },
+ {
+  "slug": "bourse-de-commerce",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Bourse de commerce",
+  "en": "Commercial exchange",
+  "ar": "بورصة التجارة",
+  "alias": [
+   "bourse de commerce"
+  ]
+ },
+ {
+  "slug": "bank-al-maghrib",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Bank Al-Maghrib",
+  "en": "Bank Al-Maghrib",
+  "ar": "بنك المغرب",
+  "old": "Banque d’État du Maroc",
+  "alias": [
+   "bank al maghrib",
+   "banque al maghrib",
+   "banque d etat",
+   "banque d etat du maroc"
+  ],
+  "k": "h15",
+  "unless": [
+   "place de france",
+   "place des nations unies",
+   "boulevard du 4e zouaves",
+   "boulevard houphouet boigny",
+   "ancienne medina"
+  ],
+  "after": 1935,
+  "remove": [
+   "1bde807f-172c-467d-9f76-0432f6049a96"
+  ]
+ },
+ {
+  "slug": "compagnie-algerienne",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Compagnie algérienne",
+  "en": "Compagnie algérienne",
+  "ar": "الشركة الجزائرية",
+  "alias": [
+   "banque algerienne",
+   "compagnie algerienne"
+  ]
+ },
+ {
+  "slug": "credit-foncier",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Crédit foncier d’Algérie et de Tunisie",
+  "en": "Crédit foncier d’Algérie et de Tunisie",
+  "ar": "القرض العقاري للجزائر وتونس",
+  "alias": [
+   "credit foncier",
+   "credit foncier d algerie et de tunisie"
+  ]
+ },
+ {
+  "slug": "banque-commerciale-du-maroc",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Banque commerciale du Maroc",
+  "en": "Banque commerciale du Maroc",
+  "ar": "البنك التجاري المغربي",
+  "alias": [
+   "banque commerciale du maroc"
+  ]
+ },
+ {
+  "slug": "comptoir-metallurgique",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Comptoir métallurgique du Maroc",
+  "en": "Comptoir métallurgique du Maroc",
+  "ar": "مبنى الشركة المعدنية",
+  "alias": [
+   "comptoir metallurgique",
+   "comptoir metallurgique du maroc"
+  ],
+  "k": "h24"
+ },
+ {
+  "slug": "pharmacie-principale",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Pharmacie principale",
+  "en": "Pharmacie principale",
+  "ar": "الصيدلية الرئيسية",
+  "alias": [
+   "pharmacie principale"
+  ],
+  "k": "h46",
+  "add": [
+   "49a44453-8563-4fc5-92c2-d25c195ccd3e",
+   "6e12d284-56dc-4f1b-8620-b3f33bdecf8f",
+   "b376b97a-0578-4d82-b605-8c46e111b771"
+  ]
+ },
+ {
+  "slug": "bazar-colonial",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Bazar colonial",
+  "en": "Bazar colonial",
+  "ar": "البازار الاستعماري",
+  "alias": [
+   "bazar colonial"
+  ],
+  "add": [
+   "cd79d725-3feb-4516-b2b4-d4bae26d874c"
+  ]
+ },
+ {
+  "slug": "marche-central",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Marché central",
+  "en": "Central Market",
+  "ar": "السوق المركزي",
+  "alias": [
+   "marche central"
+  ],
+  "k": "h16"
+ },
+ {
+  "slug": "cafe-de-france",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Café de France",
+  "en": "Café de France",
+  "ar": "مقهى فرنسا",
+  "alias": [
+   "cafe de france",
+   "grand cafe de france"
+  ]
+ },
+ {
+  "slug": "cafe-national",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Café national",
+  "en": "Café national",
+  "ar": "المقهى الوطني",
+  "alias": [
+   "cafe national",
+   "grand cafe national"
+  ],
+  "k": "h43"
+ },
+ {
+  "slug": "cafe-le-biarritz",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Café Le Biarritz",
+  "en": "Café Le Biarritz",
+  "ar": "مقهى بياريتز",
+  "alias": [
+   "cafe le biarritz",
+   "le biarritz"
+  ],
+  "k": "h42"
+ },
+ {
+  "slug": "roi-de-la-biere",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Le Roi de la bière",
+  "en": "Le Roi de la bière",
+  "ar": "مقهى ملك الجعة",
+  "alias": [
+   "le roi de la biere",
+   "roi de la biere"
+  ],
+  "add": [
+   "3f411fe5-69b2-4977-b959-278f030b7538"
+  ]
+ },
+ {
+  "slug": "rocher-de-cancale",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Au Rocher de Cancale",
+  "en": "Au Rocher de Cancale",
+  "ar": "مطعم روشي دو كانكال",
+  "alias": [
+   "au rocher de cancale",
+   "rocher de cancale"
+  ]
+ },
+ {
+  "slug": "cinema-vox",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Cinéma Vox",
+  "en": "Vox cinema",
+  "ar": "سينما فوكس",
+  "alias": [
+   "cinema vox",
+   "du vox",
+   "le vox"
+  ],
+  "k": "vox"
+ },
+ {
+  "slug": "cinema-rialto",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Cinéma Rialto",
+  "en": "Rialto cinema",
+  "ar": "سينما ريالطو",
+  "alias": [
+   "cinema rialto",
+   "du rialto",
+   "le rialto"
+  ],
+  "k": "rialto"
+ },
+ {
+  "slug": "cinema-empire",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Cinéma Empire",
+  "en": "Empire cinema",
+  "ar": "سينما أمبير",
+  "alias": [
+   "cinema empire",
+   "cinema l empire"
+  ],
+  "add": [
+   "d7bf4e4e-3854-4d3d-be9c-e785404f89da"
+  ]
+ },
+ {
+  "slug": "cinema-lynx",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Cinéma Lynx",
+  "en": "Lynx cinema",
+  "ar": "سينما لانكس",
+  "alias": [
+   "cinema lynx",
+   "le lynx"
+  ]
+ },
+ {
+  "slug": "cinema-colisee",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Cinéma Colisée",
+  "en": "Colisée cinema",
+  "ar": "سينما الكوليزي",
+  "alias": [
+   "cinema colisee",
+   "cinema le colisee"
+  ]
+ },
+ {
+  "slug": "cinema-triomphe",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Cinéma Triomphe",
+  "en": "Triomphe cinema",
+  "ar": "سينما تريومف",
+  "alias": [
+   "cinema le triomphe",
+   "cinema triomphe"
+  ]
+ },
+ {
+  "slug": "theatre-municipal",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Théâtre municipal",
+  "en": "Municipal theatre",
+  "ar": "المسرح البلدي",
+  "alias": [
+   "theatre municipal"
+  ]
+ },
+ {
+  "slug": "arenes",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Arènes de Casablanca",
+  "en": "Casablanca bullring",
+  "ar": "حلبة مصارعة الثيران",
+  "alias": [
+   "arenes",
+   "arenes de casablanca",
+   "les arenes"
+  ],
+  "without": [
+   "jardin des arenes"
+  ]
+ },
+ {
+  "slug": "piscine-municipale",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Piscine municipale et centre Orthlieb",
+  "en": "Municipal pool and Orthlieb centre",
+  "ar": "المسبح البلدي ومركز أورتليب",
+  "alias": [
+   "centre balneaire orthlieb",
+   "centre orthlieb",
+   "orthlieb",
+   "piscine municipale",
+   "piscine municipale et centre orthlieb",
+   "piscine orthlieb"
+  ]
+ },
+ {
+  "slug": "la-reserve",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "La Réserve",
+  "en": "La Réserve",
+  "ar": "لا ريزيرف",
+  "alias": [
+   "la reserve"
+  ]
+ },
+ {
+  "slug": "miami",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Piscine Miami",
+  "en": "Miami pool",
+  "ar": "مسبح ميامي",
+  "alias": [
+   "miami",
+   "miami plage",
+   "piscine miami"
+  ]
+ },
+ {
+  "slug": "kon-tiki",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Kon Tiki",
+  "en": "Kon Tiki",
+  "ar": "كون تيكي",
+  "alias": [
+   "kon tiki",
+   "kontiki"
+  ]
+ },
+ {
+  "slug": "aquarium",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Aquarium de Casablanca",
+  "en": "Casablanca aquarium",
+  "ar": "أكواريوم الدار البيضاء",
+  "alias": [
+   "aquarium de casablanca",
+   "l aquarium"
+  ]
+ },
+ {
+  "slug": "velodrome",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Vélodrome",
+  "en": "Velodrome",
+  "ar": "ملعب الدراجات",
+  "alias": [
+   "velodrome"
+  ]
+ },
+ {
+  "slug": "automobile-club",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Automobile Club",
+  "en": "Automobile Club",
+  "ar": "نادي السيارات",
+  "alias": [
+   "automobile club"
+  ]
+ },
+ {
+  "slug": "sacre-coeur",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Église du Sacré-Cœur",
+  "en": "Sacré-Cœur church",
+  "ar": "كنيسة القلب المقدس",
+  "alias": [
+   "cathedrale du sacre coeur",
+   "eglise du sacre coeur",
+   "sacre coeur"
+  ],
+  "k": "sacre-coeur",
+  "add": [
+   "797b85da-6497-4ba9-8d8c-9d8177e98a01",
+   "ad49d65e-23ea-41c3-94d0-38bc46587ae5"
+  ]
+ },
+ {
+  "slug": "notre-dame-de-lourdes",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Église Notre-Dame de Lourdes",
+  "en": "Notre-Dame de Lourdes church",
+  "ar": "كنيسة نوتردام دو لورد",
+  "alias": [
+   "eglise notre dame de lourdes",
+   "notre dame de lourdes"
+  ]
+ },
+ {
+  "slug": "eglise-saint-john",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Église anglicane Saint John",
+  "en": "Saint John’s Anglican church",
+  "ar": "كنيسة سانت جون الأنجليكانية",
+  "alias": [
+   "eglise anglicane",
+   "eglise anglicane saint john",
+   "eglise saint john",
+   "saint john"
+  ]
+ },
+ {
+  "slug": "eglise-saint-francois",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Église Saint-François",
+  "en": "Saint-François church",
+  "ar": "كنيسة سان فرانسوا",
+  "alias": [
+   "eglise saint francois",
+   "eglise saint francois d assise"
+  ]
+ },
+ {
+  "slug": "mosquee-hassan-ii",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Mosquée Hassan II",
+  "en": "Hassan II Mosque",
+  "ar": "مسجد الحسن الثاني",
+  "alias": [
+   "mosquee hassan ii"
+  ]
+ },
+ {
+  "slug": "sidi-belyout",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Marabout de Sidi Belyout",
+  "en": "Sidi Belyout shrine",
+  "ar": "ضريح سيدي بليوط",
+  "alias": [
+   "koubba de sidi belyout",
+   "marabout de sidi belyout",
+   "marabout sidi belyout",
+   "mausolee de sidi belyout"
+  ]
+ },
+ {
+  "slug": "sidi-abderrahmane",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Marabout de Sidi Abderrahmane",
+  "en": "Sidi Abderrahmane shrine",
+  "ar": "ضريح سيدي عبد الرحمن",
+  "alias": [
+   "marabout de sidi abderrahmane",
+   "sidi abderrahman",
+   "sidi abderrahmane"
+  ],
+  "without": [
+   "carriere de sidi abderrahmane"
+  ]
+ },
+ {
+  "slug": "grande-poste",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Grande Poste",
+  "en": "Central Post Office",
+  "ar": "البريد المركزي",
+  "old": "Hôtel des Postes",
+  "alias": [
+   "grande poste",
+   "hotel des postes",
+   "poste centrale",
+   "poste principale"
+  ],
+  "k": "h12",
+  "without": [
+   "poste de police",
+   "poste de secours"
+  ],
+  "add": [
+   "a915aded-8b70-4df3-81d6-707f5d9aa345",
+   "797b85da-6497-4ba9-8d8c-9d8177e98a01"
+  ]
+ },
+ {
+  "slug": "palais-de-justice",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Palais de justice",
+  "en": "Courthouse",
+  "ar": "قصر العدالة",
+  "old": "Tribunal",
+  "alias": [
+   "le tribunal",
+   "palais de justice",
+   "tribunal"
+  ],
+  "k": "h11",
+  "after": 1921,
+  "add": [
+   "cfccde17-97e0-4052-9fd4-dff7e9ff81fc",
+   "70746e19-7997-4b42-aeb1-b46621a7c2b3"
+  ],
+  "remove": [
+   "92b7b491-d341-40c6-8790-f6ab5d5d537a"
+  ]
+ },
+ {
+  "slug": "wilaya",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Wilaya (ancien hôtel de ville)",
+  "en": "Wilaya (former city hall)",
+  "ar": "ولاية الدار البيضاء",
+  "old": "Hôtel de ville",
+  "alias": [
+   "hotel de ville",
+   "tour de la wilaya",
+   "wilaya",
+   "wilaya ancien hotel de ville",
+   "wilaya de casablanca"
+  ],
+  "k": "h10",
+  "after": 1928,
+  "add": [
+   "a915aded-8b70-4df3-81d6-707f5d9aa345",
+   "5e23fa0a-1615-4509-9a6a-348db9e2e535",
+   "33842ff1-5429-44b1-a3e1-6989e08b9b59",
+   "574cf203-ceb5-49d1-a0e1-6ed6e8d7e391"
+  ]
+ },
+ {
+  "slug": "consulat-de-france",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Consulat de France",
+  "en": "French consulate",
+  "ar": "القنصلية الفرنسية",
+  "alias": [
+   "consulat de france",
+   "consulat general de france"
+  ],
+  "without": [
+   "rue du consulat de france"
+  ]
+ },
+ {
+  "slug": "subdivision",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Hôtel de la Subdivision",
+  "en": "Military subdivision building",
+  "ar": "مقر القيادة العسكرية",
+  "alias": [
+   "hotel de la subdivision",
+   "la subdivision",
+   "parc de la subdivision",
+   "subdivision"
+  ],
+  "add": [
+   "196f9785-a63c-4e60-9209-91535e4cee45",
+   "5d6563fa-7078-4f16-8835-4c3913f08130",
+   "6d65c433-263a-4113-bbce-97a4b4a6c32f"
+  ]
+ },
+ {
+  "slug": "mahkama-du-pacha",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Mahkama du Pacha",
+  "en": "Mahkama of the Pasha",
+  "ar": "محكمة الباشا",
+  "alias": [
+   "mahakma",
+   "mahakma du pacha",
+   "mahkama",
+   "mahkama du pacha"
+  ]
+ },
+ {
+  "slug": "palais-royal",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Palais royal",
+  "en": "Royal Palace",
+  "ar": "القصر الملكي",
+  "alias": [
+   "palais royal"
+  ]
+ },
+ {
+  "slug": "services-administratifs",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Services administratifs",
+  "en": "Administrative offices",
+  "ar": "المصالح الإدارية",
+  "alias": [
+   "services administratifs"
+  ]
+ },
+ {
+  "slug": "cercle-des-officiers",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Cercle des officiers",
+  "en": "Officers’ club",
+  "ar": "نادي الضباط",
+  "alias": [
+   "cercle des officiers"
+  ]
+ },
+ {
+  "slug": "caserne-heude",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Caserne Heude",
+  "en": "Heude barracks",
+  "ar": "ثكنة هود",
+  "alias": [
+   "caserne heude"
+  ]
+ },
+ {
+  "slug": "consulat-etats-unis",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Consulat des États-Unis",
+  "en": "United States consulate",
+  "ar": "القنصلية الأمريكية",
+  "alias": [
+   "consulat des etats unis"
+  ]
+ },
+ {
+  "slug": "batiment-de-la-douane",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Bâtiment de la Douane",
+  "en": "Customs house",
+  "ar": "مبنى الجمارك",
+  "alias": [
+   "batiment de la douane",
+   "douane",
+   "hotel des douanes",
+   "la douane"
+  ],
+  "without": [
+   "rue de la douane"
+  ],
+  "add": [
+   "abb48eb1-5630-4fa3-bbdb-62c67ca6a51e"
+  ],
+  "remove": [
+   "8375970a-5ebd-466d-82d1-89a86af2e623"
+  ]
+ },
+ {
+  "slug": "gare-casa-voyageurs",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Gare Casa-Voyageurs",
+  "en": "Casa-Voyageurs station",
+  "ar": "محطة الدار البيضاء المسافرين",
+  "alias": [
+   "casa voyageurs",
+   "gare casa voyageurs",
+   "gare de casa voyageurs",
+   "gare de casablanca voyageurs"
+  ],
+  "add": [
+   "1311422b-a284-405f-8c71-ce7b84a74b1f"
+  ]
+ },
+ {
+  "slug": "gare-casa-port",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Gare Casa-Port",
+  "en": "Casa-Port station",
+  "ar": "محطة الدار البيضاء الميناء",
+  "alias": [
+   "gare casa port",
+   "gare de casa port",
+   "gare du port"
+  ]
+ },
+ {
+  "slug": "phare-el-hank",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Phare d’El Hank",
+  "en": "El Hank lighthouse",
+  "ar": "منارة العنق",
+  "alias": [
+   "phare d el hank",
+   "phare de casablanca",
+   "phare el hank"
+  ],
+  "add": [
+   "1acc9ae0-bc9e-4cf9-996b-2a247769b654"
+  ]
+ },
+ {
+  "slug": "phare-roches-noires",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Phare des Roches Noires",
+  "en": "Roches Noires lighthouse",
+  "ar": "منارة الصخور السوداء",
+  "alias": [
+   "phare d oukacha",
+   "phare des roches noires"
+  ]
+ },
+ {
+  "slug": "grande-jetee",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Jetée Moulay Youssef (grande jetée)",
+  "en": "Moulay Youssef breakwater",
+  "ar": "رصيف مولاي يوسف",
+  "old": "Jetée Delure",
+  "alias": [
+   "grande jetee",
+   "jetee delure",
+   "jetee moulay youssef",
+   "jetee moulay youssef grande jetee"
+  ]
+ },
+ {
+  "slug": "jetee-transversale",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Jetée transversale",
+  "en": "Transverse jetty",
+  "ar": "الرصيف المستعرض",
+  "alias": [
+   "jetee transversale"
+  ]
+ },
+ {
+  "slug": "petit-port",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Petit port et darse",
+  "en": "Old harbour basin",
+  "ar": "الميناء القديم",
+  "alias": [
+   "darse",
+   "la darse",
+   "petit port",
+   "petit port et darse"
+  ],
+  "add": [
+   "4da34ec4-a656-40dd-95b2-a0d2a1e72833"
+  ]
+ },
+ {
+  "slug": "forme-de-radoub",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Forme de radoub",
+  "en": "Dry dock",
+  "ar": "الحوض الجاف",
+  "alias": [
+   "cale seche",
+   "forme de radoub"
+  ],
+  "add": [
+   "4d36cd4c-e239-4fdf-9ca7-5e13f81879e4"
+  ]
+ },
+ {
+  "slug": "abattoirs",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Abattoirs de Casablanca",
+  "en": "Casablanca slaughterhouse",
+  "ar": "مجازر الدار البيضاء",
+  "alias": [
+   "abattoirs",
+   "abattoirs de casablanca",
+   "anciens abattoirs",
+   "les abattoirs"
+  ]
+ },
+ {
+  "slug": "usine-le-palmier",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Usine Le Palmier",
+  "en": "Le Palmier factory",
+  "ar": "مصنع النخلة",
+  "alias": [
+   "usine le palmier"
+  ]
+ },
+ {
+  "slug": "ferme-bretonne",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Ferme bretonne",
+  "en": "Ferme bretonne",
+  "ar": "المزرعة البروتونية",
+  "alias": [
+   "ferme bretonne"
+  ]
+ },
+ {
+  "slug": "lycee-lyautey",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Lycée Lyautey",
+  "en": "Lycée Lyautey",
+  "ar": "ثانوية ليوطي",
+  "alias": [
+   "lycee lyautey",
+   "petit lycee"
+  ]
+ },
+ {
+  "slug": "lycee-al-wafaa",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Lycée Al Wafaa",
+  "en": "Al Wafaa high school",
+  "ar": "ثانوية الوفاء",
+  "alias": [
+   "lycee al wafaa"
+  ]
+ },
+ {
+  "slug": "ecole-moliere",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "École Molière",
+  "en": "École Molière",
+  "ar": "مدرسة موليير",
+  "alias": [
+   "ecole moliere"
+  ]
+ },
+ {
+  "slug": "ecole-professionnelle",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "École professionnelle de Casablanca",
+  "en": "Casablanca vocational school",
+  "ar": "المدرسة المهنية",
+  "alias": [
+   "ecole professionnelle",
+   "ecole professionnelle de casablanca"
+  ]
+ },
+ {
+  "slug": "ecole-augustin-sourzac",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "École Augustin-Sourzac",
+  "en": "École Augustin-Sourzac",
+  "ar": "مدرسة أوغستان سورزاك",
+  "alias": [
+   "ecole augustin sourzac"
+  ]
+ },
+ {
+  "slug": "ecole-de-la-fonciere",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "École de la Foncière",
+  "en": "École de la Foncière",
+  "ar": "مدرسة لا فونسيير",
+  "alias": [
+   "ecole de la fonciere"
+  ]
+ },
+ {
+  "slug": "goutte-de-lait",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Goutte de lait du Maârif",
+  "en": "Maârif infant clinic",
+  "ar": "مركز رعاية الرضع بالمعاريف",
+  "alias": [
+   "centre de puericulture du maarif",
+   "goutte de lait",
+   "goutte de lait du maarif"
+  ]
+ },
+ {
+  "slug": "chu-ibn-rochd",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "CHU Ibn Rochd",
+  "en": "Ibn Rochd hospital",
+  "ar": "المستشفى الجامعي ابن رشد",
+  "alias": [
+   "chu ibn rochd"
+  ]
+ },
+ {
+  "slug": "institut-francais",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Institut français",
+  "en": "Institut français",
+  "ar": "المعهد الفرنسي",
+  "alias": [
+   "centre culturel francais",
+   "institut francais"
+  ]
+ },
+ {
+  "slug": "villa-des-tourelles",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa des Tourelles",
+  "en": "Villa des Tourelles",
+  "ar": "فيلا الأبراج",
+  "alias": [
+   "les tourelles",
+   "villa des tourelles",
+   "villa les tourelles"
+  ],
+  "k": "h28"
+ },
+ {
+  "slug": "villa-zevaco",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Zevaco (Suissa)",
+  "en": "Villa Zevaco (Suissa)",
+  "ar": "فيلا زيفاكو",
+  "alias": [
+   "villa suissa",
+   "villa zevaco",
+   "villa zevaco suissa"
+  ]
+ },
+ {
+  "slug": "villa-l-escale",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa L’Escale",
+  "en": "Villa L’Escale",
+  "ar": "فيلا ليسكال",
+  "alias": [
+   "l escale",
+   "villa l escale"
+  ]
+ },
+ {
+  "slug": "villa-dar-es-saada",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Dar es Saada",
+  "en": "Villa Dar es Saada",
+  "ar": "فيلا دار السعادة",
+  "alias": [
+   "dar es saada",
+   "villa dar es saada"
+  ]
+ },
+ {
+  "slug": "villa-violetta",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Violetta",
+  "en": "Villa Violetta",
+  "ar": "فيلا فيوليتا",
+  "alias": [
+   "villa violetta"
+  ]
+ },
+ {
+  "slug": "villa-el-mokri",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa El Mokri",
+  "en": "Villa El Mokri",
+  "ar": "فيلا المقري",
+  "alias": [
+   "villa el mokri"
+  ]
+ },
+ {
+  "slug": "villa-busset",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Busset",
+  "en": "Villa Busset",
+  "ar": "فيلا بوسي",
+  "alias": [
+   "villa busset"
+  ]
+ },
+ {
+  "slug": "tour-de-l-horloge",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Tour de l’Horloge",
+  "en": "Clock Tower",
+  "ar": "برج الساعة",
+  "alias": [
+   "la tour horloge",
+   "tour de l horloge"
+  ],
+  "unless": [
+   "wilaya",
+   "hotel de ville",
+   "place administrative",
+   "place mohammed v",
+   "place lyautey"
+  ],
+  "add": [
+   "e8a31c51-33b6-4465-acbc-2ffabb327262",
+   "0abca063-1845-4cd6-b710-c65293c0d955",
+   "460a4872-a652-46f5-9a1d-31ad9e4ed1ac",
+   "10050c58-4435-413c-bbde-a132d2b58bbd"
+  ]
+ },
+ {
+  "slug": "la-sqala",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "La Sqala",
+  "en": "La Sqala",
+  "ar": "السقالة",
+  "alias": [
+   "la scala",
+   "la sqala",
+   "scala",
+   "sqala"
+  ]
+ },
+ {
+  "slug": "sour-jdid",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Sour Jdid",
+  "en": "Sour Jdid",
+  "ar": "السور الجديد",
+  "alias": [
+   "sour jdid"
+  ]
+ },
+ {
+  "slug": "bab-marrakech",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Bab Marrakech",
+  "en": "Bab Marrakech",
+  "ar": "باب مراكش",
+  "alias": [
+   "bab marrakech",
+   "porte de marrakech"
+  ]
+ },
+ {
+  "slug": "bab-el-kebir",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Bab el Kebir",
+  "en": "Bab el Kebir",
+  "ar": "الباب الكبير",
+  "alias": [
+   "bab el kbir",
+   "bab el kebir"
+  ]
+ },
+ {
+  "slug": "bab-el-marsa",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Bab el Marsa",
+  "en": "Bab el Marsa",
+  "ar": "باب المرسى",
+  "old": "Porte de la Marine",
+  "alias": [
+   "bab el marsa",
+   "bab marsa",
+   "porte de la marine"
+  ]
+ },
+ {
+  "slug": "bab-el-souk",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Bab el Souk",
+  "en": "Bab el Souk",
+  "ar": "باب السوق",
+  "alias": [
+   "bab el souk",
+   "bab souk",
+   "bab ssouk",
+   "place bab el souk"
+  ]
+ },
+ {
+  "slug": "bab-reha",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Bab Reha",
+  "en": "Bab Reha",
+  "ar": "باب الرحى",
+  "alias": [
+   "bab r ha",
+   "bab reha",
+   "bab rha"
+  ]
+ },
+ {
+  "slug": "statue-de-lyautey",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Statue de Lyautey",
+  "en": "Lyautey statue",
+  "ar": "تمثال ليوطي",
+  "alias": [
+   "monument lyautey",
+   "statue de lyautey",
+   "statue du marechal lyautey",
+   "statue equestre de lyautey"
+  ],
+  "add": [
+   "f726a2b8-6f14-44e6-be4b-244cf8430c6c"
+  ]
+ },
+ {
+  "slug": "monument-de-la-victoire",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Monument de la Victoire",
+  "en": "Victory Monument",
+  "ar": "نصب النصر",
+  "alias": [
+   "monument aux morts",
+   "monument de la victoire"
+  ]
+ },
+ {
+  "slug": "prison-portugaise",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Prison portugaise",
+  "en": "Portuguese prison",
+  "ar": "السجن البرتغالي",
+  "alias": [
+   "prison portugaise"
+  ]
+ },
+ {
+  "slug": "batterie-el-hank",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Batterie d’El Hank",
+  "en": "El Hank battery",
+  "ar": "بطارية العنق",
+  "alias": [
+   "batterie d el hank",
+   "batterie el hank"
+  ]
+ },
+ {
+  "slug": "place-des-nations-unies",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place des Nations Unies",
+  "en": "Place des Nations Unies",
+  "ar": "ساحة الأمم المتحدة",
+  "old": "Place de France",
+  "alias": [
+   "grande place",
+   "place de france",
+   "place des nations unies",
+   "place du grand socco"
+  ]
+ },
+ {
+  "slug": "place-mohammed-v",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place Mohammed V",
+  "en": "Place Mohammed V",
+  "ar": "ساحة محمد الخامس",
+  "old": "Place Lyautey, place Administrative",
+  "alias": [
+   "place administrative",
+   "place de la victoire",
+   "place lyautey",
+   "place mohammed v"
+  ]
+ },
+ {
+  "slug": "place-du-16-novembre",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place du 16 Novembre",
+  "en": "Place du 16 Novembre",
+  "ar": "ساحة 16 نونبر",
+  "old": "Place Edmond Doutté",
+  "alias": [
+   "place doutte",
+   "place du 16 novembre",
+   "place edmond doutte"
+  ]
+ },
+ {
+  "slug": "place-lemaigre-dubreuil",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place Lemaigre-Dubreuil",
+  "en": "Place Lemaigre-Dubreuil",
+  "ar": "ساحة لوميغر دوبروي",
+  "alias": [
+   "place lemaigre dubreuil"
+  ]
+ },
+ {
+  "slug": "place-de-verdun",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place de Verdun",
+  "en": "Place de Verdun",
+  "ar": "ساحة فردان",
+  "alias": [
+   "place de verdun"
+  ]
+ },
+ {
+  "slug": "place-de-l-europe",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place de l’Europe",
+  "en": "Place de l’Europe",
+  "ar": "ساحة أوروبا",
+  "old": "Carrefour de l’Europe",
+  "alias": [
+   "carrefour de l europe",
+   "place de l europe"
+  ]
+ },
+ {
+  "slug": "carrefour-mers-sultan",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Carrefour Mers-Sultan",
+  "en": "Mers-Sultan crossroads",
+  "ar": "ملتقى مرس السلطان",
+  "alias": [
+   "carrefour mers sultan",
+   "rond point mers sultan"
+  ]
+ },
+ {
+  "slug": "carrefour-saint-exupery",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Carrefour Saint-Exupéry",
+  "en": "Saint-Exupéry crossroads",
+  "ar": "ملتقى سانت إكزوبيري",
+  "alias": [
+   "carrefour saint exupery",
+   "rond point saint exupery"
+  ]
+ },
+ {
+  "slug": "parc-de-la-ligue-arabe",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Parc de la Ligue arabe",
+  "en": "Arab League Park",
+  "ar": "حديقة الجامعة العربية",
+  "old": "Parc Lyautey",
+  "alias": [
+   "parc de la ligue arabe",
+   "parc lyautey"
+  ]
+ },
+ {
+  "slug": "square-gentil",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Square Gentil",
+  "en": "Square Gentil",
+  "ar": "حديقة جونتي",
+  "alias": [
+   "square gentil"
+  ]
+ },
+ {
+  "slug": "boulevard-mohammed-v",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Mohammed V",
+  "en": "Boulevard Mohammed V",
+  "ar": "شارع محمد الخامس",
+  "old": "Boulevard de la Gare",
+  "alias": [
+   "boulevard de la gare",
+   "boulevard mohammed v"
+  ]
+ },
+ {
+  "slug": "boulevard-de-paris",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard de Paris",
+  "en": "Boulevard de Paris",
+  "ar": "شارع باريس",
+  "alias": [
+   "boulevard de paris"
+  ]
+ },
+ {
+  "slug": "avenue-hassan-ii",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Avenue Hassan II",
+  "en": "Avenue Hassan II",
+  "ar": "شارع الحسن الثاني",
+  "old": "Avenue d’Amade",
+  "alias": [
+   "avenue d amade",
+   "avenue du general d amade",
+   "avenue hassan ii",
+   "boulevard hassan ii"
+  ]
+ },
+ {
+  "slug": "boulevard-houphouet-boigny",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Houphouët-Boigny",
+  "en": "Boulevard Houphouët-Boigny",
+  "ar": "شارع هوفويت بوانيي",
+  "old": "Boulevard du 4e Zouaves",
+  "alias": [
+   "4e zouaves",
+   "avenue du 4e zouaves",
+   "boulevard du 4e zouaves",
+   "boulevard du ive zouaves",
+   "boulevard houphouet boigny"
+  ]
+ },
+ {
+  "slug": "rue-prince-moulay-abdellah",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue du Prince Moulay Abdellah",
+  "en": "Rue du Prince Moulay Abdellah",
+  "ar": "زنقة الأمير مولاي عبد الله",
+  "old": "Rue Blaise Pascal",
+  "alias": [
+   "rue blaise pascal",
+   "rue du prince moulay abdallah",
+   "rue du prince moulay abdellah",
+   "rue prince moulay abdallah",
+   "rue prince moulay abdellah"
+  ]
+ },
+ {
+  "slug": "rue-allal-ben-abdellah",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue Allal Ben Abdellah",
+  "en": "Rue Allal Ben Abdellah",
+  "ar": "زنقة علال بن عبد الله",
+  "old": "Rue de l’Horloge",
+  "alias": [
+   "rue allal ben abdellah",
+   "rue de l horloge"
+  ]
+ },
+ {
+  "slug": "rue-driss-lahrizi",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue Driss Lahrizi",
+  "en": "Rue Driss Lahrizi",
+  "ar": "زنقة إدريس الحريزي",
+  "old": "Rue Galliéni",
+  "alias": [
+   "rue driss lahrizi",
+   "rue gallieni",
+   "rue idriss lahrizi"
+  ]
+ },
+ {
+  "slug": "rue-de-bouskoura",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue de Bouskoura",
+  "en": "Rue de Bouskoura",
+  "ar": "زنقة بوسكورة",
+  "alias": [
+   "rue de bouskoura"
+  ]
+ },
+ {
+  "slug": "rue-de-tata",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue de Tata",
+  "en": "Rue de Tata",
+  "ar": "زنقة طاطا",
+  "alias": [
+   "rue de tata",
+   "rue tata"
+  ]
+ },
+ {
+  "slug": "rue-chaouia",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue Chaouia",
+  "en": "Rue Chaouia",
+  "ar": "زنقة الشاوية",
+  "alias": [
+   "rue chaouia",
+   "rue de la chaouia"
+  ]
+ },
+ {
+  "slug": "rue-d-alger",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue d’Alger",
+  "en": "Rue d’Alger",
+  "ar": "زنقة الجزائر",
+  "alias": [
+   "rue d alger"
+  ]
+ },
+ {
+  "slug": "rue-d-agadir",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue d’Agadir",
+  "en": "Rue d’Agadir",
+  "ar": "زنقة أكادير",
+  "alias": [
+   "rue d agadir"
+  ]
+ },
+ {
+  "slug": "rue-de-la-douane",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue de la Douane",
+  "en": "Rue de la Douane",
+  "ar": "زنقة الجمارك",
+  "alias": [
+   "rue de la douane"
+  ]
+ },
+ {
+  "slug": "avenue-des-far",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Avenue des FAR",
+  "en": "Avenue des FAR",
+  "ar": "شارع الجيش الملكي",
+  "old": "Avenue de la République",
+  "alias": [
+   "avenue de la republique",
+   "avenue des far"
+  ]
+ },
+ {
+  "slug": "avenue-moinier",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Avenue Moinier",
+  "en": "Avenue Moinier",
+  "ar": "شارع موانيي",
+  "alias": [
+   "avenue du general moinier",
+   "avenue moinier",
+   "rue moinier"
+  ]
+ },
+ {
+  "slug": "avenue-lalla-yacout",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Avenue Lalla Yacout",
+  "en": "Avenue Lalla Yacout",
+  "ar": "شارع لالة ياقوت",
+  "alias": [
+   "avenue lalla yacout",
+   "boulevard lalla yacout"
+  ]
+ },
+ {
+  "slug": "avenue-mers-sultan",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Avenue Mers Sultan",
+  "en": "Avenue Mers Sultan",
+  "ar": "شارع مرس السلطان",
+  "alias": [
+   "avenue mers sultan"
+  ]
+ },
+ {
+  "slug": "boulevard-moulay-youssef",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Moulay Youssef",
+  "en": "Boulevard Moulay Youssef",
+  "ar": "شارع مولاي يوسف",
+  "alias": [
+   "boulevard moulay youssef"
+  ]
+ },
+ {
+  "slug": "boulevard-rachidi",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Rachidi",
+  "en": "Boulevard Rachidi",
+  "ar": "شارع الراشدي",
+  "alias": [
+   "boulevard rachidi"
+  ]
+ },
+ {
+  "slug": "boulevard-de-la-liberte",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard de la Liberté",
+  "en": "Boulevard de la Liberté",
+  "ar": "شارع الحرية",
+  "alias": [
+   "boulevard de la liberte"
+  ]
+ },
+ {
+  "slug": "boulevard-du-11-janvier",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard du 11 Janvier",
+  "en": "Boulevard du 11 Janvier",
+  "ar": "شارع 11 يناير",
+  "alias": [
+   "boulevard du 11 janvier"
+  ]
+ },
+ {
+  "slug": "boulevard-rahal-el-meskini",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Rahal El Meskini",
+  "en": "Boulevard Rahal El Meskini",
+  "ar": "شارع رحال المسكيني",
+  "old": "Boulevard de Lorraine",
+  "alias": [
+   "boulevard de lorraine",
+   "boulevard rahal el meskini"
+  ]
+ },
+ {
+  "slug": "boulevard-mohamed-zerktouni",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Mohamed Zerktouni",
+  "en": "Boulevard Mohamed Zerktouni",
+  "ar": "شارع محمد الزرقطوني",
+  "alias": [
+   "boulevard mohamed zerktouni",
+   "boulevard zerktouni"
+  ]
+ },
+ {
+  "slug": "boulevard-moulay-hassan-ier",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Moulay Hassan Ier",
+  "en": "Boulevard Moulay Hassan I",
+  "ar": "شارع مولاي الحسن الأول",
+  "alias": [
+   "boulevard moulay hassan ier"
+  ]
+ },
+ {
+  "slug": "boulevard-de-la-corniche",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Corniche d’Aïn Diab",
+  "en": "Aïn Diab corniche",
+  "ar": "كورنيش عين الذئاب",
+  "alias": [
+   "boulevard de la corniche",
+   "corniche",
+   "corniche d ain diab",
+   "la corniche"
+  ]
+ },
+ {
+  "slug": "boulevard-ziraoui",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Ziraoui",
+  "en": "Boulevard Ziraoui",
+  "ar": "شارع الزيراوي",
+  "alias": [
+   "boulevard ziraoui"
+  ]
+ },
+ {
+  "slug": "tour-hassan",
+  "kind": "monument",
+  "city": "Rabat",
+  "fr": "Tour Hassan",
+  "en": "Hassan Tower",
+  "ar": "صومعة حسان",
+  "alias": [
+   "tour hassan"
+  ]
+ },
+ {
+  "slug": "chellah",
+  "kind": "monument",
+  "city": "Rabat",
+  "fr": "Chellah",
+  "en": "Chellah",
+  "ar": "شالة",
+  "alias": [
+   "chellah"
+  ]
+ },
+ {
+  "slug": "kasbah-des-oudayas",
+  "kind": "monument",
+  "city": "Rabat",
+  "fr": "Kasbah des Oudayas",
+  "en": "Kasbah of the Udayas",
+  "ar": "قصبة الوداية",
+  "alias": [
+   "kasbah des oudayas",
+   "oudaia",
+   "oudaias",
+   "oudayas"
+  ]
+ },
+ {
+  "slug": "palais-de-la-bahia",
+  "kind": "monument",
+  "city": "Marrakech",
+  "fr": "Palais de la Bahia",
+  "en": "Bahia Palace",
+  "ar": "قصر الباهية",
+  "alias": [
+   "bahia",
+   "la bahia",
+   "palais de la bahia"
+  ]
+ },
+ {
+  "slug": "koutoubia",
+  "kind": "culte",
+  "city": "Marrakech",
+  "fr": "Koutoubia",
+  "en": "Koutoubia Mosque",
+  "ar": "مسجد الكتبية",
+  "alias": [
+   "koutoubia",
+   "la koutoubia"
+  ]
+ },
+ {
+  "slug": "medersa-ben-youssef",
+  "kind": "culte",
+  "city": "Marrakech",
+  "fr": "Médersa Ben Youssef",
+  "en": "Ben Youssef Madrasa",
+  "ar": "مدرسة ابن يوسف",
+  "alias": [
+   "medersa ben youssef"
+  ]
+ },
+ {
+  "slug": "bab-agnaou",
+  "kind": "monument",
+  "city": "Marrakech",
+  "fr": "Bab Agnaou",
+  "en": "Bab Agnaou",
+  "ar": "باب أكناو",
+  "alias": [
+   "bab agnaou"
+  ]
+ },
+ {
+  "slug": "bab-doukkala",
+  "kind": "monument",
+  "city": "Marrakech",
+  "fr": "Bab Doukkala",
+  "en": "Bab Doukkala",
+  "ar": "باب دكالة",
+  "alias": [
+   "bab doukkala"
+  ]
+ },
+ {
+  "slug": "palais-el-badi",
+  "kind": "monument",
+  "city": "Marrakech",
+  "fr": "Palais El Badi",
+  "en": "El Badi Palace",
+  "ar": "قصر البديع",
+  "alias": [
+   "el badi",
+   "palais el badi"
+  ]
+ },
+ {
+  "slug": "menara",
+  "kind": "monument",
+  "city": "Marrakech",
+  "fr": "Ménara",
+  "en": "Menara gardens",
+  "ar": "المنارة",
+  "alias": [
+   "la menara",
+   "menara"
+  ]
+ },
+ {
+  "slug": "tombeaux-saadiens",
+  "kind": "monument",
+  "city": "Marrakech",
+  "fr": "Tombeaux saadiens",
+  "en": "Saadian Tombs",
+  "ar": "قبور السعديين",
+  "alias": [
+   "tombeaux saadiens"
+  ]
+ },
+ {
+  "slug": "dar-batha",
+  "kind": "monument",
+  "city": "Fès",
+  "fr": "Dar Batha",
+  "en": "Dar Batha",
+  "ar": "دار البطحاء",
+  "alias": [
+   "dar batha"
+  ]
+ },
+ {
+  "slug": "karaouine",
+  "kind": "culte",
+  "city": "Fès",
+  "fr": "Mosquée Karaouine",
+  "en": "Al-Qarawiyyin Mosque",
+  "ar": "جامع القرويين",
+  "alias": [
+   "karaouine",
+   "karaouiyine",
+   "mosquee karaouine"
+  ]
+ },
+ {
+  "slug": "medersa-cherratine",
+  "kind": "culte",
+  "city": "Fès",
+  "fr": "Médersa Cherratine",
+  "en": "Cherratine Madrasa",
+  "ar": "مدرسة الشراطين",
+  "alias": [
+   "medersa cherratine"
+  ]
+ },
+ {
+  "slug": "medersa-attarine",
+  "kind": "culte",
+  "city": "Fès",
+  "fr": "Médersa Attarine",
+  "en": "Attarine Madrasa",
+  "ar": "مدرسة العطارين",
+  "alias": [
+   "medersa attarine"
+  ]
+ },
+ {
+  "slug": "medersa-bou-inania",
+  "kind": "culte",
+  "city": "Fès",
+  "fr": "Médersa Bou Inania",
+  "en": "Bou Inania Madrasa",
+  "ar": "المدرسة البوعنانية",
+  "alias": [
+   "medersa bou inania"
+  ]
+ },
+ {
+  "slug": "place-nejjarine",
+  "kind": "place",
+  "city": "Fès",
+  "fr": "Place Nejjarine",
+  "en": "Nejjarine Square",
+  "ar": "ساحة النجارين",
+  "alias": [
+   "fondouk nejjarine",
+   "nejjarine",
+   "place nejjarine"
+  ]
+ },
+ {
+  "slug": "bab-guissa",
+  "kind": "monument",
+  "city": "Fès",
+  "fr": "Bab Guissa",
+  "en": "Bab Guissa",
+  "ar": "باب الكيسة",
+  "alias": [
+   "bab guissa"
+  ]
+ },
+ {
+  "slug": "bab-boujloud",
+  "kind": "monument",
+  "city": "Fès",
+  "fr": "Bab Boujloud",
+  "en": "Bab Boujloud",
+  "ar": "باب أبي الجنود",
+  "alias": [
+   "bab boujloud"
+  ]
+ },
+ {
+  "slug": "medersa-de-sale",
+  "kind": "culte",
+  "city": "Salé",
+  "fr": "Médersa de Salé",
+  "en": "Salé Madrasa",
+  "ar": "المدرسة المرينية بسلا",
+  "alias": [
+   "medersa de sale"
+  ]
+ },
+ {
+  "slug": "bab-mansour",
+  "kind": "monument",
+  "city": "Meknès",
+  "fr": "Bab Mansour",
+  "en": "Bab Mansour",
+  "ar": "باب منصور",
+  "alias": [
+   "bab mansour"
+  ]
+ },
+ {
+  "slug": "place-el-hedim",
+  "kind": "place",
+  "city": "Meknès",
+  "fr": "Place El Hedim",
+  "en": "El Hedim Square",
+  "ar": "ساحة الهديم",
+  "alias": [
+   "place el hedim"
+  ]
+ },
+ {
+  "slug": "arc-de-caracalla",
+  "kind": "monument",
+  "city": "Volubilis",
+  "fr": "Arc de Caracalla",
+  "en": "Arch of Caracalla",
+  "ar": "قوس كركلا",
+  "alias": [
+   "arc de caracalla"
+  ]
+ },
+ {
+  "slug": "forum-de-volubilis",
+  "kind": "monument",
+  "city": "Volubilis",
+  "fr": "Forum et basilique de Volubilis",
+  "en": "Forum and basilica of Volubilis",
+  "ar": "ساحة وبازيليك وليلي",
+  "alias": [
+   "basilique",
+   "forum de volubilis",
+   "forum et basilique de volubilis"
+  ]
+ },
+ {
+  "slug": "sqala-de-la-kasbah",
+  "kind": "monument",
+  "city": "Essaouira",
+  "fr": "Sqala de la Kasbah",
+  "en": "Sqala of the Kasbah",
+  "ar": "سقالة القصبة",
+  "alias": [
+   "sqala de la kasbah"
+  ]
+ },
+ {
+  "slug": "kasbah-d-agadir",
+  "kind": "monument",
+  "city": "Agadir",
+  "fr": "Kasbah d’Agadir Oufella",
+  "en": "Agadir Oufella Kasbah",
+  "ar": "قصبة أكادير أوفلا",
+  "alias": [
+   "kasbah",
+   "kasbah d agadir oufella",
+   "la kasbah"
+  ],
+  "add": [
+   "96677ab0-49a9-4548-8143-40e07d14f673",
+   "b8d9d533-fbc2-412b-bc58-c4331fcb3a9e",
+   "271d2021-5bbe-4ae2-b679-ecad2e9721b6",
+   "7397171f-3eff-4351-9ec1-aeafbe5479eb"
+  ]
+ },
+ {
+  "slug": "port-d-agadir",
+  "kind": "port",
+  "city": "Agadir",
+  "fr": "Port d’Agadir",
+  "en": "Port of Agadir",
+  "ar": "ميناء أكادير",
+  "alias": [
+   "douane d agadir",
+   "grande jetee",
+   "port d agadir"
+  ]
+ },
+ {
+  "slug": "hotel-mauritania",
+  "kind": "hotel",
+  "city": "Agadir",
+  "fr": "Hôtel Mauritania",
+  "en": "Hôtel Mauritania",
+  "ar": "فندق موريتانيا",
+  "alias": [
+   "hotel mauritania"
+  ],
+  "add": [
+   "7d0108f2-b9d1-42c1-8687-cb64a8d33c80"
+  ]
+ },
+ {
+  "slug": "hotel-gautier",
+  "kind": "hotel",
+  "city": "Agadir",
+  "fr": "Hôtel Gautier",
+  "en": "Hôtel Gautier",
+  "ar": "فندق غوتيي",
+  "alias": [
+   "hotel gautier"
+  ]
+ },
+ {
+  "slug": "hotel-saada-agadir",
+  "kind": "hotel",
+  "city": "Agadir",
+  "fr": "Hôtel Saada",
+  "en": "Hôtel Saada",
+  "ar": "فندق السعادة",
+  "alias": [
+   "hotel saada"
+  ]
+ },
+ {
+  "slug": "hotel-marhaba-agadir",
+  "kind": "hotel",
+  "city": "Agadir",
+  "fr": "Hôtel Marhaba",
+  "en": "Hôtel Marhaba",
+  "ar": "فندق مرحبا",
+  "alias": [
+   "hotel marhaba"
+  ]
+ },
+ {
+  "slug": "immeuble-satas",
+  "kind": "immeuble",
+  "city": "Agadir",
+  "fr": "Immeuble de la SATAS",
+  "en": "SATAS building",
+  "ar": "عمارة ساطاس",
+  "alias": [
+   "immeuble de la satas",
+   "immeuble satas",
+   "satas"
+  ],
+  "add": [
+   "65df35f7-2122-4f50-9401-4e8c93c63e8b"
+  ]
+ },
+ {
+  "slug": "cinema-salam",
+  "kind": "loisirs",
+  "city": "Agadir",
+  "fr": "Cinéma Salam",
+  "en": "Salam cinema",
+  "ar": "سينما السلام",
+  "alias": [
+   "cinema salam"
+  ]
+ },
+ {
+  "slug": "lycee-youssef-ben-tachfine",
+  "kind": "ecole",
+  "city": "Agadir",
+  "fr": "Lycée Youssef Ben Tachfine",
+  "en": "Youssef Ben Tachfine high school",
+  "ar": "ثانوية يوسف بن تاشفين",
+  "old": "Collège mixte",
+  "alias": [
+   "college mixte",
+   "lycee youssef ben tachfine"
+  ]
+ },
+ {
+  "slug": "hotel-marhaba-el-jadida",
+  "kind": "hotel",
+  "city": "El Jadida",
+  "fr": "Hôtel Marhaba",
+  "en": "Hôtel Marhaba",
+  "ar": "فندق مرحبا",
+  "alias": [
+   "hotel marhaba"
+  ]
+ },
+ {
+  "slug": "bank-al-maghrib-el-jadida",
+  "kind": "commerce",
+  "city": "El Jadida",
+  "fr": "Bank Al-Maghrib",
+  "en": "Bank Al-Maghrib",
+  "ar": "بنك المغرب",
+  "old": "Banque d’État du Maroc",
+  "alias": [
+   "bank al maghrib",
+   "banque d etat du maroc"
+  ]
+ },
+ {
+  "slug": "corniche-el-jadida",
+  "kind": "rue",
+  "city": "El Jadida",
+  "fr": "Corniche d’El Jadida",
+  "en": "El Jadida corniche",
+  "ar": "كورنيش الجديدة",
+  "alias": [
+   "corniche",
+   "corniche d el jadida"
+  ]
+ },
+ {
+  "slug": "barrage-el-kansera",
+  "kind": "monument",
+  "city": "El Kansera",
+  "fr": "Barrage d’El Kansera",
+  "en": "El Kansera Dam",
+  "ar": "سد القنصرة",
+  "alias": [
+   "barrage",
+   "barrage d el kansera"
+  ]
+ },
+ {
+  "slug": "pont-blondin",
+  "kind": "monument",
+  "city": "Mohammédia",
+  "fr": "Pont Blondin",
+  "en": "Blondin Bridge",
+  "ar": "قنطرة بلوندان",
+  "alias": [
+   "pont blondin"
+  ]
+ },
+ {
+  "slug": "port-de-mohammedia",
+  "kind": "port",
+  "city": "Mohammédia",
+  "fr": "Port de Mohammédia",
+  "en": "Port of Mohammedia",
+  "ar": "ميناء المحمدية",
+  "old": "Port de Fédala",
+  "alias": [
+   "port de fedala",
+   "port de fedhala",
+   "port de mohammedia"
+  ]
+ },
+ {
+  "slug": "base-de-nouaceur",
+  "kind": "port",
+  "city": "Nouaceur",
+  "fr": "Base aérienne de Nouaceur",
+  "en": "Nouaceur air base",
+  "ar": "القاعدة الجوية للنواصر",
+  "alias": [
+   "base aerienne de nouaceur",
+   "base aerienne de nouasseur",
+   "base de nouaceur",
+   "base de nouasseur"
+  ]
+ },
+ {
+  "slug": "aeroport-mohammed-v",
+  "kind": "port",
+  "city": "Nouaceur",
+  "fr": "Aéroport Mohammed V",
+  "en": "Mohammed V Airport",
+  "ar": "مطار محمد الخامس",
+  "alias": [
+   "aeroport de nouaceur",
+   "aeroport de nouasseur",
+   "aeroport mohammed v"
+  ]
+ },
+ {
+  "slug": "hopital-de-berrechid",
+  "kind": "ecole",
+  "city": "Berrechid",
+  "fr": "Hôpital psychiatrique de Berrechid",
+  "en": "Berrechid psychiatric hospital",
+  "ar": "مستشفى الأمراض العقلية ببرشيد",
+  "alias": [
+   "hopital de berrechid",
+   "hopital psychiatrique",
+   "hopital psychiatrique de berrechid"
+  ]
+ },
+ {
+  "slug": "piscine-de-settat",
+  "kind": "loisirs",
+  "city": "Settat",
+  "fr": "Piscine municipale de Settat",
+  "en": "Settat municipal pool",
+  "ar": "المسبح البلدي بسطات",
+  "alias": [
+   "piscine",
+   "piscine municipale",
+   "piscine municipale de settat"
+  ]
+ },
+ {
+  "slug": "chateau-de-mer",
+  "kind": "monument",
+  "city": "Safi",
+  "fr": "Château de mer",
+  "en": "Sea Castle",
+  "ar": "قصر البحر",
+  "old": "Dar el-Bahar",
+  "alias": [
+   "chateau de mer",
+   "dar el bahar"
+  ]
+ },
+ {
+  "slug": "ksar-de-mansouria",
+  "kind": "monument",
+  "city": "Mansouria",
+  "fr": "Ksar de Mansouria",
+  "en": "Mansouria kasbah",
+  "ar": "قصبة المنصورية",
+  "alias": [
+   "casbah de mansouria",
+   "kasbah de mansouria",
+   "ksar de mansouria"
+  ]
+ },
+ {
+  "slug": "banque-d-etat-place-de-france",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Banque d’État, place de France",
+  "en": "State Bank, Place de France",
+  "ar": "بنك الدولة، ساحة فرنسا",
+  "old": "Maison des Anciens combattants",
+  "alias": [
+   "bank al maghrib",
+   "banque d etat",
+   "banque d etat du maroc",
+   "maison des anciens combattants"
+  ],
+  "needs": [
+   "place de france",
+   "place des nations unies",
+   "boulevard du 4e zouaves",
+   "boulevard houphouet boigny",
+   "ancienne medina"
+  ],
+  "remove": [
+   "1bde807f-172c-467d-9f76-0432f6049a96"
+  ]
+ },
+ {
+  "slug": "immeuble-pappalardo",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Pappalardo",
+  "en": "Pappalardo building",
+  "ar": "عمارة بابالاردو",
+  "alias": [
+   "immeuble pappalardo"
+  ],
+  "k": "h48"
+ },
+ {
+  "slug": "immeuble-de-la-nationale",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble de la Nationale",
+  "en": "La Nationale building",
+  "ar": "عمارة لا ناسيونال",
+  "alias": [
+   "immeuble de la nationale"
+  ],
+  "k": "h45"
+ },
+ {
+  "slug": "immeuble-levy-charbon",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Lévy et Charbon",
+  "en": "Lévy et Charbon building",
+  "ar": "عمارة ليفي وشاربون",
+  "alias": [
+   "immeuble levy charbon",
+   "immeuble levy et charbon"
+  ],
+  "k": "h39"
+ },
+ {
+  "slug": "immeuble-piot-templier",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Piot-Templier",
+  "en": "Piot-Templier building",
+  "ar": "عمارة بيو تومبليي",
+  "alias": [
+   "immeuble piot templier"
+  ]
+ },
+ {
+  "slug": "immeuble-richelieu",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Richelieu",
+  "en": "Richelieu building",
+  "ar": "عمارة ريشليو",
+  "alias": [
+   "immeuble richelieu"
+  ]
+ },
+ {
+  "slug": "immeuble-shell",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Immeuble Shell",
+  "en": "Shell building",
+  "ar": "عمارة شل",
+  "alias": [
+   "immeuble shell"
+  ]
+ },
+ {
+  "slug": "immeuble-citroen",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Garage et immeuble Citroën",
+  "en": "Citroën building and garage",
+  "ar": "مرآب وعمارة سيتروين",
+  "alias": [
+   "france auto",
+   "garage citroen",
+   "garage citroen france auto",
+   "garage et immeuble citroen",
+   "garage france auto",
+   "immeuble citroen"
+  ]
+ },
+ {
+  "slug": "immeuble-och",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Cité-jardin et immeubles O.C.H.",
+  "en": "O.C.H. garden estate",
+  "ar": "الحي السكني O.C.H.",
+  "alias": [
+   "cite jardin et immeubles o c h",
+   "cite jardin o c h",
+   "cite o c h",
+   "immeuble o c h",
+   "immeuble och"
+  ]
+ },
+ {
+  "slug": "hotel-des-ambassadeurs",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel des Ambassadeurs",
+  "en": "Hôtel des Ambassadeurs",
+  "ar": "فندق السفراء",
+  "alias": [
+   "hotel des ambassadeurs"
+  ]
+ },
+ {
+  "slug": "hotel-tarik",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel Tarik",
+  "en": "Hôtel Tarik",
+  "ar": "فندق طارق",
+  "alias": [
+   "hotel tarik"
+  ]
+ },
+ {
+  "slug": "hotel-ctm",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel CTM",
+  "en": "Hôtel CTM",
+  "ar": "فندق ستيام",
+  "alias": [
+   "hotel ctm"
+  ]
+ },
+ {
+  "slug": "hotel-de-foucauld",
+  "kind": "hotel",
+  "city": "Casablanca",
+  "fr": "Hôtel de Foucauld",
+  "en": "Hôtel de Foucauld",
+  "ar": "فندق فوكو",
+  "alias": [
+   "hotel de foucauld"
+  ]
+ },
+ {
+  "slug": "palais-mirabeau",
+  "kind": "immeuble",
+  "city": "Casablanca",
+  "fr": "Palais Mirabeau",
+  "en": "Palais Mirabeau",
+  "ar": "قصر ميرابو",
+  "alias": [
+   "palais mirabeau"
+  ]
+ },
+ {
+  "slug": "cafe-la-chope-place-de-france",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Café La Chope, place de France",
+  "en": "Café La Chope, Place de France",
+  "ar": "مقهى لا شوب، ساحة فرنسا",
+  "alias": [
+   "cafe la chope"
+  ],
+  "add": [
+   "d8f848a3-53ca-4fe5-8d6d-c512bd308cd5"
+  ]
+ },
+ {
+  "slug": "cafe-de-l-opera",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Café de l’Opéra",
+  "en": "Café de l’Opéra",
+  "ar": "مقهى الأوبرا",
+  "alias": [
+   "cafe de l opera"
+  ]
+ },
+ {
+  "slug": "restaurant-de-la-paix",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Restaurant de la Paix",
+  "en": "Restaurant de la Paix",
+  "ar": "مطعم لا بي",
+  "alias": [
+   "restaurant de la paix"
+  ]
+ },
+ {
+  "slug": "cinema-liberte",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Cinéma Liberté",
+  "en": "Liberté cinema",
+  "ar": "سينما الحرية",
+  "alias": [
+   "cinema liberte"
+  ]
+ },
+ {
+  "slug": "piscine-acapulco",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Piscine Acapulco",
+  "en": "Acapulco pool",
+  "ar": "مسبح أكابولكو",
+  "alias": [
+   "piscine acapulco"
+  ]
+ },
+ {
+  "slug": "casino-des-roches-noires",
+  "kind": "loisirs",
+  "city": "Casablanca",
+  "fr": "Casino des Roches Noires",
+  "en": "Roches Noires casino",
+  "ar": "كازينو الصخور السوداء",
+  "alias": [
+   "casino des roches noires"
+  ]
+ },
+ {
+  "slug": "marche-europeen",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Marché européen, place de France",
+  "en": "European market, Place de France",
+  "ar": "السوق الأوروبي",
+  "alias": [
+   "marche de la place de france",
+   "marche europeen",
+   "marche europeen place de france",
+   "marche provisoire"
+  ]
+ },
+ {
+  "slug": "halle-aux-poissons",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Halle aux poissons",
+  "en": "Fish market hall",
+  "ar": "سوق السمك",
+  "alias": [
+   "halle aux poissons"
+  ]
+ },
+ {
+  "slug": "garage-meunier",
+  "kind": "commerce",
+  "city": "Casablanca",
+  "fr": "Garage Meunier",
+  "en": "Meunier garage",
+  "ar": "مرآب مونيي",
+  "alias": [
+   "garage meunier"
+  ]
+ },
+ {
+  "slug": "eglise-sainte-marguerite",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Église Sainte-Marguerite",
+  "en": "Sainte-Marguerite church",
+  "ar": "كنيسة سانت مارغريت",
+  "alias": [
+   "eglise sainte marguerite"
+  ]
+ },
+ {
+  "slug": "mosquee-ain-chock",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Grande mosquée d’Aïn Chock",
+  "en": "Aïn Chock Great Mosque",
+  "ar": "المسجد الكبير بعين الشق",
+  "alias": [
+   "grande mosquee d ain chock"
+  ]
+ },
+ {
+  "slug": "sidi-allal-al-kairouani",
+  "kind": "culte",
+  "city": "Casablanca",
+  "fr": "Mausolée de Sidi Allal al Kairouani",
+  "en": "Sidi Allal al Kairouani mausoleum",
+  "ar": "ضريح سيدي علال القيرواني",
+  "alias": [
+   "marabout de sidi el kerouani",
+   "mausolee de sidi allal al kairouani"
+  ]
+ },
+ {
+  "slug": "villa-bonan",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Bonan",
+  "en": "Villa Bonan",
+  "ar": "فيلا بونان",
+  "alias": [
+   "villa bonan"
+  ]
+ },
+ {
+  "slug": "villa-la-roque",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa La Roque",
+  "en": "Villa La Roque",
+  "ar": "فيلا لا روك",
+  "alias": [
+   "villa la roque"
+  ]
+ },
+ {
+  "slug": "villa-dar-lougda",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Dar Lougda",
+  "en": "Villa Dar Lougda",
+  "ar": "فيلا دار لوكدة",
+  "alias": [
+   "villa dar lougda"
+  ]
+ },
+ {
+  "slug": "villa-ficke",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Ficke",
+  "en": "Villa Ficke",
+  "ar": "فيلا فيكه",
+  "alias": [
+   "villa carl ficke",
+   "villa ficke"
+  ]
+ },
+ {
+  "slug": "villa-benazeraf",
+  "kind": "villa",
+  "city": "Casablanca",
+  "fr": "Villa Bénazéraf",
+  "en": "Villa Bénazéraf",
+  "ar": "فيلا بنزراف",
+  "alias": [
+   "villa benazeraf"
+  ]
+ },
+ {
+  "slug": "ecole-italienne",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "École italienne",
+  "en": "Italian school",
+  "ar": "المدرسة الإيطالية",
+  "alias": [
+   "ecole italienne"
+  ]
+ },
+ {
+  "slug": "ecole-du-maarif",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Groupe scolaire du Maârif",
+  "en": "Maârif school",
+  "ar": "مجموعة مدارس المعاريف",
+  "alias": [
+   "groupe scolaire du maarif"
+  ]
+ },
+ {
+  "slug": "orphelinat-anfa",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Orphelinat d’Anfa",
+  "en": "Anfa orphanage",
+  "ar": "دار الأيتام بأنفا",
+  "alias": [
+   "orphelinat d anfa"
+  ]
+ },
+ {
+  "slug": "hopital-colombani",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Hôpital Colombani",
+  "en": "Colombani hospital",
+  "ar": "مستشفى كولومباني",
+  "alias": [
+   "hopital colombani",
+   "hopital jules colombani"
+  ]
+ },
+ {
+  "slug": "hopital-militaire",
+  "kind": "ecole",
+  "city": "Casablanca",
+  "fr": "Hôpital militaire",
+  "en": "Military hospital",
+  "ar": "المستشفى العسكري",
+  "alias": [
+   "hopital militaire"
+  ]
+ },
+ {
+  "slug": "caserne-des-pompiers",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Caserne des pompiers",
+  "en": "Fire station",
+  "ar": "ثكنة رجال الإطفاء",
+  "alias": [
+   "caserne des pompiers"
+  ]
+ },
+ {
+  "slug": "cercle-des-sous-officiers",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Cercle des sous-officiers",
+  "en": "NCOs’ club",
+  "ar": "نادي ضباط الصف",
+  "alias": [
+   "cercle des sous officiers"
+  ]
+ },
+ {
+  "slug": "colis-postaux",
+  "kind": "public",
+  "city": "Casablanca",
+  "fr": "Bâtiment des Colis postaux",
+  "en": "Parcel post building",
+  "ar": "مبنى الطرود البريدية",
+  "alias": [
+   "batiment des colis postaux",
+   "colis postaux"
+  ]
+ },
+ {
+  "slug": "fort-provost",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Fort Provost",
+  "en": "Fort Provost",
+  "ar": "حصن بروفو",
+  "alias": [
+   "fort provost"
+  ]
+ },
+ {
+  "slug": "fort-ihler",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Fort Ihler",
+  "en": "Fort Ihler",
+  "ar": "حصن إيهلر",
+  "alias": [
+   "fort ihler"
+  ]
+ },
+ {
+  "slug": "statue-leclerc",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Statue du maréchal Leclerc",
+  "en": "Leclerc statue",
+  "ar": "تمثال الماريشال لوكلير",
+  "alias": [
+   "statue du general leclerc",
+   "statue du marechal leclerc"
+  ]
+ },
+ {
+  "slug": "fontaine-lumineuse",
+  "kind": "monument",
+  "city": "Casablanca",
+  "fr": "Fontaine lumineuse",
+  "en": "Illuminated fountain",
+  "ar": "النافورة المضيئة",
+  "alias": [
+   "fontaine lumineuse"
+  ]
+ },
+ {
+  "slug": "briqueterie-el-hank",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Briqueterie d’El Hank",
+  "en": "El Hank brickworks",
+  "ar": "معمل الآجر بالعنق",
+  "alias": [
+   "briqueterie d el hank"
+  ]
+ },
+ {
+  "slug": "usine-lafarge",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Usine Lafarge des Roches Noires",
+  "en": "Lafarge cement works, Roches Noires",
+  "ar": "معمل إسمنت لافارج",
+  "alias": [
+   "usine de ciment des roches noires",
+   "usine des chaux et ciments",
+   "usine des chaux et ciments lafarge",
+   "usine lafarge",
+   "usine lafarge des roches noires"
+  ]
+ },
+ {
+  "slug": "docks-silos",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Docks-silos",
+  "en": "Grain silos",
+  "ar": "صوامع الميناء",
+  "alias": [
+   "docks silos"
+  ]
+ },
+ {
+  "slug": "gare-maritime",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Gare maritime",
+  "en": "Maritime station",
+  "ar": "المحطة البحرية",
+  "alias": [
+   "gare maritime",
+   "premiere gare maritime"
+  ]
+ },
+ {
+  "slug": "port-de-casablanca",
+  "kind": "port",
+  "city": "Casablanca",
+  "fr": "Port de Casablanca",
+  "en": "Port of Casablanca",
+  "ar": "ميناء الدار البيضاء",
+  "alias": [
+   "activite portuaire",
+   "ancien port",
+   "port",
+   "port de casablanca",
+   "vieux port"
+  ]
+ },
+ {
+  "slug": "carrefour-de-la-poste",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Carrefour de la Poste",
+  "en": "Poste crossroads",
+  "ar": "ملتقى البريد",
+  "alias": [
+   "carrefour de la poste"
+  ]
+ },
+ {
+  "slug": "place-oued-el-makhazine",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place Oued El Makhazine",
+  "en": "Place Oued El Makhazine",
+  "ar": "ساحة وادي المخازن",
+  "alias": [
+   "place oued al makhazine",
+   "place oued el makhazine"
+  ]
+ },
+ {
+  "slug": "place-de-dakar",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place de Dakar",
+  "en": "Place de Dakar",
+  "ar": "ساحة دكار",
+  "alias": [
+   "place de dakar"
+  ]
+ },
+ {
+  "slug": "place-aknoul",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place Aknoul",
+  "en": "Place Aknoul",
+  "ar": "ساحة أكنول",
+  "alias": [
+   "place aknoul"
+  ]
+ },
+ {
+  "slug": "place-du-nid-d-iris",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Place du Nid d’Iris",
+  "en": "Place du Nid d’Iris",
+  "ar": "ساحة عش السوسن",
+  "alias": [
+   "place du nid d iris"
+  ]
+ },
+ {
+  "slug": "rond-point-mermoz",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Rond-point Mermoz",
+  "en": "Mermoz roundabout",
+  "ar": "ملتقى ميرموز",
+  "alias": [
+   "carrefour mermoz",
+   "rond point mermoz"
+  ]
+ },
+ {
+  "slug": "cimetiere-sidi-belyout",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Cimetière de Sidi Belyout",
+  "en": "Sidi Belyout cemetery",
+  "ar": "مقبرة سيدي بليوط",
+  "alias": [
+   "cimetiere de sidi belyout"
+  ]
+ },
+ {
+  "slug": "plage-ain-diab",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Plage d’Aïn Diab",
+  "en": "Aïn Diab beach",
+  "ar": "شاطئ عين الذئاب",
+  "alias": [
+   "plage d ain diab"
+  ]
+ },
+ {
+  "slug": "plage-sidi-belyout",
+  "kind": "place",
+  "city": "Casablanca",
+  "fr": "Plage de Sidi Belyout",
+  "en": "Sidi Belyout beach",
+  "ar": "شاطئ سيدي بليوط",
+  "alias": [
+   "plage de sidi belyout"
+  ]
+ },
+ {
+  "slug": "rue-chenier",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue Chénier",
+  "en": "Rue Chénier",
+  "ar": "زنقة شينيي",
+  "alias": [
+   "rue chenier"
+  ]
+ },
+ {
+  "slug": "rue-du-commandant-provost",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Rue du Commandant Provost",
+  "en": "Rue du Commandant Provost",
+  "ar": "زنقة القائد بروفو",
+  "alias": [
+   "rue du commandant provost"
+  ]
+ },
+ {
+  "slug": "boulevard-emile-zola",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard Émile Zola",
+  "en": "Boulevard Émile Zola",
+  "ar": "شارع إميل زولا",
+  "alias": [
+   "boulevard emile zola"
+  ]
+ },
+ {
+  "slug": "boulevard-de-la-resistance",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard de la Résistance",
+  "en": "Boulevard de la Résistance",
+  "ar": "شارع المقاومة",
+  "alias": [
+   "boulevard de la resistance"
+  ]
+ },
+ {
+  "slug": "boulevard-de-marseille",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Boulevard de Marseille",
+  "en": "Boulevard de Marseille",
+  "ar": "شارع مرسيليا",
+  "alias": [
+   "boulevard de marseille",
+   "rue de marseille"
+  ]
+ },
+ {
+  "slug": "route-de-mediouna",
+  "kind": "rue",
+  "city": "Casablanca",
+  "fr": "Route de Médiouna",
+  "en": "Route de Médiouna",
+  "ar": "طريق مديونة",
+  "alias": [
+   "route de mediouna"
+  ]
+ },
+ {
+  "slug": "ancienne-medina",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Ancienne médina",
+  "en": "Old medina",
+  "ar": "المدينة القديمة",
+  "alias": [
+   "ancienne medina",
+   "medina",
+   "mellah"
+  ]
+ },
+ {
+  "slug": "habous",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Quartier des Habous",
+  "en": "Habous district",
+  "ar": "حي الأحباس",
+  "old": "Nouvelle médina",
+  "alias": [
+   "habous",
+   "les habous",
+   "nouvelle medina",
+   "quartier des habous",
+   "quartier habous"
+  ]
+ },
+ {
+  "slug": "bousbir",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Bousbir",
+  "en": "Bousbir",
+  "ar": "بوسبير",
+  "alias": [
+   "bousbir"
+  ]
+ },
+ {
+  "slug": "roches-noires",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Roches Noires",
+  "en": "Roches Noires",
+  "ar": "الصخور السوداء",
+  "alias": [
+   "les roches noires",
+   "roches noires"
+  ]
+ },
+ {
+  "slug": "anfa",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Anfa",
+  "en": "Anfa",
+  "ar": "أنفا",
+  "alias": [
+   "anfa",
+   "anfa superieur",
+   "anfa superieure",
+   "colline d anfa"
+  ],
+  "without": [
+   "anfa hotel"
+  ]
+ },
+ {
+  "slug": "ain-diab",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Aïn Diab",
+  "en": "Aïn Diab",
+  "ar": "عين الذئاب",
+  "alias": [
+   "ain diab",
+   "pointe d ain diab"
+  ]
+ },
+ {
+  "slug": "ain-chock",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Aïn Chock",
+  "en": "Aïn Chock",
+  "ar": "عين الشق",
+  "alias": [
+   "ain chock",
+   "ain chok",
+   "cite d ain chock"
+  ]
+ },
+ {
+  "slug": "ain-sebaa",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Aïn Sebaâ",
+  "en": "Aïn Sebaâ",
+  "ar": "عين السبع",
+  "alias": [
+   "ain sebaa"
+  ]
+ },
+ {
+  "slug": "maarif",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Maârif",
+  "en": "Maârif",
+  "ar": "المعاريف",
+  "alias": [
+   "le maarif",
+   "maarif"
+  ]
+ },
+ {
+  "slug": "bourgogne",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Bourgogne",
+  "en": "Bourgogne",
+  "ar": "بوركون",
+  "alias": [
+   "bourgogne"
+  ]
+ },
+ {
+  "slug": "mers-sultan",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Mers Sultan",
+  "en": "Mers Sultan",
+  "ar": "مرس السلطان",
+  "alias": [
+   "mers sultan"
+  ]
+ },
+ {
+  "slug": "el-hank",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "El Hank",
+  "en": "El Hank",
+  "ar": "العنق",
+  "alias": [
+   "el hank",
+   "pointe d el hank"
+  ]
+ },
+ {
+  "slug": "la-fonciere",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Quartier de la Foncière",
+  "en": "La Foncière district",
+  "ar": "حي لا فونسيير",
+  "alias": [
+   "la fonciere",
+   "quartier de la fonciere"
+  ]
+ },
+ {
+  "slug": "cite-bournazel",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Cité Bournazel",
+  "en": "Bournazel estate",
+  "ar": "حي بورنازيل",
+  "alias": [
+   "bournazel",
+   "cite bournazel",
+   "cite de bournazel"
+  ]
+ },
+ {
+  "slug": "cite-marechal-ameziane",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Cité du Maréchal Améziane",
+  "en": "Maréchal Améziane estate",
+  "ar": "حي المارشال أمزيان",
+  "alias": [
+   "cite du marechal ameziane"
+  ]
+ },
+ {
+  "slug": "cite-courtin",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Cité Courtin",
+  "en": "Courtin estate",
+  "ar": "حي كورتان",
+  "alias": [
+   "cite courtin"
+  ]
+ },
+ {
+  "slug": "carrieres-centrales",
+  "kind": "quartier",
+  "city": "Casablanca",
+  "fr": "Carrières Centrales",
+  "en": "Carrières Centrales",
+  "ar": "كاريان سنطرال",
+  "alias": [
+   "carrieres centrales",
+   "hay mohammadi"
+  ]
+ },
+ {
+  "slug": "founti",
+  "kind": "quartier",
+  "city": "Agadir",
+  "fr": "Founti",
+  "en": "Founti",
+  "ar": "فونتي",
+  "alias": [
+   "founti"
+  ]
+ },
+ {
+  "slug": "talborjt",
+  "kind": "quartier",
+  "city": "Agadir",
+  "fr": "Talborjt",
+  "en": "Talborjt",
+  "ar": "تالبرجت",
+  "alias": [
+   "talborjt"
+  ]
+ },
+ {
+  "slug": "anza",
+  "kind": "quartier",
+  "city": "Agadir",
+  "fr": "Anza",
+  "en": "Anza",
+  "ar": "أنزا",
+  "alias": [
+   "anza"
+  ]
+ },
+ {
+  "slug": "front-de-mer-agadir",
+  "kind": "place",
+  "city": "Agadir",
+  "fr": "Front de mer et plage d’Agadir",
+  "en": "Agadir seafront and beach",
+  "ar": "واجهة بحر أكادير",
+  "alias": [
+   "baie d agadir",
+   "front de mer",
+   "front de mer et plage d agadir",
+   "plage",
+   "plage d agadir"
+  ]
+ },
+ {
+  "slug": "villas-lombard",
+  "kind": "villa",
+  "city": "Rabat",
+  "fr": "Villas Lombard",
+  "en": "Villas Lombard",
+  "ar": "فيلات لومبار",
+  "alias": [
+   "villas lombard"
+  ]
+ }
+]

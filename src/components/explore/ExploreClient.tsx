@@ -20,6 +20,8 @@ import type { Category, Photo } from "@/lib/types";
 import { CATEGORIES } from "@/lib/types";
 import { YEAR_MAX, YEAR_MIN } from "@/data/samplePhotos";
 import { cn } from "@/lib/utils";
+import { usePlaceIndex } from "@/components/places/usePlaces";
+import { fold, hasWords, nameIn } from "@/lib/placeTypes";
 import { categoryKey, localePath, photoIdPrefix, photoPath } from "@/lib/seo";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 import { authEnabled, useUser } from "@/lib/useUser";
@@ -57,6 +59,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
   const tc = useTranslations("Common");
   const tn = useTranslations("Nav");
   const tcat = useTranslations("Categories");
+  const tb = useTranslations("Place");
   const locale = useLocale();
   const { user } = useUser();
 
@@ -82,10 +85,14 @@ export default function ExploreClient({ photos: built, since }: Props) {
   const [city, setCity] = useState("");
   const [tag, setTag] = useState("");
   const [publisher, setPublisher] = useState("");
+  /** Slug of a building or place: only its photos, oldest first. */
+  const [place, setPlace] = useState("");
   const [featured, setFeatured] = useState(0);
 
   const [view, setView] = useState<View>("map");
   const [detailPhoto, setDetailPhoto] = useState<Photo | null>(null);
+  /** List the arrows of the open photo follow, when it is not the filtered one. */
+  const [series, setSeries] = useState<Photo[] | null>(null);
   const [focus, setFocus] = useState<{ photo: Photo; nonce: number } | null>(null);
 
   const [menuOpen, setMenuOpen] = useState(false);
@@ -112,6 +119,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
 
   const closeDetail = useCallback(() => {
     setDetailPhoto(null);
+    setSeries(null);
     if (pushedRef.current) {
       pushedRef.current = false;
       window.history.back();
@@ -125,6 +133,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
       const p = prefix ? photos.find((x) => x.id.toLowerCase().startsWith(prefix)) : undefined;
       pushedRef.current = Boolean(p);
       setDetailPhoto(p ?? null);
+      if (!p) setSeries(null);
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
@@ -144,7 +153,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
   }, [detailPhoto]);
 
   // Links from city, decade, theme and subject pages land here pre-filtered:
-  // ?city= ?tag= ?theme= ?from=&to= ?q= and ?photo=<8 hex> (focus on the map).
+  // ?city= ?tag= ?theme= ?place= ?from=&to= ?q= and ?photo=<8 hex> (focus on the map).
   useEffect(() => {
     const sp = new URLSearchParams(window.location.search);
     const c = sp.get("city");
@@ -153,6 +162,8 @@ export default function ExploreClient({ photos: built, since }: Props) {
     if (tg) setTag(tg);
     const q = sp.get("q");
     if (q) setQuery(q);
+    const pl = sp.get("place");
+    if (pl) setPlace(pl);
     const th = sp.get("theme");
     if (th) {
       const cat = CATEGORIES.find((x) => categoryKey(x) === categoryKey(th));
@@ -213,11 +224,45 @@ export default function ExploreClient({ photos: built, since }: Props) {
     [photos],
   );
 
+  // Search without accents or capitals: "hotel excelsior" finds "Hôtel Excelsior".
+  const words = useMemo(() => fold(query).split(" ").filter(Boolean), [query]);
+  const searching = words.length > 0;
+  const texts = useMemo(
+    () =>
+      searching
+        ? new Map(
+            photos.map((p) => [
+              p.id,
+              fold(
+                [p.title, p.description, p.city, p.region, p.uploaderName, p.source, p.year, ...p.tags, ...p.categories]
+                  .filter(Boolean)
+                  .join(" "),
+              ),
+            ]),
+          )
+        : null,
+    [photos, searching],
+  );
+
+  // The catalogue of places, read at the first search or place filter.
+  const { data: index } = usePlaceIndex(searching || place !== "");
+  const placeAt = index && place ? index.places.findIndex((x) => x.s === place) : -1;
+  const suggestions = useMemo(() => {
+    if (!index || !searching) return [];
+    const first = words.join(" ");
+    const starts = (x: { fr: string; en: string; ar: string }) =>
+      [x.fr, x.en, x.ar].some((n) => ` ${fold(n)}`.includes(` ${first}`)) ? 0 : 1;
+    return index.places
+      .filter((x) => hasWords(x.q, words))
+      .sort((a, b) => starts(a) - starts(b) || b.n - a.n)
+      .slice(0, 5);
+  }, [index, searching, words]);
+
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
     const tagL = tag.toLowerCase();
     const cityL = city.toLowerCase();
-    return photos.filter((p) => {
+    const kept = photos.filter((p) => {
+      if (placeAt >= 0 && !index!.of[p.id.slice(0, 8).toLowerCase()]?.includes(placeAt)) return false;
       if (p.year != null && (p.year < range.from || p.year > range.to)) return false;
       if (cityL && p.city.toLowerCase() !== cityL) return false;
       if (tagL && !p.tags.some((t) => t.toLowerCase() === tagL)) return false;
@@ -225,31 +270,30 @@ export default function ExploreClient({ photos: built, since }: Props) {
       if (activeCategories.size > 0) {
         if (!p.categories.some((c) => activeCategories.has(c))) return false;
       }
-      if (q) {
-        const haystack = [
-          p.title,
-          p.description ?? "",
-          p.city,
-          p.region ?? "",
-          p.uploaderName ?? "",
-          ...p.tags,
-          ...p.categories,
-        ]
-          .join(" ")
-          .toLowerCase();
-        if (!haystack.includes(q)) return false;
-      }
+      if (texts && !hasWords(texts.get(p.id) ?? "", words)) return false;
       return true;
     });
-  }, [photos, query, range, activeCategories, city, tag, publisher]);
+    if (placeAt >= 0) kept.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.title.localeCompare(b.title, "fr") || a.id.localeCompare(b.id));
+    return kept;
+  }, [photos, texts, words, range, activeCategories, city, tag, publisher, index, placeAt]);
+
+  // The map goes to the place it is asked for.
+  const shownPlace = useRef("");
+  useEffect(() => {
+    if (placeAt < 0 || shownPlace.current === place || !filtered.length) return;
+    shownPlace.current = place;
+    const cover = index!.places[placeAt].th;
+    const p = filtered.find((x) => x.thumbnailUrl === cover) ?? filtered[0];
+    setFocus((f) => ({ photo: p, nonce: (f?.nonce ?? 0) + 1 }));
+  }, [placeAt, place, filtered, index]);
 
   // Keep the featured index valid as the filtered set changes.
   useEffect(() => {
     setFeatured(0);
-  }, [query, range, activeCategories, city, tag, publisher]);
+  }, [query, range, activeCategories, city, tag, publisher, placeAt]);
 
   const featuredPhoto = filtered[featured] ?? null;
-  const hasBrowseFilter = Boolean(city || tag || publisher);
+  const hasBrowseFilter = Boolean(city || tag || publisher || placeAt >= 0);
 
   function toggleCategory(c: Category) {
     setActiveCategories((prev) => {
@@ -292,6 +336,9 @@ export default function ExploreClient({ photos: built, since }: Props) {
     <>
       <Link href="/cities" className="text-sepia-700 hover:text-sepia-900">
         {tn("cities")}
+      </Link>
+      <Link href="/places" className="text-sepia-700 hover:text-sepia-900">
+        {tn("places")}
       </Link>
       <Link href="/decades" className="text-sepia-700 hover:text-sepia-900">
         {tn("decades")}
@@ -454,9 +501,43 @@ export default function ExploreClient({ photos: built, since }: Props) {
             />
           </div>
 
+          {/* Buildings and places that answer the search: each has all its photos by date */}
+          {suggestions.length > 0 && (
+            <div className="rounded-lg border border-sepia-200 bg-white/70">
+              <p className="px-3 pt-2 text-xs text-sepia-700">{tb("catalogue")}</p>
+              <ul className="py-1">
+                {suggestions.map((x) => (
+                  <li key={x.s}>
+                    <Link
+                      href={`/place/${x.s}`}
+                      prefetch={false}
+                      className="group flex items-center gap-3 px-3 py-1.5 hover:bg-sepia-100"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={x.th} alt="" className="h-11 w-14 shrink-0 rounded object-cover" />
+                      <span className="min-w-0 text-sm leading-snug">
+                        <span className="block font-medium text-ink group-hover:underline">{nameIn(x, locale)}</span>
+                        <span className="block text-xs text-sepia-700">
+                          {x.c}, {tb("count", { count: x.n })}
+                          {x.f != null && `, ${x.f === x.t ? x.f : tb("range", { from: x.f, to: x.t ?? "" })}`}
+                        </span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {/* Active browse-filter chips */}
           {hasBrowseFilter && (
             <div className="flex flex-wrap gap-1.5 text-xs">
+              {placeAt >= 0 && (
+                <FilterChip
+                  label={t("filterPlace", { value: nameIn(index!.places[placeAt], locale) })}
+                  onClear={() => setPlace("")}
+                />
+              )}
               {city && (
                 <FilterChip label={t("filterCity", { value: city })} onClear={() => setCity("")} />
               )}
@@ -616,10 +697,14 @@ export default function ExploreClient({ photos: built, since }: Props) {
         <PhotoDetail
           photo={detailPhoto}
           all={photos}
-          sequence={filtered}
+          sequence={series ?? filtered}
           onClose={closeDetail}
           onShowOnMap={showOnMap}
           onOpenPhoto={openDetail}
+          onOpenSeries={(list, p) => {
+            setSeries(list);
+            openDetail(p);
+          }}
           onSelectCity={(c) => browseBy(setCity, c)}
           onSelectTag={(t) => browseBy(setTag, t)}
           onSelectPublisher={(n) => browseBy(setPublisher, n)}

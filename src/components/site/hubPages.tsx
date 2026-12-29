@@ -4,6 +4,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Map as MapIcon } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
+import { getPlaces, placeName } from "@/lib/places";
+import { fold } from "@/lib/placeTypes";
 import { getIndex, paginate, MIN_TOPIC, PAGE_SIZE, type ArchiveIndex, type Hub } from "@/lib/archive";
 import {
   absoluteUrl,
@@ -209,6 +211,15 @@ export async function HubDetail({
       count: n,
     }));
 
+  // A subject that is a place of the catalogue: all its photos are there, by date.
+  const name = fold(h.name);
+  const main = [...cityCounts].sort((a, b) => b[1] - a[1])[0]?.[0];
+  const place =
+    kind === "topic"
+      ? (await getPlaces()).list.find((x) => x.city === main && x.alias.includes(name))
+      : undefined;
+  const tb = await getTranslations({ locale, namespace: "Place" });
+
   const url = absoluteUrl(locale, `${cfg.base}${slug}`);
   const ld = {
     "@context": "https://schema.org",
@@ -253,6 +264,16 @@ export async function HubDetail({
         >
           <MapIcon className="h-4 w-4" /> {t("seeOnMap")}
         </a>
+        {place && (
+          <p className="mt-4 text-sm">
+            <Link
+              href={`/place/${place.slug}`}
+              className="inline-block py-1.5 text-ink underline decoration-sepia-300 underline-offset-4 hover:decoration-ink"
+            >
+              {tb("allOfPlace", { name: placeName(place, locale), count: place.photos.length })}
+            </Link>
+          </p>
+        )}
 
         <div className="mt-8">
           <PhotoGrid photos={items} eager={8} />

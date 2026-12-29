@@ -4,13 +4,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { cache } from "react";
 
-import { getIndex } from "./archive";
-import { slugify } from "./seo";
-import type { Photo } from "./types";
+import type { PlaceRef } from "./placeTypes";
 
 // Art deco section. One JSON file per building in content/art-deco/: edit the
 // file, run scripts/art_deco_images.py, push. The archive photos under each
-// building are read from the live archive by tag, so they grow on their own.
+// building come from lib/places.ts, so they grow on their own.
 
 export interface Credit {
   who: string;
@@ -140,19 +138,6 @@ export const imageUrl = (name: string) => `/images/art-deco/${name}.jpg`;
 export const imageKey = (file: string) => file.replace(/\.[a-z0-9]+$/i, "");
 export const plain = (s: string) => s.replace(/\*/g, "");
 
-const tagKey = (s: string) => slugify(s.replace(/[œŒ]/g, "oe"));
-
-/** Archive photos of a building, and its subject page when it has one. */
-export async function archivePhotosOf(b: Building): Promise<{ photos: Photo[]; topic?: string }> {
-  const idx = await getIndex();
-  const keys = new Set(b.tags.map(tagKey));
-  const photos = idx.photos
-    .filter((p) => slugify(p.city || "") === "casablanca" && p.tags.some((t) => keys.has(tagKey(t))))
-    .sort((x, y) => (x.year ?? 9999) - (y.year ?? 9999) || x.title.localeCompare(y.title, "fr"));
-  const topic = idx.topics.find((h) => keys.has(tagKey(h.name)))?.slug;
-  return { photos, topic };
-}
-
 // ---------- the three maps (volumes, plan, 1915-1955) ----------
 // content/art-deco/map.json carries the 40 buildings of the district. The ten
 // with a dossier take their name, architect and text from their own file.
@@ -263,5 +248,6 @@ export const getMap = cache((locale: string) => {
   };
 });
 
-export type MapBuilding = ReturnType<typeof getMap>["items"][number];
-export type MapData = ReturnType<typeof getMap>;
+/** `place` is added by getMapWithPlaces: the photos we hold of the building. */
+export type MapBuilding = ReturnType<typeof getMap>["items"][number] & { place?: PlaceRef };
+export type MapData = Omit<ReturnType<typeof getMap>, "items"> & { items: MapBuilding[] };

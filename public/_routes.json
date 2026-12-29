@@ -5,6 +5,7 @@
     "/_next/*",
     "/_meta/*",
     "/art-deco/map/*",
+    "/data/*",
     "/*.txt",
     "/*.xml",
     "/*.svg",

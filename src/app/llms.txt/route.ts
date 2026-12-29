@@ -1,5 +1,6 @@
 import { getIndex } from "@/lib/archive";
 import { getBuildings } from "@/lib/artDeco";
+import { getPlaces } from "@/lib/places";
 import { SITE_URL } from "@/lib/seo";
 
 // llms.txt: a plain summary of MAPMA for AI answer engines, built from the
@@ -8,6 +9,7 @@ export const dynamic = "force-static";
 
 export async function GET() {
   const idx = await getIndex();
+  const places = (await getPlaces()).list;
   const years = idx.photos.map((p) => p.year).filter((y): y is number => y != null);
   const from = years.length ? Math.min(...years) : "?";
   const to = years.length ? Math.max(...years) : "?";
@@ -23,6 +25,7 @@ export async function GET() {
     "## Browse",
     `- [Interactive map](${link("/")}): every photograph on a map of Morocco, filters by city, year, theme and subject`,
     `- [Cities and towns](${link("/cities")})`,
+    `- [Buildings and places](${link("/places")}): ${places.length} buildings, streets, squares and quarters, each with all its photographs from oldest to newest`,
     `- [Decades](${link("/decades")})`,
     `- [Themes](${link("/themes")})`,
     `- [Places and subjects](${link("/topics")}): streets, squares, buildings`,
@@ -42,6 +45,9 @@ export async function GET() {
     "",
     "## Decades",
     ...idx.decades.map((h) => `- [${h.name}s](${link(`/decade/${h.slug}`)}): ${h.photos.length} photographs`),
+    "",
+    "## Buildings and places, all photographs by date",
+    ...places.map((h) => `- [${h.fr}, ${h.city}](${link(`/place/${h.slug}`)}): ${h.photos.length} photographs${h.from ? `, ${h.from} to ${h.to}` : ""}`),
     "",
     "## Most photographed places and subjects",
     ...idx.topics.slice(0, 60).map((h) => `- [${h.name}](${link(`/topic/${h.slug}`)}): ${h.photos.length} photographs, ${h.from} to ${h.to}`),

@@ -408,7 +408,7 @@ export default function Plan({ data }: { data: MapData }) {
         {tip && hovered && (
           <div className="am-tip" style={{ left: tip.x, top: tip.y, transform: tip.below ? undefined : "translateY(-100%)" }} dir={dir}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={hovered.slug ? hovered.photo : `/art-deco/map/c/${hovered.k}.webp?v=3`} alt="" />
+            <img src={hovered.card || hovered.photo} alt="" />
             <span>
               <b>{hovered.short}</b>
               {hovered.line}

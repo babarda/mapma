@@ -78,6 +78,20 @@ function sources() {
   // 3D lives in the maps only.
   const page = fs.readFileSync(path.join(root, "src/app/[locale]/art-deco/[slug]/page.tsx"), "utf8");
   if (/art-deco\/3d\/|ad-3d|MODELS/.test(page)) bad.push("building page: a 3D picture is back on it, 3D stays in the maps");
+
+  // Maps: the hover card and the side panel of every building show a real photo, never the 3D render.
+  const shots = json(`${dir}/map-photos.json`);
+  for (const i of json(`${dir}/map.json`).items) {
+    if (i.slug) continue;
+    const s = shots[i.k];
+    if (!s?.id && !s?.src) bad.push(`map: no real photo for ${i.k} ${i.name} (content/art-deco/map-photos.json)`);
+    for (const f of [s?.src, s?.th, s?.tip]) if (f && !fs.existsSync(path.join(root, "public", f))) bad.push(`map: missing file public${f}`);
+    if (s?.src && !(s.who && s.url && s.licence)) bad.push(`map: photo of ${i.k} has no credit`);
+  }
+  for (const f of ["shared.tsx", "Plan.tsx", "Volumes.tsx", "Years.tsx"]) {
+    const c = fs.readFileSync(path.join(root, "src/components/artdeco/maps", f), "utf8");
+    if (/art-deco\/map\/c\//.test(c)) bad.push(`map: ${f} shows the 3D render (/art-deco/map/c/) where a photo belongs`);
+  }
 }
 
 const decode = (s) => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))

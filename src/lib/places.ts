@@ -236,10 +236,55 @@ export async function placeIndexFile(): Promise<PlaceIndexFile> {
 export const searchText = (h: PlaceDef) =>
   [...new Set([fold(h.fr), fold(h.en), fold(h.ar), fold(h.old), fold(h.city), ...h.alias])].filter(Boolean).join(" | ");
 
-/** The art deco maps, each building with the photos we hold of it. */
+/** Photo of a map building without a page: an archive photo, or a credited free-licence one. */
+interface MapPhoto {
+  id?: string;
+  src?: string;
+  th?: string;
+  tip?: string;
+  who?: string;
+  url?: string;
+  licence?: string;
+  licenceUrl?: string;
+}
+const mapPhotos = () =>
+  JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "art-deco", "map-photos.json"), "utf-8")) as Record<string, MapPhoto>;
+
+/** The art deco maps, each building with the photos we hold of it and a real photo of its own. */
 export async function getMapWithPlaces(locale: string): Promise<MapData> {
   const { list } = await getPlaces();
   const by = new Map(list.filter((h) => h.k).map((h) => [h.k, placeRef(h, locale)]));
+  const archive = new Map((await getArchive()).map((p) => [p.id, p]));
+  const defs = mapPhotos();
+  const pre = locale === "en" ? "" : `/${locale}`;
   const m = getMap(locale);
-  return { ...m, items: m.items.map((i) => ({ ...i, place: by.get(i.k) })) };
+  const items = m.items.map((i) => {
+    const place = by.get(i.k);
+    if (i.photo) return { ...i, place };
+    const d = defs[i.k];
+    const p = d?.id ? archive.get(d.id) : undefined;
+    if (p)
+      return {
+        ...i,
+        place,
+        photo: p.imageUrl,
+        thumb: p.thumbnailUrl,
+        card: p.thumbnailUrl,
+        photoAlt: i.name,
+        credits: [{ who: creditOf(p) || "MAPMA", url: pre + photoPath(p), licence: "", licenceUrl: "" }],
+      };
+    if (d?.src && d.th && d.who && d.url)
+      return {
+        ...i,
+        place,
+        photo: d.src,
+        thumb: d.th,
+        card: d.tip ?? d.src,
+        photoAlt: i.name,
+        credits: [{ who: d.who, url: d.url, licence: d.licence ?? "", licenceUrl: d.licenceUrl ?? "" }],
+      };
+    // Every building of the maps shows a real photo: a missing one stops the build.
+    throw new Error(`Art deco map: no photo for ${i.k} (${i.name}), see content/art-deco/map-photos.json`);
+  });
+  return { ...m, items };
 }

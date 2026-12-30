@@ -13,6 +13,7 @@ import type { PlaceRef } from "./placeTypes";
 export interface Credit {
   who: string;
   url: string;
+  /** Empty for an archive photo: the link leads to its page. */
   licence: string;
   licenceUrl: string;
 }
@@ -240,6 +241,10 @@ export const getMap = cache((locale: string) => {
       /** The facts already carry a date. */
       dated: facts.some(([l]) => /^(Dates?|Chantier|Ouverture)$/.test(l)),
       photo: b ? imageUrl(b.lead.img) : "",
+      /** Square picture of the list; empty = the one made for the building page. */
+      thumb: "",
+      /** Smaller picture of the hover card; empty = the photo itself. */
+      card: "",
       photoAlt: b ? plain(o?.alt ?? b.lead.cap) : "",
       pictures: pictures.map(imageUrl),
       credits: b ? creditsOf(b, [b.lead.img, ...pictures]) : [],

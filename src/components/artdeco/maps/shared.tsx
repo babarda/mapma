@@ -7,8 +7,7 @@ import { Link } from "@/i18n/navigation";
 import MapPhotos from "@/components/places/MapPhotos";
 import type { MapBuilding } from "@/lib/artDeco";
 
-export const thumb = (b: MapBuilding) => `/art-deco/map/t/${b.k}.webp?v=3`;
-export const render = (b: MapBuilding) => `/art-deco/map/c/${b.k}.webp?v=3`;
+export const thumb = (b: MapBuilding) => b.thumb || `/art-deco/map/t/${b.k}.webp?v=3`;
 
 /** Direction of the building texts: the map itself always reads left to right. */
 export const useDir = () => (useLocale() === "ar" ? "rtl" : "ltr");
@@ -73,7 +72,7 @@ export function Sheet({
       </button>
       {top ?? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img className="am-photo" src={b.photo || render(b)} alt={b.photo ? b.photoAlt : t("model", { name: b.name })} />
+        <img className="am-photo" src={b.photo} alt={b.photoAlt} />
       )}
       <div className="am-sheet-in" dir={dir}>
         <h2>{b.name}</h2>
@@ -121,7 +120,13 @@ export function Sheet({
             {b.credits.map((c, i) => (
               <span key={c.who}>
                 {i > 0 && ", "}
-                <a href={c.url}>{c.who}</a> (<a href={c.licenceUrl}>{c.licence}</a>)
+                <a href={c.url}>{c.who}</a>
+                {c.licence && (
+                  <>
+                    {" "}
+                    (<a href={c.licenceUrl}>{c.licence}</a>)
+                  </>
+                )}
               </span>
             ))}
           </p>

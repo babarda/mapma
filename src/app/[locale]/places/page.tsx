@@ -10,9 +10,9 @@ import { shareMeta } from "@/lib/share";
 type Props = { params: { locale: string } };
 
 async function texts(locale: string) {
-  const { list, of } = await getPlaces();
+  const { list } = await getPlaces();
   const t = await getTranslations({ locale, namespace: "Place" });
-  return { list, t, title: t("catalogue"), intro: t("catalogueIntro", { places: list.length, count: of.size }) };
+  return { list, t, title: t("catalogue"), intro: t("catalogueIntro") };
 }
 
 export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {

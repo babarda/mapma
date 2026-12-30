@@ -32,7 +32,7 @@ const ARABIC = /[\u0600-\u06FF]/;
 const FRENCH_ONLY = /(?<!\p{L})(les|des|une|dans|avec|bâtiments?|photographies anciennes)(?!\p{L})/iu;
 const DASH = /\u2014/;
 // A title or a share text tells the story of the place. How many buildings we wrote about, how they were modelled: our business.
-const COUNT = /(?<![\p{L}\d])(dix|quarante|ten|forty|\d+|عشرة|عشر|أربعون|أربعين) (\p{L}+ )?(bâtiments|immeubles|buildings|landmarks|عمارة|عمارات|مبان|بناية)|modélisés?|modelled|articles? (in French|en français)|مقالات بالفرنسية/iu;
+const COUNT = /(?<![\p{L}\d])(dix|quarante|ten|forty|\d+|\{\w+\}|عشرة|عشر|أربعون|أربعين) (\p{L}+ )?(bâtiments|immeubles|buildings|landmarks|عمارة|عمارات|مبان|بناية)|modélisés?|modelled|articles? (in French|en français)|مقالات بالفرنسية/iu;
 
 function* strings(o, skip, p = "") {
   if (typeof o === "string") yield [p, o];
@@ -52,7 +52,7 @@ function sources() {
   const closed = new Set(["Admin", "Analytics", "Profile", "Auth", "Upload", "Account", "Comments"]);
   for (const l of LOCALES) for (const [p, s] of strings(json(`messages/${l}.json`), closed)) text(`messages/${l}${p}`, s);
 
-  for (const l of LOCALES) for (const [p, s] of strings(json(`messages/${l}.json`), closed)) if (/(title|description)$/i.test(p)) { const m = COUNT.exec(s); if (m) bad.push(`messages/${l}${p}: inventory "${m[0]}" in a title or share text`); }
+  for (const l of LOCALES) for (const [p, s] of strings(json(`messages/${l}.json`), closed)) if (/(title|description|intro)$/i.test(p)) { const m = COUNT.exec(s); if (m) bad.push(`messages/${l}${p}: inventory "${m[0]}" in a title or share text`); }
 
   // Art deco pages: everything but the source and credit lists.
   const dir = "content/art-deco";
@@ -105,7 +105,7 @@ function pages(out) {
       const title = decode((html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? "");
       const og = { title: tag("og:title"), description: tag("og:description"), image: tag("og:image"), locale: tag("og:url") };
       for (const [k, v] of [["title", title], ["og:title", og.title], ["og:description", og.description], ["og:image", og.image]])
-        if (!v) (archive && k === "og:description" ? warn : bad).push(`${rel}: ${k} is empty`);
+        if (!v) (archive ? warn : bad).push(`${rel}: ${k} is empty`);
       for (const [k, v] of [["title", title], ["og:title", og.title], ["og:description", og.description]]) {
         text(`${rel} ${k}`, v, archive ? warn : bad);
         const m = archive ? null : COUNT.exec(v);
@@ -131,6 +131,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   else sources();
   for (const w of warn.slice(0, 40)) console.log(`WARN ${w}`);
   for (const b of bad) console.error(`STOP ${b}`);
+  // On GitHub the reasons also go to the run page, readable without the log.
+  if (process.env.GITHUB_ACTIONS && bad.length) console.log(`::error title=Public text check::${bad.length} to fix%0A${bad.slice(0, 25).join("%0A")}`);
   console.log(`public text check: ${n}${bad.length} to fix, ${warn.length} warnings`);
   process.exit(bad.length ? 1 : 0);
 }

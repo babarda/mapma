@@ -936,7 +936,10 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
         moving = true;
         return v + (to - v) * Math.min(1, dt * s);
       };
-      l.u.uHi.value = step(l.u.uHi.value, night ? hi * 1.6 : hi * 0.5, 9);
+      // by day, once the camera has landed close to the picked building, it takes back its own colours
+      const landed = !night && k === selected && !fly && camera.position.distanceTo(tmp.set(l.it.c[0], l.it.c[1], l.it.top / 2)) < 900 + l.it.top;
+      l.u.uHi.value = step(l.u.uHi.value, night ? hi * 1.6 : landed ? 0 : hi * 0.5, 9);
+      l.u.uMark.value = step(l.u.uMark.value, night || landed ? 0 : 0.92, 4);
       l.u.uFade.value = step(l.u.uFade.value, l.fade, 6);
       l.u.uLit.value = step(l.u.uLit.value, l.stage.lit, 5);
       const b = l.stage.built;

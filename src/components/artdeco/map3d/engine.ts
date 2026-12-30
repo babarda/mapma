@@ -127,7 +127,7 @@ void main(){vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vN=normalize(mat3(mode
 const LM_FRAG = /* glsl */ `
 ${COMMON}
 varying float vAo;flat varying int vMat;flat varying float vSeed;flat varying vec3 vCol;
-uniform float uClip,uLit,uHi,uFade,uTop;uniform vec3 uGold,uCity;
+uniform float uClip,uLit,uHi,uFade,uTop,uMark;uniform vec3 uGold,uCity,uMarkC;
 void main(){
   if(vW.z>uClip)discard;
   vec3 n=normalize(vN),v=normalize(uCam-vW);if(!gl_FrontFacing)n=-n;
@@ -149,6 +149,7 @@ void main(){
     o+=uLit*c*vec3(1.5,.88,.38)*(n.z>.6?.2:.24+.9*up)*(.3+.7*vAo);
     if(vMat==11)o+=uLit*vec3(1.5,.86,.32)*.55*step(.35,hash(vSeed+2.));
   }
+  o=mix(o,light(uMarkC,n,vAo,sh),uMark*(1.-uFade));
   o*=1.+uHi*.22;
   float e=smoothstep(uClip-.9,uClip,vW.z)*step(uClip,uTop-.05);o+=uGold*e*1.6;
   gl_FragColor=done(o);}`;
@@ -742,6 +743,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
   };
   const city = { value: lin(night ? "a59b89" : "c3c4bb") };
   const roof = { value: lin(night ? "ada38f" : "b9b8ae") };
+  const brick = { value: lin("c01f2e") };
   const pal = (k: string) => {
     const p = PALETTE.map(lin);
     TONES[k]?.split(" ").forEach((t) => {
@@ -761,7 +763,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
 
   interface Lm {
     it: EngineItem;
-    u: Record<"uClip" | "uLit" | "uHi" | "uFade" | "uTop", { value: number }>;
+    u: Record<"uClip" | "uLit" | "uHi" | "uFade" | "uTop" | "uMark", { value: number }>;
     coarse?: THREE.Mesh;
     fine?: THREE.Mesh;
     ring: THREE.Mesh;
@@ -780,7 +782,8 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
 
   const rings = (it: EngineItem) => it.foot.map((f) => Array.from({ length: f.length / 2 }, (_, i) => [f[2 * i] / 10, f[2 * i + 1] / 10]));
   for (const it of o.items) {
-    const u = { uClip: { value: 999 }, uLit: { value: 0 }, uHi: { value: 0 }, uFade: { value: 0 }, uTop: { value: it.top } };
+    // by day the 40 buildings are painted brick red, so they stand out from the city and can be clicked from afar
+    const u = { uClip: { value: 999 }, uLit: { value: 0 }, uHi: { value: 0 }, uFade: { value: 0 }, uTop: { value: it.top }, uMark: { value: night ? 0 : 0.92 } };
     const P: number[] = [];
     const E: number[] = [];
     const I: number[] = [];
@@ -829,7 +832,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     ring.renderOrder = 2;
     owned.push(g, ringMat);
     scene.add(ring);
-    const l: Lm = { it, u, ring, ringMat, stage: { built: 1, lit: night ? 1 : 0 }, fade: 0, m: mat(LM_VERT, LM_FRAG, { ...u, uPal: pal(it.k), uGold: gold, uCity: city }, { side: THREE.DoubleSide }) };
+    const l: Lm = { it, u, ring, ringMat, stage: { built: 1, lit: night ? 1 : 0 }, fade: 0, m: mat(LM_VERT, LM_FRAG, { ...u, uPal: pal(it.k), uGold: gold, uCity: city, uMarkC: brick }, { side: THREE.DoubleSide }) };
     if (night) {
       const lg = new THREE.BufferGeometry();
       lg.setAttribute("position", new THREE.BufferAttribute(new Float32Array(lines), 3));
@@ -948,7 +951,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
         (l.glow.material as THREE.ShaderMaterial).uniforms.uA.value = l.u.uLit.value * 0.5 + (work ? 0.16 : 0);
         l.glow.visible = shown;
       }
-      const a = night ? (k === selected ? 1 : b >= 1 ? 0 : work ? 0.9 : 0.42) : k === selected ? 1 : l.it.page && l.fade < 0.5 ? 0.85 : hi * 0.7;
+      const a = night ? (k === selected ? 1 : b >= 1 ? 0 : work ? 0.9 : 0.42) : k === selected ? 1 : l.fade < 0.5 ? 0.85 : hi * 0.7;
       l.ringMat.uniforms.uA.value = step(l.ringMat.uniforms.uA.value, a, 9);
       l.ring.visible = l.ringMat.uniforms.uA.value > 0.01;
     });
@@ -1162,7 +1165,7 @@ gl_Position=projectionMatrix*modelViewMatrix*p;}`,
     if (outline) outline.visible = lineA.value > 0.01;
     // from high up the view turns towards a plan
     controls.maxPolarAngle = (80 - 36 * up(2200, 8000)) * DEG;
-    ringW.value = Math.max(1.6, Math.min(6, v.dist / 210));
+    ringW.value = Math.max(1.6, Math.min(night ? 6 : 10, v.dist / 210));
     camera.near = Math.max(2, v.dist * 0.12);
     camera.far = v.dist * 2.2 + (farGround ? 14000 : 2600);
     camera.updateProjectionMatrix();

@@ -11,7 +11,7 @@ type Props = { params: { locale: string } };
 
 const TX: Record<string, { title: string; intro: string; map: string; photos: (n: number) => string }> = {
   fr: {
-    title: "Lieu à préciser",
+    title: "Lieux à retrouver",
     intro:
       "Ces photographies et cartes postales sont datées et rattachées à leur ville, mais leur emplacement exact reste inconnu. Elles n'apparaissent pas encore sur la carte. Si vous reconnaissez une rue, un bâtiment ou un point de vue, dites-le dans les commentaires de la photo.",
     map: "Carte",

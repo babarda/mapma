@@ -62,12 +62,54 @@ async function pool(items, n, fn) {
   await Promise.all(workers);
 }
 
+// Only the archive's own image hosts are fetched: a row cannot send this job elsewhere.
+const IMAGE_HOSTS = new Set(["img.mapma.org", "pub-7f195e701c984df1887ef33cdd66bf71.r2.dev"]);
+try {
+  if (process.env.R2_PUBLIC_URL) IMAGE_HOSTS.add(new URL(process.env.R2_PUBLIC_URL).host);
+} catch {
+  /* no extra host */
+}
+const MAX_BYTES = 25 * 1024 * 1024;
+
+function allowed(url) {
+  try {
+    const u = new URL(url);
+    return u.protocol === "https:" && IMAGE_HOSTS.has(u.host);
+  } catch {
+    return false;
+  }
+}
+
+async function readCapped(res, cap) {
+  const len = Number(res.headers.get("content-length") || 0);
+  if (len > cap) throw new Error("too big");
+  const reader = res.body.getReader();
+  const parts = [];
+  let total = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    total += value.length;
+    if (total > cap) {
+      await reader.cancel();
+      throw new Error("too big");
+    }
+    parts.push(value);
+  }
+  return Buffer.concat(parts);
+}
+
 async function measure(url) {
+  if (!allowed(url)) return null;
   for (const range of ["bytes=0-131071", null]) {
     try {
-      const res = await fetch(url, { headers: range ? { Range: range } : {}, signal: AbortSignal.timeout(30000) });
+      const res = await fetch(url, {
+        headers: range ? { Range: range } : {},
+        redirect: "error",
+        signal: AbortSignal.timeout(30000),
+      });
       if (!res.ok && res.status !== 206) continue;
-      const m = await sharp(Buffer.from(await res.arrayBuffer())).metadata();
+      const m = await sharp(await readCapped(res, range ? 256 * 1024 : MAX_BYTES)).metadata();
       if (!m.width || !m.height) continue;
       const swap = m.orientation && m.orientation >= 5;
       return swap ? [m.height, m.width] : [m.width, m.height];
@@ -94,7 +136,7 @@ const unlisted = unlistedCreditCounts(rows);
 // orientation: measured once per image URL
 const toMeasure = NO_MEASURE ? [] : rows.filter(
   (r) => r.image_url && (r.facet_basis?.orientation_of !== r.image_url || !r.orientation) &&
-    !(r.facet_basis?.manual ?? []).includes("orientation"),
+    !(Array.isArray(r.facet_basis?.manual) && r.facet_basis.manual.includes("orientation")),
 );
 const measured = new Map();
 let measureFail = 0;

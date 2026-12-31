@@ -1,0 +1,39 @@
+{
+ "slug": "caid-lahcen",
+ "name": "Caïd Lahcen",
+ "nameAr": "القائد لحسن",
+ "category": "caid",
+ "role": "chef de la mehalla pendant la campagne du Rif",
+ "born": null,
+ "died": null,
+ "span": "campagne du Rif",
+ "era": 1921,
+ "summary": "Chef de la mehalla, l'armée du sultan, pendant la campagne du Rif. Une carte Photo Flandrin montre son campement.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "caid-lahcen-f01",
+   "w": 1200,
+   "h": 764,
+   "cap": "Campagne du Rif : le caïd Lahcen, chef de la mehalla, au campement. Photo Flandrin.",
+   "kind": "postcard",
+   "credit": {
+    "who": "Samir Amsaih",
+    "url": "https://www.facebook.com/amsaih.samir",
+    "licence": "Carte postale ancienne"
+   },
+   "basis": {
+    "facebook": "https://www.facebook.com/photo.php?fbid=1527977702772351",
+    "printed_caption": "Campagne du RIFF - Le Caïd Lahcen Chef de la Mehalla, Photo Flandrin; second edition fbid 1527975512772570",
+    "checked": "eye review 2026-12-31, Badr OK 2026-12-31"
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "source": "facebook",
+  "owner": "Samir Amsaih",
+  "era": "'Campagne du Riff' on the printed caption (Rif war 1921-1926)"
+ }
+}

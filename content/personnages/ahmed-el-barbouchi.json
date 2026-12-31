@@ -1,0 +1,55 @@
+{
+ "slug": "ahmed-el-barbouchi",
+ "name": "Ahmed ben el Bachir el Rehmani el Barbouchi",
+ "category": "caid",
+ "role": "pacha de Tiznit",
+ "born": "1873",
+ "died": "1934",
+ "span": "1873 à 1934",
+ "era": 1921,
+ "summary": "Pacha de Tiznit, né en 1873 dans la tribu des Rhamna. Il commande les troupes chérifiennes du Souss de 1921 à 1934 et meurt en 1934.",
+ "facts": [
+  [
+   "Naissance",
+   "1873, à Danard Mâamsa (tribu des Rhamna)"
+  ],
+  [
+   "Mort",
+   "1934"
+  ],
+  [
+   "Commandement",
+   "troupes chérifiennes du Souss, de 1921 à 1934"
+  ],
+  [
+   "Distinctions",
+   "officier de la Légion d'honneur, officier du Ouissam alaouite, croix de guerre avec palmes, médailles du Maroc, du Sahara et coloniale"
+  ]
+ ],
+ "sources": [],
+ "photos": [
+  {
+   "img": "ahmed-el-barbouchi-f01",
+   "w": 416,
+   "h": 671,
+   "cap": "Portrait d'Ahmed ben el Bachir el Rehmani el Barbouchi, pacha de Tiznit, avec sa notice imprimée.",
+   "kind": "postcard",
+   "credit": {
+    "who": "Samir Amsaih",
+    "url": "https://www.facebook.com/amsaih.samir",
+    "licence": "Notice imprimée ancienne"
+   },
+   "basis": {
+    "facebook": "https://www.facebook.com/photo.php?fbid=1497427939160661",
+    "printed_caption": "printed notice under the portrait; book title TBC",
+    "checked": "eye review 2026-12-31, Badr OK 2026-12-31"
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "source": "facebook",
+  "owner": "Samir Amsaih",
+  "era": "printed notice: chef des troupes chérifiennes du Souss 1921-1934"
+ }
+}

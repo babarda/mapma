@@ -1,0 +1,53 @@
+{
+ "slug": "bou-baker",
+ "name": "Bou Baker",
+ "nameAr": "بوبكر",
+ "category": "caid",
+ "role": "pacha de Casablanca",
+ "born": null,
+ "died": null,
+ "span": "pacha en 1907",
+ "era": 1907,
+ "summary": "Pacha de Casablanca lors du bombardement de la ville par la flotte française, en août 1907. Une carte postale de l'époque le montre prisonnier à bord d'un navire de guerre français.",
+ "facts": [
+  [
+   "Nom complet",
+   "Abu Bakr ibn Abi Zaid es-Slaoui"
+  ],
+  [
+   "Fonction",
+   "pacha de Casablanca en 1907"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia, bombardement de Casablanca (1907)",
+   "url": "https://en.wikipedia.org/wiki/Bombardment_of_Casablanca"
+  }
+ ],
+ "photos": [
+  {
+   "img": "bou-baker-f01",
+   "w": 959,
+   "h": 647,
+   "cap": "Carte postale « L'ex-pacha Bou Baker, prisonnier de guerre sur le Desaix », Casablanca, éditeur Jh. Boussuge. Son portrait en médaillon en haut à droite.",
+   "kind": "postcard",
+   "credit": {
+    "who": "Samir Amsaih",
+    "url": "https://www.facebook.com/amsaih.samir",
+    "licence": "Carte postale ancienne"
+   },
+   "basis": {
+    "facebook": "https://www.facebook.com/photo.php?fbid=1524056773164444",
+    "printed_caption": "3 - Casablanca - L'Ex-Pacha Bou Baker, prisonnier de guerre sur le Desaix (Jh. Boussuge); second edition fbid 1524050513165070",
+    "checked": "eye review 2026-12-31, Badr OK 2026-12-31"
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "source": "facebook",
+  "owner": "Samir Amsaih",
+  "era": "Wikipedia: pacha of Casablanca during the bombardment of 5-7 August 1907"
+ }
+}

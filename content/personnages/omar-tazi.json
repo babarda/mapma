@@ -1,0 +1,39 @@
+{
+ "slug": "omar-tazi",
+ "name": "Omar Tazi",
+ "nameAr": "عمر التازي",
+ "category": "caid",
+ "role": "pacha, chef de la justice indigène à Casablanca",
+ "born": null,
+ "died": null,
+ "span": "",
+ "era": 1912,
+ "summary": "Pacha cité en tête des « grands chefs de la justice indigène à Casablanca » sur une carte postale ancienne, aux côtés du khalifa Moulay Ahmed et du khalifa Si Abdelkrim ben M'Sik.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "omar-tazi-f01",
+   "w": 960,
+   "h": 624,
+   "cap": "Les grands chefs de la justice indigène à Casablanca : 1. le pacha Si Omar Tazi, 2. le khalifa Moulay Ahmed, 3. le khalifa Si Abdelkrim ben M'Sik, mort avant l'édition de la carte.",
+   "kind": "postcard",
+   "credit": {
+    "who": "Samir Amsaih",
+    "url": "https://www.facebook.com/amsaih.samir",
+    "licence": "Carte postale ancienne"
+   },
+   "basis": {
+    "facebook": "https://www.facebook.com/photo.php?fbid=1519732310263557",
+    "printed_caption": "Les Grands Chefs de la Justice Indigène à Casablanca, 1. Le Pacha Si Omar Tazi, 2. Le Kalifa Moulay Ahmed, 3. Le regretté Kalifa Si Abdel Krim ben M'Sik; numbers on the people",
+    "checked": "eye review 2026-12-31, Badr OK 2026-12-31"
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "source": "facebook",
+  "owner": "Samir Amsaih",
+  "era": "'justice indigène' of Casablanca on the printed caption; undated card, bucket protectorat, TBC"
+ }
+}

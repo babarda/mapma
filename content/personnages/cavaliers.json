@@ -1,0 +1,39 @@
+{
+ "slug": "cavaliers",
+ "name": "Cavaliers",
+ "nameAr": "فرسان",
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "",
+ "era": 1912,
+ "summary": "Cavaliers marocains en burnous et turban, sur des cartes postales anciennes.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "cavaliers-f01",
+   "w": 700,
+   "h": 441,
+   "cap": "Cavaliers marocains à Marrakech. Carte postale d'un photo-éditeur de Marrakech.",
+   "kind": "postcard",
+   "credit": {
+    "who": "Samir Amsaih",
+    "url": "https://www.facebook.com/amsaih.samir",
+    "licence": "Carte postale ancienne"
+   },
+   "basis": {
+    "facebook": "https://www.facebook.com/photo.php?fbid=1526553126248142",
+    "printed_caption": "161. MARRAKECH - Cavaliers Marocains; publisher line partly unreadable",
+    "checked": "eye review 2026-12-31, Badr OK 2026-12-31"
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "source": "facebook",
+  "owner": "Samir Amsaih",
+  "era": "undated card, bucket protectorat, TBC"
+ }
+}

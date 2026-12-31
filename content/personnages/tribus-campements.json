@@ -1,0 +1,39 @@
+{
+ "slug": "tribus-campements",
+ "name": "Tribus et campements",
+ "nameAr": "قبائل ومخيمات",
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "",
+ "era": 1912,
+ "summary": "Campements et rassemblements de tribus, sur des cartes postales anciennes.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "tribus-campements-f01",
+   "w": 960,
+   "h": 614,
+   "cap": "Campement des M'dakra près de Casablanca : hommes en burnous, certains armés de fusils.",
+   "kind": "postcard",
+   "credit": {
+    "who": "Samir Amsaih",
+    "url": "https://www.facebook.com/amsaih.samir",
+    "licence": "Carte postale ancienne"
+   },
+   "basis": {
+    "facebook": "https://www.facebook.com/photo.php?fbid=1511771971059591",
+    "printed_caption": "CASABLANCA - Un campement de M'dakra; 7 other copies on the page not used",
+    "checked": "eye review 2026-12-31, Badr OK 2026-12-31"
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "source": "facebook",
+  "owner": "Samir Amsaih",
+  "era": "undated card, bucket protectorat, TBC"
+ }
+}

@@ -165,6 +165,26 @@
     },
     "face_ref": false
    }
+  },
+  {
+   "img": "moulay-abdallah-m01",
+   "w": 823,
+   "h": 1400,
+   "cap": "Gravure titrée « Muley Abd-Allah, Emperor of Morocco (1745) », frontispice de l'édition de 1890 du récit de Thomas Pellow, captif au Maroc.",
+   "date": "1890",
+   "year": 1890,
+   "kind": "engraving",
+   "credit": {
+    "who": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mouley_Abdallah.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mouley_Abdallah.png",
+    "printed_caption": "MULEY ABD-ALLAH, EMPEROR OF MOROCCO (1745).",
+    "checked": "eye review 2026-12-31, printed caption names the person"
+   }
   }
  ],
  "updated": "2026-12-31",
@@ -172,5 +192,7 @@
   "wikidata": "Q2746037",
   "frwiki_summary": "Moulay Abdallah ben Ismaïl, né le 14 juin 1694 à Meknès et mort le 10 novembre 1757 à Fès, est un sultan du Maroc de la dynastie alaouite de mars 1729 jusqu'en septembre 1734, puis du 12 mai 1736 à août 1736, de février 1740 à juin 1741, de novembre 1741 à février 1742, de mai 1743 à juillet 1747 et d'octobre 1748 à 1757.",
   "commons_cats": null
- }
+ },
+ "cover": "moulay-abdallah-m01",
+ "coverPos": "50% 25%"
 }

@@ -14,8 +14,8 @@
  "photos": [
   {
    "img": "garde-noir-c01",
-   "w": 1086,
-   "h": 1400,
+   "w": 880,
+   "h": 1190,
    "cap": "Gravure représentant l'habit d'un des gardes du roi du Maroc en 1695.",
    "date": "1757",
    "year": 1757,
@@ -37,7 +37,8 @@
      "face_clear": false,
      "reason": "18th-c. hand-coloured costume engraving of a royal guard, face small"
     },
-    "face_ref": false
+    "face_ref": false,
+    "crop": "scan binding and colour strip cut 2026-12-31"
    }
   },
   {
@@ -721,5 +722,6 @@
    "Category:Moroccan Black Guard",
    "Category:Le Sultan du Maroc by Eugène Delacroix"
   ]
- }
+ },
+ "cover": "garde-noir-c01"
 }

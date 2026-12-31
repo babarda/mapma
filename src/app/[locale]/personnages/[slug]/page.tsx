@@ -5,7 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import "@/components/personnages/personnages.css";
 import { Breadcrumbs, JsonLd, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { Link } from "@/i18n/navigation";
-import { getPersonnage, getPersonnages, personnageImg } from "@/lib/personnages";
+import { getPersonnage, getPersonnages, personnageImg, coverOf } from "@/lib/personnages";
 import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
 
 // Personnages: one page per person, every picture oldest first. Author: Badr Abardazzou, 2026-12-30.
@@ -26,7 +26,7 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
   const name = locale === "ar" && p.nameAr ? p.nameAr : p.name;
   const title = t("personTitle", { name });
   const description = locale === "fr" ? p.summary : t("personDescription", { name }); // the life text is French, the share text speaks the page language
-  const images = [`${SITE_URL}${personnageImg(p.photos[0].img)}`];
+  const images = [`${SITE_URL}${personnageImg((coverOf(p) ?? p.photos[0]).img)}`];
   return {
     title: { absolute: title },
     description,

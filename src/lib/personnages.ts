@@ -27,6 +27,8 @@ export interface Portrait {
   year?: number;
   kind: "photo" | "painting" | "engraving" | "postcard";
   credit: Credit;
+  /** Reading of the picture (GLM, then eye): who it shows and whether the face can be seen. */
+  basis?: { glm?: { shows?: string; face_clear?: boolean } };
 }
 export interface Personnage {
   slug: string;
@@ -45,6 +47,10 @@ export interface Personnage {
   sources: { label: string; url: string }[];
   photos: Portrait[];
   updated: string;
+  /** Wall cover: img of a picture that shows the person alone, null when none is known (name tile). */
+  cover?: string | null;
+  /** CSS object-position of the cover in the 4:5 wall frame, default "50% 20%". */
+  coverPos?: string;
 }
 
 const DIR = path.join(process.cwd(), "content", "personnages");
@@ -60,6 +66,25 @@ export const getPersonnages = cache((): Personnage[] => {
 });
 
 export const getPersonnage = (slug: string) => getPersonnages().find((p) => p.slug === slug);
+
+/**
+ * The picture shown on the wall. A cover is a portrait: the person alone, face visible.
+ * A scene, a crowd or a tent never stands for a person (Badr, 31 Dec: "is this a portrait?").
+ * Order: explicit cover, then person alone with a clear face, then person alone; trade and type
+ * records may also take a group with clear faces. No portrait: null, the wall shows a name tile.
+ */
+export function coverOf(p: Personnage): Portrait | null {
+  if (p.cover === null) return null;
+  if (p.cover) return p.photos.find((x) => x.img === p.cover) ?? null;
+  const g = (x: Portrait) => x.basis?.glm;
+  const alone = (x: Portrait) => g(x)?.shows === "person_alone";
+  return (
+    p.photos.find((x) => alone(x) && g(x)?.face_clear) ??
+    p.photos.find(alone) ??
+    (p.category === "types" ? p.photos.find((x) => g(x)?.face_clear) : undefined) ??
+    null
+  );
+}
 
 export const personnageImg = (img: string) => `/personnages/${img}.webp`;
 

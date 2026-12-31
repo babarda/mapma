@@ -4,7 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import Wall, { type WallCard } from "@/components/personnages/Wall";
 import "@/components/personnages/personnages.css";
 import { Breadcrumbs, SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
-import { CATEGORIES, ERAS, getPersonnages, personnageImg } from "@/lib/personnages";
+import { CATEGORIES, ERAS, coverOf, getPersonnages, personnageImg } from "@/lib/personnages";
 import { SITE_URL, absoluteUrl, alternatesFor } from "@/lib/seo";
 
 // Personnages: the portrait wall. Author: Badr Abardazzou, 2026-12-30.
@@ -13,8 +13,8 @@ type Props = { params: { locale: string } };
 
 export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "Personnages" });
-  const first = getPersonnages()[0];
-  const images = first ? [`${SITE_URL}${personnageImg(first.photos[0].img)}`] : [];
+  const firstCover = getPersonnages().map(coverOf).find(Boolean);
+  const images = firstCover ? [`${SITE_URL}${personnageImg(firstCover.img)}`] : [];
   return {
     title: { absolute: t("metaTitle") },
     description: t("metaDescription"),
@@ -29,19 +29,23 @@ export default async function PersonnagesPage({ params: { locale } }: Props) {
   const t = await getTranslations({ locale, namespace: "Personnages" });
   const tn = await getTranslations({ locale, namespace: "Nav" });
   const people = getPersonnages();
-  const cards: WallCard[] = people.map((p) => ({
+  const cards: WallCard[] = people.map((p) => {
+    const c = coverOf(p);
+    return {
     slug: p.slug,
     name: p.name,
     nameAr: p.nameAr,
     category: p.category,
     span: p.span,
     era: p.era,
-    img: personnageImg(p.photos[0].img),
-    w: p.photos[0].w,
-    h: p.photos[0].h,
+    img: c ? personnageImg(c.img) : undefined,
+    w: c?.w,
+    h: c?.h,
+    pos: p.coverPos,
     kinds: Array.from(new Set(p.photos.map((x) => (x.kind === "engraving" ? "painting" : x.kind)))),
     n: p.photos.length,
-  }));
+    };
+  });
   const labels = {
     all: t("all"),
     category: t("category"),

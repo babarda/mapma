@@ -14,9 +14,11 @@ export interface WallCard {
   category: string;
   span: string;
   era: number;
-  img: string;
-  w: number;
-  h: number;
+  /** Cover portrait; absent when no portrait of the person is known (name tile). */
+  img?: string;
+  w?: number;
+  h?: number;
+  pos?: string;
   kinds: string[];
   n: number;
 }
@@ -96,10 +98,16 @@ export default function Wall({ cards, labels }: { cards: WallCard[]; labels: Wal
               {g.items.map((c) => (
                 <li key={c.slug}>
                   <Link href={`/personnages/${c.slug}`} className="pw-card">
-                    <span className="pw-pt">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={c.img} alt={c.name} width={c.w} height={c.h} loading="lazy" />
-                    </span>
+                    {c.img ? (
+                      <span className="pw-pt">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={c.img} alt={c.name} width={c.w} height={c.h} loading="lazy" style={c.pos ? { objectPosition: c.pos } : undefined} />
+                      </span>
+                    ) : (
+                      <span className="pw-pt pw-blank" aria-hidden="true">
+                        {c.nameAr ? <span lang="ar" dir="rtl">{c.nameAr}</span> : <span>{c.name}</span>}
+                      </span>
+                    )}
                     <b>{c.name}</b>
                     {c.nameAr && <span className="pw-ar" lang="ar" dir="rtl">{c.nameAr}</span>}
                     <span className="pw-span">{c.span}</span>

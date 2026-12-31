@@ -1,0 +1,112 @@
+{
+ "slug": "lalla-fatima-zohra",
+ "name": "Lalla Fatima Zohra",
+ "nameAr": "للا فاطمة الزهراء",
+ "category": "prince",
+ "role": "Princesse marocaine",
+ "born": "1929-06-29",
+ "died": "2014-08-10",
+ "span": "1929 à 2014",
+ "era": 1949,
+ "summary": "La princesse Lalla Fatima Zohra est l'enfant aînée de Mohammed V, roi du Maroc, et de sa première épouse, Lalla Hanila bint Mamoun.",
+ "facts": [
+  [
+   "Naissance",
+   "29 juin 1929"
+  ],
+  [
+   "Mort",
+   "10 août 2014"
+  ],
+  [
+   "Fonction",
+   "Princesse du Maroc"
+  ],
+  [
+   "Famille",
+   "Fille aînée de Mohammed V"
+  ],
+  [
+   "Famille",
+   "Fille de Lalla Hanila bint Mamoun, première épouse de Mohammed V"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Lalla_Fatima_Zohra"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q6480459"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Princess_Lalla_Fatima-Zohra"
+  }
+ ],
+ "photos": [
+  {
+   "img": "lalla-fatima-zohra-c02",
+   "w": 451,
+   "h": 600,
+   "cap": "La princesse Lalla Fatima-Zohra du Maroc en caftan marocain le jour de son mariage, en juin 1949.",
+   "date": "juin 1949",
+   "year": 1949,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown (photographer), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Princesse_Lalla_Fatima-Zohra,_1949.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Princesse_Lalla_Fatima-Zohra,_1949.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1949 black-and-white full-length photo in caftan in a doorway; face small at this scale."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "lalla-fatima-zohra-c01",
+   "w": 500,
+   "h": 380,
+   "cap": "La princesse Lalla Fatima-Zohra du Maroc, à Tanger, en caftan marocain traditionnel le jour de son mariage en juin 1949.",
+   "date": "juin 1949",
+   "year": 1949,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Princess_Lalla_Fatima-Zohra_of_Morocco.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Princess_Lalla_Fatima-Zohra_of_Morocco.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1949 black-and-white wedding photo; seated with two attendants, faces too small for reliable comparison."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q6480459",
+  "frwiki_summary": "La princesse Lalla Fatima Zohra est l'enfant aînée de Mohammed V du Maroc, et de sa première épouse, Lalla Hanila bint Mamoun.",
+  "commons_cats": null
+ }
+}

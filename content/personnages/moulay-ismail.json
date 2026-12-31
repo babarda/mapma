@@ -1,0 +1,372 @@
+{
+ "slug": "moulay-ismail",
+ "name": "Moulay Ismaïl",
+ "nameAr": "إسماعيل بن الشريف",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1645-00-00",
+ "died": "1727-03-22",
+ "span": "règne de 1672 à 1727",
+ "era": 1672,
+ "summary": "Moulay Ismaïl est un sultan du Maroc, deuxième souverain de la dynastie alaouite. Septième fils de Moulay Chérif, il fut gouverneur du Nord du Maroc avant de se proclamer sultan à Fès. Son règne de cinquante-cinq ans est le plus long de tous les sultans du Maroc.",
+ "facts": [
+  [
+   "Naissance",
+   "0 décembre 1645"
+  ],
+  [
+   "Mort",
+   "22 mars 1727"
+  ],
+  [
+   "Règne",
+   "De 1672 à 1727, soit le plus long règne d'un sultan du Maroc"
+  ],
+  [
+   "Fonction",
+   "Gouverneur du Nord du Maroc à partir de 1667, jusqu'à la mort de son demi-frère Moulay Rachid"
+  ],
+  [
+   "Dynastie",
+   "Deuxième souverain de la dynastie alaouite"
+  ],
+  [
+   "Famille",
+   "Septième fils de Moulay Chérif"
+  ],
+  [
+   "Rivalité",
+   "Conflit avec son neveu Moulay Ahmed ben Mehrez, prétendant au trône, jusqu'à la mort de ce dernier en 1687"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Isma%C3%AFl_ben_Ch%C3%A9rif"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q276938"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Moulay_Ismail"
+  }
+ ],
+ "photos": [
+  {
+   "img": "moulay-ismail-c04",
+   "w": 870,
+   "h": 1400,
+   "cap": "Portrait gravé de Moulay Ismaïl daté de 1683.",
+   "date": "1683",
+   "year": 1683,
+   "kind": "engraving",
+   "credit": {
+    "who": "Germain Moüette, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ismail_Ibn_Sharif.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Ismail_Ibn_Sharif.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Large bust engraving with clearly visible face."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-ismail-c08",
+   "w": 404,
+   "h": 495,
+   "cap": "Portrait gravé de Moulay Ismaïl daté de 1719.",
+   "date": "1719",
+   "year": 1719,
+   "kind": "engraving",
+   "credit": {
+    "who": "18th century engraver, anonymous, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mulay_Ismail.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mulay_Ismail.jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Large bust engraving, face clear enough to compare."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-ismail-c09",
+   "w": 500,
+   "h": 697,
+   "cap": "Portrait gravé de Moulay Ismaïl daté de 1726.",
+   "date": "1726",
+   "year": 1726,
+   "kind": "engraving",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Moulay_Ismail.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Moulay_Ismail.jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Engraved portrait with caption, face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-ismail-c10",
+   "w": 568,
+   "h": 900,
+   "cap": "Portrait gravé de Moulay Ismaïl, sans date.",
+   "date": "",
+   "year": null,
+   "kind": "engraving",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mulai_Ismail_(Tripota).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mulai_Ismail_(Tripota).jpg",
+    "glm": {
+     "n": 16,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Black-and-white bust engraving with clear face."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-ismail-c01",
+   "w": 445,
+   "h": 600,
+   "cap": "Portrait gravé du XVIIe siècle représentant le chérif Moulay Ismaïl.",
+   "date": "1650",
+   "year": 1650,
+   "kind": "engraving",
+   "credit": {
+    "who": "Nicolas de Larmessin I, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A9rif_Moulay_Isma%C3%AFl.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Ch%C3%A9rif_Moulay_Isma%C3%AFl.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Engraved oval portrait in cartouche with caption text, face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-ismail-c02",
+   "w": 372,
+   "h": 582,
+   "cap": "Portrait gravé du XVIIe siècle représentant Moulay Ismaïl, sultan du Maroc.",
+   "date": "1650",
+   "year": 1650,
+   "kind": "engraving",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mouley_Isma%C3%AFl.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mouley_Isma%C3%AFl.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length engraving of standing sultan, face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-ismail-c05",
+   "w": 1003,
+   "h": 1400,
+   "cap": "Estampe de Nicolas de Larmessin datée de 1690 figurant le grand chérif Moulay Ismaïl, roi du Maroc.",
+   "date": "1690",
+   "year": 1690,
+   "kind": "engraving",
+   "credit": {
+    "who": "Nicolas de Larmessin, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Estampes_par_Nicolas_de_Larmessin.f149.Le_grand_cherif_Mouley-Isma%C3%ABl,_roi_du_Maroc.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Estampes_par_Nicolas_de_Larmessin.f149.Le_grand_cherif_Mouley-Isma%C3%ABl,_roi_du_Maroc.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Larmessin engraved print with oval portrait, face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-ismail-c06",
+   "w": 997,
+   "h": 1400,
+   "cap": "Portrait gravé de Moulay Ismaïl, roi du Maroc, extrait d'un recueil de 1690.",
+   "date": "1690",
+   "year": 1690,
+   "kind": "engraving",
+   "credit": {
+    "who": "Nicolas de Larmessin, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mouley-Isma%C3%ABl,_roi_du_Maroc_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mouley-Isma%C3%ABl,_roi_du_Maroc_(cropped).jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Cropped engraved print, oval portrait face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-ismail-c11",
+   "w": 1023,
+   "h": 1400,
+   "cap": "Portrait gravé de Moulay Ismaël, roi du Maroc, par le graveur Gaspar Bouttats.",
+   "date": "",
+   "year": null,
+   "kind": "engraving",
+   "credit": {
+    "who": "Bouttats, Gaspar I (Dutch engraver, ca. 1640-1695/1696) (artist) (graphic artist), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mulley_Ismael,_PA01728.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mulley_Ismael,_PA01728.jpg",
+    "glm": {
+     "n": 17,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Bouttats oval engraved portrait, face small in cartouche."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-ismail-c03",
+   "w": 1101,
+   "h": 1400,
+   "cap": "Peinture du XVIIe siècle montrant Marie Anne de Bourbon refusant la demande en mariage présentée au nom de Moulay Ismaïl.",
+   "date": "1650",
+   "year": 1650,
+   "kind": "painting",
+   "credit": {
+    "who": "French School of the 17th century, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Dowager_Princess_of_Conti_(Marie_Anne_de_Bourbon)_refusing_the_marriage_proposal_on_behalf_of_Moulay_Isma%C3%AFl,_King_of_Morocco,_French_School_of_the_17th_century.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:The_Dowager_Princess_of_Conti_(Marie_Anne_de_Bourbon)_refusing_the_marriage_proposal_on_behalf_of_Moulay_Isma%C3%AFl,_King_of_Morocco,_French_School_of_the_17th_century.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Painting of Marie Anne de Bourbon scene; sultan not the clear subject."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-ismail-c07",
+   "w": 700,
+   "h": 543,
+   "cap": "Peinture de 1693 montrant Moulay Ismaïl recevant François Pidou de Saint Olon, ambassadeur de Louis XIV.",
+   "date": "1693",
+   "year": 1693,
+   "kind": "painting",
+   "credit": {
+    "who": "Pierre-Denis Martin, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ReceptionOfLouisXIVsAmbassadorToSultan.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:ReceptionOfLouisXIVsAmbassadorToSultan.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Painting of ambassador reception scene, many small figures."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q276938",
+  "frwiki_summary": "Moulay Ismaïl, ou éventuellement Moulay Ismaïl ben Chérif, né vers 1645 à Sijilmassa et mort le 22 mars 1727 à Meknès, est le sultan du Maroc qui a régné de 1672 à 1727. Septième fils de Moulay Chérif, il exerce la fonction de gouverneur du Nord du Maroc à partir de 1667, jusqu'à la mort de son demi-frère le sultan Moulay Rachid, en 1672. Il se proclame alors sultan du Maroc à Fès, puis entretient pendant une quinzaine d'années une rivalité avec son neveu Moulay Ahmed ben Mehrez, également prétendant au trône, jusqu'à la mort de ce dernier en 1687.",
+  "commons_cats": null
+ }
+}

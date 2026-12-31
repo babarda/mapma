@@ -1,0 +1,1744 @@
+{
+ "slug": "mohammed-v",
+ "name": "Mohammed V",
+ "nameAr": "محمد الخامس بن يوسف",
+ "category": "sultan",
+ "role": "Sultan puis roi du Maroc",
+ "born": "1909-08-10",
+ "died": "1961-02-26",
+ "span": "règne de 1927 à 1961",
+ "era": 1927,
+ "summary": "Sidi Mohammed ben Youssef fut sultan du Maroc de 1927 à 1957 pendant le protectorat français, puis roi du Maroc de 1957 à 1961 sous le nom de Mohammed V. Membre de la dynastie alaouite, il joua un rôle déterminant dans le retour à l'indépendance du Maroc vis-à-vis des protectorats français et espagnol.",
+ "facts": [
+  [
+   "Naissance",
+   "10 août 1909"
+  ],
+  [
+   "Mort",
+   "26 février 1961"
+  ],
+  [
+   "Fonction",
+   "Sultan du Maroc de 1927 à 1957"
+  ],
+  [
+   "Fonction",
+   "Roi du Maroc de 1957 à 1961"
+  ],
+  [
+   "Règne",
+   "Deux années d'exil de 1953 à 1955"
+  ],
+  [
+   "Dynastie",
+   "Membre de la dynastie alaouite"
+  ],
+  [
+   "Indépendance",
+   "Indépendance du Maroc retrouvée en 1956"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mohammed_V_%28roi_du_Maroc%29"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q193874"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mohammed_V_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "mohammed-v-c03",
+   "w": 943,
+   "h": 1400,
+   "cap": "Photographie du jeune Mohammed V en 1927.",
+   "date": "1927",
+   "year": 1927,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_v_of_morocco_1927.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_v_of_morocco_1927.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Sharp B&W portrait, face large and clear"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c06",
+   "w": 1006,
+   "h": 1400,
+   "cap": "Portrait du jeune Mohammed ben Youssef, photographié par Marcelin Flandrin.",
+   "date": "1927",
+   "year": 1927,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%8A%D9%88%D8%B3%D9%81_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%8A%D9%88%D8%B3%D9%81_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A_(cropped).jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped B&W portrait; face large and clear"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c36",
+   "w": 884,
+   "h": 1400,
+   "cap": "Carte postale du sultan Mohammed V, image publiée en 1934.",
+   "date": "1934",
+   "year": 1934,
+   "kind": "postcard",
+   "credit": {
+    "who": "Flandrin France-Maroc : revue mensuelle 15 AUG 1917, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Muhammad_V.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Muhammad_V.jpg",
+    "glm": {
+     "n": 40,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Hand-tinted period portrait of young sultan, face large"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c37",
+   "w": 918,
+   "h": 1400,
+   "cap": "Le sultan Mohammed V célébrant la fête de l'Aïd al-Fitr en janvier 1934.",
+   "date": "20 janvier 1934",
+   "year": 1934,
+   "kind": "photo",
+   "credit": {
+    "who": "en:Es-Saada, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%AC%D9%84%D8%A7%D9%84%D8%A9_%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%85%D8%AD%D9%85%D8%AF_%D8%AD%D9%81%D8%B8%D9%87_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%81%D9%84_%D8%A8%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D9%81%D8%B7%D8%B1_%D8%AD%D8%B3%D8%A8_%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%AF_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D9%81%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%AC%D9%84%D8%A7%D9%84%D8%A9_%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%B3%D9%8A%D8%AF%D9%8A_%D9%85%D8%AD%D9%85%D8%AF_%D8%AD%D9%81%D8%B8%D9%87_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%81%D9%84_%D8%A8%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D9%81%D8%B7%D8%B1_%D8%AD%D8%B3%D8%A8_%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%AF_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D9%81%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9.jpg",
+    "glm": {
+     "n": 41,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1934 profile portrait of sultan, face large and sharp"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c48",
+   "w": 500,
+   "h": 667,
+   "cap": "Photographie du sultan du Maroc Mohammed V en août 1953.",
+   "date": "18 août 1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Fotograaf Onbekend / Anefo, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_(1953).jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_(1953).jpg",
+    "glm": {
+     "n": 56,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Close B&W portrait of Mohammed V."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c49",
+   "w": 351,
+   "h": 545,
+   "cap": "Portrait de Mohammed V publié dans le journal Kayhan du 17 août 1953.",
+   "date": "17 août 1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Staff of the newspaper, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_-_Kayhan13320526_(page_2_crop).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_-_Kayhan13320526_(page_2_crop).jpg",
+    "glm": {
+     "n": 57,
+     "shows": "person_alone",
+     "kind": "document",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Halftone newspaper portrait crop, face large though dotted."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c51",
+   "w": 400,
+   "h": 527,
+   "cap": "Le sultan Mohammed V en couverture du magazine TIME du 22 avril 1957.",
+   "date": "22 avril 1957",
+   "year": 1957,
+   "kind": "photo",
+   "credit": {
+    "who": "Bernard Safran for TIME Magazine, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sultan_Mohammed_V_on_TIME_Magazine,_April_22,_1957.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sultan_Mohammed_V_on_TIME_Magazine,_April_22,_1957.jpg",
+    "glm": {
+     "n": 62,
+     "shows": "person_alone",
+     "kind": "document",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "TIME magazine cover with large portrait; genuine cover colour."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c60",
+   "w": 200,
+   "h": 276,
+   "cap": "Photographie de Mohammed V ben Youssef.",
+   "date": "",
+   "year": null,
+   "kind": "photo",
+   "credit": {
+    "who": "karimroyal.canalblog.com, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D8%A8%D9%86_%D9%8A%D9%88%D8%B3%D9%81.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D8%A8%D9%86_%D9%8A%D9%88%D8%B3%D9%81.jpg",
+    "glm": {
+     "n": 78,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Period sepia-toned young portrait of Mohammed V with Arabic caption (1927); genuine monochrome tone."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-v-c04",
+   "w": 1011,
+   "h": 1400,
+   "cap": "Portrait de presse de Sidi Mohammed, sultan du Maroc, pris par Flandrin à Fès.",
+   "date": "1927",
+   "year": 1927,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sidi_Mohamed_(i.e._Mohammed),_sultan_du_Maroc_(clich%C3%A9_Flandrin)_-_btv1b53193940c.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sidi_Mohamed_(i.e._Mohammed),_sultan_du_Maroc_(clich%C3%A9_Flandrin)_-_btv1b53193940c.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length B&W portrait; face too small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c15",
+   "w": 1280,
+   "h": 924,
+   "cap": "Portrait du sultan du Maroc à l'hôtel Crillon à Paris en août 1931.",
+   "date": "5 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_-_btv1b532489079.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_-_btv1b532489079.jpg",
+    "glm": {
+     "n": 19,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan seated alone in garden; face small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c34",
+   "w": 500,
+   "h": 666,
+   "cap": "Carte postale de Mohammed V, roi du Maroc, en 1933.",
+   "date": "1933",
+   "year": 1933,
+   "kind": "postcard",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Mohammed_V_of_Morocco.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_Mohammed_V_of_Morocco.png",
+    "glm": {
+     "n": 38,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Signed oval portrait card, sultan full-length, face too small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c01",
+   "w": 1280,
+   "h": 925,
+   "cap": "Photographie de presse montrant Mohammed V aux côtés de M. Steeg, prise par Flandrin.",
+   "date": "1927",
+   "year": 1927,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:M._Steeg,_Sidi_Mohamed_(i.e._Mohammed)_(clich%C3%A9_Flandrin)_-_btv1b531939390.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:M._Steeg,_Sidi_Mohamed_(i.e._Mohammed)_(clich%C3%A9_Flandrin)_-_btv1b531939390.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Agence Rol group photo with Steeg; sultan's face small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c02",
+   "w": 1280,
+   "h": 925,
+   "cap": "Photographie de presse de Mohammed V avec M. Steeg, prise par Flandrin.",
+   "date": "1927",
+   "year": 1927,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:M._Steeg,_Sidi_Mohamed_(i.e._Mohammed)_(clich%C3%A9_Flandrin)_-_btv1b53193974d.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:M._Steeg,_Sidi_Mohamed_(i.e._Mohammed)_(clich%C3%A9_Flandrin)_-_btv1b53193974d.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group shot with Steeg at Fès; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c05",
+   "w": 1280,
+   "h": 925,
+   "cap": "Photographie de presse de Mohammed V à Fès, prise par Flandrin.",
+   "date": "1927",
+   "year": 1927,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sidi_Mohamed_(i.e._Mohammed)_(clich%C3%A9_Flandrin)_-_btv1b53193938j.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sidi_Mohamed_(i.e._Mohammed)_(clich%C3%A9_Flandrin)_-_btv1b53193938j.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan walking with another figure; face distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c07",
+   "w": 1280,
+   "h": 925,
+   "cap": "Le sultan du Maroc Mohammed V à l'Élysée en compagnie de Gaston Doumergue en juillet 1928.",
+   "date": "25 juillet 1928",
+   "year": 1928,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:25-7-28,_le_sultan_du_Maroc_(Mohammed_V)_%C3%A0_l%27Elys%C3%A9e_(en_compagnie_de_Gaston_Doumergue)_-_btv1b53203955h.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:25-7-28,_le_sultan_du_Maroc_(Mohammed_V)_%C3%A0_l%27Elys%C3%A9e_(en_compagnie_de_Gaston_Doumergue)_-_btv1b53203955h.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group at Élysée with Doumergue; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c08",
+   "w": 1280,
+   "h": 926,
+   "cap": "Le sultan du Maroc place de la Concorde à Paris en juillet 1929.",
+   "date": "29 juillet 1929",
+   "year": 1929,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:29-7-29,_le_sultan_du_Maroc_(%C3%A0_gauche)_%C3%A0_Paris_(place_de_la_Concorde)_-_btv1b532189041.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:29-7-29,_le_sultan_du_Maroc_(%C3%A0_gauche)_%C3%A0_Paris_(place_de_la_Concorde)_-_btv1b532189041.jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Street group at Place de la Concorde; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c09",
+   "w": 1280,
+   "h": 926,
+   "cap": "Le sultan du Maroc à l'Élysée en juillet 1929.",
+   "date": "30 juillet 1929",
+   "year": 1929,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:30-7-29,_le_sultan_du_Maroc_%C3%A0_l%27Elys%C3%A9e_-_btv1b532188661.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:30-7-29,_le_sultan_du_Maroc_%C3%A0_l%27Elys%C3%A9e_-_btv1b532188661.jpg",
+    "glm": {
+     "n": 13,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group photo at Élysée; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c10",
+   "w": 1280,
+   "h": 851,
+   "cap": "Le sultan Mohammed V avec son fils Hassan II dans une voiture à Casablanca en 1930.",
+   "date": "1930",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D8%A8%D9%86%D9%87_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D8%A8%D9%86%D9%87_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
+    "glm": {
+     "n": 14,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan and son by car in Casablanca; face distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c11",
+   "w": 1280,
+   "h": 883,
+   "cap": "Le sultan Mohammed V avec l'ancien résident général français Hubert Lyautey en 1930.",
+   "date": "1930",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D9%82%D9%8A%D9%85_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82_%D9%84%D9%8A%D9%88%D8%B7%D9%8A.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D9%82%D9%8A%D9%85_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82_%D9%84%D9%8A%D9%88%D8%B7%D9%8A.png",
+    "glm": {
+     "n": 15,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan with Lyautey; composite-looking, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c12",
+   "w": 1280,
+   "h": 921,
+   "cap": "Le sultan Mohammed V avec l'ancien résident général Hubert Lyautey et d'autres personnes en juillet 1930.",
+   "date": "8 juillet 1930",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D9%82%D9%8A%D9%85_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82_%D9%84%D9%8A%D9%88%D8%B7%D9%8A_%D9%88%D8%B4%D8%AE%D8%B5%D9%8A%D9%86_%D8%A2%D8%AE%D8%B1%D9%8A%D9%86.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D9%82%D9%8A%D9%85_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82_%D9%84%D9%8A%D9%88%D8%B7%D9%8A_%D9%88%D8%B4%D8%AE%D8%B5%D9%8A%D9%86_%D8%A2%D8%AE%D8%B1%D9%8A%D9%86.jpg",
+    "glm": {
+     "n": 16,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Seated group with Lyautey; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c13",
+   "w": 1280,
+   "h": 924,
+   "cap": "Arrivée du sultan du Maroc à Paris en août 1931, en présence de Paul Doumer.",
+   "date": "5 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:5-8-23_(i.e._5_ao%C3%BBt_1931),_arriv%C3%A9e_du_sultan_du_Maroc_-_btv1b53248910k.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:5-8-23_(i.e._5_ao%C3%BBt_1931),_arriv%C3%A9e_du_sultan_du_Maroc_-_btv1b53248910k.jpg",
+    "glm": {
+     "n": 17,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Arrival scene with car and horsemen; figures distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c14",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan du Maroc à l'hôtel Crillon à Paris en août 1931.",
+   "date": "5 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_-_btv1b53248906v.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_-_btv1b53248906v.jpg",
+    "glm": {
+     "n": 18,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Interior scene at Crillon; figures small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c16",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan du Maroc arrive à l'hôtel Crillon à Paris en août 1931.",
+   "date": "5 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_arrive_%C3%A0_l%27h%C3%B4tel_Crillon_-_btv1b53248908r.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_arrive_%C3%A0_l%27h%C3%B4tel_Crillon_-_btv1b53248908r.jpg",
+    "glm": {
+     "n": 20,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Arrival at Hôtel de Crillon with guards; faces distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c17",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan du Maroc au Soldat inconnu à Paris, avec notamment Si Kaddour Ben Ghabrit et le général Noguès.",
+   "date": "5 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_au_soldat_inconnu_(de_g._%C3%A0_d._Ben_Ghabrit,_Chiappe,_Lucien_Saint,_le_sultan,_x,_le_g%C3%A9n%C3%A9ral_Nogu%C3%A8s)_-_btv1b53248899j.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_au_soldat_inconnu_(de_g._%C3%A0_d._Ben_Ghabrit,_Chiappe,_Lucien_Saint,_le_sultan,_x,_le_g%C3%A9n%C3%A9ral_Nogu%C3%A8s)_-_btv1b53248899j.jpg",
+    "glm": {
+     "n": 21,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group at Tomb of Unknown Soldier; faces distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c18",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan du Maroc et son fils Moulay Hassan à l'hôtel Crillon à Paris.",
+   "date": "5 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_et_son_fils_Moulay_Hassan_-_btv1b53248904z.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_et_son_fils_Moulay_Hassan_-_btv1b53248904z.jpg",
+    "glm": {
+     "n": 22,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan with son Moulay Hassan in garden; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c19",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan du Maroc et son fils Moulay Hassan à l'hôtel Crillon à Paris.",
+   "date": "5 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_et_son_fils_Moulay_Hassan_-_btv1b53248905d.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:5-8-31,_le_sultan_du_Maroc_et_son_fils_Moulay_Hassan_-_btv1b53248905d.jpg",
+    "glm": {
+     "n": 23,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Similar shot of sultan and son; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c20",
+   "w": 1280,
+   "h": 923,
+   "cap": "Le sultan du Maroc à Rambouillet avec M. et Mme Paul Doumer en août 1931.",
+   "date": "6 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:6-8-31,_Rambouillet,_le_sultan_(du_Maroc)_et_M._et_Mme_Paul_Doumer_-_btv1b53247812r.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:6-8-31,_Rambouillet,_le_sultan_(du_Maroc)_et_M._et_Mme_Paul_Doumer_-_btv1b53247812r.jpg",
+    "glm": {
+     "n": 24,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group with Doumer at Rambouillet; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c21",
+   "w": 1280,
+   "h": 923,
+   "cap": "Le sultan du Maroc à l'Exposition coloniale au bois de Vincennes en août 1931.",
+   "date": "7 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:7-8-31,_le_sultan_(du_Maroc)_%C3%A0_l%27Exposition_coloniale_-_btv1b532478136.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:7-8-31,_le_sultan_(du_Maroc)_%C3%A0_l%27Exposition_coloniale_-_btv1b532478136.jpg",
+    "glm": {
+     "n": 25,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1931 press photo, sultan walking with entourage at colonial exposition"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c22",
+   "w": 1280,
+   "h": 923,
+   "cap": "Le sultan du Maroc à l'Exposition coloniale au bois de Vincennes en août 1931.",
+   "date": "7 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:7-8-31,_le_sultan_(du_Maroc)_%C3%A0_l%27Exposition_coloniale_-_btv1b53247814n.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:7-8-31,_le_sultan_(du_Maroc)_%C3%A0_l%27Exposition_coloniale_-_btv1b53247814n.jpg",
+    "glm": {
+     "n": 26,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1931 press photo, sultan reviewing troops outdoors"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c23",
+   "w": 1280,
+   "h": 923,
+   "cap": "Banquet des anciens combattants à l'Exposition coloniale, avec Paul Doumer, le sultan du Maroc, le maréchal Lyautey et Paul Reynaud.",
+   "date": "9 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:9-8-31_(Exposition_coloniale)_banquet_des_anciens_combattants_r%C3%A9sidant_aux_colonies_(au_centre_M._Doumer,_le_sultan_du_Maroc,_le_mar%C3%A9chal_Lyautey_et_Paul_Reynaud)_-_btv1b53247781t.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:9-8-31_(Exposition_coloniale)_banquet_des_anciens_combattants_r%C3%A9sidant_aux_colonies_(au_centre_M._Doumer,_le_sultan_du_Maroc,_le_mar%C3%A9chal_Lyautey_et_Paul_Reynaud)_-_btv1b53247781t.jpg",
+    "glm": {
+     "n": 27,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Banquet press photo with sultan among officials, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c24",
+   "w": 1280,
+   "h": 923,
+   "cap": "Banquet des anciens combattants à l'Exposition coloniale, avec Paul Doumer, le sultan du Maroc, le maréchal Lyautey et Paul Reynaud.",
+   "date": "9 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:9-8-31_(Exposition_coloniale)_banquet_des_anciens_combattants_r%C3%A9sidant_aux_colonies_(au_centre_M._Doumer,_le_sultan_du_Maroc,_le_mar%C3%A9chal_Lyautey_et_Paul_Reynaud)_-_btv1b532477828.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:9-8-31_(Exposition_coloniale)_banquet_des_anciens_combattants_r%C3%A9sidant_aux_colonies_(au_centre_M._Doumer,_le_sultan_du_Maroc,_le_mar%C3%A9chal_Lyautey_et_Paul_Reynaud)_-_btv1b532477828.jpg",
+    "glm": {
+     "n": 28,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Banquet press photo, sultan seated with French officials"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c25",
+   "w": 1280,
+   "h": 923,
+   "cap": "Banquet des anciens combattants à l'Exposition coloniale, avec Paul Doumer et le sultan du Maroc.",
+   "date": "9 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:9-8-31_(Exposition_coloniale)_banquet_des_anciens_combattants_r%C3%A9sidant_aux_colonies_(au_centre_M._Doumer_et_le_sultan_du_Maroc)_-_btv1b53247783q.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:9-8-31_(Exposition_coloniale)_banquet_des_anciens_combattants_r%C3%A9sidant_aux_colonies_(au_centre_M._Doumer_et_le_sultan_du_Maroc)_-_btv1b53247783q.jpg",
+    "glm": {
+     "n": 29,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Banquet photo with Doumer and sultan, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c26",
+   "w": 1280,
+   "h": 958,
+   "cap": "Le sultan du Maroc à Rambouillet, photographie de l'agence Meurisse.",
+   "date": "7 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Sultan_du_Maroc_%C3%A0_Rambouillet_-_btv1b9047763h.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Sultan_du_Maroc_%C3%A0_Rambouillet_-_btv1b9047763h.jpg",
+    "glm": {
+     "n": 30,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1931 Rambouillet, sultan with entourage in garden"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c27",
+   "w": 1280,
+   "h": 958,
+   "cap": "Le sultan du Maroc à Paris avec M. Doumer, photographie de l'agence Meurisse.",
+   "date": "4 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc,_%C3%A0_Paris,_avec_M._Doumer_-_btv1b90488709.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc,_%C3%A0_Paris,_avec_M._Doumer_-_btv1b90488709.jpg",
+    "glm": {
+     "n": 31,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1931 press photo, sultan in open car with Doumer"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c28",
+   "w": 1280,
+   "h": 958,
+   "cap": "Le sultan du Maroc à Rambouillet avec M. Doumer, photographie de l'agence Meurisse.",
+   "date": "6 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_%C3%A0_Paris_-_%C3%A0_Rambouillet_avec_M._Doumer_-_btv1b90475024.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_%C3%A0_Paris_-_%C3%A0_Rambouillet_avec_M._Doumer_-_btv1b90475024.jpg",
+    "glm": {
+     "n": 32,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1931 press photo, sultan and entourage at Rambouillet"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c29",
+   "w": 1280,
+   "h": 958,
+   "cap": "Le sultan du Maroc à la mosquée de Paris, photographie de l'agence Meurisse.",
+   "date": "6 août 1931",
+   "year": 1931,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_%C3%A0_Paris_-_%C3%A0_la_mosqu%C3%A9e_-_btv1b9047580b.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_%C3%A0_Paris_-_%C3%A0_la_mosqu%C3%A9e_-_btv1b9047580b.jpg",
+    "glm": {
+     "n": 33,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1931 press photo, sultan arriving at Paris mosque"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c30",
+   "w": 1280,
+   "h": 936,
+   "cap": "Le sultan du Maroc à l'hôtel Crillon à Paris en septembre 1932.",
+   "date": "12 septembre 1932",
+   "year": 1932,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:12-9-32,_le_sultan_du_Maroc_%C3%A0_(l%27h%C3%B4tel)_Crillon_-_btv1b532608409.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:12-9-32,_le_sultan_du_Maroc_%C3%A0_(l%27h%C3%B4tel)_Crillon_-_btv1b532608409.jpg",
+    "glm": {
+     "n": 34,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1932 press photo, sultan outside Hôtel de Crillon"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c31",
+   "w": 1280,
+   "h": 960,
+   "cap": "Déjeuner offert par M. Doumergue à S.M. Sidi Mohammed, avec Si Kaddour Ben Ghabrit et Aristide Briand.",
+   "date": "1932",
+   "year": 1932,
+   "kind": "photo",
+   "credit": {
+    "who": "Wide World photo. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:D%C3%A9jeuner_offert_par_M._Doumergue_%C3%A0_S.M._Sidi_Mohammed_-_Wide_world_photos_-_btv1b105014969_(1_of_2).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:D%C3%A9jeuner_offert_par_M._Doumergue_%C3%A0_S.M._Sidi_Mohammed_-_Wide_world_photos_-_btv1b105014969_(1_of_2).jpg",
+    "glm": {
+     "n": 35,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1932 photo, sultan standing with Briand and Si Kaddour Ben Ghabrit"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c32",
+   "w": 1280,
+   "h": 799,
+   "cap": "Mohammed V reçoit le général Huré à Rabat en 1932 pour le centenaire du 1er régiment de chasseurs d'Afrique.",
+   "date": "1932",
+   "year": 1932,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Mondial Photo-Presse, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_recevant_le_g%C3%A9n%C3%A9ral_Hure.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_recevant_le_g%C3%A9n%C3%A9ral_Hure.jpg",
+    "glm": {
+     "n": 36,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1932 Rabat, sultan receiving General Huré, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c33",
+   "w": 1280,
+   "h": 959,
+   "cap": "Le sultan du Maroc reçoit le général Huré à Rabat lors des fêtes du centenaire du 1er régiment de chasseurs d'Afrique.",
+   "date": "avril 1932",
+   "year": 1932,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Mondial Photo-Presse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_recevant_le_g%C3%A9n%C3%A9ral_Hure_%C3%A0_l%27occasion_des_f%C3%AAtes_qui_ont_eu_lieu_%C3%A0_Rabat_pour_le_centenaire_du_1er_r%C3%A9giment_de_chasseurs_d%27Afrique_-_btv1b90517524.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_sultan_du_Maroc_recevant_le_g%C3%A9n%C3%A9ral_Hure_%C3%A0_l%27occasion_des_f%C3%AAtes_qui_ont_eu_lieu_%C3%A0_Rabat_pour_le_centenaire_du_1er_r%C3%A9giment_de_chasseurs_d%27Afrique_-_btv1b90517524.jpg",
+    "glm": {
+     "n": 37,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1932 press photo of reception for General Huré"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c35",
+   "w": 256,
+   "h": 192,
+   "cap": "Le sultan Mohammed chez le maréchal Lyautey en 1934.",
+   "date": "1934",
+   "year": 1934,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le-Sultan-Mohammed-chez-le-Marechal-102_s.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le-Sultan-Mohammed-chez-le-Marechal-102_s.jpg",
+    "glm": {
+     "n": 39,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1934 sultan visiting Marshal Lyautey, warm period-toned print"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c38",
+   "w": 500,
+   "h": 347,
+   "cap": "Arrivée du sultan à la cale d'honneur à Casablanca lors de la visite de l'amiral Darlan en janvier 1939.",
+   "date": "29 janvier 1939",
+   "year": 1939,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Visite_au_Maroc_de_l%27amiral_Darlan._Casablanca_-_arriv%C3%A9e_de_S.M._le_sultan_%C3%A0_la_cale_d%27honneur_-_N004432.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Visite_au_Maroc_de_l%27amiral_Darlan._Casablanca_-_arriv%C3%A9e_de_S.M._le_sultan_%C3%A0_la_cale_d%27honneur_-_N004432.jpg",
+    "glm": {
+     "n": 42,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1939 Casablanca dock arrival, sultan among officers"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c39",
+   "w": 500,
+   "h": 382,
+   "cap": "Conférence alliée près de Casablanca en janvier 1943, avec le président Roosevelt et M. Churchill.",
+   "date": "vers 14 janvier 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Herbert Mason, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allies_Grand-strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14_1943,_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14098.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allies_Grand-strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14_1943,_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14098.jpg",
+    "glm": {
+     "n": 44,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1943 Casablanca conference walkabout, figures distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c40",
+   "w": 1280,
+   "h": 948,
+   "cap": "Conférence alliée près de Casablanca en janvier 1943, avec le président Roosevelt et M. Churchill.",
+   "date": "vers 14 janvier 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Herbert Mason, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allies_Grand_Strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14,_1943_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14044.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allies_Grand_Strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14,_1943_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14044.jpg",
+    "glm": {
+     "n": 45,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1943 group photo with Roosevelt, Churchill and sultan"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c41",
+   "w": 500,
+   "h": 265,
+   "cap": "Conférence alliée près de Casablanca en janvier 1943, avec le président Roosevelt et M. Churchill.",
+   "date": "vers 14 janvier 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Herbert Mason, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allies_Grand_Strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14,_1943_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14045.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allies_Grand_Strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14,_1943_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14045.jpg",
+    "glm": {
+     "n": 46,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1943 conference group photo, poor quality, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c42",
+   "w": 500,
+   "h": 354,
+   "cap": "Dîner en l'honneur du sultan du Maroc Mohammed V à la conférence de Casablanca, avec Roosevelt et Churchill.",
+   "date": "22 janvier 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Franklin D. Roosevelt Library via U.S. National Archives, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Editing_File-Franklin_D._Roosevelt,_Winston_Churchill,_Mohammed_V_and_Hassan_II_at_the_Casablanca_Conference.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Editing_File-Franklin_D._Roosevelt,_Winston_Churchill,_Mohammed_V_and_Hassan_II_at_the_Casablanca_Conference.jpg",
+    "glm": {
+     "n": 48,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1943 dinner with FDR and Churchill, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c43",
+   "w": 960,
+   "h": 981,
+   "cap": "Mohammed V lors du discours de Tanger en avril 1947.",
+   "date": "9 avril 1947",
+   "year": 1947,
+   "kind": "photo",
+   "credit": {
+    "who": "Photo Studios du Souissi, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B7%D8%A7%D8%A8_%D8%B7%D9%86%D8%AC%D8%A9.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B7%D8%A7%D8%A8_%D8%B7%D9%86%D8%AC%D8%A9.jpg",
+    "glm": {
+     "n": 50,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Tangier speech, robed figure at distance addressing crowd."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c44",
+   "w": 1280,
+   "h": 978,
+   "cap": "Visite du sultan du Maroc à Vincent Auriol en octobre 1950.",
+   "date": "11 octobre 1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "Nationaal Archief, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Bezoek_Sultan_van_Marokko_aan_Vincent_Auriol,_Bestanddeelnr_904-2385.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Bezoek_Sultan_van_Marokko_aan_Vincent_Auriol,_Bestanddeelnr_904-2385.jpg",
+    "glm": {
+     "n": 51,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Sultan in open car beside Auriol, face visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c45",
+   "w": 500,
+   "h": 415,
+   "cap": "Mohammed V avec ses filles Lalla Malika, Lalla Aïcha et Lalla Nuzha et son fils Moulay Abdellah, à un opéra de New York.",
+   "date": "vers 1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "Inconnu (photographe) / unknown (photographer), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_of_Morocco_with_members_of_his_family.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_of_Morocco_with_members_of_his_family.jpg",
+    "glm": {
+     "n": 52,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Genuine period colour, king with daughters; faces clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c46",
+   "w": 500,
+   "h": 412,
+   "cap": "Mohammed V avec trois de ses filles en caftans marocains et son fils Moulay Abdellah, à New York.",
+   "date": "vers 1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "Inconnu (photographe) / unknown (photographer), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_of_Morocco_with_members_of_his_family_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_of_Morocco_with_members_of_his_family_(cropped).jpg",
+    "glm": {
+     "n": 53,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped version of 52, period colour, faces clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c47",
+   "w": 459,
+   "h": 600,
+   "cap": "Hassan II et Mohammed V, sultan du Maroc, en 1950.",
+   "date": "1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "rolbenzaken, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_1950.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_1950.jpg",
+    "glm": {
+     "n": 54,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Wide shot of greeting at building, faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c50",
+   "w": 480,
+   "h": 344,
+   "cap": "Mohammed ben Youssef et Mohamed Benjelloun lors de la finale de la coupe du Trône en 1956.",
+   "date": "25 novembre 1956",
+   "year": 1956,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Finale_coupe_du_tr%C3%B4ne.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Finale_coupe_du_tr%C3%B4ne.jpg",
+    "glm": {
+     "n": 59,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Genuine period colour photo at trophy ceremony, faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c52",
+   "w": 1280,
+   "h": 926,
+   "cap": "Les hauts fonctionnaires de la sûreté nationale reçus par le roi Mohammed V en juin 1958.",
+   "date": "29 juin 1958",
+   "year": 1958,
+   "kind": "photo",
+   "credit": {
+    "who": "Ismael zniber, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Les_hauts-fonctionnaires_de_la_s%C3%BBret%C3%A9_nationale_re%C3%A7us_par_le_roi_Mohammed_V_en_1958.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Les_hauts-fonctionnaires_de_la_s%C3%BBret%C3%A9_nationale_re%C3%A7us_par_le_roi_Mohammed_V_en_1958.jpg",
+    "glm": {
+     "n": 63,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group photo of officials with king, faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c53",
+   "w": 500,
+   "h": 336,
+   "cap": "Déjeuner donné en l'honneur du président Eisenhower par Mohammed V à Casablanca, avec Hassan II.",
+   "date": "22 décembre 1959",
+   "year": 1959,
+   "kind": "photo",
+   "credit": {
+    "who": "Thomas J. O'Halloran, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_Hassan_II_of_Morocco.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_Hassan_II_of_Morocco.tif",
+    "glm": {
+     "n": 64,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Eisenhower luncheon, king in uniform visible at table."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c54",
+   "w": 500,
+   "h": 340,
+   "cap": "Déjeuner donné en l'honneur du président Eisenhower par Mohammed V à Casablanca.",
+   "date": "22 décembre 1959",
+   "year": 1959,
+   "kind": "photo",
+   "credit": {
+    "who": "Thomas J. O'Halloran, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_at_a_luncheon_given_in_his_honor_by_Mohammed_V_of_Morocco_(at_Eisenhower%27s_right),_Casablanca,_Morocco.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_at_a_luncheon_given_in_his_honor_by_Mohammed_V_of_Morocco_(at_Eisenhower%27s_right),_Casablanca,_Morocco.tif",
+    "glm": {
+     "n": 65,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Wide view of luncheon table, faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c55",
+   "w": 500,
+   "h": 375,
+   "cap": "Mohammed V et Hassan II après leur atterrissage à l'aéroport d'Inezgane, en visite à Agadir.",
+   "date": "1960",
+   "year": 1960,
+   "kind": "photo",
+   "credit": {
+    "who": "U.S. Information Agency, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_1.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_1.png",
+    "glm": {
+     "n": 66,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "King and Hassan walking on airfield, faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c56",
+   "w": 500,
+   "h": 375,
+   "cap": "Mohammed V et Hassan II après leur atterrissage à l'aéroport d'Inezgane, en visite à Agadir.",
+   "date": "1960",
+   "year": 1960,
+   "kind": "photo",
+   "credit": {
+    "who": "U.S. Information Agency, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_2.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_2.png",
+    "glm": {
+     "n": 67,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Arrival scene with handshakes, faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c57",
+   "w": 500,
+   "h": 320,
+   "cap": "Première rencontre entre le roi Mohammed V et le chef Abdelkrim El Khattabi en janvier 1960.",
+   "date": "janvier 1960",
+   "year": 1960,
+   "kind": "photo",
+   "credit": {
+    "who": "أنوال, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%88%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A_%D9%8A%D9%86%D8%A7%D9%8A%D8%B1_1960.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%88%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A_%D9%8A%D9%86%D8%A7%D9%8A%D8%B1_1960.jpg",
+    "glm": {
+     "n": 68,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "King with Abdelkrim al-Khattabi, faces visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c58",
+   "w": 500,
+   "h": 651,
+   "cap": "Photographie de Mohammed V au Maroc.",
+   "date": "1957",
+   "year": 1957,
+   "kind": "photo",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_Morocco_1957.lowres.jpeg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_Morocco_1957.lowres.jpeg",
+    "glm": {
+     "n": 76,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1957 B&W press photo of Mohammed V walking with officials (Eisenhower visit); faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-v-c59",
+   "w": 329,
+   "h": 404,
+   "cap": "Photographie recadrée de Mohammed V au Maroc.",
+   "date": "1957",
+   "year": 1957,
+   "kind": "photo",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_Morocco_1957.lowres_(cropped).jpeg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_Morocco_1957.lowres_(cropped).jpeg",
+    "glm": {
+     "n": 77,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped version of the 1957 B&W photo; Mohammed V's face reasonably large and visible."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q193874",
+  "frwiki_summary": "Sidi Mohammed, ou Sidi Mohammed ben Youssef, né le 10 août 1909 à Fès et mort le 26 février 1961 à Rabat, est le sultan du Maroc (1927-1957) pendant le protectorat français puis, à la suite de l'indépendance de l'État retrouvée en 1956, le roi du Maroc (1957-1961) sous le nom de Mohammed V.",
+  "commons_cats": null
+ }
+}

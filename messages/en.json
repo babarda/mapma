@@ -252,7 +252,8 @@
     "artDeco": "Art Deco",
     "contributors": "Contributors",
     "home": "Home",
-    "browse": "Browse the archive"
+    "browse": "Browse the archive",
+    "personnages": "People"
   },
   "ArtDeco": {
     "metaTitle": "Art Deco Casablanca: the stories of its great buildings | MAPMA",
@@ -518,5 +519,36 @@
     "kinds_place": "Squares",
     "kinds_rue": "Streets",
     "kinds_quartier": "Quarters"
+  },
+  "Personnages": {
+    "metaTitle": "Historic figures of Morocco in old photographs | MAPMA",
+    "metaDescription": "Sultans, princes, pashas, caids, viziers and independence figures: their old photographs and portraits, by era.",
+    "title": "People",
+    "intro": "Sultans and kings, princes and princesses, pashas and caids, viziers and figures of independence. Each portrait opens every old picture we could gather of that person, oldest first.",
+    "all": "All",
+    "category": "Category",
+    "era": "Era",
+    "image": "Picture",
+    "search": "Search a name",
+    "photos": "{n} pictures",
+    "photo1": "1 picture",
+    "personTitle": "{name}, old photographs | MAPMA",
+    "personDescription": "Old photographs and portraits of {name}, Morocco, from the oldest to the most recent.",
+    "none": "No one matches these filters.",
+    "cat_sultan": "Sultans and kings",
+    "cat_prince": "Princes and princesses",
+    "cat_caid": "Pashas, caids and chiefs",
+    "cat_vizir": "Grand viziers and ministers",
+    "cat_independance": "Figures of independence",
+    "era_alaouites": "Before 1860",
+    "era_reformes": "1860 to 1911",
+    "era_protectorat": "Protectorate, 1912 to 1955",
+    "era_independance": "Since 1956",
+    "kind_photo": "Photographs",
+    "kind_painting": "Paintings and engravings",
+    "kind_postcard": "Postcards",
+    "sources": "Sources:",
+    "back": "All people",
+    "cat_types": "Trades and everyday figures"
   }
 }

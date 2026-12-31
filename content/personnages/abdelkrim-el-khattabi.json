@@ -1,0 +1,564 @@
+{
+ "slug": "abdelkrim-el-khattabi",
+ "name": "Abdelkrim el-Khattabi",
+ "nameAr": "محمد بن عبد الكريم الخطابي",
+ "category": "independance",
+ "role": "Émir du Rif, président de la République du Rif",
+ "born": "1882-01-12",
+ "died": "1963-02-06",
+ "span": "guerre du Rif, 1921 à 1927",
+ "era": 1921,
+ "summary": "Mohammed ben Abdelkrim el-Khattabi, connu sous le nom d'Abdelkrim ou Moulay Mohand chez les Rifains, est un homme politique et dirigeant militaire marocain. Il dirige avec son frère M'Hammad la résistance rifaine contre les protectorats espagnol et français et préside la République du Rif. Ses tactiques de guérilla influencent Ho Chi Minh, Mao Zedong et Che Guevara, et il devient une figure majeure du nationalisme arabe lors de son séjour au Caire.",
+ "facts": [
+  [
+   "Naissance",
+   "12 janvier 1882"
+  ],
+  [
+   "Mort",
+   "6 février 1963"
+  ],
+  [
+   "Fonction",
+   "Président de la République du Rif de 1921 à 1927"
+  ],
+  [
+   "Fonction",
+   "Chef du mouvement de résistance contre l'Espagne et la France pendant la guerre du Rif"
+  ],
+  [
+   "Fonction",
+   "Dirigeant de la coalition des tribus rifaines avec son frère M'Hammad"
+  ],
+  [
+   "Exil",
+   "Figure majeure du nationalisme arabe pendant son séjour au Caire"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Abdelkrim_el-Khattabi"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q202650"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Abd_el-Krim"
+  }
+ ],
+ "photos": [
+  {
+   "img": "abdelkrim-el-khattabi-c02",
+   "w": 349,
+   "h": 438,
+   "cap": "Abdelkrim el-Khattabi en portrait vers 1920.",
+   "date": "vers 1920",
+   "year": 1920,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abb_el_Krim._Revista_Ej%C3%A9rcito_n._962._junio_2021._p._50.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abb_el_Krim._Revista_Ej%C3%A9rcito_n._962._junio_2021._p._50.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Large head-and-shoulders portrait, face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c04",
+   "w": 1031,
+   "h": 1400,
+   "cap": "Abd el-Krim, chef des insurgés marocains et président de la République du Rif, vers 1921.",
+   "date": "vers 1921",
+   "year": 1921,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim,_portrait.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim,_portrait.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Well-known portrait, large clear face in turban."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c10",
+   "w": 434,
+   "h": 614,
+   "cap": "Une du magazine TIME du 17 août 1925 montrant le rebelle marocain Abd el-Krim.",
+   "date": "17 août 1925",
+   "year": 1925,
+   "kind": "photo",
+   "credit": {
+    "who": "Uncredited photo. Published by TIME magazine., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim_TIME_1925.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim_TIME_1925.jpg",
+    "glm": {
+     "n": 15,
+     "shows": "person_alone",
+     "kind": "other",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "TIME magazine cover portrait; decent-sized face though small and tinted."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c11",
+   "w": 1003,
+   "h": 1400,
+   "cap": "Abdel Krim en portrait de presse de 1925.",
+   "date": "1925",
+   "year": 1925,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdel_Krim_(CNews)_-_btv1b53142299x.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abdel_Krim_(CNews)_-_btv1b53142299x.jpg",
+    "glm": {
+     "n": 16,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Seated portrait, face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c12",
+   "w": 1036,
+   "h": 1400,
+   "cap": "Abd el-Krim, président de la République du Rif, pendant un entretien avec Luis de Oteyza le 8 janvier 1925.",
+   "date": "8 janvier 1925",
+   "year": 1925,
+   "kind": "photo",
+   "credit": {
+    "who": "José María Díaz Casariego, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_Abd_al-Karim_(1882%E2%80%931963)_Presidente_de_la_Republica_del_Rif_1921%E2%80%931927.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_Abd_al-Karim_(1882%E2%80%931963)_Presidente_de_la_Republica_del_Rif_1921%E2%80%931927.jpg",
+    "glm": {
+     "n": 17,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1925 interview photo at desk; face clear enough to compare."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c07",
+   "w": 465,
+   "h": 645,
+   "cap": "Abd el-Krim en 1923.",
+   "date": "1923",
+   "year": 1923,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length 1923 photo; face small and soft."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c01",
+   "w": 1280,
+   "h": 760,
+   "cap": "Abdelkrim El-Khattabi assis à gauche en djellaba blanche à l'Académie de langue arabe de Melilla en 1918.",
+   "date": "1918",
+   "year": 1918,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Academia_de_%C3%A1rabe_Melilla_1918.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Academia_de_%C3%A1rabe_Melilla_1918.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1918 academy group photo; Abdelkrim seated at left, faces tiny."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c03",
+   "w": 500,
+   "h": 327,
+   "cap": "Les frères Abd el-Krim en un point indéterminé du Rif vers 1920.",
+   "date": "1920",
+   "year": 1920,
+   "kind": "photo",
+   "credit": {
+    "who": "Anonymous Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mhamed_and_Muhammad_Abd_el-Krim.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mhamed_and_Muhammad_Abd_el-Krim.jpg",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Two brothers outdoors; faces present but small and grainy."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c05",
+   "w": 500,
+   "h": 298,
+   "cap": "Rencontre entre le chef rifain Abdelkrim el-Khattabi, à gauche, et le journaliste espagnol Luis de Oteyza à Ajdir en août 1922.",
+   "date": "août 1922",
+   "year": 1922,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Oteyza_Abdelkrim_agosto_1922.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Oteyza_Abdelkrim_agosto_1922.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1922 meeting with Oteyza; Abdelkrim at left, face reasonably clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c06",
+   "w": 960,
+   "h": 412,
+   "cap": "Partisans du chef rifain Abadda Dar, allié d'Abd el-Krim, pendant la guerre du Rif en 1922.",
+   "date": "1922",
+   "year": 1922,
+   "kind": "photo",
+   "credit": {
+    "who": "AFP, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Riffian_rebels_during_the_Rif_War_1922.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Riffian_rebels_during_the_Rif_War_1922.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Distant crowd of Riffian followers, faces indistinct."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c08",
+   "w": 500,
+   "h": 304,
+   "cap": "Horacio Echevarrieta avec Abd el-Krim en 1923.",
+   "date": "1923",
+   "year": 1923,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Horacio_Echevarrieta_and_Abd_el-Krim.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Horacio_Echevarrieta_and_Abd_el-Krim.jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Two men standing by water; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c09",
+   "w": 1280,
+   "h": 924,
+   "cap": "Abdel Krim, émir des Riffains, en portrait de presse de 1924.",
+   "date": "1924",
+   "year": 1924,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdel_Krim,_%C3%A9mir_des_Riffains_-_btv1b53127992j.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abdel_Krim,_%C3%A9mir_des_Riffains_-_btv1b53127992j.jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1924 press photo of emir with companion; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c13",
+   "w": 1280,
+   "h": 962,
+   "cap": "Abd el-Krim, deuxième à gauche, avec ses associés Mohamed Asmani et Suleiman al-Tatabi à Ajdir en 1925.",
+   "date": "1925",
+   "year": 1925,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Riffian_insurgents_in_Ajdir,_1925.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Riffian_insurgents_in_Ajdir,_1925.jpg",
+    "glm": {
+     "n": 18,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group at Ajdir; Abdelkrim second from left, face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c14",
+   "w": 1021,
+   "h": 1400,
+   "cap": "Abdel Krim avec un journaliste du Times, image de presse de l'agence Meurisse de 1926.",
+   "date": "1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdel_Krim,_reporter_du_%22Times%22_-_btv1b90259045.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abdel_Krim,_reporter_du_%22Times%22_-_btv1b90259045.jpg",
+    "glm": {
+     "n": 19,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1926 press photo of walking group; face small and grainy."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c15",
+   "w": 500,
+   "h": 294,
+   "cap": "Abd el-Krim, en blanc, à un déjeuner donné au Caire pour des notables arabes et islamiques en février 1948.",
+   "date": "février 1948",
+   "year": 1948,
+   "kind": "photo",
+   "credit": {
+    "who": "Egyptian newspaper February 1948, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sayyed_Mahmud_al-Askari_al-Falaki_with_princes_%26_ministers.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sayyed_Mahmud_al-Askari_al-Falaki_with_princes_%26_ministers.jpg",
+    "glm": {
+     "n": 20,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1948 Cairo luncheon group; Abdelkrim in white, face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c16",
+   "w": 500,
+   "h": 351,
+   "cap": "Le cheikh Muhammad al-Fadil Ibn Ashour reçu par l'émir Abdelkrim al-Khattabi au Caire en 1950.",
+   "date": "1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%84_%D8%A7%D8%A8%D9%86_%D8%B9%D8%A7%D8%B4%D9%88%D8%B1_%D9%81%D9%8A_%D8%B6%D9%8A%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%84_%D8%A7%D8%A8%D9%86_%D8%B9%D8%A7%D8%B4%D9%88%D8%B1_%D9%81%D9%8A_%D8%B6%D9%8A%D8%A7%D9%81%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A.jpg",
+    "glm": {
+     "n": 22,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1950 Cairo gathering; his face small in group."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c17",
+   "w": 500,
+   "h": 320,
+   "cap": "Première rencontre entre le roi Mohammed V et le chef Abdelkrim al-Khattabi à l'ancien palais du roi d'Égypte Farouk en janvier 1960.",
+   "date": "janvier 1960",
+   "year": 1960,
+   "kind": "photo",
+   "credit": {
+    "who": "أنوال, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%88%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A_%D9%8A%D9%86%D8%A7%D9%8A%D8%B1_1960.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%88%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A_%D9%8A%D9%86%D8%A7%D9%8A%D8%B1_1960.jpg",
+    "glm": {
+     "n": 23,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1960 meeting with Mohammed V; his elderly face large and clear in profile."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "abdelkrim-el-khattabi-c18",
+   "w": 500,
+   "h": 352,
+   "cap": "Le cheikh Muhammad al-Fadil Ibn Ashour à la table de l'émir Abdelkrim al-Khattabi lors d'un voyage au Caire.",
+   "date": "1963",
+   "year": 1963,
+   "kind": "photo",
+   "credit": {
+    "who": "inconu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%84_%D8%A7%D8%A8%D9%86_%D8%B9%D8%A7%D8%B4%D9%88%D8%B1_%D8%B6%D9%8A%D9%81%D8%A7_%D8%B9%D9%84%D9%89_%D9%85%D8%A7%D8%A6%D8%AF%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A_%D9%81%D9%8A_%D8%B1%D8%AD%D9%84%D8%A9_%D9%84%D9%87_%D8%A5%D9%84%D9%89_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%84_%D8%A7%D8%A8%D9%86_%D8%B9%D8%A7%D8%B4%D9%88%D8%B1_%D8%B6%D9%8A%D9%81%D8%A7_%D8%B9%D9%84%D9%89_%D9%85%D8%A7%D8%A6%D8%AF%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D9%8A_%D9%81%D9%8A_%D8%B1%D8%AD%D9%84%D8%A9_%D9%84%D9%87_%D8%A5%D9%84%D9%89_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+    "glm": {
+     "n": 24,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Dinner-table group in Cairo; faces small."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q202650",
+  "frwiki_summary": "Muhammad Ben ‘Abd al-Krim al-Khattabi, né vers 1882 à Ajdir, dans le Rif, et mort le 6 février 1963 au Caire (Égypte), est un homme politique et dirigeant militaire marocain. Il est le chef du mouvement de résistance contre l'Espagne et la France lors de la guerre du Rif. Il est connu sous le nom Emir ‘Abd al-Krim ou ‘Abd al-Krim en Occident, ‘Abd al-Krim al-Khattabi au Maroc ou encore Moulay Mohand chez les Rifains.",
+  "commons_cats": null
+ }
+}

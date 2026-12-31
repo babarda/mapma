@@ -1,0 +1,84 @@
+{
+ "slug": "assou-oubasslam",
+ "name": "Assou Oubasslam",
+ "nameAr": "عسو أوبسلام",
+ "category": "caid",
+ "role": "Chef de la tribu des Aït Atta",
+ "born": "1890-00-00",
+ "died": "1960-00-00",
+ "span": "1890 à 1960",
+ "era": 1932,
+ "summary": "Assou Oubasslam, de son vrai nom Assou Ou-Ali N'Ait Baslam, était un chef de la tribu des Aït Atta et une grande figure de la résistance berbère au colonialisme français. Il mena une résistance armée dans le sud-est du Maroc contre l'occupation française jusqu'au début des années 1930. Élu en 1932 amghar n-ûfillâ de la tribu des Aït Atta, il disposait d'un large pouvoir social et militaire au sein de la société berbère traditionnelle. Après l'indépendance, il s'insurgea contre la suppression du droit coutumier berbère par les autorités marocaines et continua à l'appliquer dans sa région.",
+ "facts": [
+  [
+   "Naissance",
+   "0 décembre 1890"
+  ],
+  [
+   "Mort",
+   "0 décembre 1960"
+  ],
+  [
+   "Fonction",
+   "Amghar n-ûfillâ de la tribu des Aït Atta, élu en 1932"
+  ],
+  [
+   "Fonction",
+   "Chef de la résistance berbère au colonialisme français dans le sud-est du Maroc"
+  ],
+  [
+   "Tribu",
+   "Aït Atta, gouvernée par le système de l'Azerf"
+  ],
+  [
+   "Engagement",
+   "Défenseur du droit coutumier berbère après l'indépendance"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Assou_Oubasslam"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q2868274"
+  }
+ ],
+ "photos": [
+  {
+   "img": "assou-oubasslam-c01",
+   "w": 500,
+   "h": 698,
+   "cap": "Photographie d'Assou Oubasslam, chef de la tribu des Aït Atta.",
+   "date": "1933",
+   "year": 1933,
+   "kind": "photo",
+   "credit": {
+    "who": "Ina.fr, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Assou_Oubasslam.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Assou_Oubasslam.png",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1933 black-and-white portrait of Assou Oubasslam in turban, face large and sharp."
+    },
+    "face_ref": true
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q2868274",
+  "frwiki_summary": "Assou Oubasslam,, né en 1890 et mort en 1960 était un chef de la tribu des Aït Atta, grande figure de la résistance berbère au colonialisme français. De son vrai nom Assou Ou-Ali N’Ait Baslam, il est élu en 1932 amghar n-ûfillâ de la tribu des Aït Atta, ce qui lui confère un large pouvoir social et militaire au sein de la société berbère traditionnelle, l'Azerf étant le système de gouvernance des Aït Atta. Après l’indépendance, il s’insurgea contre la suppression du droit coutumier berbère par les autorités marocaines et continua à l’appliquer dans sa région.",
+  "commons_cats": null
+ }
+}

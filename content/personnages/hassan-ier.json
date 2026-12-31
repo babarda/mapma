@@ -1,0 +1,232 @@
+{
+ "slug": "hassan-ier",
+ "name": "Hassan Ier",
+ "nameAr": "الحسن الأول بن محمد",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1836-01-01",
+ "died": "1894-06-07",
+ "span": "règne de 1873 à 1894",
+ "era": 1873,
+ "summary": "Moulay Hassan, dit Hassan Ier, est un sultan alaouite du Maroc. Il fut proclamé sultan après la mort de son père Mohammed IV. Il renforça le pouvoir du makhzen et mena des réformes militaires et administratives pour affermir son gouvernement sur l'ensemble du territoire.",
+ "facts": [
+  [
+   "Naissance",
+   "1836"
+  ],
+  [
+   "Mort",
+   "7 juin 1894"
+  ],
+  [
+   "Règne",
+   "Du 11 septembre 1873 au 7 juin 1894"
+  ],
+  [
+   "Dynastie",
+   "Dynastie alaouite"
+  ],
+  [
+   "Fonction",
+   "Proclamé sultan après la mort de son père Mohammed IV"
+  ],
+  [
+   "Successeur",
+   "Son fils Abd al-Aziz"
+  ],
+  [
+   "Action",
+   "Réformes militaires et administratives pour renforcer le makhzen"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Hassan_ben_Mohammed"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q496845"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Hassan_I_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "hassan-ier-c01",
+   "w": 941,
+   "h": 1400,
+   "cap": "Photographie du sultan Hassan Ier datée de 1873.",
+   "date": "1873",
+   "year": 1873,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_I_of_Morocco.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Hassan_I_of_Morocco.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Oval black-and-white studio portrait, face large and sharp"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ier-c04",
+   "w": 768,
+   "h": 1400,
+   "cap": "Portrait gravé du sultan du Maroc, tiré de la série des souverains du monde de 1889.",
+   "date": "1889",
+   "year": 1889,
+   "kind": "engraving",
+   "credit": {
+    "who": "Allen & Ginter, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sultan_of_Morocco,_from_World%27s_Sovereigns_series_(N34)_for_Allen_%26_Ginter_Cigarettes_MET_DP838706.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sultan_of_Morocco,_from_World%27s_Sovereigns_series_(N34)_for_Allen_%26_Ginter_Cigarettes_MET_DP838706.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Period chromolithograph cigarette card, large profile portrait"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ier-c05",
+   "w": 839,
+   "h": 1400,
+   "cap": "Illustration de Hassan Ier publiée dans Vanity Fair en 1891, sous la légende « L'Empereur du Maroc ».",
+   "date": "1891",
+   "year": 1891,
+   "kind": "engraving",
+   "credit": {
+    "who": "'Pry' (active 1891), French artist and cartoonist for Vanity Fair., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Muley_Hassan.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Muley_Hassan.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Vanity Fair chromolithograph caricature, face large and clear"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ier-c02",
+   "w": 1280,
+   "h": 954,
+   "cap": "Portrait de groupe des ministres du sultan Hassan Ier du Maroc, reproduit en photomécanique.",
+   "date": "vers 1887-1897",
+   "year": 1887,
+   "kind": "photo",
+   "credit": {
+    "who": "Rijksmuseum, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Groepsportret_van_ministers_van_sultan_Hassan_I_van_Marokko,_RP-F-2001-7-565B-5_(cropped).jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Groepsportret_van_ministers_van_sultan_Hassan_I_van_Marokko,_RP-F-2001-7-565B-5_(cropped).jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Photomechanical group print of ministers; faces too small/unclear"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ier-c03",
+   "w": 500,
+   "h": 243,
+   "cap": "Photographie de Moulay Hassan Ier à Meknès en 1887.",
+   "date": "1887",
+   "year": 1887,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_I.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Hassan_I.jpg",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan with entourage in courtyard at Meknes; distant figures, small faces"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ier-c06",
+   "w": 500,
+   "h": 746,
+   "cap": "Gravure représentant la mort de Hassan Ier, sultan du Maroc, en 1894.",
+   "date": "1894",
+   "year": 1894,
+   "kind": "engraving",
+   "credit": {
+    "who": "Lix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:DeathHassanIMorocco.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:DeathHassanIMorocco.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Newspaper page with engraved death-bed scene, small figures"
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q496845",
+  "frwiki_summary": "Moulay Hassan, dit ultérieurement Hassan Ier, né en 1836 à Fès et mort le 7 juin 1894 à Tadla, est un sultan alaouite du Maroc, qui a régné du 11 septembre 1873 à sa mort le 7 juin 1894.",
+  "commons_cats": null
+ }
+}

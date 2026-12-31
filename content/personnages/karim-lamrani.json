@@ -1,0 +1,80 @@
+{
+ "slug": "karim-lamrani",
+ "name": "Mohammed Karim Lamrani",
+ "nameAr": "محمد كريم العمراني",
+ "category": "vizir",
+ "role": "Premier ministre du Maroc",
+ "born": "1919-05-01",
+ "died": "2018-09-20",
+ "span": "1919 à 2018",
+ "era": 1972,
+ "summary": "Mohammed Karim Lamrani est un homme d'affaires et homme d'État marocain. Il fut directeur général de l'OCP et propriétaire du Groupe Safari. Il fut Premier ministre de six gouvernements du Maroc, sur trois mandats distincts.",
+ "facts": [
+  [
+   "Naissance",
+   "1 mai 1919"
+  ],
+  [
+   "Mort",
+   "20 septembre 2018"
+  ],
+  [
+   "Fonction",
+   "Premier ministre de six gouvernements du Maroc"
+  ],
+  [
+   "Fonction",
+   "Directeur général de l'OCP"
+  ],
+  [
+   "Fonction",
+   "Propriétaire du Groupe Safari"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mohammed_Karim_Lamrani"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q1392535"
+  }
+ ],
+ "photos": [
+  {
+   "img": "karim-lamrani-c01",
+   "w": 500,
+   "h": 808,
+   "cap": "Photographie de Mohammed Karim Lamrani.",
+   "date": "1972",
+   "year": 1972,
+   "kind": "photo",
+   "credit": {
+    "who": "CIA, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_Karim_Lamrani.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_Karim_Lamrani.png",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Black-and-white press photo of Lamrani in suit and tie; face large and clear, dated 1972."
+    },
+    "face_ref": true
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q1392535",
+  "frwiki_summary": "Mohammed Karim Lamrani, né le 1er mai 1919 à Fès et mort le 20 septembre 2018, est un homme d'affaires et homme d'État marocain. Directeur général de l'OCP, propriétaire du Groupe Safari, il a été le Premier ministre de six gouvernements du Maroc.",
+  "commons_cats": null
+ }
+}

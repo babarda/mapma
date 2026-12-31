@@ -1,0 +1,484 @@
+{
+ "slug": "thami-el-glaoui",
+ "name": "Thami El Glaoui",
+ "nameAr": "التهامي الكلاوي",
+ "category": "caid",
+ "role": "Pacha de Marrakech",
+ "born": "1870-00-00",
+ "died": "1956-01-12",
+ "span": "pacha de 1912 à 1956",
+ "era": 1912,
+ "summary": "Thami El Mezouari El Glaoui fut pacha de Marrakech de 1912 à 1956 et l'un des pachas marocains les plus célèbres. Chef de la tribu des Glaoua, basée à la kasbah de Télouet dans le Haut Atlas et à Marrakech, il devint le head de sa famille après la mort de son frère aîné Si el-Madani. Allié du protectorat français, il conspira avec lui pour renverser le sultan Mohammed V.",
+ "facts": [
+  [
+   "Naissance",
+   "1870 ou 1879"
+  ],
+  [
+   "Mort",
+   "12 janvier 1956"
+  ],
+  [
+   "Fonction",
+   "Pacha de Marrakech de 1912 à 1956"
+  ],
+  [
+   "Fonction",
+   "Chef de la tribu des Glaoua du sud du Maroc"
+  ],
+  [
+   "Famille",
+   "Nom de famille el Mezouari, titre donné à un ancêtre par Moulay Ismaïl vers 1700"
+  ],
+  [
+   "Base",
+   "Kasbah de Télouet dans le Haut Atlas et Marrakech"
+  ],
+  [
+   "Politique",
+   "Allié du protectorat français, il conspira au renversement du sultan Mohammed V"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Thami_El_Glaoui"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q559183"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Thami_El_Glaoui"
+  }
+ ],
+ "photos": [
+  {
+   "img": "thami-el-glaoui-c01",
+   "w": 1049,
+   "h": 1400,
+   "cap": "Photographie en autochrome de Thami El Glaoui, pacha de Marrakech, en 1927.",
+   "date": "1927",
+   "year": 1927,
+   "kind": "photo",
+   "credit": {
+    "who": "Georges Chevalier, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:1927_Thami_El_Glaoui.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:1927_Thami_El_Glaoui.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Genuine 1927 autochrome portrait; period colour, not colourised."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c03",
+   "w": 1280,
+   "h": 853,
+   "cap": "Photographie de Thami El Glaoui, pacha de Marrakech, en 1947.",
+   "date": "1947",
+   "year": 1947,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Thami_El_Glaoui.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Thami_El_Glaoui.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1947 B&W portrait; large clear face."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c04",
+   "w": 500,
+   "h": 617,
+   "cap": "Photographie recadrée de Thami El Glaoui, pacha de Marrakech, en 1947.",
+   "date": "1947",
+   "year": 1947,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Thami_El_Glaoui_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Thami_El_Glaoui_(cropped).jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped version of same 1947 portrait; face very clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c08",
+   "w": 960,
+   "h": 1350,
+   "cap": "Photographie de Thami El Glaoui le 18 août 1953.",
+   "date": "18 août 1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Fotograaf Onbekend / Anefo, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Thami_al-Glaoui_(1953).jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Thami_al-Glaoui_(1953).jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1953 B&W portrait; large clear face."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c09",
+   "w": 943,
+   "h": 1400,
+   "cap": "Photographie de Thami El Glaoui au sommet de son pouvoir, vers 1950, diffusée après sa mort.",
+   "date": "1994",
+   "year": 1994,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T%27hami_Glaoui_%E2%80%93_g%C5%82owa_rodu_%E2%80%93_u_szczytu_w%C5%82adzy,_ok._1950r._-_Maroko_-_004420n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T%27hami_Glaoui_%E2%80%93_g%C5%82owa_rodu_%E2%80%93_u_szczytu_w%C5%82adzy,_ok._1950r._-_Maroko_-_004420n.jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Print scan of c.1950 portrait; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c12",
+   "w": 943,
+   "h": 1400,
+   "cap": "Photographie de Thami El Glaoui jeune homme au Maroc, publiée après sa mort.",
+   "date": "1994",
+   "year": 1994,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_jako_m%C5%82ody_cz%C5%82owiek_-_Maroko_-_004431n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_jako_m%C5%82ody_cz%C5%82owiek_-_Maroko_-_004431n.jpg",
+    "glm": {
+     "n": 15,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Portrait of Glaoui as a young man; face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c13",
+   "w": 943,
+   "h": 1400,
+   "cap": "Photographie de Thami El Glaoui à Rabat peu avant sa mort, publiée après sa mort.",
+   "date": "1994",
+   "year": 1994,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_przed_%C5%9Bmierci%C4%85_-_Rabat_-_004415n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_przed_%C5%9Bmierci%C4%85_-_Rabat_-_004415n.jpg",
+    "glm": {
+     "n": 16,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Close-up portrait shortly before death; very large face."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c14",
+   "w": 943,
+   "h": 1400,
+   "cap": "Photographie de Thami El Glaoui rendant hommage au nouveau sultan à Rabat en 1956, publiée après sa mort.",
+   "date": "1994",
+   "year": 1994,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_w_1956r._Sk%C5%82adaj%C4%85cy_ho%C5%82d_nowemu_su%C5%82tanowi_-_Rabat_-_004414n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_w_1956r._Sk%C5%82adaj%C4%85cy_ho%C5%82d_nowemu_su%C5%82tanowi_-_Rabat_-_004414n.jpg",
+    "glm": {
+     "n": 17,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length photo in doorway paying homage; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c15",
+   "w": 943,
+   "h": 1400,
+   "cap": "Photographie de Thami El Glaoui à Marrakech, publiée après sa mort.",
+   "date": "1994",
+   "year": 1994,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_w_Makareszu_-_Makaresz_-_004429n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_w_Makareszu_-_Makaresz_-_004429n.jpg",
+    "glm": {
+     "n": 18,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length standing photo in Marrakesh; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c02",
+   "w": 1010,
+   "h": 1400,
+   "cap": "Photographie de presse de Thami El Glaoui en groupe.",
+   "date": "1932",
+   "year": 1932,
+   "kind": "photo",
+   "credit": {
+    "who": "Central News (Agence photographique). Agence photographique pour le document reproduit (commanditaire) Agence Rol. Agenc, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:(Thami)_El_Glaoui_(CN)_-_btv1b532582626.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:(Thami)_El_Glaoui_(CN)_-_btv1b532582626.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1932 B&W photo of Glaoui in car with attendants; face clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c05",
+   "w": 1280,
+   "h": 862,
+   "cap": "Photographie de Thami El Glaoui avec le sultan Ben Arafa à Rabat.",
+   "date": "années 1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_su%C5%82tan_Ben_Arafa_-_Rabat_-_004419n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_su%C5%82tan_Ben_Arafa_-_Rabat_-_004419n.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Glaoui and Sultan Ben Arafa in open car; faces small in frame."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c06",
+   "w": 1280,
+   "h": 668,
+   "cap": "Photographie recadrée de Thami El Glaoui avec le sultan Ben Arafa à Rabat.",
+   "date": "années 1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_su%C5%82tan_Ben_Arafa_-_Rabat_-_004419n_(cropped).jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_su%C5%82tan_Ben_Arafa_-_Rabat_-_004419n_(cropped).jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped version; Glaoui's face larger and comparable."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c07",
+   "w": 1280,
+   "h": 986,
+   "cap": "Photographie des principales figures du Maroc français autour du général Guillaume et du sultan du Maroc, avec Thami El Glaoui, le 18 août 1953.",
+   "date": "18 août 1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Anefo, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Frans_Marokko_hoofdpersonen_van_het_Generaal_Guillaume_Sultan_Marokko,_Bestanddeelnr_905-8914.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Frans_Marokko_hoofdpersonen_van_het_Generaal_Guillaume_Sultan_Marokko,_Bestanddeelnr_905-8914.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1953 Anefo press print; Glaoui's face reasonably large and clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c10",
+   "w": 1280,
+   "h": 862,
+   "cap": "Photographie de Thami El Glaoui avec Abd el Hay Kittani à Rabat en 1953, publiée après sa mort.",
+   "date": "1994",
+   "year": 1994,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_Abd_el_HayKittani_ustalaj%C4%85cy_spos%C3%B3b_obalenia_su%C5%82tana_w_1953r._-_Rabat_-_004416n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_Abd_el_HayKittani_ustalaj%C4%85cy_spos%C3%B3b_obalenia_su%C5%82tana_w_1953r._-_Rabat_-_004416n.jpg",
+    "glm": {
+     "n": 13,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Glaoui and Abd el Hay Kittani; faces moderate but not clearly comparable."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "thami-el-glaoui-c11",
+   "w": 943,
+   "h": 1400,
+   "cap": "Photographie de Thami El Glaoui avec son fils Brahim à Télouet, publiée après sa mort.",
+   "date": "1994",
+   "year": 1994,
+   "kind": "photo",
+   "credit": {
+    "who": "nieznany, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_jego_syn_Brahim_-_Telouet_-_004423n.jpg",
+    "licence": "CC BY-SA 3.0 pl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:T._Glaoui_i_jego_syn_Brahim_-_Telouet_-_004423n.jpg",
+    "glm": {
+     "n": 14,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Glaoui with son Brahim at Telouet; faces small."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q559183",
+  "frwiki_summary": "Thami El Mezouari El Glaoui, né en 1879 à Télouet où il est mort le 23 janvier 1956, parfois surnommé « La Panthère noire » en référence à ses origines éthiopiennes ou « le châtelain de Telouet », est l'un des plus célèbres pachas marocains.",
+  "commons_cats": null
+ }
+}

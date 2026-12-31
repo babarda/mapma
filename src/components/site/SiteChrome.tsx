@@ -17,6 +17,7 @@ export const NAV_ITEMS = [
   { href: "/themes", key: "themes" },
   { href: "/topics", key: "topics" },
   { href: "/art-deco", key: "artDeco" },
+  { href: "/personnages", key: "personnages" },
   { href: "/contribute", key: "contribute" },
   { href: "/about", key: "about" },
 ] as const;
@@ -213,6 +214,7 @@ export async function SiteFooter({ locale }: { locale: string }) {
           <Link href="/themes" className="hover:text-ink">{t("themes")}</Link>
           <Link href="/topics" className="hover:text-ink">{t("topics")}</Link>
           <Link href="/art-deco" className="hover:text-ink">{t("artDeco")}</Link>
+          <Link href="/personnages" className="hover:text-ink">{t("personnages")}</Link>
           <Link href="/contributors" className="hover:text-ink">{t("contributors")}</Link>
           <Link href="/contribute" className="hover:text-ink">{tc("contribute")}</Link>
           <Link href="/about" className="hover:text-ink">{tc("about")}</Link>

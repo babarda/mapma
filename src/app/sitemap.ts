@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { getIndex } from "@/lib/archive";
 import { getBuildings } from "@/lib/artDeco";
 import { getPlaces } from "@/lib/places";
+import { getPersonnages } from "@/lib/personnages";
 import { SITE_LOCALES, absoluteUrl, photoPath } from "@/lib/seo";
 
 // Every public page in English, French and Arabic, each entry carrying its
@@ -47,6 +48,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     out.push(
       ...entries(`/art-deco/${b.slug}`, { lastModified: new Date(b.updated), changeFrequency: "weekly", priority: 0.8 }),
     );
+  }
+
+  out.push(...entries("/personnages", { changeFrequency: "weekly", priority: 0.9 }));
+  for (const p of getPersonnages()) {
+    out.push(...entries(`/personnages/${p.slug}`, { lastModified: new Date(p.updated), changeFrequency: "weekly", priority: 0.8 }));
   }
 
   const hubSets: [string, typeof idx.cities, number][] = [

@@ -1,0 +1,112 @@
+{
+ "slug": "lalla-aicha",
+ "name": "Lalla Aïcha",
+ "nameAr": "عائشة أميرة المغرب",
+ "category": "prince",
+ "role": "Princesse marocaine",
+ "born": "1930-06-17",
+ "died": "2011-09-04",
+ "span": "1930 à 2011",
+ "era": 1930,
+ "summary": "Lalla Aïcha est une princesse marocaine de la dynastie alaouite. Elle est la fille du roi Mohammed V et de sa seconde épouse, Lalla Abla bint Tahar. Elle est la sœur cadette du roi Hassan II.",
+ "facts": [
+  [
+   "Naissance",
+   "17 juin 1930"
+  ],
+  [
+   "Mort",
+   "4 septembre 2011"
+  ],
+  [
+   "Famille",
+   "Fille du roi Mohammed V et de Lalla Abla bint Tahar"
+  ],
+  [
+   "Famille",
+   "Sœur cadette du roi Hassan II"
+  ],
+  [
+   "Dynastie",
+   "Dynastie alaouite"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/A%C3%AFcha_du_Maroc"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q2259085"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Lalla_A%C3%AFcha"
+  }
+ ],
+ "photos": [
+  {
+   "img": "lalla-aicha-c02",
+   "w": 249,
+   "h": 354,
+   "cap": "Photo de la princesse Lalla Aïcha vêtue d'un caftan traditionnel marocain.",
+   "date": "",
+   "year": null,
+   "kind": "photo",
+   "credit": {
+    "who": "rolbenzaken, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Lalla_A%C3%AFcha.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Lalla_A%C3%AFcha.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Vintage black-and-white studio portrait of young Lalla Aïcha in traditional caftan; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "lalla-aicha-c01",
+   "w": 1280,
+   "h": 965,
+   "cap": "Photo de presse montrant le jeune prince héritier Hassan et sa petite sœur Lalla Aïcha aux fêtes de l'Aïd el-Kébir à Rabat, en 1932.",
+   "date": "1932",
+   "year": 1932,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Mondial Photo-Presse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Les_f%C3%AAtes_de_l%27Aid_el_K%C3%A9bir_%C3%A0_Rabat_dans_le_(illisible)_vert_amande,_couleur_imp%C3%A9riale,_le_jeune_prince_h%C3%A9ritier_Hassan_et_sa_petite_soeur_Leila_A%C3%AFcha_qui_ont_assist%C3%A9_pour_la_premi%C3%A8re_fois_au_sacrifice_du..._-_btv1b90512406.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Les_f%C3%AAtes_de_l%27Aid_el_K%C3%A9bir_%C3%A0_Rabat_dans_le_(illisible)_vert_amande,_couleur_imp%C3%A9riale,_le_jeune_prince_h%C3%A9ritier_Hassan_et_sa_petite_soeur_Leila_A%C3%AFcha_qui_ont_assist%C3%A9_pour_la_premi%C3%A8re_fois_au_sacrifice_du..._-_btv1b90512406.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1932 press photo of Eid el-Kébir in Rabat with Mohammed V's family; figures small and distant, princess a toddler, not identifiable."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q2259085",
+  "frwiki_summary": "Lalla Aïcha, née le 17 juin 1930 à Rabat, morte le 4 septembre 2011 dans la même ville, est une princesse marocaine de la dynastie alaouite.",
+  "commons_cats": null
+ }
+}

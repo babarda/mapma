@@ -1,0 +1,84 @@
+{
+ "slug": "abdallah-ibrahim",
+ "name": "Abdallah Ibrahim",
+ "nameAr": "عبد الله إبراهيم",
+ "category": "vizir",
+ "role": "Président du Conseil du Maroc",
+ "born": "1918-08-24",
+ "died": "2005-09-11",
+ "span": "présidence du Conseil de 1958 à 1960",
+ "era": 1958,
+ "summary": "Abdallah Ibrahim est un homme d'État marocain et une figure du mouvement national. Il fut le troisième Président du Conseil du Maroc, en fonction du 16 décembre 1958 au 20 mai 1960, sous le roi Mohammed V. Il occupa aussi le poste de ministre des Affaires étrangères de 1958 à 1960.",
+ "facts": [
+  [
+   "Naissance",
+   "24 août 1918"
+  ],
+  [
+   "Mort",
+   "11 septembre 2005"
+  ],
+  [
+   "Fonction",
+   "Président du Conseil du Maroc du 16 décembre 1958 au 20 mai 1960"
+  ],
+  [
+   "Fonction",
+   "Ministre des Affaires étrangères de 1958 à 1960"
+  ],
+  [
+   "Fonction",
+   "Troisième Président du Conseil du Maroc, sous le roi Mohammed V"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Abdallah_Ibrahim"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q307596"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Abdallah_Ibrahim"
+  }
+ ],
+ "photos": [
+  {
+   "img": "abdallah-ibrahim-c01",
+   "w": 343,
+   "h": 475,
+   "cap": "Abdallah Ibrahim, Président du Conseil et ministre des Affaires étrangères, photographié en buste.",
+   "date": "",
+   "year": null,
+   "kind": "photo",
+   "credit": {
+    "who": "Fondation abdallah ibrahim FAI, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Ibrahim_WIKI.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:A_Ibrahim_WIKI.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Sepia-toned period portrait of Abdallah Ibrahim, face large and clear; tone appears original, not colourised."
+    },
+    "face_ref": true
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q307596",
+  "frwiki_summary": "Abdallah Ibrahim ⵉⴱⵔⴰⵀⵉⵎ ; arabe : عبد الله إبراهيم), né en 1918 à Marrakech et mort le 11 septembre 2005 à Casablanca, est un homme d'État marocain.",
+  "commons_cats": null
+ }
+}

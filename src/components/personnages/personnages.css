@@ -1,0 +1,41 @@
+/* Personnages section. Author: Badr Abardazzou, 2026-12-30. One accent (green), no coloured tags. */
+.pn { --pn-ink: #1d2a25; --pn-mut: #6b746f; --pn-line: #d9dcd6; --pn-acc: #0e5a45; }
+.pn h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2.4rem; color: var(--pn-acc); line-height: 1.1; }
+.pn .pn-intro { max-width: 46rem; margin-top: .6rem; color: var(--pn-ink); font-size: 1.05rem; line-height: 1.6; }
+.pw { display: grid; grid-template-columns: 15rem 1fr; gap: 2.5rem; margin-top: 2rem; }
+@media (max-width: 760px) { .pw { grid-template-columns: 1fr; gap: 1rem; } }
+.pw-filters h2 { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--pn-mut); margin: 1.2rem 0 .3rem; }
+.pw-opt { display: block; width: 100%; text-align: start; padding: .3rem 0; font-size: .98rem; color: var(--pn-ink); background: none; border: 0; cursor: pointer; }
+.pw-opt.on { color: var(--pn-acc); font-weight: 700; }
+.pw-search { width: 100%; padding: .5rem .7rem; border: 1px solid var(--pn-line); background: #fff; font-size: .95rem; }
+@media (max-width: 760px) {
+  .pw-filters { display: flex; flex-wrap: wrap; gap: .2rem .9rem; align-items: baseline; }
+  .pw-filters h2 { width: 100%; margin: .6rem 0 0; }
+  .pw-opt { display: inline; width: auto; }
+}
+.pw-gh { font-family: Georgia, serif; font-size: 1.4rem; border-bottom: 1px solid var(--pn-line); padding-bottom: .3rem; margin: 0 0 1rem; }
+.pw-groups section + section { margin-top: 2.2rem; }
+.pw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 1.4rem 1.2rem; list-style: none; padding: 0; }
+.pw-card { display: flex; flex-direction: column; color: var(--pn-ink); text-decoration: none; }
+.pw-pt { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: #e9e0d2; border: 1px solid #c9bda9; }
+.pw-pt img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; transition: transform .3s; }
+.pw-card:hover .pw-pt img { transform: scale(1.03); }
+.pw-card b { margin-top: .5rem; font-size: 1rem; line-height: 1.2; }
+.pw-ar { font-size: .95rem; color: var(--pn-mut); }
+.pw-span { font-size: .85rem; color: var(--pn-mut); }
+.pw-n { font-size: .85rem; color: var(--pn-acc); }
+.pw-none { color: var(--pn-mut); }
+/* person page */
+.pp { display: grid; grid-template-columns: 1fr 20rem; gap: 2.5rem; margin-top: 1.5rem; }
+@media (max-width: 860px) { .pp { grid-template-columns: 1fr; } }
+.pp-facts { border-top: 1px solid var(--pn-line); }
+.pp-facts div { display: grid; grid-template-columns: 8rem 1fr; gap: .8rem; padding: .5rem 0; border-bottom: 1px solid var(--pn-line); font-size: .95rem; }
+.pp-facts dt { color: var(--pn-mut); }
+.pp-photos { columns: 3 15rem; column-gap: 1.2rem; margin-top: 1.5rem; }
+.pp-photos figure { break-inside: avoid; margin: 0 0 1.4rem; }
+.pp-photos img { width: 100%; height: auto; display: block; border: 1px solid #c9bda9; background: #e9e0d2; }
+.pp-photos figcaption { font-size: .9rem; line-height: 1.45; margin-top: .4rem; }
+.pp-photos .pp-cr { display: block; font-size: .78rem; color: var(--pn-mut); margin-top: .2rem; }
+.pp-photos .pp-cr a { text-decoration: underline; }
+.pp-src { font-size: .85rem; color: var(--pn-mut); margin-top: 2rem; }
+.pp-src a { text-decoration: underline; }

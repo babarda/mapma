@@ -1,0 +1,304 @@
+{
+ "slug": "charmeur-de-serpents",
+ "name": "Charmeurs de serpents",
+ "nameAr": null,
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "1860 à 1931",
+ "era": 1860,
+ "summary": "Les charmeurs de serpents sont des artistes de rue qui manient des serpents devant un public, souvent accompagnés de musique de flûte et de tambours. Les images les montrent en activité à Tanger, Rabat et Marrakech, du milieu du XIXe siècle aux années 1930.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "charmeur-de-serpents-c01",
+   "w": 500,
+   "h": 380,
+   "cap": "Gravure montrant des charmeurs de serpents au Maroc.",
+   "date": "1860",
+   "year": 1860,
+   "kind": "engraving",
+   "credit": {
+    "who": "Jules-Antoine Duvaux, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-01-p224.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-01-p224.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1860 wood engraving of snake charmers with onlookers; faces too small to read clearly."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c02",
+   "w": 1226,
+   "h": 1400,
+   "cap": "Photo de charmeurs de serpents à Tanger : un homme debout tenant un serpent, trois assis dont un joue de la flûte et deux des tambours à main.",
+   "date": "entre 1860 et 1900",
+   "year": 1860,
+   "kind": "photo",
+   "credit": {
+    "who": "Tancrède Dumas, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Snake_charmers2.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Snake_charmers2.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Original black-and-white albumen print, same Tangiers charmer group; face visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c03",
+   "w": 1280,
+   "h": 1040,
+   "cap": "Gravure d'un charmeur de serpents extraite d'un récit de voyages publié en 1870.",
+   "date": "1870",
+   "year": 1870,
+   "kind": "engraving",
+   "credit": {
+    "who": "William Francis Ainsworth, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Serpent_Sharmerg_-_Ainsworth_William_Francis_-_1870.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Serpent_Sharmerg_-_Ainsworth_William_Francis_-_1870.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1870 book engraving after the same Tangiers scene; faces small in print."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c04",
+   "w": 500,
+   "h": 624,
+   "cap": "Photo d'un charmeur de serpents à Tanger.",
+   "date": "avant 1895",
+   "year": 1895,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fotografi_av_Tanger._Charmeur_de_serpents_-_Hallwylska_museet_-_104966.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Fotografi_av_Tanger._Charmeur_de_serpents_-_Hallwylska_museet_-_104966.tif",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Albumen print, charmer standing with two seated musicians; faces clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c05",
+   "w": 1280,
+   "h": 960,
+   "cap": "Photo de presse d'un charmeur de serpents dans la rue, devant les Nouvelles Galeries de Rabat.",
+   "date": "1921",
+   "year": 1921,
+   "kind": "photo",
+   "credit": {
+    "who": "Du Taillis, Jean (1873-1932). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Charmeur_de_serpents_dans_la_rue,_devant_les_Nouvelles_Galeries_de_Rabat_-_btv1b53213063x.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Charmeur_de_serpents_dans_la_rue,_devant_les_Nouvelles_Galeries_de_Rabat_-_btv1b53213063x.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1921 street scene in Rabat, huge crowd around charmer; charmer tiny and distant."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c06",
+   "w": 1280,
+   "h": 947,
+   "cap": "Photo de presse d'un charmeur de serpents dans la rue, devant les Nouvelles Galeries de Rabat.",
+   "date": "1921",
+   "year": 1921,
+   "kind": "photo",
+   "credit": {
+    "who": "Du Taillis, Jean (1873-1932). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Charmeur_de_serpents_dans_la_rue,_devant_les_Nouvelles_Galeries_de_Rabat_-_btv1b53213139r.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Charmeur_de_serpents_dans_la_rue,_devant_les_Nouvelles_Galeries_de_Rabat_-_btv1b53213139r.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Same 1921 Rabat crowd scene (near-duplicate); charmer not discernible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c07",
+   "w": 500,
+   "h": 363,
+   "cap": "Photo d'un charmeur de serpents à Marrakech, attraction principale pour une nombreuse foule de spectateurs.",
+   "date": "entre 1930 et 1931",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Walter Mittelholzer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Gespannt_folgt_die_Menge_den_gef%C3%A4hrlichen_Schlangenman%C3%B6vern-Tschadseeflug_1930-31-LBS_MH02-08-0779.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Gespannt_folgt_die_Menge_den_gef%C3%A4hrlichen_Schlangenman%C3%B6vern-Tschadseeflug_1930-31-LBS_MH02-08-0779.tif",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1930-31 Marrakech photo, charmer handling snake before crowd; face clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c08",
+   "w": 500,
+   "h": 364,
+   "cap": "Photo d'un charmeur de serpents à Marrakech sortant les serpents un à un d'une caisse.",
+   "date": "entre 1930 et 1931",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Walter Mittelholzer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Schlange_um_Schlange_entnimmt_er_der_geheimnisvollen_Kiste-Tschadseeflug_1930-31-LBS_MH02-08-0313.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Schlange_um_Schlange_entnimmt_er_der_geheimnisvollen_Kiste-Tschadseeflug_1930-31-LBS_MH02-08-0313.tif",
+    "glm": {
+     "n": 11,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Charmer taking snakes from box, onlookers around; face visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c09",
+   "w": 500,
+   "h": 367,
+   "cap": "Photo d'un charmeur de serpents à Marrakech lors d'un moment critique.",
+   "date": "entre 1930 et 1931",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Walter Mittelholzer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Schlangenbeschw%C3%B6rer,_ein_kritischer_Moment-Tschadseeflug_1930-31-LBS_MH02-08-0477.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Schlangenbeschw%C3%B6rer,_ein_kritischer_Moment-Tschadseeflug_1930-31-LBS_MH02-08-0477.tif",
+    "glm": {
+     "n": 12,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Charmer in striped robe raising snake before crowd; face visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "charmeur-de-serpents-c10",
+   "w": 500,
+   "h": 363,
+   "cap": "Photo d'un charmeur de serpents à Marrakech amusant la foule.",
+   "date": "entre 1930 et 1931",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Walter Mittelholzer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Schlangenbeschw%C3%B6rer_unterh%C3%A4lt_das_Volk-Tschadseeflug_1930-31-LBS_MH02-08-0314.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Marrakech-_Schlangenbeschw%C3%B6rer_unterh%C3%A4lt_das_Volk-Tschadseeflug_1930-31-LBS_MH02-08-0314.tif",
+    "glm": {
+     "n": 13,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Close view of smiling charmer holding snake aloft, onlookers behind."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": null,
+  "frwiki_summary": "",
+  "commons_cats": [
+   "Category:Snake charmers in Morocco"
+  ]
+ }
+}

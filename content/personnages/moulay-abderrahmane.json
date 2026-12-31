@@ -1,0 +1,116 @@
+{
+ "slug": "moulay-abderrahmane",
+ "name": "Moulay Abderrahmane",
+ "nameAr": "أبو الفضل عبد الرحمن بن هشام",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1779-00-00",
+ "died": "1859-08-28",
+ "span": "règne de 1822 à 1859",
+ "era": 1822,
+ "summary": "Moulay Abderrahmane ben Hicham est un sultan alaouite du Maroc. Il est le fils du sultan Hicham ben Mohammed. Il a été proclamé sultan à Fès après la mort de Moulay Slimane.",
+ "facts": [
+  [
+   "Naissance",
+   "1778 ou 1779"
+  ],
+  [
+   "Mort",
+   "28 août 1859"
+  ],
+  [
+   "Règne",
+   "Sultan du Maroc du 30 novembre 1822 au 28 août 1859"
+  ],
+  [
+   "Dynastie",
+   "Dynastie alaouite"
+  ],
+  [
+   "Filiation",
+   "Fils du sultan Hicham ben Mohammed"
+  ],
+  [
+   "Avènement",
+   "Proclamé sultan à Fès après la mort de Moulay Slimane"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Abderrahmane_ben_Hicham"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q508848"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Abd_al-Rahman_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "moulay-abderrahmane-c02",
+   "w": 960,
+   "h": 1008,
+   "cap": "Portrait gravé de Moulay Abderrahmane, représentation postérieure au sultan, paru dans la revue espagnole El Museo Universal.",
+   "date": "1859",
+   "year": 1859,
+   "kind": "engraving",
+   "credit": {
+    "who": "Tomás Carlos Capuz, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Muley_Abd-el-Rahman,_en_El_Museo_Universal.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Muley_Abd-el-Rahman,_en_El_Museo_Universal.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1859 black-and-white wood engraving portrait from El Museo Universal; large clear face."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-abderrahmane-c01",
+   "w": 605,
+   "h": 858,
+   "cap": "Portrait d'Abderrahman ben Hicham, sultan du Maroc entre 1822 et 1859.",
+   "date": "1845",
+   "year": 1845,
+   "kind": "engraving",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abderrahman_Ben_Hicham.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abderrahman_Ben_Hicham.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1845 colour lithograph of the sultan in white robes; period colour, face small."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q508848",
+  "frwiki_summary": "Moulay Abderrahmane ben Hicham, né le 19 février 1778 à Fès et mort à Meknès le 28 août 1859, est un sultan alaouite du Maroc, qui a régné du 30 novembre 1822 à 28 août 1859. Il est le fils du sultan Hicham ben Mohammed.",
+  "commons_cats": null
+ }
+}

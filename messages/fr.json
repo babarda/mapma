@@ -252,7 +252,8 @@
     "artDeco": "Art déco",
     "contributors": "Contributeurs",
     "home": "Accueil",
-    "browse": "Parcourir les archives"
+    "browse": "Parcourir les archives",
+    "personnages": "Personnages"
   },
   "ArtDeco": {
     "metaTitle": "Casablanca Art déco : l’histoire de ses grands immeubles | MAPMA",
@@ -518,5 +519,36 @@
     "kinds_place": "Places",
     "kinds_rue": "Rues",
     "kinds_quartier": "Quartiers"
+  },
+  "Personnages": {
+    "metaTitle": "Personnages du Maroc en photos anciennes | MAPMA",
+    "metaDescription": "Sultans, princes, pachas, caïds, vizirs et figures de l’indépendance : leurs photographies et portraits anciens, classés par époque.",
+    "title": "Personnages",
+    "intro": "Sultans et rois, princes et princesses, pachas et caïds, vizirs et figures de l’indépendance. Chaque portrait ouvre toutes les images anciennes que nous avons pu réunir sur la personne, de la plus ancienne à la plus récente.",
+    "all": "Tous",
+    "category": "Catégorie",
+    "era": "Époque",
+    "image": "Image",
+    "search": "Chercher un nom",
+    "photos": "{n} images",
+    "photo1": "1 image",
+    "personTitle": "{name}, photos anciennes | MAPMA",
+    "personDescription": "Photographies et portraits anciens de {name}, de la plus ancienne à la plus récente.",
+    "none": "Aucun personnage pour ces filtres.",
+    "cat_sultan": "Sultans et rois",
+    "cat_prince": "Princes et princesses",
+    "cat_caid": "Pachas, caïds et chefs",
+    "cat_vizir": "Grands vizirs et ministres",
+    "cat_independance": "Figures de l’indépendance",
+    "era_alaouites": "Avant 1860",
+    "era_reformes": "1860 à 1911",
+    "era_protectorat": "Protectorat, 1912 à 1955",
+    "era_independance": "Depuis 1956",
+    "kind_photo": "Photographies",
+    "kind_painting": "Peintures et gravures",
+    "kind_postcard": "Cartes postales",
+    "sources": "Sources :",
+    "back": "Tous les personnages",
+    "cat_types": "Métiers et types"
   }
 }

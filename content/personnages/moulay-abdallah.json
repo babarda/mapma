@@ -1,0 +1,176 @@
+{
+ "slug": "moulay-abdallah",
+ "name": "Moulay Abdallah ben Ismaïl",
+ "nameAr": "عبد الله بن إسماعيل",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1694-01-01",
+ "died": "1757-11-10",
+ "span": "règnes de 1729 à 1757",
+ "era": 1729,
+ "summary": "Moulay Abdallah ben Ismaïl est un sultan du Maroc de la dynastie alaouite. Il monta six fois sur le trône entre 1729 et 1757. Il était fils du sultan Moulay Ismaïl.",
+ "facts": [
+  [
+   "Naissance",
+   "1694"
+  ],
+  [
+   "Mort",
+   "10 novembre 1757"
+  ],
+  [
+   "Règne",
+   "Six règnes entre 1729 et 1757"
+  ],
+  [
+   "Règne",
+   "Premier règne de mars 1729 à septembre 1734"
+  ],
+  [
+   "Règne",
+   "Dernier règne d'octobre 1748 à 1757"
+  ],
+  [
+   "Fonction",
+   "Sultan de la dynastie alaouite"
+  ],
+  [
+   "Famille",
+   "Fils du sultan Moulay Ismaïl"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Abdallah_ben_Isma%C3%AFl"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q2746037"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Abdallah_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "moulay-abdallah-c01",
+   "w": 722,
+   "h": 536,
+   "cap": "Gravure de 1825 montrant une scène intitulée « La lâcheté punie par un empereur du Maroc », représentation postérieure au règne de Moulay Abdallah.",
+   "date": "1825",
+   "year": 1825,
+   "kind": "engraving",
+   "credit": {
+    "who": "John Byfield, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:TR1_Image_40.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:TR1_Image_40.png",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1825 engraving of an emperor on horseback punishing figures; faces tiny, undated depiction 70 years after death"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-c02",
+   "w": 715,
+   "h": 524,
+   "cap": "Gravure de 1825 intitulée « Lex Talionis », scène de la vie d'un empereur du Maroc, représentation postérieure à Moulay Abdallah.",
+   "date": "1825",
+   "year": 1825,
+   "kind": "engraving",
+   "credit": {
+    "who": "John Byfield, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:TR1_Image_44.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:TR1_Image_44.png",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1825 engraving 'Lex Talionis' with multiple small figures; no identifiable clear face"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-c03",
+   "w": 714,
+   "h": 526,
+   "cap": "Gravure de 1825 montrant la collecte des impôts par un empereur de Fès et du Maroc, représentation postérieure au règne de Moulay Abdallah.",
+   "date": "1825",
+   "year": 1825,
+   "kind": "engraving",
+   "credit": {
+    "who": "John Byfield, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:TR1_Image_49.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:TR1_Image_49.png",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1825 engraving of tax gathering scene with many figures; faces too small for comparison"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-c04",
+   "w": 500,
+   "h": 365,
+   "cap": "Gravure de 1825 intitulée « Châtiment sommaire », scène attribuée à un empereur du Maroc, représentation postérieure à Moulay Abdallah.",
+   "date": "1825",
+   "year": 1825,
+   "kind": "engraving",
+   "credit": {
+    "who": "John Byfield, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:TR1_Image_50.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:TR1_Image_50.png",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1825 engraving 'Summary punishment' showing emperor seated among attendants; face small and generic"
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q2746037",
+  "frwiki_summary": "Moulay Abdallah ben Ismaïl, né le 14 juin 1694 à Meknès et mort le 10 novembre 1757 à Fès, est un sultan du Maroc de la dynastie alaouite de mars 1729 jusqu'en septembre 1734, puis du 12 mai 1736 à août 1736, de février 1740 à juin 1741, de novembre 1741 à février 1742, de mai 1743 à juillet 1747 et d'octobre 1748 à 1757.",
+  "commons_cats": null
+ }
+}

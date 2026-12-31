@@ -1,0 +1,416 @@
+{
+ "slug": "femme-berbere",
+ "name": "Femme berbère",
+ "nameAr": null,
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "1895 à 1943",
+ "era": 1895,
+ "summary": "Ces photographies et cartes postales montrent des femmes marocaines de la fin du XIXe siècle et de la première moitié du XXe siècle, à Tanger, Meknès et Taourit. Elles portent le caftan traditionnel marocain, parfois richement brodé, et certaines vues les montrent dans leur intérieur ou lors de la cérémonie du thé à la menthe.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "femme-berbere-c03",
+   "w": 500,
+   "h": 778,
+   "cap": "Carte postale showing une jeune femme mauresque.",
+   "date": "années 1900",
+   "year": 1900,
+   "kind": "postcard",
+   "credit": {
+    "who": "Compagnie des Arts Photomécaniques, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:CAP_-_1094_-_Jeune_femme_mauresque.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:CAP_-_1094_-_Jeune_femme_mauresque.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Orientalist postcard of young woman; face clearly visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c04",
+   "w": 960,
+   "h": 621,
+   "cap": "Carte postale d'une femme marocaine allongée à Tanger.",
+   "date": "1914",
+   "year": 1914,
+   "kind": "postcard",
+   "credit": {
+    "who": "Editions M&M L, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:FEMME_Marocaine,_1914.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:FEMME_Marocaine,_1914.jpg",
+    "glm": {
+     "n": 4,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1914 postcard, Moroccan woman reclining on divan; face visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c05",
+   "w": 305,
+   "h": 472,
+   "cap": "Carte postale orientaliste de Rodolphe Neuer à Tanger montrant une danseuse arabe.",
+   "date": "avant 1914",
+   "year": 1914,
+   "kind": "postcard",
+   "credit": {
+    "who": "Rodolphe Neuer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Rodolphe_Neuer_-_43_-_Danseuse_arabe.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Rodolphe_Neuer_-_43_-_Danseuse_arabe.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Period hand-coloured Neuer postcard of dancer; period tinting, not modern colourisation."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c06",
+   "w": 500,
+   "h": 765,
+   "cap": "Carte postale d'une jeune Mauresque.",
+   "date": "vers 1919",
+   "year": 1919,
+   "kind": "postcard",
+   "credit": {
+    "who": "Auteur anonyme - éditeur P. Cousin & Cie à Rabat, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Jeune_Mauresque_1919.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Jeune_Mauresque_1919.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "B/W postcard of young woman with headband and jewelry; face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c07",
+   "w": 500,
+   "h": 770,
+   "cap": "Carte postale d'une jeune bédouine.",
+   "date": "vers 1919",
+   "year": 1919,
+   "kind": "postcard",
+   "credit": {
+    "who": "Auteur anonyme - éditeur P. Cousin & Cie à Rabat, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Jeune_b%C3%A9douine_1919.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Jeune_b%C3%A9douine_1919.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Profile postcard of bédouine woman; face visible in profile."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c08",
+   "w": 500,
+   "h": 778,
+   "cap": "Carte postale d'une chanteuse marocaine vêtue du caftan traditionnel marocain.",
+   "date": "entre 1920 et 1950",
+   "year": 1920,
+   "kind": "postcard",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Maroc_pittoresque,_%C3%A9ditions_F._L.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Maroc_pittoresque,_%C3%A9ditions_F._L.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Hand-coloured period postcard of singer in caftan; face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c09",
+   "w": 500,
+   "h": 330,
+   "cap": "Carte postale d'une Mauresque dans son intérieur à Taourit, en caftan brodé, lors de la cérémonie du thé à la menthe.",
+   "date": "entre 1920 et 1925",
+   "year": 1920,
+   "kind": "postcard",
+   "credit": {
+    "who": "N. Boumendil, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Maroc_-_Mauresque_dans_son_int%C3%A9rieur.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Maroc_-_Mauresque_dans_son_int%C3%A9rieur.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Moorish woman at tea ceremony in interior; single subject, face visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c11",
+   "w": 500,
+   "h": 751,
+   "cap": "Photographie d'une jeune Marocaine en habit traditionnel.",
+   "date": "vers 1930",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Marcelin Flandrin, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Young_Moroccan_girl_(Flandrin).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Young_Moroccan_girl_(Flandrin).jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Flandrin studio photo of young girl in traditional dress; clear face."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c12",
+   "w": 344,
+   "h": 462,
+   "cap": "Photographie abîmée d'une jeune Marocaine aux cheveux sombres et aux sourcils fins.",
+   "date": "1935",
+   "year": 1935,
+   "kind": "photo",
+   "credit": {
+    "who": "No photographer identified, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:KanzaOmar1935.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:KanzaOmar1935.png",
+    "glm": {
+     "n": 12,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1935 portrait, cracked print; face clearly visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c13",
+   "w": 397,
+   "h": 612,
+   "cap": "Carte postale d'une jeune Marocaine portant son caftan traditionnel à broderie « Khanjar ».",
+   "date": "1940",
+   "year": 1940,
+   "kind": "postcard",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Young_Moroccan_woman,_Morocco.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Young_Moroccan_woman,_Morocco.jpg",
+    "glm": {
+     "n": 13,
+     "shows": "person_alone",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Period colour postcard of woman in embroidered caftan; profile visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c14",
+   "w": 500,
+   "h": 591,
+   "cap": "Photographie d'une Marocaine à Tanger.",
+   "date": "1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Moroccan_woman,_Tanger_1943.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Moroccan_woman,_Tanger_1943.png",
+    "glm": {
+     "n": 14,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1943 photo of veiled woman in Tangier; face visible under headscarf."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "femme-berbere-c01",
+   "w": 500,
+   "h": 640,
+   "cap": "Photographie d'une femme à Tanger, issue d'un album de voyage.",
+   "date": "avant 1895",
+   "year": 1895,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fotografi_av_Tanger._Kvinna_-_Hallwylska_museet_-_104968.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Fotografi_av_Tanger._Kvinna_-_Hallwylska_museet_-_104968.tif",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Veiled woman in Tangier, face mostly hidden by veil; 19th-century photo."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "femme-berbere-c02",
+   "w": 500,
+   "h": 610,
+   "cap": "Portrait photographique d'une femme de Tanger, voilée et en costume féminin.",
+   "date": "1895",
+   "year": 1895,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fotografi_fr%C3%A5n_Tanger_p%C3%A5_kvinna,_Marocko,_1800-tal_-_Hallwylska_museet_-_107257.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Fotografi_fr%C3%A5n_Tanger_p%C3%A5_kvinna,_Marocko,_1800-tal_-_Hallwylska_museet_-_107257.tif",
+    "glm": {
+     "n": 2,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Similar veiled Tangier woman; face obscured, faded albumen print."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "femme-berbere-c10",
+   "w": 316,
+   "h": 500,
+   "cap": "Carte postale de femmes juives et d'un enfant à Meknès.",
+   "date": "années 1920",
+   "year": 1920,
+   "kind": "postcard",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Maroc_juif_-_Mekn%C3%A8s_1920.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Maroc_juif_-_Mekn%C3%A8s_1920.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group of Jewish women and child in Meknes; faces small/veiled."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": null,
+  "frwiki_summary": "",
+  "commons_cats": [
+   "Category:Women of Morocco"
+  ]
+ }
+}

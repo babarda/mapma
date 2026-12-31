@@ -1,0 +1,260 @@
+{
+ "slug": "moulay-abdallah-prince",
+ "name": "Moulay Abdellah",
+ "nameAr": "الأمير مولاي عبد الله",
+ "category": "prince",
+ "role": "Prince alaouite",
+ "born": "1935-07-30",
+ "died": "1983-12-20",
+ "span": "1935 à 1983",
+ "era": 1961,
+ "summary": "Le prince Moulay Abdellah est un membre de la famille royale marocaine. Il est le fils cadet de Mohammed V et de la princesse Abla bint Tahar, et le frère de Hassan II, roi du Maroc.",
+ "facts": [
+  [
+   "Naissance",
+   "30 juillet 1935"
+  ],
+  [
+   "Mort",
+   "20 décembre 1983"
+  ],
+  [
+   "Famille",
+   "Famille alaouite"
+  ],
+  [
+   "Père",
+   "Mohammed V"
+  ],
+  [
+   "Mère",
+   "Abla bint Tahar"
+  ],
+  [
+   "Frère",
+   "Hassan II, roi du Maroc"
+  ],
+  [
+   "Épouse",
+   "Lamia Solh"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Abdellah_ben_Mohammed_Alaoui"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q3325528"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Moulay_Abdallah"
+  }
+ ],
+ "photos": [
+  {
+   "img": "moulay-abdallah-prince-c03",
+   "w": 324,
+   "h": 432,
+   "cap": "Portrait photographique du prince Moulay Abdellah lors du dîner offert par le président et Mme Kennedy au roi Hassan II.",
+   "date": "23 mars 1963",
+   "year": 1963,
+   "kind": "photo",
+   "credit": {
+    "who": "United Press International, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:1963_UPI_Press_Photo_Prince_Moulay_Abdallah_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:1963_UPI_Press_Photo_Prince_Moulay_Abdallah_(cropped).jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped press photo of Prince Moulay Abdallah in fez, face large and sharp."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-abdallah-prince-c01",
+   "w": 500,
+   "h": 393,
+   "cap": "Le prince Moulay Abdellah apparaît sur une photo de groupe avec Gamal Abdel Nasser lors de sa visite au Maroc.",
+   "date": "1961",
+   "year": 1961,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Gamal_Abdel_Nasser_in_Morocco.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Gamal_Abdel_Nasser_in_Morocco.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Nasser drinking tea in Morocco, 1961; prince possibly in fez at right but face obscured/small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-prince-c02",
+   "w": 1280,
+   "h": 924,
+   "cap": "Photo de presse montrant le président Kennedy et son épouse recevant le roi Hassan II lors d'un dîner, en présence du prince Moulay Abdellah.",
+   "date": "23 mars 1963",
+   "year": 1963,
+   "kind": "photo",
+   "credit": {
+    "who": "United Press International, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:1963_UPI_Press_Photo_President_%26_Mrs._Kennedy_Host_Dinner_for_King_Hassan.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:1963_UPI_Press_Photo_President_%26_Mrs._Kennedy_Host_Dinner_for_King_Hassan.jpg",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1963 White House dinner group; Moroccan princes small in frame."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-prince-c04",
+   "w": 1280,
+   "h": 1285,
+   "cap": "Le prince Moulay Abdellah et son épouse descendent de l'avion à l'aéroport de Toulouse-Blagnac.",
+   "date": "30 novembre 1961",
+   "year": 1961,
+   "kind": "photo",
+   "credit": {
+    "who": "André Cros, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5425.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5425.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Distant view of couple descending aircraft stairs; faces tiny."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-prince-c05",
+   "w": 1280,
+   "h": 1274,
+   "cap": "Le prince Moulay Abdellah et son épouse à la descente de l'avion à l'aéroport de Toulouse-Blagnac.",
+   "date": "30 novembre 1961",
+   "year": 1961,
+   "kind": "photo",
+   "credit": {
+    "who": "André Cros, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5426.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5426.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Prince and wife walking on tarmac at distance; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-prince-c06",
+   "w": 960,
+   "h": 1145,
+   "cap": "Le prince Moulay Abdellah et son épouse libanaise Lamia Solh à la descente de l'avion à Toulouse-Blagnac.",
+   "date": "30 novembre 1961",
+   "year": 1961,
+   "kind": "photo",
+   "credit": {
+    "who": "André Cros, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5426_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5426_(cropped).jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Prince and Lamia Solh descending stairs; faces moderately small and soft."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdallah-prince-c07",
+   "w": 1280,
+   "h": 1279,
+   "cap": "Groupe de personnes descendant de l'avion à l'aéroport de Toulouse-Blagnac, lors de l'arrivée du prince Moulay Abdellah.",
+   "date": "30 novembre 1961",
+   "year": 1961,
+   "kind": "photo",
+   "credit": {
+    "who": "André Cros, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5427.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:30_nov._61._Le_prince_Moulay_Abdallah_arrive_%C3%A0_Blagnac_(1961)_-_53Fi5427.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group descending aircraft stairs, distant, faces indistinct."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q3325528",
+  "frwiki_summary": "Moulay Abdellah ), né le 31 mai 1935 et mort le 20 décembre 1983 à Rabat, est un prince alaouite, membre de la famille royale marocaine. Il est le fils cadet de Mohammed V et le frère de Hassan II, roi du Maroc.",
+  "commons_cats": null
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "slug": "allal-el-fassi",
+ "name": "Allal El Fassi",
+ "nameAr": "علال الفاسي",
+ "category": "independance",
+ "role": "Chef du Parti de l'Istiqlal",
+ "born": "1910-01-10",
+ "died": "1974-05-13",
+ "span": "1935 à 1956",
+ "era": 1956,
+ "summary": "Allal El Fassi est un homme politique marocain et une figure emblématique du nationalisme marocain. Il fut l'un des idéologues du Parti de l'Istiqlal avant d'en devenir le chef. Il exerça une forte influence sur la vie politique et sociale du Maroc pendant plus d'un demi-siècle.",
+ "facts": [
+  [
+   "Naissance",
+   "10 janvier 1910"
+  ],
+  [
+   "Mort",
+   "13 mai 1974"
+  ],
+  [
+   "Fonction",
+   "Chef du Parti de l'Istiqlal à partir de 1960"
+  ],
+  [
+   "Fonction",
+   "Ministre des Affaires islamiques de 1961 à 1963"
+  ],
+  [
+   "Rôle",
+   "Idéologue et dirigeant du mouvement nationaliste marocain"
+  ],
+  [
+   "Héritage",
+   "Ses descendants continuent de diriger l'Istiqlal"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Allal_El_Fassi"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q2837662"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Allal_al-Fassi"
+  }
+ ],
+ "photos": [
+  {
+   "img": "allal-el-fassi-c01",
+   "w": 967,
+   "h": 1400,
+   "cap": "Allal El Fassi, poète, écrivain et militant de l'indépendance, photographié vers 1935.",
+   "date": "vers 1935",
+   "year": 1935,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_al-Fassi.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_al-Fassi.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Vintage B&W portrait of young Allal al-Fassi in turban"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "allal-el-fassi-c04",
+   "w": 206,
+   "h": 302,
+   "cap": "Photo d'identité d'Allal El Fassi en 1949.",
+   "date": "1949",
+   "year": 1949,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_El_Fassi_1949.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_El_Fassi_1949.png",
+    "glm": {
+     "n": 4,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1949 identification photo, large clear face"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "allal-el-fassi-c05",
+   "w": 926,
+   "h": 1400,
+   "cap": "Allal El Fassi, nationaliste marocain, photographié en 1951.",
+   "date": "1951",
+   "year": 1951,
+   "kind": "photo",
+   "credit": {
+    "who": "N.R. Farbman/LIFE, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_Fassi.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_Fassi.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1951 portrait in turban, large clear face"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "allal-el-fassi-c06",
+   "w": 927,
+   "h": 1400,
+   "cap": "Allal El Fassi, nationaliste marocain, photographié en 1951.",
+   "date": "1951",
+   "year": 1951,
+   "kind": "photo",
+   "credit": {
+    "who": "N.R. Farbman/LIFE, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_Fassi_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_Fassi_(cropped).jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped version of tile 6, face large and clear"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "allal-el-fassi-c10",
+   "w": 209,
+   "h": 270,
+   "cap": "Allal El Fassi prononçant un discours lors d'une réunion du Parti de l'Istiqlal en septembre 1956.",
+   "date": "septembre 1956",
+   "year": 1956,
+   "kind": "photo",
+   "credit": {
+    "who": "Roger-Violet, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_El_Fassi_1956.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_El_Fassi_1956.png",
+    "glm": {
+     "n": 11,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1956 speech at microphone, face reasonably visible"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "allal-el-fassi-c11",
+   "w": 290,
+   "h": 364,
+   "cap": "Portrait d'Allal El Fassi, homme politique marocain.",
+   "date": "",
+   "year": null,
+   "kind": "photo",
+   "credit": {
+    "who": "غير معروف قبل 60 سنة, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_al-Fassi_222.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_al-Fassi_222.png",
+    "glm": {
+     "n": 14,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Portrait of older Allal al-Fassi in fez, large clear face"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "allal-el-fassi-c07",
+   "w": 1280,
+   "h": 1280,
+   "cap": "Allal El Fassi dans son bureau en 1951.",
+   "date": "1951",
+   "year": 1951,
+   "kind": "photo",
+   "credit": {
+    "who": "N.R. Farbman/LIFE, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_Fassi_2.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_Fassi_2.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1951 photo in office; face small amid papers"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "allal-el-fassi-c12",
+   "w": 150,
+   "h": 152,
+   "cap": "Photographie d'Allal El Fassi.",
+   "date": "",
+   "year": null,
+   "kind": "photo",
+   "credit": {
+    "who": "Leilagejo, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_el_fassi.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_el_fassi.jpg",
+    "glm": {
+     "n": 15,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Small B&W photo of him in fez; face too small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "allal-el-fassi-c02",
+   "w": 380,
+   "h": 281,
+   "cap": "Allal El Fassi parmi des nationalistes du monde musulman réunis à l'hôtel Continental du Caire en 1946.",
+   "date": "1946",
+   "year": 1946,
+   "kind": "photo",
+   "credit": {
+    "who": "Not credited, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:A_meeting_of_Arab_world_revolutionaries.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:A_meeting_of_Arab_world_revolutionaries.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1946 group reception in Cairo; faces too small to compare"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "allal-el-fassi-c03",
+   "w": 500,
+   "h": 328,
+   "cap": "Allal El Fassi entouré de membres du comité exécutif du Parti de l'Istiqlal en 1946, après son retour d'exil au Gabon.",
+   "date": "1946",
+   "year": 1946,
+   "kind": "photo",
+   "credit": {
+    "who": "العلم, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%84%D8%A7%D9%84_%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A_%D9%88%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1_%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84_%D8%B3%D9%86%D8%A9_1946.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%84%D8%A7%D9%84_%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A_%D9%88%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1_%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84_%D8%B3%D9%86%D8%A9_1946.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1946 group photo with Istiqlal committee members; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "allal-el-fassi-c08",
+   "w": 430,
+   "h": 391,
+   "cap": "Allal El Fassi, chef du Parti de l'Istiqlal, lors de la visite du cheikh Abdallah Al-Jaber Al-Sabah du Koweït à Dar Ashoura au Caire en 1954.",
+   "date": "1954",
+   "year": 1954,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:1954_-_Sheikh_Abdallah_Al-Jaber_Al-sabah.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:1954_-_Sheikh_Abdallah_Al-Jaber_Al-sabah.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1954 reception with Kuwaiti sheikh; small faces"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "allal-el-fassi-c09",
+   "w": 500,
+   "h": 262,
+   "cap": "Allal El Fassi avec une délégation du FLN en 1955, après une réunion sur le transfert d'armes aux combattants algériens.",
+   "date": "1955",
+   "year": 1955,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Arm_transport_meeting_FLN.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Arm_transport_meeting_FLN.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1955 FLN delegation group photo; faces small"
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q2837662",
+  "frwiki_summary": "Allal El Fassi est un homme politique marocain de premier plan, et figure emblématique du nationalisme marocain. Il associe son nom au Parti de l'Istiqlal, dont il est un des idéologues avant d'en devenir le chef en 1960. Allal El Fassi a fortement influencé la vie politique et sociale du Maroc pendant plus d'un demi-siècle. Ses descendants continuent de diriger l'Istiqlal. Il est décédé le 13 mai 1974 à Bucarest en Roumanie lors d'une mission officielle.",
+  "commons_cats": null
+ }
+}

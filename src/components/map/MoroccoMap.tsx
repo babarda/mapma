@@ -14,6 +14,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import type { Photo } from "@/lib/types";
 import { getMapStyle, MOROCCO_FIT_BOUNDS } from "@/lib/mapStyle";
 import { categoryKey, storyOf } from "@/lib/seo";
+import { isPending } from "@/lib/pending";
 
 type PointProps = { photoId: string };
 type Cluster =
@@ -112,7 +113,7 @@ function MoroccoMap({
   const index = useMemo(() => {
     const sc = new Supercluster<PointProps>({ radius: 60, maxZoom: 14 });
     sc.load(
-      photos.map((p) => ({
+      photos.filter((p) => !isPending(p)).map((p) => ({
         type: "Feature" as const,
         properties: { photoId: p.id },
         geometry: { type: "Point" as const, coordinates: [p.lng, p.lat] },

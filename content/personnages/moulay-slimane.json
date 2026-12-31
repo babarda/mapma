@@ -1,0 +1,84 @@
+{
+ "slug": "moulay-slimane",
+ "name": "Moulay Slimane",
+ "nameAr": "سليمان بن محمد",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1766-01-01",
+ "died": "1822-11-28",
+ "span": "règne de 1792 à 1822",
+ "era": 1792,
+ "summary": "Moulay Slimane ben Mohammed fut un sultan du Maroc de la dynastie alaouite, proclamé après la mort de son demi-frère al-Yazid. Il poursuivit la centralisation et l'expansion du royaume engagées par son père et mit fin à la piraterie qui sévissait depuis les côtes marocaines. Il rompit le commerce avec l'Europe dans le cadre du conflit avec l'Espagne et le Portugal, tout en maintenant des relations étroites avec les États-Unis.",
+ "facts": [
+  [
+   "Naissance",
+   "1760 ou 1766"
+  ],
+  [
+   "Mort",
+   "28 novembre 1822"
+  ],
+  [
+   "Règne",
+   "De 1792 à sa mort"
+  ],
+  [
+   "Dynastie",
+   "Dynastie alaouite"
+  ],
+  [
+   "Avènement",
+   "Proclamé sultan après la mort de son demi-frère al-Yazid"
+  ],
+  [
+   "Politique",
+   "Met fin à la piraterie sur les côtes marocaines et interrompt le commerce avec l'Europe"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Slimane_ben_Mohammed"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q1355038"
+  }
+ ],
+ "photos": [
+  {
+   "img": "moulay-slimane-c01",
+   "w": 960,
+   "h": 1099,
+   "cap": "Portrait de Slimane du Maroc issu de l'ouvrage Al-Alam d'al-Zirikli.",
+   "date": "avant 1822",
+   "year": 1822,
+   "kind": "engraving",
+   "credit": {
+    "who": "Khayr al-Din al-Zirikli, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Slimane_of_Morocco_-_Al-Alam,_V_3,_P_228.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Slimane_of_Morocco_-_Al-Alam,_V_3,_P_228.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Black-and-white portrait from al-Zirikli's Al-Alam, book reproduction; face large and clear, no colourisation or AI artifacts."
+    },
+    "face_ref": true
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q1355038",
+  "frwiki_summary": "Slimane ben Mohammed, Moulay Slimane ou Moulay Souleymane, né le 28 juin 1760 et mort 30 novembre 1822 à Fès, est un sultan du Maroc. Il a régné du 23 février 1792 à sa mort.",
+  "commons_cats": null
+ }
+}

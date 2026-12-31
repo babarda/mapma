@@ -71,6 +71,21 @@ function sources() {
     })(d, "");
   }
 
+  // Personnages: every text a visitor reads (name, role, summary, facts, captions, dates). Credits, sources and the basis stay as printed.
+  const pdir = "content/personnages";
+  if (fs.existsSync(path.join(root, pdir))) {
+    const pmeta = new Set(["sources", "credit", "basis", "img", "updated", "slug", "born", "died"]);
+    for (const f of fs.readdirSync(path.join(root, pdir)).filter((x) => x.endsWith(".json"))) {
+      const d = json(`${pdir}/${f}`);
+      for (const [p, s] of strings(d, pmeta)) text(`${pdir}/${f}${p}`, s);
+      for (const [n, ph] of (d.photos ?? []).entries()) {
+        if (/coloris|colorized|colourised/i.test(ph.cap ?? "")) bad.push(`${pdir}/${f}/photos/${n}: "colorisé" in a caption reads as a modern colouring`);
+        if (!fs.existsSync(path.join(root, `public/personnages/${ph.img}.webp`))) bad.push(`${pdir}/${f}/photos/${n}: missing public/personnages/${ph.img}.webp`);
+        if (!(ph.credit?.who && ph.credit?.url && ph.credit?.licence)) bad.push(`${pdir}/${f}/photos/${n}: no credit`);
+      }
+    }
+  }
+
   // One share card per building and language.
   for (const n of ["home", "art-deco", ...json(`${dir}/index.json`).buildings])
     for (const l of LOCALES) if (!fs.existsSync(path.join(root, `public/og/${n}-${l}.jpg`))) bad.push(`share card missing: public/og/${n}-${l}.jpg (node scripts/share_cards.mjs)`);

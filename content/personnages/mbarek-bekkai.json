@@ -1,0 +1,120 @@
+{
+ "slug": "mbarek-bekkai",
+ "name": "Mbarek Bekkaï",
+ "nameAr": "البكاي بن مبارك الهبيل",
+ "category": "vizir",
+ "role": "Premier président du Conseil du Maroc",
+ "born": "1907-04-18",
+ "died": "1961-04-12",
+ "span": "président du Conseil de 1955 à 1958",
+ "era": 1955,
+ "summary": "Mbarek Bekkaï fut un homme d'État marocain qui exerça de hautes charges gouvernementales. Il fut le premier président du Conseil du Maroc indépendant, à la tête de deux gouvernements de décembre 1955 à avril 1958. Il avait le grade de colonel dans l'armée française.",
+ "facts": [
+  [
+   "Naissance",
+   "18 avril 1907"
+  ],
+  [
+   "Mort",
+   "12 avril 1961"
+  ],
+  [
+   "Fonction",
+   "Président du Conseil de décembre 1955 à avril 1958"
+  ],
+  [
+   "Fonction",
+   "Premier président du Conseil du Maroc depuis son indépendance des protectorats français et espagnol"
+  ],
+  [
+   "Fonction",
+   "Colonel dans l'armée française"
+  ],
+  [
+   "Gouvernement",
+   "Le premier gouvernement Bekkaï dura jusqu'en octobre 1956"
+  ],
+  [
+   "Contexte",
+   "Son premier gouvernement fut instauré avant la signature des traités mettant fin aux protectorats"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mbarek_Bekka%C3%AF"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q1155597"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mbarek_Bekka%C3%AF"
+  }
+ ],
+ "photos": [
+  {
+   "img": "mbarek-bekkai-c02",
+   "w": 220,
+   "h": 289,
+   "cap": "Photographie de Mbarek Bekkaï, premier président du Conseil du Maroc, lors d'une cérémonie de réception à Tétouan en décembre 1956.",
+   "date": "décembre 1956",
+   "year": 1956,
+   "kind": "photo",
+   "credit": {
+    "who": "Saleh Haskouri, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Bekkay.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Bekkay.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "B&W close profile of Bekkaï in fez at reception; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mbarek-bekkai-c01",
+   "w": 500,
+   "h": 351,
+   "cap": "Photographie du premier gouvernement marocain, le gouvernement Bekkaï I, en 1955.",
+   "date": "1955",
+   "year": 1955,
+   "kind": "photo",
+   "credit": {
+    "who": "WeshMani, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Gouvernement_Bekka%C3%AF_I.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Gouvernement_Bekka%C3%AF_I.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "B&W group photo of the first Moroccan government; faces too small to compare."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q1155597",
+  "frwiki_summary": "El-Bekkaï - variante : Bakkay - ben Mbarek Lahbil (1907-1961), dit Mbarek Bekkaï, est un homme d'État marocain qui exerça de hautes charges gouvernementales. Il fut notamment, de décembre 1955 à avril 1958, le président du Conseil de deux gouvernements, dont le premier, qui dura jusqu'en octobre 1956, fut instauré alors que les traités mettant officiellement fin aux protectorats français et espagnol n'étaient pas encore signés.",
+  "commons_cats": null
+ }
+}

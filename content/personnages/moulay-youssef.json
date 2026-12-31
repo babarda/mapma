@@ -1,0 +1,1745 @@
+{
+ "slug": "moulay-youssef",
+ "name": "Moulay Youssef",
+ "nameAr": "يوسف بن الحسن",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1882-01-01",
+ "died": "1927-11-17",
+ "span": "règne de 1912 à 1927",
+ "era": 1912,
+ "summary": "Moulay Youssef, aussi nommé Moulay Youssef ben Hassan, est un sultan de la dynastie alaouite. Fils de Hassan Ier, il règne de 1912 à sa mort et est le deuxième sultan à exercer sa fonction pendant les protectorats français et espagnol au Maroc.",
+ "facts": [
+  [
+   "Naissance",
+   "1881 ou 1882"
+  ],
+  [
+   "Mort",
+   "17 novembre 1927"
+  ],
+  [
+   "Règne",
+   "De 1912 à 1927"
+  ],
+  [
+   "Dynastie",
+   "Alaouite"
+  ],
+  [
+   "Lignée",
+   "Fils de Hassan Ier, lui-même fils de Mohammed IV"
+  ],
+  [
+   "Contexte",
+   "Deuxième sultan sous les protectorats français et espagnol au Maroc"
+  ],
+  [
+   "Voyage",
+   "Visite officielle en France en juillet et août 1926, avec arrivée à Toulon et séjour à Paris"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Youssef_ben_Hassan"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q276937"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Yusef_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "moulay-youssef-c36",
+   "w": 1280,
+   "h": 924,
+   "cap": "Portrait du sultan Moulay Youssef à Paris.",
+   "date": "24 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:24-7-26,_Sa_Majest%C3%A9_le_sultan_Moulai_Youssef_-_btv1b53166526t.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:24-7-26,_Sa_Majest%C3%A9_le_sultan_Moulai_Youssef_-_btv1b53166526t.jpg",
+    "glm": {
+     "n": 42,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Seated portrait of Sultan Moulay Youssef in white robes; face reasonably large"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-youssef-c37",
+   "w": 1252,
+   "h": 1400,
+   "cap": "Portrait du sultan Moulay Youssef à Paris.",
+   "date": "24 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:24-7-26,_Sa_Majest%C3%A9_le_sultan_Moulai_Youssef_-_btv1b53166526t_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:24-7-26,_Sa_Majest%C3%A9_le_sultan_Moulai_Youssef_-_btv1b53166526t_(cropped).jpg",
+    "glm": {
+     "n": 43,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped close-up portrait of the sultan; face large and clear"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-youssef-c18",
+   "w": 323,
+   "h": 457,
+   "cap": "Portrait de Moulay Youssef ben Hassan, sultan du Maroc.",
+   "date": "1920",
+   "year": 1920,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Yusef_of_Morocco_1920.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Yusef_of_Morocco_1920.jpg",
+    "glm": {
+     "n": 20,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length 1920 photo of the sultan alone; face small in frame."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c42",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef dans le salon de Gustave Eiffel, à la tour Eiffel.",
+   "date": "26 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_dans_le_salon_de_M._Eiffel_-_btv1b531664898.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_dans_le_salon_de_M._Eiffel_-_btv1b531664898.jpg",
+    "glm": {
+     "n": 48,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan seated in Eiffel's salon, but face small and in shadow"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c43",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef dans le salon de Gustave Eiffel, à la tour Eiffel.",
+   "date": "26 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_dans_le_salon_de_M._Eiffel_-_btv1b531665204.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_dans_le_salon_de_M._Eiffel_-_btv1b531665204.jpg",
+    "glm": {
+     "n": 49,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan seated alone in Eiffel's salon, B&W press photo; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c01",
+   "w": 500,
+   "h": 364,
+   "cap": "Le sultan Moulay Youssef quitte Fès accompagné du général Gouraud.",
+   "date": "1912",
+   "year": 1912,
+   "kind": "photo",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_sultan_Moulay_Youssef_quitte_F%C3%A8s_accompagn%C3%A9_du_g%C3%A9n%C3%A9ral_Gouraud_-_F%C3%A8s_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T080477.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_sultan_Moulay_Youssef_quitte_F%C3%A8s_accompagn%C3%A9_du_g%C3%A9n%C3%A9ral_Gouraud_-_F%C3%A8s_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T080477.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Distant mounted procession with Gouraud in Fès, 1912; no legible face."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c02",
+   "w": 1280,
+   "h": 891,
+   "cap": "Cortège accompagnant le déplacement du sultan Moulay Youssef à Casablanca en octobre 1913.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Cort%C3%A8ge_accompagnant_le_d%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231748x.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Cort%C3%A8ge_accompagnant_le_d%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231748x.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Crowded cortège in Casablanca, 1913; figures small and distant."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c03",
+   "w": 1280,
+   "h": 926,
+   "cap": "Déplacement du sultan Moulay Youssef et de sa suite à Casablanca en octobre 1913.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:D%C3%A9placement_du_sultan_Moulay_Youssef_et_sa_suite_au_Maroc_-_btv1b532317461.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:D%C3%A9placement_du_sultan_Moulay_Youssef_et_sa_suite_au_Maroc_-_btv1b532317461.jpg",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Wide shot of sultan's party with parasol; faces too small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c04",
+   "w": 1280,
+   "h": 926,
+   "cap": "Déplacement du sultan Moulay Youssef à Casablanca en octobre 1913.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:D%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231747g.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:D%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231747g.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Crowd in street with sultan's cortège; no clear faces."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c05",
+   "w": 1280,
+   "h": 925,
+   "cap": "Escorte du sultan Moulay Youssef lors de son déplacement à Casablanca en octobre 1913.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Escorte_du_sultan_Moulay_Youssef_lors_de_son_d%C3%A9placement_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231721z.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Escorte_du_sultan_Moulay_Youssef_lors_de_son_d%C3%A9placement_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231721z.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Horseback escort at Casablanca; distant figures."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c06",
+   "w": 1280,
+   "h": 925,
+   "cap": "Escorte avec porte-drapeaux du sultan Moulay Youssef à Casablanca en octobre 1913.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Escorte_du_sultan_Moulay_Youssef_lors_de_son_d%C3%A9placement_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231743p.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Escorte_du_sultan_Moulay_Youssef_lors_de_son_d%C3%A9placement_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231743p.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Mounted escort with standard-bearers, distant view."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c07",
+   "w": 1012,
+   "h": 1400,
+   "cap": "Porte-drapeaux accompagnant le déplacement du sultan Moulay Youssef à Casablanca en octobre 1913.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Porte-drapeaux_accompagnant_le_d%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231723v.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Porte-drapeaux_accompagnant_le_d%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231723v.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Standard-bearers and crowd near minaret; faces too small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c08",
+   "w": 1280,
+   "h": 926,
+   "cap": "Porte-drapeaux accompagnant le déplacement du sultan Moulay Youssef à Casablanca en octobre 1913.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Porte-drapeaux_accompagnant_le_d%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231745k.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Porte-drapeaux_accompagnant_le_d%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231745k.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Flag-carrying escort group; no identifiable face."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c09",
+   "w": 1280,
+   "h": 1044,
+   "cap": "Le sultan Moulay Youssef avec le général Lyautey à l'Exposition franco-marocaine de Casablanca en 1915.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Gambini, J. B.. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(09_of_48).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(09_of_48).jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Mounted album print of exposition crowd; faces tiny."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c10",
+   "w": 1280,
+   "h": 1050,
+   "cap": "Le sultan Moulay Youssef avec le général Lyautey à l'Exposition franco-marocaine de Casablanca en 1915.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Gambini, J. B.. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(10_of_48).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(10_of_48).jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Small mounted print of group at exposition; no legible faces."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c11",
+   "w": 1280,
+   "h": 1054,
+   "cap": "Le sultan Moulay Youssef avec le général Lyautey à l'Exposition franco-marocaine de Casablanca en 1915.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Gambini, J. B.. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(11_of_48).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(11_of_48).jpg",
+    "glm": {
+     "n": 13,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Small mounted print of procession; figures too small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c12",
+   "w": 1280,
+   "h": 1053,
+   "cap": "Le sultan Moulay Youssef avec le général Lyautey à l'Exposition franco-marocaine de Casablanca en 1915.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Gambini, J. B.. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(12_of_48).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(12_of_48).jpg",
+    "glm": {
+     "n": 14,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Small mounted print of troops and party; distant."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c13",
+   "w": 1280,
+   "h": 1041,
+   "cap": "Le sultan Moulay Youssef avec le général Lyautey à l'Exposition franco-marocaine de Casablanca en 1915.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Gambini, J. B.. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(13_of_48).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(13_of_48).jpg",
+    "glm": {
+     "n": 15,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Small mounted print of exposition crowd; no clear face."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c14",
+   "w": 1280,
+   "h": 1058,
+   "cap": "Le sultan Moulay Youssef avec le général Lyautey à l'Exposition franco-marocaine de Casablanca en 1915.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Gambini, J. B.. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(14_of_48).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(14_of_48).jpg",
+    "glm": {
+     "n": 16,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Mounted print of group under arches; faces indistinct."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c15",
+   "w": 1280,
+   "h": 1042,
+   "cap": "Le sultan Moulay Youssef avec le général Lyautey à l'Exposition franco-marocaine de Casablanca en 1915.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Gambini, J. B.. Photographe, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(15_of_48).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Exposition_Franco-Marocaine._Casablanca,_1915_-_J._B._Gambini_-_btv1b10539169z_(15_of_48).jpg",
+    "glm": {
+     "n": 17,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Mounted print of crowd at fair; figures small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c16",
+   "w": 500,
+   "h": 361,
+   "cap": "Le sultan Moulay Youssef et le général Lyautey devant les stands des magasins du Printemps à la foire de Rabat.",
+   "date": "23 septembre 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Foire_de_Rabat_-_le_sultan_et_le_g%C3%A9n%C3%A9ral_Lyautey_devant_les_stands_des_magasins_du_Printemps_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T128072.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Foire_de_Rabat_-_le_sultan_et_le_g%C3%A9n%C3%A9ral_Lyautey_devant_les_stands_des_magasins_du_Printemps_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T128072.jpg",
+    "glm": {
+     "n": 18,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan and Lyautey among crowd at Rabat fair, 1917; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c17",
+   "w": 500,
+   "h": 378,
+   "cap": "Le sultan Moulay Youssef, à cheval, quitte la mosquée à Rabat.",
+   "date": "25 juin 1918",
+   "year": 1918,
+   "kind": "photo",
+   "credit": {
+    "who": "Opérateur Z (code armée)., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_-_Le_sultan,_%C3%A0_cheval,_quitte_la_mosqu%C3%A9e_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T169895.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_-_Le_sultan,_%C3%A0_cheval,_quitte_la_mosqu%C3%A9e_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T169895.jpg",
+    "glm": {
+     "n": 19,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan on horseback leaving mosque with attendants; back/distant view."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c19",
+   "w": 1004,
+   "h": 1400,
+   "cap": "Le sultan Moulay Youssef avec El Glaoui, caïd de la Chaouïa.",
+   "date": "octobre 1923",
+   "year": 1923,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sultan_Moulay_Youseph_(et)_El_Claoui_(i.e._Glaoui),_ca%C3%AFd_de_Claoua_(Chaou%C3%AFa%3F)_-_btv1b53119759n.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sultan_Moulay_Youseph_(et)_El_Claoui_(i.e._Glaoui),_ca%C3%AFd_de_Claoua_(Chaou%C3%AFa%3F)_-_btv1b53119759n.jpg",
+    "glm": {
+     "n": 21,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan standing beside seated Glaoui, 1923; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c20",
+   "w": 500,
+   "h": 604,
+   "cap": "Portrait de Moulay Youssef avec un autre homme.",
+   "date": "vers 1925",
+   "year": 1925,
+   "kind": "photo",
+   "credit": {
+    "who": "Leo Wehrli, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Mulay_Jussuf_(%2B28.11.1927),_Mohammed_Hamada,_Sultane_von_Marokko-Dia_247-02412.tif",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Mulay_Jussuf_(%2B28.11.1927),_Mohammed_Hamada,_Sultane_von_Marokko-Dia_247-02412.tif",
+    "glm": {
+     "n": 22,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Composite of two oval portrait medallions with legible faces, c.1925."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c21",
+   "w": 1280,
+   "h": 924,
+   "cap": "Visite du sultan Moulay Youssef à l'émetteur de Sainte-Assise, avec Si Ben Ghabrit et le général Mougin.",
+   "date": "3 août 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:(3-8-26)_visite_du_Sultan_%C3%A0_(l%27%C3%A9metteur_de)_Ste-Assise_(Moulay-Youssef_et_Si_Ben_Ghabrit_accompagn%C3%A9s_du_g%C3%A9n%C3%A9ral_Mougin)_-_btv1b53166853v.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:(3-8-26)_visite_du_Sultan_%C3%A0_(l%27%C3%A9metteur_de)_Ste-Assise_(Moulay-Youssef_et_Si_Ben_Ghabrit_accompagn%C3%A9s_du_g%C3%A9n%C3%A9ral_Mougin)_-_btv1b53166853v.jpg",
+    "glm": {
+     "n": 23,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group on balcony at Sainte-Assise transmitter, 1926; distant figures."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c22",
+   "w": 1280,
+   "h": 924,
+   "cap": "Visite du sultan Moulay Youssef à l'émetteur de Sainte-Assise, avec Si Ben Ghabrit et le général Mougin.",
+   "date": "3 août 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:(3-8-26)_visite_du_Sultan_%C3%A0_(l%27%C3%A9metteur_de)_Ste-Assise_(Moulay-Youssef_et_Si_Ben_Ghabrit_accompagn%C3%A9s_du_g%C3%A9n%C3%A9ral_Mougin)_-_btv1b531668549.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:(3-8-26)_visite_du_Sultan_%C3%A0_(l%27%C3%A9metteur_de)_Ste-Assise_(Moulay-Youssef_et_Si_Ben_Ghabrit_accompagn%C3%A9s_du_g%C3%A9n%C3%A9ral_Mougin)_-_btv1b531668549.jpg",
+    "glm": {
+     "n": 24,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group on building steps during 1926 visit; faces too small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c23",
+   "w": 1280,
+   "h": 924,
+   "cap": "Portrait de groupe du sultan Moulay Youssef avec Si Ben Ghabrit et le général Mougin à Sainte-Assise.",
+   "date": "3 août 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:(3-8-26)_visite_du_Sultan_%C3%A0_(l%27%C3%A9metteur_de)_Ste-Assise_(Moulay-Youssef_et_Si_Ben_Ghabrit_accompagn%C3%A9s_du_g%C3%A9n%C3%A9ral_Mougin)_-_btv1b53166855r.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:(3-8-26)_visite_du_Sultan_%C3%A0_(l%27%C3%A9metteur_de)_Ste-Assise_(Moulay-Youssef_et_Si_Ben_Ghabrit_accompagn%C3%A9s_du_g%C3%A9n%C3%A9ral_Mougin)_-_btv1b53166855r.jpg",
+    "glm": {
+     "n": 25,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1926 B&W press photo, sultan with officials at Sainte-Assise transmitter; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c24",
+   "w": 1280,
+   "h": 924,
+   "cap": "Arrivée de Moulay Youssef à Toulon, accueilli par Théodore Steeg.",
+   "date": "11 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:11-7-26,_arriv%C3%A9e_de_Moulay_Youssef_%C3%A0_Toulon_-_btv1b531658611.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:11-7-26,_arriv%C3%A9e_de_Moulay_Youssef_%C3%A0_Toulon_-_btv1b531658611.jpg",
+    "glm": {
+     "n": 27,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Arrival at Toulon, robed sultan among officials; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c25",
+   "w": 1280,
+   "h": 924,
+   "cap": "Arrivée de Moulay Youssef au port de Toulon.",
+   "date": "11 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:11-7-26,_arriv%C3%A9e_de_Moulay_Youssef_%C3%A0_Toulon_-_btv1b53165862g.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:11-7-26,_arriv%C3%A9e_de_Moulay_Youssef_%C3%A0_Toulon_-_btv1b53165862g.jpg",
+    "glm": {
+     "n": 28,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Arrival at Toulon, group with flag; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c26",
+   "w": 1280,
+   "h": 917,
+   "cap": "Arrivée du sultan Moulay Youssef à la gare de Lyon à Paris, avec Gaston Doumergue et Aristide Briand.",
+   "date": "12 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:11-7-26_(i.e._12_juillet),_arriv%C3%A9e_du_sultan_(Moulay_Youssef)_%C3%A0_Paris_(gare_de_Lyon)_-_btv1b53165838x.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:11-7-26_(i.e._12_juillet),_arriv%C3%A9e_du_sultan_(Moulay_Youssef)_%C3%A0_Paris_(gare_de_Lyon)_-_btv1b53165838x.jpg",
+    "glm": {
+     "n": 29,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Gare de Lyon arrival, sultan and entourage in crowd"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c27",
+   "w": 1280,
+   "h": 924,
+   "cap": "Arrivée du sultan Moulay Youssef à la gare de Lyon à Paris, avec Gaston Doumergue et Édouard Herriot.",
+   "date": "12 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:11-7-26_(i.e._12_juillet),_arriv%C3%A9e_du_sultan_(Moulay_Youssef)_%C3%A0_Paris_(gare_de_Lyon)_-_btv1b53165864c.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:11-7-26_(i.e._12_juillet),_arriv%C3%A9e_du_sultan_(Moulay_Youssef)_%C3%A0_Paris_(gare_de_Lyon)_-_btv1b53165864c.jpg",
+    "glm": {
+     "n": 30,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Duplicate-angle arrival photo, crowded scene, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c28",
+   "w": 1280,
+   "h": 922,
+   "cap": "Le sultan Moulay Youssef au départ de l'Hôtel de ville de Paris, avec Si Ben Ghabrit et Gaston Doumergue.",
+   "date": "13 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:12-7-26_(i.e._13_juillet_1926),_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27Elys%C3%A9e_(i.e._d%C3%A9part_de_l%27H%C3%B4tel_de_ville)_-_btv1b53165835k.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:12-7-26_(i.e._13_juillet_1926),_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27Elys%C3%A9e_(i.e._d%C3%A9part_de_l%27H%C3%B4tel_de_ville)_-_btv1b53165835k.jpg",
+    "glm": {
+     "n": 31,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Open car with sultan and officials leaving Élysée; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c29",
+   "w": 1280,
+   "h": 893,
+   "cap": "Le sultan Moulay Youssef au départ de l'Hôtel de ville de Paris, avec Si Ben Ghabrit et Gaston Doumergue.",
+   "date": "13 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:12-7-26_(i.e._13_juillet_1926),_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27Elys%C3%A9e_(i.e._d%C3%A9part_de_l%27H%C3%B4tel_de_ville)_-_btv1b53165835k_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:12-7-26_(i.e._13_juillet_1926),_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27Elys%C3%A9e_(i.e._d%C3%A9part_de_l%27H%C3%B4tel_de_ville)_-_btv1b53165835k_(cropped).jpg",
+    "glm": {
+     "n": 32,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Near-duplicate of car departure; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c30",
+   "w": 1280,
+   "h": 922,
+   "cap": "Réception de Moulay Youssef à l'Hôtel de ville de Paris, avec Paul Bouju, Si Ben Ghabrit et Gaston Doumergue.",
+   "date": "13 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:13-7-26,_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27H%C3%B4tel_de_ville_-_btv1b53165876p.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:13-7-26,_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27H%C3%B4tel_de_ville_-_btv1b53165876p.jpg",
+    "glm": {
+     "n": 34,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Reception at Hôtel de Ville, large group; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c31",
+   "w": 1280,
+   "h": 922,
+   "cap": "Réception de Moulay Youssef à l'Hôtel de ville de Paris, avec Paul Bouju, Si Ben Ghabrit et Gaston Doumergue.",
+   "date": "13 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:13-7-26,_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27H%C3%B4tel_de_ville_-_btv1b531658774.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:13-7-26,_r%C3%A9ception_de_Moulai_Youssef_%C3%A0_l%27H%C3%B4tel_de_ville_-_btv1b531658774.jpg",
+    "glm": {
+     "n": 35,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Second Hôtel de Ville reception photo; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c32",
+   "w": 1280,
+   "h": 936,
+   "cap": "Arrivée de Moulay Youssef à l'Étoile, près de la tombe du Soldat inconnu, avec Si Ben Ghabrit.",
+   "date": "14 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:14-7-26,_arriv%C3%A9e_de_Moulai_Youssef_%C3%A0_l%27Etoile_-_btv1b53166408h.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:14-7-26,_arriv%C3%A9e_de_Moulai_Youssef_%C3%A0_l%27Etoile_-_btv1b53166408h.jpg",
+    "glm": {
+     "n": 36,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Arrival at Étoile with car and crowd; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c33",
+   "w": 1280,
+   "h": 938,
+   "cap": "Le sultan Moulay Youssef dans les jardins du quai d'Orsay, avec Aristide Briand et Gaston Doumergue.",
+   "date": "16 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:16-7-26,_le_sultan_dans_les_jardins_du_quai_d%27Orsay_-_btv1b53166436v.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:16-7-26,_le_sultan_dans_les_jardins_du_quai_d%27Orsay_-_btv1b53166436v.jpg",
+    "glm": {
+     "n": 39,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Garden gathering at quai d'Orsay with Briand and Doumergue; distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c34",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef et ses petits-fils à la caserne Carpeaux, lors d'une gymnastique des pompiers.",
+   "date": "23 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:23-7-26,_le_sultan_et_ses_petits-fils_%C3%A0_la_caserne_Carpeaux_(gymnastique_des_pompiers)_-_btv1b53166900t.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:23-7-26,_le_sultan_et_ses_petits-fils_%C3%A0_la_caserne_Carpeaux_(gymnastique_des_pompiers)_-_btv1b53166900t.jpg",
+    "glm": {
+     "n": 40,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourises": false,
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Firemen gymnastics display seen from balcony, figures distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c35",
+   "w": 1280,
+   "h": 925,
+   "cap": "Le sultan Moulay Youssef et ses petits-fils à la caserne Carpeaux.",
+   "date": "23 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:23-7-26,_le_sultan_et_ses_petits-fils_%C3%A0_la_caserne_Carpeaux_-_btv1b53166917c.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:23-7-26,_le_sultan_et_ses_petits-fils_%C3%A0_la_caserne_Carpeaux_-_btv1b53166917c.jpg",
+    "glm": {
+     "n": 41,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan and grandsons with officials at caserne Carpeaux; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c38",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef dans la galerie des Glaces du château de Versailles.",
+   "date": "24 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b531668996.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b531668996.jpg",
+    "glm": {
+     "n": 44,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group in Galerie des Glaces at Versailles; figures distant"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c39",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef en visite au château de Versailles.",
+   "date": "24 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b531669124.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b531669124.jpg",
+    "glm": {
+     "n": 45,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group touring Versailles grounds; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c40",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef en visite au château de Versailles.",
+   "date": "24 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b53166913k.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b53166913k.jpg",
+    "glm": {
+     "n": 46,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group posed on château steps at Versailles; distant figures"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c41",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef en visite au château de Versailles.",
+   "date": "24 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b531669141.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:24-7-26,_le_sultan_(Moulay_Youssef)_%C3%A0_Versailles_-_btv1b531669141.jpg",
+    "glm": {
+     "n": 47,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Entourage walking in park at Versailles; faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c44",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef à l'Hôtel de la Monnaie à Paris.",
+   "date": "26 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_%C3%A0_la_Monnaie_-_btv1b53166487c.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_%C3%A0_la_Monnaie_-_btv1b53166487c.jpg",
+    "glm": {
+     "n": 50,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan with entourage at the Monnaie; small figures."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c45",
+   "w": 1280,
+   "h": 924,
+   "cap": "Le sultan Moulay Youssef à l'Hôtel de la Monnaie à Paris, devant des vitrines.",
+   "date": "26 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_%C3%A0_la_Monnaie_-_btv1b53166488t.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:26-7-26,_le_sultan_%C3%A0_la_Monnaie_-_btv1b53166488t.jpg",
+    "glm": {
+     "n": 51,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan viewing display cases with attendants, B&W."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c46",
+   "w": 1280,
+   "h": 942,
+   "cap": "Arrivée du sultan du Maroc Moulay Youssef à la gare de Lyon.",
+   "date": "11 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_du_Sultan_du_Maroc_Moulay_Youssef_%C3%A0_la_gare_de_Lyon_-_btv1b90257907.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_du_Sultan_du_Maroc_Moulay_Youssef_%C3%A0_la_gare_de_Lyon_-_btv1b90257907.jpg",
+    "glm": {
+     "n": 54,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Arrival at Gare de Lyon, sultan among officials."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c47",
+   "w": 1280,
+   "h": 960,
+   "cap": "Départ du sultan Moulay Youssef à la gare d'Orsay.",
+   "date": "2 août 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:D%C3%A9part_du_Sultan_Moulay_Youssef_%C3%A0_la_Gare_d%27Orsay_-_btv1b9025714v.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:D%C3%A9part_du_Sultan_Moulay_Youssef_%C3%A0_la_Gare_d%27Orsay_-_btv1b9025714v.jpg",
+    "glm": {
+     "n": 56,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan and entourage at Gare d'Orsay, faces partly obscured."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c48",
+   "w": 1280,
+   "h": 953,
+   "cap": "Le sultan du Maroc Moulay Youssef à son arrivée à Toulon.",
+   "date": "1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Sultan_du_Maroc_%C3%A0_son_arriv%C3%A9e_%C3%A0_Toulon_-_btv1b90259438.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Sultan_du_Maroc_%C3%A0_son_arriv%C3%A9e_%C3%A0_Toulon_-_btv1b90259438.jpg",
+    "glm": {
+     "n": 57,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan received at Toulon by officers, B&W press photo."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c49",
+   "w": 1280,
+   "h": 919,
+   "cap": "Mariage des fils du sultan Moulay Youssef à Marrakech, avec Théodore Steeg et Si Ben Ghabrit.",
+   "date": "fin octobre 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mariage_des_fils_du_sultan_(Moulay_Youssef,_%C3%A0_Marrakech,_fin_octobre_1926),_le_sultan_(%C3%A0_droite),_Steeg_(%C3%A0_ses_c%C3%B4t%C3%A9s),_le_grand_chambellan,_Ben_Ghabrit_(%C3%A0_gauche)_(Flandrin)_-_btv1b531695279.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mariage_des_fils_du_sultan_(Moulay_Youssef,_%C3%A0_Marrakech,_fin_octobre_1926),_le_sultan_(%C3%A0_droite),_Steeg_(%C3%A0_ses_c%C3%B4t%C3%A9s),_le_grand_chambellan,_Ben_Ghabrit_(%C3%A0_gauche)_(Flandrin)_-_btv1b531695279.jpg",
+    "glm": {
+     "n": 60,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Group with sultan, Ben Ghabrit and Steeg; small figures."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c50",
+   "w": 1280,
+   "h": 948,
+   "cap": "Revue du 14 Juillet avec le président Doumergue et le sultan Moulay Youssef.",
+   "date": "14 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_-_Doumergue_et_le_Sultan_-_btv1b90258250.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_-_Doumergue_et_le_Sultan_-_btv1b90258250.jpg",
+    "glm": {
+     "n": 61,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Doumergue and sultan at 14 July review, B&W."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c51",
+   "w": 1280,
+   "h": 954,
+   "cap": "Le président Doumergue et le sultan Moulay Youssef saluent les pachas et les caïds lors de la revue du 14 Juillet.",
+   "date": "14 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_-_le_Pr%C3%A9sident_Doumergue_et_le_Sultan_saluent_les_Pachas_et_les_Ca%C3%AFds_-_btv1b9025822r.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_-_le_Pr%C3%A9sident_Doumergue_et_le_Sultan_saluent_les_Pachas_et_les_Ca%C3%AFds_-_btv1b9025822r.jpg",
+    "glm": {
+     "n": 62,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan and Doumergue saluting pashas; distant figures."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c52",
+   "w": 1280,
+   "h": 956,
+   "cap": "Le sultan du Maroc Moulay Youssef serre la main au général Gouraud lors de la revue du 14 Juillet.",
+   "date": "14 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_-_le_Sultan_du_Maroc_serrant_la_main_au_G%C3%A9n%C3%A9ral_Gouraud_-_btv1b9025815m.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_-_le_Sultan_du_Maroc_serrant_la_main_au_G%C3%A9n%C3%A9ral_Gouraud_-_btv1b9025815m.jpg",
+    "glm": {
+     "n": 63,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan shaking hands with General Gouraud; small faces."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c53",
+   "w": 1280,
+   "h": 936,
+   "cap": "Le président Doumergue et le sultan Moulay Youssef dans la Renault à la revue du 14 Juillet 1926 à l'Arc de Triomphe.",
+   "date": "14 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_1926_%C3%A0_l%27Arc_de_Triomphe_-_M._Doumergue_et_le_Sultan_dans_la_Renault_-_btv1b9025803d.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_1926_%C3%A0_l%27Arc_de_Triomphe_-_M._Doumergue_et_le_Sultan_dans_la_Renault_-_btv1b9025803d.jpg",
+    "glm": {
+     "n": 64,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Doumergue and sultan in car at Arc de Triomphe."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c54",
+   "w": 1280,
+   "h": 935,
+   "cap": "Le sultan du Maroc Moulay Youssef serre la main du général Gouraud à la revue du 14 Juillet 1926 à l'Arc de Triomphe.",
+   "date": "14 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_1926_%C3%A0_l%27Arc_de_Triomphe_-_le_Sultan_du_Maroc_serre_la_main_du_G%C3%A9n%C3%A9ral_Gouraud_-_btv1b9025798j.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_1926_%C3%A0_l%27Arc_de_Triomphe_-_le_Sultan_du_Maroc_serre_la_main_du_G%C3%A9n%C3%A9ral_Gouraud_-_btv1b9025798j.jpg",
+    "glm": {
+     "n": 65,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan greeting mounted general at review."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c55",
+   "w": 1280,
+   "h": 923,
+   "cap": "Le président Doumergue, le sultan Moulay Youssef et le général Primo de Rivera à la revue du 14 Juillet à l'Arc de Triomphe.",
+   "date": "13 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_%C3%A0_l%27Arc_de_Triomphe_-_M._Doumergue,_le_Sultan,_G%C3%A9n%C3%A9ral_Primo_de_Rivera_-_btv1b90257974.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Revue_du_14_Juillet_%C3%A0_l%27Arc_de_Triomphe_-_M._Doumergue,_le_Sultan,_G%C3%A9n%C3%A9ral_Primo_de_Rivera_-_btv1b90257974.jpg",
+    "glm": {
+     "n": 66,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Doumergue, sultan and Primo de Rivera in group."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c56",
+   "w": 1280,
+   "h": 920,
+   "cap": "Revue du 14 juillet 1926 avec Primo de Rivera, Si Ben Ghabrit, le sultan Moulay Youssef et Doumergue.",
+   "date": "1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Revue_du_14_juillet_1926_(de_g._%C3%A0_d.)_Primo_de_Rivera,_Ben_Ghabrit,_le_sultan,_Doumergue_-_btv1b53166409z.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Revue_du_14_juillet_1926_(de_g._%C3%A0_d.)_Primo_de_Rivera,_Ben_Ghabrit,_le_sultan,_Doumergue_-_btv1b53166409z.jpg",
+    "glm": {
+     "n": 67,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Closer group shot of sultan with Primo de Rivera and others; faces still small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c57",
+   "w": 500,
+   "h": 375,
+   "cap": "Le président Gaston Doumergue accueille le sultan Moulay Youssef lors de sa visite en France.",
+   "date": "14 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sultan_of_Morocco_visit_to_France_1926.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sultan_of_Morocco_visit_to_France_1926.jpg",
+    "glm": {
+     "n": 68,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Doumergue clear but sultan's face largely hidden by turban and angle."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c58",
+   "w": 1280,
+   "h": 923,
+   "cap": "Moulay Youssef à la tombe du Soldat inconnu à Paris.",
+   "date": "12 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Tombe_du_Soldat_inconnu,_Moulay_Youssef,_Paris,_1926.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Tombe_du_Soldat_inconnu,_Moulay_Youssef,_Paris,_1926.jpg",
+    "glm": {
+     "n": 69,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan laying wreath at Tomb of Unknown Soldier, distant crowd."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c59",
+   "w": 1280,
+   "h": 896,
+   "cap": "Le sultan du Maroc Moulay Youssef dépose une couronne sur la tombe du Soldat inconnu à Paris, entouré de militaires.",
+   "date": "1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Vorstenhuizen_Koningshuis_Marokko_De_sultan_van_Marokko_heeft_vergezeld_door_een_paar,_SFA022822410.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Vorstenhuizen_Koningshuis_Marokko_De_sultan_van_Marokko_heeft_vergezeld_door_een_paar,_SFA022822410.jpg",
+    "glm": {
+     "n": 70,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan with entourage at ceremony, B&W Dutch agency photo."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-youssef-c60",
+   "w": 1280,
+   "h": 883,
+   "cap": "Le sultan Moulay Youssef en voiture décapotée après son arrivée à la gare de Lyon, avec le président Doumergue et Si Ben Ghabrit.",
+   "date": "1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Vorstenhuizen_Koningshuis_Marokko_De_sultan_van_Marokko_in_een_open_auto_na_zijn_aankomst_op,_SFA022822411.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Vorstenhuizen_Koningshuis_Marokko_De_sultan_van_Marokko_in_een_open_auto_na_zijn_aankomst_op,_SFA022822411.jpg",
+    "glm": {
+     "n": 71,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Sultan in open car with others at Gare de Lyon."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q276937",
+  "frwiki_summary": "Moulay Youssef ou éventuellement Moulay Youssef ben Hassan, né en 1881 à Meknès et mort le 17 novembre 1927 à Fès, est un sultan de la dynastie alaouite. Il règne de 1912 jusqu'à sa mort et est le deuxième sultan ayant exercé sa fonction pendant les protectorats français et espagnol au Maroc.",
+  "commons_cats": null
+ }
+}

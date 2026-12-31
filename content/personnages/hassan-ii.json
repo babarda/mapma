@@ -1,0 +1,952 @@
+{
+ "slug": "hassan-ii",
+ "name": "Hassan II",
+ "nameAr": "الحسن الثاني بن محمد",
+ "category": "sultan",
+ "role": "Roi du Maroc",
+ "born": "1929-07-09",
+ "died": "1999-07-23",
+ "span": "règne de 1961 à 1999",
+ "era": 1961,
+ "summary": "Hassan II est le vingt-et-unième monarque de la dynastie alaouite, qui règne sur le Maroc depuis 1666. Il est le deuxième souverain de cette dynastie à porter le titre de roi, après son père Mohammed V. Il a régné sur le Maroc de 1961 à 1999.",
+ "facts": [
+  [
+   "Naissance",
+   "9 juillet 1929"
+  ],
+  [
+   "Mort",
+   "23 juillet 1999"
+  ],
+  [
+   "Fonction",
+   "Roi du Maroc du 26 février 1961 à sa mort"
+  ],
+  [
+   "Dynastie",
+   "Vingt-et-unième monarque de la dynastie alaouite"
+  ],
+  [
+   "Rang",
+   "Deuxième souverain alaouite à porter le titre de roi, après son père Mohammed V"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Hassan_II"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q69103"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Hassan_II_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "hassan-ii-c14",
+   "w": 500,
+   "h": 810,
+   "cap": "Hassan II pendant une conférence de presse le soir du coup de Skhirat.",
+   "date": "10 juillet 1971",
+   "year": 1971,
+   "kind": "photo",
+   "credit": {
+    "who": "Associated Press/Stringer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:HassanSkhirat.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:HassanSkhirat.png",
+    "glm": {
+     "n": 17,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Close-up B&W portrait at press conference."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ii-c20",
+   "w": 960,
+   "h": 661,
+   "cap": "Hassan II lors de son premier discours sur la Marche Verte.",
+   "date": "25 novembre 1975",
+   "year": 1975,
+   "kind": "photo",
+   "credit": {
+    "who": "Associated Press, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:HassanMassira1.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:HassanMassira1.png",
+    "glm": {
+     "n": 23,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Green March speech at microphones; face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ii-c21",
+   "w": 960,
+   "h": 647,
+   "cap": "Hassan II lors de son deuxième discours sur la Marche Verte.",
+   "date": "11 septembre 1975",
+   "year": 1975,
+   "kind": "photo",
+   "credit": {
+    "who": "Associated Press, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:HassanMassira2.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:HassanMassira2.png",
+    "glm": {
+     "n": 24,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Speech close-up, face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ii-c22",
+   "w": 954,
+   "h": 1400,
+   "cap": "Portrait de Hassan II, roi du Maroc.",
+   "date": "15 juin 1981",
+   "year": 1981,
+   "kind": "photo",
+   "credit": {
+    "who": "Dutch National Archives, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hassan_II.jpg",
+    "licence": "CC BY-SA 3.0 nl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_Hassan_II.jpg",
+    "glm": {
+     "n": 26,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Large B&W portrait, excellent for comparison."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ii-c23",
+   "w": 1280,
+   "h": 1317,
+   "cap": "Portrait de Hassan II, roi du Maroc, photographié au Maroc.",
+   "date": "15 juin 1981",
+   "year": 1981,
+   "kind": "photo",
+   "credit": {
+    "who": "Anefo, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Koning_Hassan_II_van_Marokko,_kop,_Bestanddeelnr_931-5436.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Koning_Hassan_II_van_Marokko,_kop,_Bestanddeelnr_931-5436.jpg",
+    "glm": {
+     "n": 27,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Anefo close-up portrait 1981."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ii-c24",
+   "w": 500,
+   "h": 702,
+   "cap": "Hassan II reçu par Gaston Thorn, président de la Commission européenne.",
+   "date": "19 octobre 1983",
+   "year": 1983,
+   "kind": "photo",
+   "credit": {
+    "who": "Christian Lambiotte, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_II_(1983).jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Hassan_II_(1983).jpg",
+    "glm": {
+     "n": 29,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1983 close-up portrait; face very clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "hassan-ii-c01",
+   "w": 1280,
+   "h": 851,
+   "cap": "Le sultan Mohammed V avec son fils Hassan II dans une réplique de Panhard à Casablanca, en 1930.",
+   "date": "1930",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D8%A8%D9%86%D9%87_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D8%A8%D9%86%D9%87_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1930 B&W, Sultan Mohammed V with child Hassan in toy car; Hassan a small child."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c02",
+   "w": 459,
+   "h": 600,
+   "cap": "Hassan II aux côtés de Mohammed V, sultan du Maroc.",
+   "date": "1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "rolbenzaken, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_1950.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_1950.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1950 B&W, two men at distance; faces too small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c03",
+   "w": 1280,
+   "h": 933,
+   "cap": "Mohamed Oufkir et le prince Moulay Hassan au Caire.",
+   "date": "juin 1956",
+   "year": 1956,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Oufkir_and_Prince_Moulay_Hassan.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohamed_Oufkir_and_Prince_Moulay_Hassan.png",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1956 B&W, Oufkir and Prince Moulay Hassan, faces reasonably large."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c04",
+   "w": 500,
+   "h": 336,
+   "cap": "Le président Eisenhower à un déjeuner donné en son honneur par Mohammed V à Casablanca, avec Hassan II.",
+   "date": "22 décembre 1959",
+   "year": 1959,
+   "kind": "photo",
+   "credit": {
+    "who": "Thomas J. O'Halloran, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_Hassan_II_of_Morocco.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_Hassan_II_of_Morocco.tif",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1959 Eisenhower luncheon; Hassan seated, face visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c05",
+   "w": 500,
+   "h": 340,
+   "cap": "Le président Eisenhower à un déjeuner donné en son honneur par Mohammed V à Casablanca, en présence de Hassan II.",
+   "date": "22 décembre 1959",
+   "year": 1959,
+   "kind": "photo",
+   "credit": {
+    "who": "Thomas J. O'Halloran, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_at_a_luncheon_given_in_his_honor_by_Mohammed_V_of_Morocco_(at_Eisenhower%27s_right),_Casablanca,_Morocco.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_at_a_luncheon_given_in_his_honor_by_Mohammed_V_of_Morocco_(at_Eisenhower%27s_right),_Casablanca,_Morocco.tif",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Wide shot of luncheon table; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c06",
+   "w": 500,
+   "h": 375,
+   "cap": "Mohammed V et Hassan II après leur atterrissage à l'aéroport d'Inezgane.",
+   "date": "1960",
+   "year": 1960,
+   "kind": "photo",
+   "credit": {
+    "who": "U.S. Information Agency, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_1.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_1.png",
+    "glm": {
+     "n": 8,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Airport arrival scene, figures small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c07",
+   "w": 500,
+   "h": 375,
+   "cap": "Mohammed V et Hassan II après leur atterrissage à l'aéroport d'Inezgane.",
+   "date": "1960",
+   "year": 1960,
+   "kind": "photo",
+   "credit": {
+    "who": "U.S. Information Agency, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_2.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_visiting_Agadir_2.png",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Airport arrival, small distant figures."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c08",
+   "w": 960,
+   "h": 960,
+   "cap": "Hassan II avec le général Francisco Franco.",
+   "date": "1960",
+   "year": 1960,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Morocco%27s_Hassan_II_and_Francisco_Franco.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Morocco%27s_Hassan_II_and_Francisco_Franco.png",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1960 B&W, Hassan II with Franco seated; both faces clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c09",
+   "w": 500,
+   "h": 562,
+   "cap": "Hassan II reçu à la résidence de Gamal Abdel Nasser en préparation de la conférence de Casablanca.",
+   "date": "13 septembre 1965",
+   "year": 1965,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_of_Morocco_at_Abdel_Nasser%E2%80%99s_residence_1.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_of_Morocco_at_Abdel_Nasser%E2%80%99s_residence_1.jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1965, Hassan II with Nasser seated; face clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c10",
+   "w": 500,
+   "h": 794,
+   "cap": "Hassan II reçu à la résidence de Gamal Abdel Nasser en préparation de la conférence de Casablanca.",
+   "date": "13 septembre 1965",
+   "year": 1965,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_of_Morocco_at_Abdel_Nasser%E2%80%99s_residence_2.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_of_Morocco_at_Abdel_Nasser%E2%80%99s_residence_2.jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Two men standing, faces moderately large."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c11",
+   "w": 960,
+   "h": 669,
+   "cap": "Hassan II accompagné de ses enfants, le prince héritier Sidi Mohammed, la princesse Lalla Asmaâ et la princesse Lalla Meriem.",
+   "date": "1967",
+   "year": 1967,
+   "kind": "photo",
+   "credit": {
+    "who": "Mmaradji, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_with_Mohammed_VI,_Lalla_Asmaa,_and_Lalla_Meriem.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_with_Mohammed_VI,_Lalla_Asmaa,_and_Lalla_Meriem.jpg",
+    "glm": {
+     "n": 13,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1967 genuine colour, king with children; face clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c12",
+   "w": 960,
+   "h": 1050,
+   "cap": "Hassan II avec le prince héritier Sidi Mohammed, la princesse Lalla Asmaâ et la princesse Lalla Meriem.",
+   "date": "1967",
+   "year": 1967,
+   "kind": "photo",
+   "credit": {
+    "who": "Mohamed MARADJI ( Mmaradji ), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_with_Mohammed_VI.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_Hassan_II_with_Mohammed_VI.jpg",
+    "glm": {
+     "n": 14,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1967 colour, king with young prince; face large and clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c13",
+   "w": 1280,
+   "h": 936,
+   "cap": "Hassan II posant avec ses enfants, le prince héritier Sidi Mohammed, la princesse Lalla Asmaâ et la princesse Lalla Meriem.",
+   "date": "1967",
+   "year": 1967,
+   "kind": "photo",
+   "credit": {
+    "who": "Mmaradji, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Photo_de_la_famille_royale_en_couleur.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Photo_de_la_famille_royale_en_couleur.jpg",
+    "glm": {
+     "n": 16,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Colour royal family pair of photos; king's face clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c15",
+   "w": 500,
+   "h": 375,
+   "cap": "Hassan II rendant hommage aux soldats morts lors du coup de Skhirat, lors de leurs funérailles nationales.",
+   "date": "12 juillet 1971",
+   "year": 1971,
+   "kind": "photo",
+   "credit": {
+    "who": "AP Television, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:SkhiratFuneral1.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:SkhiratFuneral1.png",
+    "glm": {
+     "n": 18,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Crowded funeral scene; face partially obscured, small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c16",
+   "w": 960,
+   "h": 883,
+   "cap": "Le maréchal Mohamed Améziane prêtant allégeance à Hassan II après le coup des aviateurs.",
+   "date": "17 août 1972",
+   "year": 1972,
+   "kind": "photo",
+   "credit": {
+    "who": "Associated Press, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mar%C3%A9chal_Mohamed_Am%C3%A9ziane_avec_Hassan_II.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mar%C3%A9chal_Mohamed_Am%C3%A9ziane_avec_Hassan_II.png",
+    "glm": {
+     "n": 19,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1972 B&W, Améziane with Hassan II; Hassan's face large."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c17",
+   "w": 960,
+   "h": 675,
+   "cap": "Hassan II à sa première réunion de cabinet après les coups de Skhirat et des aviateurs.",
+   "date": "18 octobre 1972",
+   "year": 1972,
+   "kind": "photo",
+   "credit": {
+    "who": "Associated Press, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Skhirat1.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Skhirat1.png",
+    "glm": {
+     "n": 20,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Poor-quality cabinet meeting scene."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c18",
+   "w": 500,
+   "h": 435,
+   "cap": "Hassan II avec le président mauritanien Ould Daddah et le président algérien Boumediene lors d'un sommet à Agadir sur le Sahara espagnol.",
+   "date": "1973",
+   "year": 1973,
+   "kind": "photo",
+   "credit": {
+    "who": "Central Intelligence Agency, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ould_Daddah,_Boumediene_and_King_Hassan_in_Agadir.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Ould_Daddah,_Boumediene_and_King_Hassan_in_Agadir.png",
+    "glm": {
+     "n": 21,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Severely degraded 1973 summit photo; faces blown out."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c19",
+   "w": 500,
+   "h": 448,
+   "cap": "Hassan II avec les présidents Ould Daddah et Boumediene au sommet d'Agadir sur le Sahara espagnol.",
+   "date": "1973",
+   "year": 1973,
+   "kind": "photo",
+   "credit": {
+    "who": "Central Intelligence Agency, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Presidents_Ould_Daddah_and_Boumediene,_and_King_Hassan_in_Agadir,_1973.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Presidents_Ould_Daddah_and_Boumediene,_and_King_Hassan_in_Agadir,_1973.png",
+    "glm": {
+     "n": 22,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Same degraded summit photo; faces unreadable."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c25",
+   "w": 1280,
+   "h": 1280,
+   "cap": "Hassan II reçu par Gaston Thorn, président de la Commission européenne.",
+   "date": "19 octobre 1983",
+   "year": 1983,
+   "kind": "photo",
+   "credit": {
+    "who": "Christian Lambiotte, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_II_and_Gaston_Thorn_(1983).jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Hassan_II_and_Gaston_Thorn_(1983).jpg",
+    "glm": {
+     "n": 30,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1983, Hassan II with Gaston Thorn; face clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c26",
+   "w": 992,
+   "h": 1400,
+   "cap": "Hassan II arrivant à la base aérienne d'Andrews pour une visite à Washington.",
+   "date": "3 janvier 1983",
+   "year": 1983,
+   "kind": "photo",
+   "credit": {
+    "who": "A1C FELICIA L. WILSON, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_II_of_Morocco,_1983.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Hassan_II_of_Morocco,_1983.jpg",
+    "glm": {
+     "n": 31,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1983 Andrews AFB arrival, large clear profile with background people."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c27",
+   "w": 1280,
+   "h": 867,
+   "cap": "Hassan II escorté vers son avion après une visite à Washington.",
+   "date": "5 janvier 1983",
+   "year": 1983,
+   "kind": "photo",
+   "credit": {
+    "who": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hassan_of_Moracco,_right,_is_escorted_to_his_plane_as_he_prepares_to_depart,_after_a_visit_to_Washington_D.C_-_DPLA_-_11c58664ebbc304e506ac56cade70c20.jpeg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:King_Hassan_of_Moracco,_right,_is_escorted_to_his_plane_as_he_prepares_to_depart,_after_a_visit_to_Washington_D.C_-_DPLA_-_11c58664ebbc304e506ac56cade70c20.jpeg",
+    "glm": {
+     "n": 32,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Escorted across tarmac; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c28",
+   "w": 500,
+   "h": 584,
+   "cap": "Hassan II avec un ambassadeur.",
+   "date": "6 novembre 1984",
+   "year": 1984,
+   "kind": "photo",
+   "credit": {
+    "who": "Abdoulaye Diallo, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:OUEGNIN9.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:OUEGNIN9.jpg",
+    "glm": {
+     "n": 33,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1984 colour, ambassador with king; king's face large."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c29",
+   "w": 1280,
+   "h": 918,
+   "cap": "Driss Kettani aux côtés de Hassan II.",
+   "date": "avant 1999",
+   "year": 1999,
+   "kind": "photo",
+   "credit": {
+    "who": "Azedx, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Driss_KETTNAI_-_Hassan_II.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Driss_KETTNAI_-_Hassan_II.jpg",
+    "glm": {
+     "n": 38,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Colour, king handing award; face smallish in interior scene."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c30",
+   "w": 1266,
+   "h": 1400,
+   "cap": "Hassan II posant des questions sur du nouveau matériel photographique à Maradji.",
+   "date": "avant 1999",
+   "year": 1999,
+   "kind": "photo",
+   "credit": {
+    "who": "Mmaradji, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_II_et_Maradji.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Hassan_II_et_Maradji.jpg",
+    "glm": {
+     "n": 39,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Colour, king with photographer Maradji; faces large."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c31",
+   "w": 960,
+   "h": 690,
+   "cap": "Hassan II en compagnie d'autres personnes.",
+   "date": "avant 1999",
+   "year": 1999,
+   "kind": "photo",
+   "credit": {
+    "who": "Abdullah Hemdan, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B1%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%B1%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
+    "glm": {
+     "n": 40,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Colour reception scene; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "hassan-ii-c32",
+   "w": 1280,
+   "h": 959,
+   "cap": "Le prince héritier Moulay Hassan avec Hadj Ahmed Cherkaoui.",
+   "date": "",
+   "year": null,
+   "kind": "photo",
+   "credit": {
+    "who": "Fatima Ezzahra, petite fille de Hadj Ahmed Cherkaoui, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_prince_heritier_Moulay_Hassan_et_Hadj_Ahmed_Cherkaoui.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_prince_heritier_Moulay_Hassan_et_Hadj_Ahmed_Cherkaoui.jpg",
+    "glm": {
+     "n": 41,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Damaged B&W of prince and Cherkaoui; faces indistinct."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q69103",
+  "frwiki_summary": "Hassan II, né le 9 juillet 1929 à Rabat et mort le 23 juillet 1999 dans la même ville, est le vingt-et-unième monarque de la dynastie alaouite du Maroc, et le deuxième à porter le titre de roi après son père Mohammed V, du 26 février 1961 à sa mort.",
+  "commons_cats": null
+ }
+}

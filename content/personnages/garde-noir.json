@@ -1,0 +1,725 @@
+{
+ "slug": "garde-noir",
+ "name": "Garde noire du sultan",
+ "nameAr": null,
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "de 1695 à 1926",
+ "era": 1757,
+ "summary": "La Garde noire était la garde du sultan du Maroc, composée de soldats noirs, souvent montés. Elle escortait le souveran lors de ses sorties, comme le montrent les tableaux de Delacroix en 1832 et les photographies de 1913 à 1926.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "garde-noir-c01",
+   "w": 1086,
+   "h": 1400,
+   "cap": "Gravure représentant l'habit d'un des gardes du roi du Maroc en 1695.",
+   "date": "1757",
+   "year": 1757,
+   "kind": "engraving",
+   "credit": {
+    "who": "Scan by NYPL, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Habit_of_one_of_the_guards_to_the_king_of_Morocco_in_1695._Garde_du_roi_de_Moroc_(NYPL_b14140320-1638316).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Habit_of_one_of_the_guards_to_the_king_of_Morocco_in_1695._Garde_du_roi_de_Moroc_(NYPL_b14140320-1638316).jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "18th-c. hand-coloured costume engraving of a royal guard, face small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c08",
+   "w": 362,
+   "h": 575,
+   "cap": "Peinture de Fortuny représentant un soldat marocain.",
+   "date": "première moitié des années 1860",
+   "year": 1860,
+   "kind": "painting",
+   "credit": {
+    "who": "Mariano Fortuny Marsal, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fortuny_Soldat_marroqu%C3%AD.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Fortuny_Soldat_marroqu%C3%AD.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_alone",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Fortuny painting of a Moroccan soldier, face partly veiled"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c02",
+   "w": 1280,
+   "h": 1023,
+   "cap": "Peinture de Delacroix montrant le sultan Moulay Abd-er-Rahmane recevant le comte de Mornay, entouré de sa garde.",
+   "date": "1832",
+   "year": 1832,
+   "kind": "painting",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_sultan_Moulay_Abd-er-Rahmane_recevant_le_Comte_de_Mornay._Eug%C3%A8ne_Delacroix.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_sultan_Moulay_Abd-er-Rahmane_recevant_le_Comte_de_Mornay._Eug%C3%A8ne_Delacroix.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Delacroix oil sketch of sultan with entourage and guard"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c03",
+   "w": 1280,
+   "h": 998,
+   "cap": "Dessin préparatoire de Delacroix pour le tableau du sultan du Maroc et sa suite.",
+   "date": "1832-1833",
+   "year": 1832,
+   "kind": "engraving",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Study_for_%22The_Sultan_of_Morocco_and_His_Entourage%22_MET_DP836127.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Study_for_%22The_Sultan_of_Morocco_and_His_Entourage%22_MET_DP836127.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Delacroix pencil study of sultan and retinue"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c04",
+   "w": 960,
+   "h": 1089,
+   "cap": "Peinture de Delacroix montrant Moulay Abd-er-Rahman sortant de son palais de Meknès, entouré de sa garde et de ses principaux officiers.",
+   "date": "1845",
+   "year": 1845,
+   "kind": "painting",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ferdinand-Victor-Eug%C3%A8ne_DELACROIX_-_Moulay_Abd-er-Rahman,_sultan_du_Maroc,_sortant_de_son_palais_de_Meknes,_entour%C3%A9_de_sa_garde_et_de_ses_principaux_officiers._-_Mus%C3%A9e_des_Augustins_-_2004_1_99.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Ferdinand-Victor-Eug%C3%A8ne_DELACROIX_-_Moulay_Abd-er-Rahman,_sultan_du_Maroc,_sortant_de_son_palais_de_Meknes,_entour%C3%A9_de_sa_garde_et_de_ses_principaux_officiers._-_Mus%C3%A9e_des_Augustins_-_2004_1_99.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Delacroix painting of sultan leaving palace with guard"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c05",
+   "w": 1280,
+   "h": 1347,
+   "cap": "Tableau de Delacroix représentant Moulay Abd-er-Rahman sortant de son palais de Meknès avec sa garde.",
+   "date": "vers 1845",
+   "year": 1845,
+   "kind": "painting",
+   "credit": {
+    "who": "Zil for the picture. Eugène Delacroix for the painting, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Maulay_abd-er-Rahman,_sultan_du_Maroc,_sortant_de_son_palais_de_Makn%C3%A8s,_entour%C3%A9_de_sa_garde_et_de_ses_principaux_officiers,_1845_-_Eug%C3%A8ne_Delacroix_-_Charenton-Saint-Mauric_1798_-_Paris_1863.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Maulay_abd-er-Rahman,_sultan_du_Maroc,_sortant_de_son_palais_de_Makn%C3%A8s,_entour%C3%A9_de_sa_garde_et_de_ses_principaux_officiers,_1845_-_Eug%C3%A8ne_Delacroix_-_Charenton-Saint-Mauric_1798_-_Paris_1863.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Delacroix version of sultan exiting Meknès with retinue"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c06",
+   "w": 1165,
+   "h": 1400,
+   "cap": "Dessin préparatoire de Delacroix pour le tableau du sultan du Maroc et sa suite.",
+   "date": "avant 1845",
+   "year": 1845,
+   "kind": "engraving",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Study_for_%22The_Sultan_of_Morocco_and_His_Entourage%22_MET_DT219607.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Study_for_%22The_Sultan_of_Morocco_and_His_Entourage%22_MET_DT219607.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Delacroix charcoal study of the entourage"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c07",
+   "w": 1158,
+   "h": 1400,
+   "cap": "Dessin préparatoire pour le tableau du sultan du Maroc et sa suite.",
+   "date": "vers 1855",
+   "year": 1855,
+   "kind": "engraving",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Study_for_%22The_Sultan_of_Morocco_and_His_Entourage%22_MET_DP836030.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Study_for_%22The_Sultan_of_Morocco_and_His_Entourage%22_MET_DP836030.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Delacroix drawing study of entourage"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c09",
+   "w": 500,
+   "h": 668,
+   "cap": "Peinture de Dehodencq montrant une scène d'exécution à Tanger, avec soldats et habitants.",
+   "date": "vers 1861",
+   "year": 1861,
+   "kind": "painting",
+   "credit": {
+    "who": "Alfred Dehodencq, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Alfred_Dehodencq_-_Execution_of_a_Jewess_in_Tangiers_c1861.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Alfred_Dehodencq_-_Execution_of_a_Jewess_in_Tangiers_c1861.jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Dehodencq execution scene with armed crowd"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c10",
+   "w": 1155,
+   "h": 1400,
+   "cap": "Peinture de Delacroix montrant le sultan du Maroc accompagné de sa garde noire portant le fez rouge, chapeau emblématique du Maroc.",
+   "date": "1862",
+   "year": 1862,
+   "kind": "painting",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Ferdinand_Victor_Delacroix_044.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Ferdinand_Victor_Delacroix_044.jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Delacroix painting, sultan with black guard in red fez"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c11",
+   "w": 500,
+   "h": 699,
+   "cap": "Peinture de Tapiró représentant des Maures armés derrière une muraille.",
+   "date": "1876 à 1913",
+   "year": 1876,
+   "kind": "painting",
+   "credit": {
+    "who": "Josep Tapiró. Scanned by amadalvarez, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Tapiro_190xMoros_armats_darrera_muralla.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Tapiro_190xMoros_armats_darrera_muralla.jpg",
+    "glm": {
+     "n": 13,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Tapiró watercolour of armed Moroccans behind a wall"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c12",
+   "w": 1280,
+   "h": 941,
+   "cap": "Gravure de Trotter montrant des soldats dans le jardin du palais.",
+   "date": "1881",
+   "year": 1881,
+   "kind": "engraving",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:TROTTER(1881)_p189_SOLDIERS_IN_PALACE_GARDEN.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:TROTTER(1881)_p189_SOLDIERS_IN_PALACE_GARDEN.jpg",
+    "glm": {
+     "n": 15,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Trotter 1881 book plate of soldiers in palace garden"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c13",
+   "w": 1280,
+   "h": 926,
+   "cap": "Photographie du déplacement du sultan Moulay Youssef à Casablanca, avec cavaliers et militaires.",
+   "date": "octobre 1913",
+   "year": 1913,
+   "kind": "photo",
+   "credit": {
+    "who": "Lavagne, Raymond (1890-1914). Photographe présumé Agence Rol. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:D%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231747g.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:D%C3%A9placement_du_sultan_Moulay_Youssef_%C3%A0_Casablanca,_en_octobre_1913_-_btv1b53231747g.jpg",
+    "glm": {
+     "n": 19,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1913 photo of sultan's procession with cavalry escort"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c14",
+   "w": 500,
+   "h": 314,
+   "cap": "Photographie de la garde d'honneur du sultan attendant, devant la mosquée de Rabat, la sortie du sultan lors de la cérémonie du vendredi.",
+   "date": "12 mai 1916",
+   "year": 1916,
+   "kind": "photo",
+   "credit": {
+    "who": "Pierre Machard, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_-_C%C3%A9r%C3%A9monie_du_vendredi,_la_garde_d%27honneur_du_sultan_attendant,_devant_la_mosqu%C3%A9e,_la_sortie_du_sultan_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T060807.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_-_C%C3%A9r%C3%A9monie_du_vendredi,_la_garde_d%27honneur_du_sultan_attendant,_devant_la_mosqu%C3%A9e,_la_sortie_du_sultan_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T060807.jpg",
+    "glm": {
+     "n": 21,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1916 photo of sultan's honour guard awaiting at mosque"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c15",
+   "w": 500,
+   "h": 391,
+   "cap": "Photographie de la Garde noire débouchant de la porte de Mechanar à Fès.",
+   "date": "septembre 1916",
+   "year": 1916,
+   "kind": "photo",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Porte_Mechanar_-_La_Garde_noire_d%C3%A9bouchant_de_la_porte_de_Mechanar_-_F%C3%A8s_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T089307.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Porte_Mechanar_-_La_Garde_noire_d%C3%A9bouchant_de_la_porte_de_Mechanar_-_F%C3%A8s_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T089307.jpg",
+    "glm": {
+     "n": 22,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Garde noire emerging from Mechanar gate, distant riders"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c16",
+   "w": 500,
+   "h": 359,
+   "cap": "Photographie de la Garde noire montée chez le sultan, à Rabat.",
+   "date": "24 juillet 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Chez_le_sultan,_la_Garde_noire_mont%C3%A9e_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111423.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Chez_le_sultan,_la_Garde_noire_mont%C3%A9e_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111423.jpg",
+    "glm": {
+     "n": 23,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1917 mounted Garde noire at Rabat, faces small"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c17",
+   "w": 500,
+   "h": 344,
+   "cap": "Photographie des cérémonies du 14 juillet à Rabat : arrivée du général Lyautey.",
+   "date": "14 juillet 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_arriv%C3%A9e_du_g%C3%A9n%C3%A9ral_Lyautey_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111409.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_arriv%C3%A9e_du_g%C3%A9n%C3%A9ral_Lyautey_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111409.jpg",
+    "glm": {
+     "n": 24,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "14 July 1917 ceremony, troops lined up for Lyautey's arrival"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c18",
+   "w": 500,
+   "h": 360,
+   "cap": "Photographie des cérémonies du 14 juillet à Rabat : arrivée du sultan.",
+   "date": "14 juillet 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_arriv%C3%A9e_du_sultan_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111407.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_arriv%C3%A9e_du_sultan_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111407.jpg",
+    "glm": {
+     "n": 25,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Ceremony photo with troops and crowds at sultan's arrival"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c19",
+   "w": 500,
+   "h": 357,
+   "cap": "Photographie des cérémonies du 14 juillet à Rabat : arrivée du sultan.",
+   "date": "14 juillet 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_arriv%C3%A9e_du_sultan_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111408.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_arriv%C3%A9e_du_sultan_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111408.jpg",
+    "glm": {
+     "n": 26,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Duplicate ceremony view with formed troops"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c20",
+   "w": 500,
+   "h": 349,
+   "cap": "Photographie du défilé des troupes lors des cérémonies du 14 juillet à Rabat.",
+   "date": "14 juillet 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_le_d%C3%A9fil%C3%A9_des_troupes_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111415.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_le_d%C3%A9fil%C3%A9_des_troupes_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111415.jpg",
+    "glm": {
+     "n": 27,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Troop parade on avenue, distant figures"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c21",
+   "w": 500,
+   "h": 364,
+   "cap": "Photographie du défilé des troupes lors des cérémonies du 14 juillet à Rabat.",
+   "date": "14 juillet 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_le_d%C3%A9fil%C3%A9_des_troupes_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111416.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_le_d%C3%A9fil%C3%A9_des_troupes_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111416.jpg",
+    "glm": {
+     "n": 28,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Troop parade, duplicate view"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c22",
+   "w": 500,
+   "h": 359,
+   "cap": "Photographie de la revue passée par le général Lyautey lors des cérémonies du 14 juillet à Rabat.",
+   "date": "14 juillet 1917",
+   "year": 1917,
+   "kind": "photo",
+   "credit": {
+    "who": "Henri Bilowski, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_revue_pass%C3%A9e_par_g%C3%A9n%C3%A9ral_Lyautey_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111410.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monies_du_14_juillet,_revue_pass%C3%A9e_par_g%C3%A9n%C3%A9ral_Lyautey_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T111410.jpg",
+    "glm": {
+     "n": 29,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Review passed by Lyautey, troops in formation"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c23",
+   "w": 500,
+   "h": 372,
+   "cap": "Photographie de la Garde noire du sultan à Rabat, avec des curieux en arrière-plan.",
+   "date": "25 juin 1918",
+   "year": 1918,
+   "kind": "photo",
+   "credit": {
+    "who": "Opérateur Z (code armée)., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Garde_noire_du_sultan,_et_en_arri%C3%A8re-plan_les_curieux_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T169894.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:La_Garde_noire_du_sultan,_et_en_arri%C3%A8re-plan_les_curieux_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T169894.jpg",
+    "glm": {
+     "n": 30,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1918 photo of the Garde noire with onlookers behind"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c24",
+   "w": 1280,
+   "h": 935,
+   "cap": "Photographie de l'arrivée de la Garde noire du sultan Moulay Youssef à la caserne Dupleix, à Paris.",
+   "date": "9 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_de_la_Garde_noire_du_sultan_du_Maroc_Moulay_Youssef_%C3%A0_Paris,_9-7-1926.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_de_la_Garde_noire_du_sultan_du_Maroc_Moulay_Youssef_%C3%A0_Paris,_9-7-1926.jpg",
+    "glm": {
+     "n": 35,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1926 press photo of Garde noire arriving in Paris"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "garde-noir-c25",
+   "w": 1280,
+   "h": 935,
+   "cap": "Photographie de l'arrivée de la Garde noire du sultan Moulay Youssef à Paris, les chevaux sortant des wagons.",
+   "date": "9 juillet 1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_de_la_garde_noire_du_sultan_du_Maroc_Moulay_Youssef,_chevaux_sortant_des_wagons_%C3%A0_Paris,_9-7-1926.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_de_la_garde_noire_du_sultan_du_Maroc_Moulay_Youssef,_chevaux_sortant_des_wagons_%C3%A0_Paris,_9-7-1926.jpg",
+    "glm": {
+     "n": 36,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1926 photo of guard horses unloaded from wagons"
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": null,
+  "frwiki_summary": "",
+  "commons_cats": [
+   "Category:Moroccan Black Guard",
+   "Category:Le Sultan du Maroc by Eugène Delacroix"
+  ]
+ }
+}

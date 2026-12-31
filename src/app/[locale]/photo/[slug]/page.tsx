@@ -14,6 +14,7 @@ import {
   SiteHeader,
 } from "@/components/site/SiteChrome";
 import { findPhotoBySlug, getIndex } from "@/lib/archive";
+import { PENDING_TAG, isPending } from "@/lib/pending";
 import { getPlaces, placePhoto, placeRef } from "@/lib/places";
 import { fold } from "@/lib/placeTypes";
 import {
@@ -145,7 +146,7 @@ export default async function PhotoPage({ params }: { params: Params }) {
       "@type": "Place",
       name: photo.city,
       address: { "@type": "PostalAddress", addressLocality: photo.city, addressCountry: "MA" },
-      geo: { "@type": "GeoCoordinates", latitude: photo.lat, longitude: photo.lng },
+      geo: isPending(photo) ? undefined : { "@type": "GeoCoordinates", latitude: photo.lat, longitude: photo.lng },
     },
     keywords: [...photo.categories, ...photo.tags].join(", "),
     ...(contributor ? { contributor: { "@type": "Person", name: contributor } } : {}),
@@ -297,12 +298,22 @@ export default async function PhotoPage({ params }: { params: Params }) {
                 )}
               </dl>
 
+              {isPending(photo) ? (
+                <Link
+                  href="/a-localiser"
+                  prefetch={false}
+                  className="mt-6 inline-flex items-center gap-2 rounded-full border border-sepia-400 px-4 py-2 text-sm font-medium text-sepia-800 transition hover:bg-sepia-100"
+                >
+                  <MapPin className="h-4 w-4" /> {PENDING_TAG}
+                </Link>
+              ) : (
               <a
                 href={`${localePath(params.locale, "/")}?photo=${photo.id.slice(0, 8)}`}
                 className="mt-6 inline-flex items-center gap-2 rounded-full bg-sepia-700 px-4 py-2 text-sm font-medium text-parchment transition hover:bg-sepia-800"
               >
                 <MapPin className="h-4 w-4" /> {t("onMap")}
               </a>
+              )}
 
               {(earlier || later) && (
                 <nav className="mt-6 grid grid-cols-2 gap-3 border-t border-sepia-200 pt-4 text-sm">

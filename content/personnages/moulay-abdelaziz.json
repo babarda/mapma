@@ -1,0 +1,340 @@
+{
+ "slug": "moulay-abdelaziz",
+ "name": "Moulay Abdelaziz",
+ "nameAr": "عبد العزيز بن الحسن",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1878-02-24",
+ "died": "1943-06-10",
+ "span": "règne de 1894 à 1908",
+ "era": 1894,
+ "summary": "Moulay Abdelaziz, ou Abdelaziz ben Hassan, fut sultan du Maroc entre 1894 et 1908. Il fut proclamé sultan à l'âge de seize ans après la mort de son père Hassan I. Il appartenait à la dynastie alaouite.",
+ "facts": [
+  [
+   "Naissance",
+   "24 février 1878"
+  ],
+  [
+   "Mort",
+   "10 juin 1943"
+  ],
+  [
+   "Règne",
+   "De 1894 à 1908"
+  ],
+  [
+   "Dynastie",
+   "Dynastie alaouite"
+  ],
+  [
+   "Avènement",
+   "Proclamé sultan à seize ans après la mort de son père Hassan I"
+  ],
+  [
+   "Fin de règne",
+   "Déposé en 1908, il s'enfuit de Marrakech lors de la bataille de la Hafidiya"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Abdelaziz_ben_Hassan"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q307132"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Abdelaziz_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "moulay-abdelaziz-c02",
+   "w": 960,
+   "h": 1358,
+   "cap": "Le sultan Abdelaziz du Maroc vêtu de vêtements européens, en 1900.",
+   "date": "1900",
+   "year": 1900,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A8%D9%86_%D8%A7%D9%84%D8%AD%D8%B3%D9%86.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A8%D9%86_%D8%A7%D9%84%D8%AD%D8%B3%D9%86.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Large B&W head-and-shoulders portrait in European dress; face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c06",
+   "w": 500,
+   "h": 734,
+   "cap": "Portrait gravé du sultan Abd el-Aziz paru dans Le Petit Journal en 1907.",
+   "date": "1907",
+   "year": 1907,
+   "kind": "engraving",
+   "credit": {
+    "who": "Le Petit Journal, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sultan_Abd_el-Aziz_Le_Petit_Journal.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Sultan_Abd_el-Aziz_Le_Petit_Journal.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Le Petit Journal halftone oval portrait; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c07",
+   "w": 1280,
+   "h": 1344,
+   "cap": "Abd al-Aziz en 1908, après sa destitution.",
+   "date": "1908",
+   "year": 1908,
+   "kind": "photo",
+   "credit": {
+    "who": "en:l'Illustration, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A_%D8%B9%D8%A7%D9%85_1908_%D8%A8%D8%B9%D8%AF_%D8%AE%D9%84%D8%B9%D9%87_%D8%B9%D9%86_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A_%D8%B9%D8%A7%D9%85_1908_%D8%A8%D8%B9%D8%AF_%D8%AE%D9%84%D8%B9%D9%87_%D8%B9%D9%86_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9.png",
+    "glm": {
+     "n": 9,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1908 circular B&W photo portrait; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c01",
+   "w": 194,
+   "h": 235,
+   "cap": "Abdelaziz, sultan du Maroc, photographié.",
+   "date": "entre 1894 et 1908",
+   "year": 1894,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdelaziz_ben_hassan.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abdelaziz_ben_hassan.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length B&W portrait in uniform; face too small for comparison."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c03",
+   "w": 987,
+   "h": 1400,
+   "cap": "Le sultan Abd-el-Aziz avec sa bicyclette, paru dans La Vie Illustrée du 12 juillet 1901.",
+   "date": "1901",
+   "year": 1901,
+   "kind": "photo",
+   "credit": {
+    "who": "La Vie illustrée, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Vie_illustr%C3%A9e-_Abd-el-Aziz,_Sultan_du_Maroc,_et_sa_bicyclette.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:La_Vie_illustr%C3%A9e-_Abd-el-Aziz,_Sultan_du_Maroc,_et_sa_bicyclette.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Magazine page with halftone photo of sultan with bicycle; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c04",
+   "w": 260,
+   "h": 538,
+   "cap": "Portrait de Moulay Abdelaziz extrait d'une publication de 1904.",
+   "date": "1904",
+   "year": 1904,
+   "kind": "photo",
+   "credit": {
+    "who": "No photographer credited., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:MulaiAbdulAziz1904.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:MulaiAbdulAziz1904.tif",
+    "glm": {
+     "n": 4,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1904 full-length photo in white burnous; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c05",
+   "w": 260,
+   "h": 512,
+   "cap": "Portrait recadré de Moulay Abdelaziz extrait d'une publication de 1904.",
+   "date": "1904",
+   "year": 1904,
+   "kind": "photo",
+   "credit": {
+    "who": "No photographer credited., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:MulaiAbdulAziz1904_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:MulaiAbdulAziz1904_(cropped).jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Cropped 1904 full-length photo; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c09",
+   "w": 838,
+   "h": 1400,
+   "cap": "Abdelaziz, sultan du Maroc, portrait publié en 1910.",
+   "date": "publié en 1910",
+   "year": 1910,
+   "kind": "photo",
+   "credit": {
+    "who": "E. Ashmead-Bartlett (Book author), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdulaziz_-_Sultan_of_Morocco.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Abdulaziz_-_Sultan_of_Morocco.jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Full-length photo in white robes by doorway; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c10",
+   "w": 1280,
+   "h": 956,
+   "cap": "L'ancien sultan Abdelaziz sur son yacht à Monte Carlo, photographie de presse de 1926.",
+   "date": "1926",
+   "year": 1926,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence de presse Meurisse. Agence photographique (commanditaire), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_-_l%27ancien_sultan_Abdul_Haziz_sur_son_Yacht_-_btv1b9025476x.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_-_l%27ancien_sultan_Abdul_Haziz_sur_son_Yacht_-_btv1b9025476x.jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1926 press photo on yacht, seated at table; face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "moulay-abdelaziz-c08",
+   "w": 964,
+   "h": 1400,
+   "cap": "Gravure du Petit Journal montrant Abdelaziz fuyant Marrakech lors de la bataille de la Hafidiya, en 1908.",
+   "date": "1908",
+   "year": 1908,
+   "kind": "engraving",
+   "credit": {
+    "who": "Le Petit Journal, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D9%87%D8%A7%D8%B1%D8%A8%D8%A7_%D9%85%D9%86_%D9%85%D8%B1%D8%A7%D9%83%D8%B4.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D9%87%D8%A7%D8%B1%D8%A8%D8%A7_%D9%85%D9%86_%D9%85%D8%B1%D8%A7%D9%83%D8%B4.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Colour magazine cover of battle scene with many horsemen; no clear face."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q307132",
+  "frwiki_summary": "Moulay Abdelaziz, ou Abdelaziz ben Hassan, né le 24 février 1878 à Fès et mort le 10 juin 1943 à Tanger, est sultan du Maroc entre 1894 et 1908.",
+  "commons_cats": null
+ }
+}

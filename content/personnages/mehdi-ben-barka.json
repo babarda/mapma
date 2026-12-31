@@ -1,0 +1,140 @@
+{
+ "slug": "mehdi-ben-barka",
+ "name": "Mehdi Ben Barka",
+ "nameAr": "المهدي بن بركة",
+ "category": "independance",
+ "role": "Homme politique socialiste marocain",
+ "born": "1920-01-00",
+ "died": null,
+ "span": "1959 à 1965",
+ "era": 1959,
+ "summary": "Mehdi Ben Barka fut un homme politique marocain, l'un des principaux opposants socialistes au roi Hassan II. Il dirigeait l'aile gauche de l'Union nationale des forces populaires (UNFP) et était secrétaire de la Conférence tricontinentale. Il fut aussi le chef de file du mouvement tiers-mondiste et panafricaniste.",
+ "facts": [
+  [
+   "Naissance",
+   "0 janvier 1920"
+  ],
+  [
+   "Fonction",
+   "Chef de file de l'Union nationale des forces populaires (UNFP)"
+  ],
+  [
+   "Fonction",
+   "Secrétaire de la Conférence tricontinentale"
+  ],
+  [
+   "Engagement",
+   "Opposant socialiste au roi Hassan II et à l'impérialisme français"
+  ],
+  [
+   "Engagement",
+   "Chef de file du mouvement tiers-mondiste et panafricaniste"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mehdi_Ben_Barka"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q510292"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mehdi_Ben_Barka"
+  }
+ ],
+ "photos": [
+  {
+   "img": "mehdi-ben-barka-c02",
+   "w": 500,
+   "h": 673,
+   "cap": "Portrait photographique de Mehdi Ben Barka.",
+   "date": "1965",
+   "year": 1965,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mehdi_Ben_Barka_Anefo.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mehdi_Ben_Barka_Anefo.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Sharp black-and-white Anefo portrait; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mehdi-ben-barka-c03",
+   "w": 993,
+   "h": 1400,
+   "cap": "Portrait photographique de Mehdi Ben Barka.",
+   "date": "1965",
+   "year": 1965,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mehdi_Ben_Barka_Anefo_(2).jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mehdi_Ben_Barka_Anefo_(2).jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Black-and-white profile portrait; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mehdi-ben-barka-c01",
+   "w": 80,
+   "h": 109,
+   "cap": "Photographie du comité central fondateur de l'UNFP, avec Mehdi Ben Barka dans le groupe.",
+   "date": "1959",
+   "year": 1959,
+   "kind": "photo",
+   "credit": {
+    "who": "UNFP, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%81%D9%82%D9%8A%D9%87_%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%81%D9%82%D9%8A%D9%87_%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Tiny cropped black-and-white photo of man; face too small and blurry to identify."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q510292",
+  "frwiki_summary": "Mehdi Ben Barka, né en janvier 1920 à Rabat (Maroc) et disparu le 29 octobre 1965 à Fontenay-le-Vicomte (France), est un homme politique marocain qui fut l'un des principaux opposants socialistes au roi Hassan II et le chef de file du mouvement tiers-mondiste et panafricaniste.",
+  "commons_cats": null
+ }
+}

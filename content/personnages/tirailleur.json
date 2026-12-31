@@ -1,0 +1,389 @@
+{
+ "slug": "tirailleur",
+ "name": "Tirailleurs et goumiers marocains",
+ "nameAr": null,
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "1915 à 1944",
+ "era": 1915,
+ "summary": "Les goumiers sont des soldats marocains servant dans l'armée française. Les photographies montrent leur passage en France en 1915, leur engagement en Tunisie en 1943, puis leur présence en Italie et à Marseille en 1944.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "tirailleur-c09",
+   "w": 500,
+   "h": 694,
+   "cap": "Goumier marocain aiguisant une baïonnette américaine, avec un fusil américain et un casque français.",
+   "date": "1944",
+   "year": 1944,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Goum_in_Yank.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Goum_in_Yank.jpg",
+    "glm": {
+     "n": 13,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Moroccan goum sharpening an American bayonet, Yank magazine crop; face clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "tirailleur-c10",
+   "w": 960,
+   "h": 1215,
+   "cap": "Goumier marocain aiguisant sa baïonnette en Italie.",
+   "date": "1944",
+   "year": 1944,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Goumier001.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Goumier001.jpg",
+    "glm": {
+     "n": 14,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Goumier sharpening bayonet, Italy 1944; face clearly visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "tirailleur-c02",
+   "w": 1280,
+   "h": 498,
+   "cap": "Portrait à cheval d'un goumier lors du passage de son régiment à Saleux, dans la Somme, pendant la guerre de 1914-1918.",
+   "date": "juin 1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Raoul Berthelé, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Saleux._Goumier_-_Fonds_Berthel%C3%A9_-_49Fi780.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Saleux._Goumier_-_Fonds_Berthel%C3%A9_-_49Fi780.jpg",
+    "glm": {
+     "n": 2,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Small glass-plate photo of a mounted goumier passing Saleux; face too small/blurry."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c03",
+   "w": 1280,
+   "h": 498,
+   "cap": "Portrait à cheval d'un goumier lors du passage de son régiment à Saleux, dans la Somme, pendant la guerre de 1914-1918.",
+   "date": "juin 1915",
+   "year": 1915,
+   "kind": "photo",
+   "credit": {
+    "who": "Raoul Berthelé, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Saleux._Passage_de_goumiers_-_Fonds_Berthel%C3%A9_-_49Fi822.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Saleux._Passage_de_goumiers_-_Fonds_Berthel%C3%A9_-_49Fi822.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Mounted goumier passage at Saleux, June 1915; face not discernible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c01",
+   "w": 500,
+   "h": 302,
+   "cap": "Gravure parue en 1915 dans un journal, montrant des goumiers marocains sur le front.",
+   "date": "1915",
+   "year": 1915,
+   "kind": "engraving",
+   "credit": {
+    "who": "inconnu. Versement et modifications ː G.Garitan, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:LPDF_21_6_goumiers_marocains_sur_le_front_7df1093b.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:LPDF_21_6_goumiers_marocains_sur_le_front_7df1093b.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Halftone newspaper reproduction of goumiers on horseback at the front, 1915."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c04",
+   "w": 1280,
+   "h": 956,
+   "cap": "Goumiers marocains de l'armée française posant avec leurs armes lors de manœuvres d'entraînement en France.",
+   "date": "1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Margaret Bourke-White, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Goumiers_posing_with_their_weapons_in_France.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Goumiers_posing_with_their_weapons_in_France.jpg",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Three goumiers posing with weapons in France, 1943; faces clearly visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c05",
+   "w": 1280,
+   "h": 950,
+   "cap": "Goumiers marocains de l'armée française posant avec leurs armes lors de manœuvres d'entraînement en France.",
+   "date": "1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Margaret Bourke-White, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Goumiers_posing_with_their_weapons_in_France_(cropped).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Goumiers_posing_with_their_weapons_in_France_(cropped).jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Cropped version of tile 4; faces clearly visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c06",
+   "w": 500,
+   "h": 347,
+   "cap": "Goumiers marocains défilant à Tunis lors du défilé de la libération, reconnaissables à leurs vêtements.",
+   "date": "20 mai 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_d%C3%A9fil%C3%A9_de_la_lib%C3%A9ration_-_Tunis.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_d%C3%A9fil%C3%A9_de_la_lib%C3%A9ration_-_Tunis.jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Goumiers parading in Tunis, May 1943; distant crowd, faces not clear."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c07",
+   "w": 1280,
+   "h": 1014,
+   "cap": "Colonne de goumiers marocains se retirant de Sidi Bou Sid, en Tunisie.",
+   "date": "14 février 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Signal Corps Archive from United States, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:SC_170132_-_A_column_of_Moroccan_Commando_troops_called_%22Goums%22_retreating_from_Sidi_Bou_Sid._(52237999989).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:SC_170132_-_A_column_of_Moroccan_Commando_troops_called_%22Goums%22_retreating_from_Sidi_Bou_Sid._(52237999989).jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Two mounted goums in a Tunisian field, Feb 1943; faces distant."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c08",
+   "w": 1280,
+   "h": 992,
+   "cap": "Colonne de goumiers marocains se retirant de Sidi Bou Sid, en Tunisie.",
+   "date": "14 février 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Signal Corps Archive from United States, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:SC_170133_-_A_column_of_Moroccan_Commando_troops_called_%22Goums%22_retreating_from_Sidi_Bou_Sid._(52238007874).jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:SC_170133_-_A_column_of_Moroccan_Commando_troops_called_%22Goums%22_retreating_from_Sidi_Bou_Sid._(52238007874).jpg",
+    "glm": {
+     "n": 12,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Distant column of goums retreating across a plain; no visible faces."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c11",
+   "w": 500,
+   "h": 634,
+   "cap": "Goumiers du 2e groupe de tabors marocains montant à bord de barges de débarquement en Corse pour l'opération d'Elbe.",
+   "date": "vers juin 1944",
+   "year": 1944,
+   "kind": "photo",
+   "credit": {
+    "who": "UNITED STATES ARMY IN WORLD WAR II Special Studies REARMING THE FRENCH by Marcel Vigneras CENTER OF MILITARY HISTORY UNI, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Goumiers_2nd_group_of_Moroccan_tabors.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Goumiers_2nd_group_of_Moroccan_tabors.jpg",
+    "glm": {
+     "n": 15,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Goumiers boarding landing craft at Corsica, 1944; faces small/indistinct."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c12",
+   "w": 1280,
+   "h": 695,
+   "cap": "Le colonel Georges Leblanc défilant à Marseille à la tête du 1er GTM après la libération de la ville.",
+   "date": "28 août 1944",
+   "year": 1944,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_colonel_Georges_Leblanc_d%C3%A9file_%C3%A0_Marseille_en_t%C3%AAte_du_1er_GTM_apr%C3%A8s_la_lib%C3%A9ration_de_la_ville_en_ao%C3%BBt_1944.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_colonel_Georges_Leblanc_d%C3%A9file_%C3%A0_Marseille_en_t%C3%AAte_du_1er_GTM_apr%C3%A8s_la_lib%C3%A9ration_de_la_ville_en_ao%C3%BBt_1944.jpg",
+    "glm": {
+     "n": 16,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Colonel Leblanc leading 1er GTM parade in Marseille, Aug 1944; sepia period photo, faces distant."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "tirailleur-c13",
+   "w": 960,
+   "h": 740,
+   "cap": "Soldats marocains au Monte Cassino, en Italie.",
+   "date": "janvier 1944",
+   "year": 1944,
+   "kind": "photo",
+   "credit": {
+    "who": "anonymous photograph, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Moroccan_soldiers_at_Monte_Cassino.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Moroccan_soldiers_at_Monte_Cassino.jpg",
+    "glm": {
+     "n": 17,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Moroccan soldiers at Monte Cassino camp, 1944; faces blurry/grainy."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": null,
+  "frwiki_summary": "",
+  "commons_cats": [
+   "Category:Moroccan Goumiers",
+   "Category:Monument des Goums mixtes marocains (Paris)"
+  ]
+ }
+}

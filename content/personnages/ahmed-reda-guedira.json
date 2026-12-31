@@ -1,0 +1,84 @@
+{
+ "slug": "ahmed-reda-guedira",
+ "name": "Ahmed Réda Guédira",
+ "nameAr": "أحمد رضا اجديرة",
+ "category": "vizir",
+ "role": "Homme politique marocain",
+ "born": "1922-06-22",
+ "died": "1995-12-14",
+ "span": "1922 à 1995",
+ "era": 1990,
+ "summary": "Ahmed Réda Guédira est un homme politique marocain, plusieurs fois ministre. Il fut un proche collaborateur et conseiller du roi Hassan II.",
+ "facts": [
+  [
+   "Naissance",
+   "22 juin 1922"
+  ],
+  [
+   "Mort",
+   "14 décembre 1995"
+  ],
+  [
+   "Fonction",
+   "Ministre à plusieurs reprises"
+  ],
+  [
+   "Fonction",
+   "Conseiller du roi Hassan II"
+  ],
+  [
+   "Fonction",
+   "Proche collaborateur du roi Hassan II"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ahmed_Reda_Guedira"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q2827648"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Ahmed_Reda_Guedira"
+  }
+ ],
+ "photos": [
+  {
+   "img": "ahmed-reda-guedira-c01",
+   "w": 198,
+   "h": 198,
+   "cap": "Photographie de 1990 montrant Ahmed Reda Guedira aux côtés du roi Hassan II, dont il fut l'un des proches collaborateurs.",
+   "date": "1990",
+   "year": 1990,
+   "kind": "photo",
+   "credit": {
+    "who": "Archives Famille Guedira, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ahmed_Reda_Guedira.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Ahmed_Reda_Guedira.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1990 photo with Hassan II; low resolution, faces small and soft."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q2827648",
+  "frwiki_summary": "Ahmed Réda Guédira, né le 22 juin 1922 à Rabat et mort le 14 décembre 1995 à Paris, est un homme politique marocain, plusieurs fois ministre et conseiller du roi Hassan II.",
+  "commons_cats": null
+ }
+}

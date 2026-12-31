@@ -1,0 +1,116 @@
+{
+ "slug": "mohammed-iv",
+ "name": "Mohammed IV",
+ "nameAr": "محمد الرابع بن عبد الرحمن",
+ "category": "sultan",
+ "role": "Sultan du Maroc",
+ "born": "1803-00-00",
+ "died": "1873-09-16",
+ "span": "règne de 1859 à 1873",
+ "era": 1859,
+ "summary": "Moulay Mohammed ben Abderrahmane, dit Mohammed IV, fut un sultan du Maroc de la dynastie alaouite. Il fut proclamé sultan en 1859 après la mort de son père, Abd al-Rahman.",
+ "facts": [
+  [
+   "Naissance",
+   "1803 ou 1810"
+  ],
+  [
+   "Mort",
+   "16 septembre 1873"
+  ],
+  [
+   "Règne",
+   "De 1859 à 1873"
+  ],
+  [
+   "Dynastie",
+   "Alaouite"
+  ],
+  [
+   "Accession",
+   "Proclamé sultan en 1859 après la mort de son père Abd al-Rahman"
+  ],
+  [
+   "Famille",
+   "Fils du sultan Abd al-Rahman"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mohammed_ben_Abderrahmane"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q962860"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Muhammad_IV_of_Morocco"
+  }
+ ],
+ "photos": [
+  {
+   "img": "mohammed-iv-c01",
+   "w": 1400,
+   "h": 860,
+   "cap": "Peinture montrant la tente de Sidi Mohammed ben Abd-el-Rahman, fils de l'empereur du Maroc, alors chef de l'armée marocaine.",
+   "date": "1845",
+   "year": 1845,
+   "kind": "painting",
+   "credit": {
+    "who": "anonymous, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Tente_du_chef_de_l%27arm%C3%A9e_marocaine_(Sidi-Mohammed_ben_Abd-el-Rahman,_fils_de_l%27empereur_du_Maroc),_p_-_P2008_-_Mus%C3%A9e_Carnavalet.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Tente_du_chef_de_l%27arm%C3%A9e_marocaine_(Sidi-Mohammed_ben_Abd-el-Rahman,_fils_de_l%27empereur_du_Maroc),_p_-_P2008_-_Mus%C3%A9e_Carnavalet.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "19th-c. painting of the sultan's army encampment; figures tiny, no comparable face."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-iv-c02",
+   "w": 960,
+   "h": 700,
+   "cap": "Peinture montrant le sultan Mohammed IV recevant la délégation britannique de Tanger, représentée par Sir John Drummond-Hay et son personnel, au palais royal de Fès.",
+   "date": "1868",
+   "year": 1868,
+   "kind": "painting",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84_%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A_%D8%B9%D8%A7%D9%85_1868.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84_%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A_%D8%B9%D8%A7%D9%85_1868.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Oil painting of 1868 reception of British delegation; faces small and indistinct."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q962860",
+  "frwiki_summary": "Moulay Mohammed ben Abderrahmane dit ultérieurement Mohammed IV né à Fès vers 1810 et mort le 11 septembre 1873 à Fès, est un sultan du Maroc (1859-1873) de la dynastie alaouite.",
+  "commons_cats": null
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "slug": "musiciens",
+ "name": "Musiciens",
+ "nameAr": null,
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "1842 aux années 1920",
+ "era": 1842,
+ "summary": "Cette collection rassemble des représentations de musiciens marocains, gravures, peintures et photographies du XIXe et du début du XXe siècle. Les images montrent des musiciens seuls ou en groupes, à Tanger, à Mogador et sur les terrasses de la Kasba des Oudaïas à Rabat.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "musiciens-c01",
+   "w": 1280,
+   "h": 936,
+   "cap": "Musicien juif en costume de Mogador, au Maroc.",
+   "date": "1842",
+   "year": 1842,
+   "kind": "engraving",
+   "credit": {
+    "who": "Eugène Delacroix, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Jewish_Musician_in_Mogador_Costume,_Morocco_MET_DP852287.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Jewish_Musician_in_Mogador_Costume,_Morocco_MET_DP852287.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1842 MET print of a seated Jewish musician with drum; period engraving."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "musiciens-c03",
+   "w": 1280,
+   "h": 1163,
+   "cap": "Illustration d'un musicien marocain.",
+   "date": "1884",
+   "year": 1884,
+   "kind": "engraving",
+   "credit": {
+    "who": "Oskar Lenz (1848-1925), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fig.7_Marokkanischer_Musiker.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Fig.7_Marokkanischer_Musiker.png",
+    "glm": {
+     "n": 3,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1884 book illustration of seated Moroccan musician with instrument."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "musiciens-c02",
+   "w": 500,
+   "h": 683,
+   "cap": "Peinture sur toile intitulée « Musicien marocain à Tanger ».",
+   "date": "vers 1859",
+   "year": 1859,
+   "kind": "painting",
+   "credit": {
+    "who": "Edme Alexis Alfred Dehodencq (French, 1822-1882), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Musicien_marocain_%C3%A0_tanger,_vers_1859_-_Dehodencq.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Musicien_marocain_%C3%A0_tanger,_vers_1859_-_Dehodencq.png",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "painting",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Dehodencq oil painting of musicians, genuine period colour."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "musiciens-c04",
+   "w": 500,
+   "h": 375,
+   "cap": "Photographie des terrasses de la Kasba des Oudaïas avec des musiciens, à Rabat.",
+   "date": "mai 1916",
+   "year": 1916,
+   "kind": "photo",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kasba_des_Ouda%C3%AFas_-_Kasba_des_Ouda%C3%AFas,_les_terrasses_avec_les_musiciens_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T089232.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Kasba_des_Ouda%C3%AFas_-_Kasba_des_Ouda%C3%AFas,_les_terrasses_avec_les_musiciens_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T089232.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1916 photo of musicians on Oudaïa terraces, figures small and backlit."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "musiciens-c05",
+   "w": 500,
+   "h": 388,
+   "cap": "Photographie des terrasses de la Kasba des Oudaïas avec des musiciens, à Rabat.",
+   "date": "mai 1916",
+   "year": 1916,
+   "kind": "photo",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kasba_des_Ouda%C3%AFas_-_Kasba_des_Ouda%C3%AFas,_les_terrasses_avec_les_musiciens_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T089233.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Kasba_des_Ouda%C3%AFas_-_Kasba_des_Ouda%C3%AFas,_les_terrasses_avec_les_musiciens_-_Rabat_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T089233.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1916 photo of musicians on terrace, faces too small to see."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "musiciens-c06",
+   "w": 500,
+   "h": 319,
+   "cap": "Carte postale montrant des musiciens Gnawa.",
+   "date": "vers 1920",
+   "year": 1920,
+   "kind": "postcard",
+   "credit": {
+    "who": "The original uploader was FayssalF at English Wikipedia ., Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:AncientGnawa.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:AncientGnawa.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1920s Gnawa group postcard, black-and-white, faces discernible."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": null,
+  "frwiki_summary": "",
+  "commons_cats": [
+   "Category:Musicians from Morocco"
+  ]
+ }
+}

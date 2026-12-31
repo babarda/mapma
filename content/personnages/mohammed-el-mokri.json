@@ -1,0 +1,284 @@
+{
+ "slug": "mohammed-el-mokri",
+ "name": "Mohammed El-Mokri",
+ "nameAr": "محمد المقري",
+ "category": "vizir",
+ "role": "Grand vizir du Maroc",
+ "born": "1851-00-00",
+ "died": "1957-09-09",
+ "span": "1911 à 1955",
+ "era": 1911,
+ "summary": "Mohammed El-Mokri, aussi écrit Mokri, Makri ou Maqri, est un homme d'État, haut fonctionnaire et diplomate marocain. De 1911 à 1955, sous les protectorats français et espagnol, il a été le dernier à occuper la charge de grand vizir du Maroc.",
+ "facts": [
+  [
+   "Naissance",
+   "0 décembre 1851"
+  ],
+  [
+   "Mort",
+   "9 septembre 1957"
+  ],
+  [
+   "Fonction",
+   "Grand vizir du Maroc de 1911 à 1955"
+  ],
+  [
+   "Fonction",
+   "Dernier titulaire de la charge de grand vizir"
+  ],
+  [
+   "Contexte",
+   "Exerça sous les protectorats français et espagnol"
+  ],
+  [
+   "Fonction",
+   "Haut fonctionnaire et diplomate marocain"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mohammed_El_Mokri"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q1391212"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Muhammad_al-Muqri"
+  }
+ ],
+ "photos": [
+  {
+   "img": "mohammed-el-mokri-c06",
+   "w": 500,
+   "h": 673,
+   "cap": "Portrait de Mohammed el Mokri paru dans le journal français Le Petit Journal en 1925.",
+   "date": "8 août 1925",
+   "year": 1925,
+   "kind": "engraving",
+   "credit": {
+    "who": "Le Petit Journal, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Mokri_Le_Petit_Journal.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:El_Mokri_Le_Petit_Journal.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_alone",
+     "kind": "engraving_or_drawing",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Large halftone newspaper portrait of El Mokri from Le Petit Journal; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "mohammed-el-mokri-c01",
+   "w": 500,
+   "h": 739,
+   "cap": "Mohammed el Mokri, délégué du sultan du Maroc, à son arrivée à Algésiras en 1906.",
+   "date": "1906",
+   "year": 1906,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammed_el_Mokri_%C3%A0_Alg%C3%A9siras.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_el_Mokri_%C3%A0_Alg%C3%A9siras.jpg",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "B&W photo of Mokri arriving with companions; faces too small for comparison."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-el-mokri-c02",
+   "w": 1280,
+   "h": 1075,
+   "cap": "Le corps diplomatique et les délégués marocains réunis à la kasbah de Tanger en 1907 pour discuter de la question de la police.",
+   "date": "1907",
+   "year": 1907,
+   "kind": "photo",
+   "credit": {
+    "who": "en:l'Illustration, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D8%AC%D8%AA%D9%85%D8%B9_%D8%A7%D9%84%D8%B3%D9%84%D9%83_%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A_%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9_%D9%81%D9%8A_%D9%82%D8%B5%D8%A8%D8%A9_%D8%B7%D9%86%D8%AC%D8%A9_%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9_%D9%85%D8%B3%D8%A3%D9%84%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%A7%D8%AC%D8%AA%D9%85%D8%B9_%D8%A7%D9%84%D8%B3%D9%84%D9%83_%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A_%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9_%D9%81%D9%8A_%D9%82%D8%B5%D8%A8%D8%A9_%D8%B7%D9%86%D8%AC%D8%A9_%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9_%D9%85%D8%B3%D8%A3%D9%84%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9.png",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1907 Tangier diplomatic group photo with caption; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-el-mokri-c03",
+   "w": 1280,
+   "h": 914,
+   "cap": "La mission marocaine au Grand Prix de Paris à Longchamp, avec Cheikh Chouaïb, Ben Ghabrit et El Mokri, en juin 1909.",
+   "date": "27 juin 1909",
+   "year": 1909,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mission_marocaine_au_Grand_Prix_(de_Paris),_27_juin_09_(%C3%A0_Longchamp)_-_Cheikh_Chouaib,_Ben_Ghabrit,_El_Mokri_-_btv1b531104189.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mission_marocaine_au_Grand_Prix_(de_Paris),_27_juin_09_(%C3%A0_Longchamp)_-_Cheikh_Chouaib,_Ben_Ghabrit,_El_Mokri_-_btv1b531104189.jpg",
+    "glm": {
+     "n": 5,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1909 Moroccan mission at Longchamp, group walking; small figures."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-el-mokri-c04",
+   "w": 500,
+   "h": 316,
+   "cap": "Le sultan Moulay Abdelhafid, Mohammed el Mokri, Mohamed Ben Bouchta El Baghdadi, Si Kaddour ben Ghabrit, le général Lyautey et le général Moinier, le 8 août 1912.",
+   "date": "8 août 1912",
+   "year": 1912,
+   "kind": "postcard",
+   "credit": {
+    "who": "Auteur inconnu, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Moinier.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Moinier.jpg",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1912 postcard of sultan, Mokri and French generals; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-el-mokri-c05",
+   "w": 500,
+   "h": 334,
+   "cap": "Mohammed el Mokri avec le général Moinier, le sultan Abdelhafid et Si Kaddour ben Ghabrit, le 8 août 1912.",
+   "date": "8 août 1912",
+   "year": 1912,
+   "kind": "postcard",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Si_Kaddour_ben_Ghabrit_et_le_sultan_Moufay_Hafid.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Si_Kaddour_ben_Ghabrit_et_le_sultan_Moufay_Hafid.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "postcard",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Same 1912 postcard image with postal stamp; faces small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-el-mokri-c07",
+   "w": 1280,
+   "h": 921,
+   "cap": "Le sultan Mohammed V avec l'ancien résident général français Lyautey et d'autres personnes, en 1930.",
+   "date": "1930",
+   "year": 1930,
+   "kind": "photo",
+   "credit": {
+    "who": "Agence Rol, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D9%82%D9%8A%D9%85_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82_%D9%84%D9%8A%D9%88%D8%B7%D9%8A_%D9%88%D8%B4%D8%AE%D8%B5%D9%8A%D9%86_%D8%A2%D8%AE%D8%B1%D9%8A%D9%86.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3_%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D9%82%D9%8A%D9%85_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A_%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82_%D9%84%D9%8A%D9%88%D8%B7%D9%8A_%D9%88%D8%B4%D8%AE%D8%B5%D9%8A%D9%86_%D8%A2%D8%AE%D8%B1%D9%8A%D9%86.jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1930 indoor group with Lyautey and Muhammad V; Mokri's face small."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "mohammed-el-mokri-c08",
+   "w": 1280,
+   "h": 948,
+   "cap": "Conférence des Alliés près de Casablanca, où le président Roosevelt rencontra M. Churchill, en janvier 1943.",
+   "date": "vers le 14 janvier 1943",
+   "year": 1943,
+   "kind": "photo",
+   "credit": {
+    "who": "Herbert Mason, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allies_Grand_Strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14,_1943_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14044.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allies_Grand_Strategy_Conference_in_N_Africa-_President_Roosevelt_Meets_Mr_Churchill._One_of_the_Most_Momentous_Conferences_of_This_War_Began_on_January_14,_1943_Near_Casablanca,_When_President_Roosevelt_and_Mr_A14044.jpg",
+    "glm": {
+     "n": 11,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1943 Casablanca conference group with Roosevelt and Churchill; Mokri's face small."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q1391212",
+  "frwiki_summary": "Mohammed El-Mokri, Mokri, Makri ou Maqri est un homme d'État, haut fonctionnaire et diplomate marocain. De 1911 à 1955, sous les protectorats français et espagnol, il a été le dernier à occuper la charge de grand vizir du Maroc.",
+  "commons_cats": null
+ }
+}

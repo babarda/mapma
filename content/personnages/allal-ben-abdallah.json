@@ -1,0 +1,144 @@
+{
+ "slug": "allal-ben-abdallah",
+ "name": "Allal ben Abdallah",
+ "nameAr": "علال بن عبد الله",
+ "category": "independance",
+ "role": "Nationaliste marocain",
+ "born": "1916-00-00",
+ "died": "1953-09-11",
+ "span": "1953",
+ "era": 1953,
+ "summary": "Allal ben Abdallah est un nationaliste marocain, ouvrier de profession. Le 11 septembre 1953, il a tenté d'assassiner le sultan Mohammed ben Arafa, installé par les Français, en réponse à l'exil du sultan Mohammed V. Au Maroc, il est considéré comme un martyr et un patriote.",
+ "facts": [
+  [
+   "Naissance",
+   "0 décembre 1916"
+  ],
+  [
+   "Mort",
+   "11 septembre 1953"
+  ],
+  [
+   "Fonction",
+   "Nationaliste marocain, ouvrier de profession"
+  ],
+  [
+   "Acte",
+   "Tentative d'assassiner le sultan Mohammed ben Arafa le 11 septembre 1953"
+  ],
+  [
+   "Contexte",
+   "Réponse à l'exil du sultan Mohammed V par le protectorat français"
+  ],
+  [
+   "Mémoire",
+   "Considéré au Maroc comme un martyr et un patriote"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Allal_ben_Abdallah"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q12227594"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Allal_ben_Abdallah"
+  }
+ ],
+ "photos": [
+  {
+   "img": "allal-ben-abdallah-c01",
+   "w": 500,
+   "h": 647,
+   "cap": "Portrait photographique d'Allal ben Abdallah, qui a tenté de tuer Mohammed ben Arafa.",
+   "date": "avant 1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_ben_Abdellah_Zerouali.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_ben_Abdellah_Zerouali.png",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Close-up black-and-white portrait of Allal ben Abdellah; face large and clear."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "allal-ben-abdallah-c02",
+   "w": 1280,
+   "h": 897,
+   "cap": "Allal ben Abdallah tente de poignarder le sultan Mohammed ben Arafa pendant sa marche vers la prière, le 11 septembre 1953.",
+   "date": "11 septembre 1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer , distributed by the Minister of Youth, Culture, and Communication, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_ben_Abdellah_attempts_to_stab_Mohammed_ben_Arafa.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_ben_Abdellah_attempts_to_stab_Mohammed_ben_Arafa.png",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Wide 1953 press photo of a crowd scene; figures too small for face comparison."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "allal-ben-abdallah-c03",
+   "w": 960,
+   "h": 850,
+   "cap": "Allal ben Abdallah gît sans vie après avoir été abattu de neuf balles par la police, à la suite de sa tentative d'assassinat du sultan Mohammed ben Arafa, le 11 septembre 1953.",
+   "date": "11 septembre 1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown photographer Unknown photographer , distributed by the Minister of Youth, Culture, and Communication, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Allal_ben_Abdellah_lies_dead_after_his_assassination_attempt.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Allal_ben_Abdellah_lies_dead_after_his_assassination_attempt.png",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1953 scene showing ben Abdellah's body on the ground with onlookers; no clear face."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q12227594",
+  "frwiki_summary": "Allal ben Abdallah est un nationaliste marocain qui a tenté le 11 septembre 1953 d’assassiner le sultan du Maroc Mohammed ben Arafa. Au Maroc, il est considéré comme un martyr et un patriote.",
+  "commons_cats": null
+ }
+}

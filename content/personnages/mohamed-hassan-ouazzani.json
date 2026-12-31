@@ -1,0 +1,84 @@
+{
+ "slug": "mohamed-hassan-ouazzani",
+ "name": "Mohamed Hassan Ouazzani",
+ "nameAr": "محمد بن الحسن الوزاني",
+ "category": "independance",
+ "role": "Homme politique et journaliste",
+ "born": "1910-01-17",
+ "died": "1978-09-09",
+ "span": "1910 à 1978",
+ "era": 1953,
+ "summary": "Mohamed Hassan Ouazzani est un homme politique et journaliste marocain, né à Fès. Il a été l'un des principaux dirigeants du mouvement nationaliste marocain. Il a fondé le journal L'Action du Peuple et le Parti démocratique de l'indépendance.",
+ "facts": [
+  [
+   "Naissance",
+   "17 janvier 1910"
+  ],
+  [
+   "Mort",
+   "9 septembre 1978"
+  ],
+  [
+   "Fonction",
+   "Dirigeant du mouvement nationaliste marocain"
+  ],
+  [
+   "Fonction",
+   "Fondateur du journal L'Action du Peuple"
+  ],
+  [
+   "Fonction",
+   "Fondateur du Parti démocratique de l'indépendance"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Mohamed_Hassan_Ouazzani"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q1328460"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mohamed_Hassan_Ouazzani"
+  }
+ ],
+ "photos": [
+  {
+   "img": "mohamed-hassan-ouazzani-c01",
+   "w": 265,
+   "h": 313,
+   "cap": "Portrait photographique de Mohamed Hassan Ouazzani, pris au Maroc en 1953.",
+   "date": "1953",
+   "year": 1953,
+   "kind": "photo",
+   "credit": {
+    "who": "Not credited, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Hassan_Ouazzani_portrait.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Mohamed_Hassan_Ouazzani_portrait.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Black-and-white period portrait, large clear face with glasses and moustache; no signs of AI or colourisation."
+    },
+    "face_ref": true
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q1328460",
+  "frwiki_summary": "Mohamed Hassan Ouazzani , né le 17 janvier 1910 à Fès et mort le 9 septembre 1978, est un homme politique et journaliste marocain. Il a été l'un des principaux dirigeants du mouvement nationaliste marocain, fondateur du journal L'Action du Peuple et du Parti démocratique de l'indépendance.",
+  "commons_cats": null
+ }
+}

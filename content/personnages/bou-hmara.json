@@ -1,0 +1,88 @@
+{
+ "slug": "bou-hmara",
+ "name": "Bou Hmara",
+ "nameAr": "بوحمارة",
+ "category": "caid",
+ "role": "Pretendant au trône du Maroc",
+ "born": "1860-00-00",
+ "died": "1909-09-02",
+ "span": "1902 à 1909",
+ "era": 1902,
+ "summary": "Jilali Ben Driss Zerhouni El Youssefi, surnommé Rogui Bou Hmara ou l'Homme à l'ânesse, est un homme politique marocain. Il fut un prétendant au trône du Maroc de 1902 à 1909, pendant les règnes d'Abdelaziz et d'Abd al-Hafid.",
+ "facts": [
+  [
+   "Naissance",
+   "0 décembre 1860"
+  ],
+  [
+   "Mort",
+   "2 septembre 1909"
+  ],
+  [
+   "Fonction",
+   "Pretendant au trône du Maroc"
+  ],
+  [
+   "Période",
+   "1902 à 1909"
+  ],
+  [
+   "Contexte",
+   "Règnes d'Abdelaziz et d'Abd al-Hafid"
+  ],
+  [
+   "Surnoms",
+   "Rogui, El Roghi, l'Homme à l'ânesse"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Rogui_Bou_Hmara"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q894939"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Bou_Hamara"
+  }
+ ],
+ "photos": [
+  {
+   "img": "bou-hmara-c01",
+   "w": 380,
+   "h": 500,
+   "cap": "Photo officielle de Jilali Ben Driss Zerhouni, alias Bou Hmara.",
+   "date": "1903",
+   "year": 1903,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Buhamara.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Buhamara.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1903 black-and-white official portrait of Bou Hamara in turban and cloak; face visible and comparable"
+    },
+    "face_ref": true
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q894939",
+  "frwiki_summary": "Jilali Ben Driss Zerhouni El Youssefi, surnommé Rougui Bou Hmara alias l’Homme à l'ânesse, est un homme politique marocain, né en 1860 au village d'Ouled Youssef dans le Nord du massif de Zerhoun (Maroc), et mort le 2 septembre 1909 à Fès.",
+  "commons_cats": null
+ }
+}

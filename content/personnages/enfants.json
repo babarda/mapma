@@ -1,0 +1,251 @@
+{
+ "slug": "enfants",
+ "name": "Enfants",
+ "nameAr": null,
+ "category": "types",
+ "role": "",
+ "born": null,
+ "died": null,
+ "span": "1891 à 1950",
+ "era": 1891,
+ "summary": "Les images montrent des enfants du Maroc entre 1891 et 1950, à Tanger, Rabat, Tétouan et Casablanca. On les voit jouer, broder ou circuler dans les rues, souvent en habit traditionnel.",
+ "facts": [],
+ "sources": [],
+ "photos": [
+  {
+   "img": "enfants-c07",
+   "w": 1280,
+   "h": 823,
+   "cap": "Photo d'un enfant à vélo dans une rue de Casablanca.",
+   "date": "1948",
+   "year": 1948,
+   "kind": "photo",
+   "credit": {
+    "who": "Jeanne Menjoulet from Paris, France, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Maroc,_dans_une_rue_de_Casablanca,_vers_1950_(9231464258).jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Maroc,_dans_une_rue_de_Casablanca,_vers_1950_(9231464258).jpg",
+    "glm": {
+     "n": 9,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "~1948 B&W photo of boy on bicycle in Casablanca, profile visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "enfants-c08",
+   "w": 1280,
+   "h": 823,
+   "cap": "Photo d'un enfant à vélo dans une rue de Casablanca vers 1950.",
+   "date": "vers 1950",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "Jeanne Menjoulet from Paris, France, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Maroc,_dans_une_rue_de_Casablanca,_vers_1950_(9393721096).jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Maroc,_dans_une_rue_de_Casablanca,_vers_1950_(9393721096).jpg",
+    "glm": {
+     "n": 10,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "~1950 B&W photo of boy on bicycle, profile face visible."
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "enfants-c01",
+   "w": 960,
+   "h": 696,
+   "cap": "Peinture à l'huile de Frantz Charlet montrant sept enfants accroupis autour d'une partie de dama, avec la coiffure traditionnelle des enfants du Rif.",
+   "date": "1891",
+   "year": 1891,
+   "kind": "painting",
+   "credit": {
+    "who": "Frantz Charlet (1862-1928), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Frantz_Charlet_-_Une_partie_de_dama.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Frantz_Charlet_-_Une_partie_de_dama.jpg",
+    "glm": {
+     "n": 1,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "duplicate"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "enfants-c02",
+   "w": 500,
+   "h": 618,
+   "cap": "Photographie d'une rue de Tanger avec des enfants et un chien.",
+   "date": "avant 1895",
+   "year": 1895,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown author Unknown author, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fotografi_av_Tanger._Une_rue_-_Hallwylska_museet_-_104957.tif",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Fotografi_av_Tanger._Une_rue_-_Hallwylska_museet_-_104957.tif",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "19th-c. Tangier street with children, figures too small for faces."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "enfants-c03",
+   "w": 1023,
+   "h": 1400,
+   "cap": "Portrait de trois fillettes souriantes en habit traditionnel dans une rue pavée à Rabat.",
+   "date": "1909",
+   "year": 1909,
+   "kind": "photo",
+   "credit": {
+    "who": "Charles Géniaux, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Marocaines_de_Rabat.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Marocaines_de_Rabat.jpg",
+    "glm": {
+     "n": 4,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1909 B&W photo of three girls in Rabat, faces visible."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "enfants-c04",
+   "w": 500,
+   "h": 576,
+   "cap": "Enfants de la ferme Egli à Fedallah, diapositive sur verre de Leo Wehrli, 1936.",
+   "date": "1936",
+   "year": 1936,
+   "kind": "photo",
+   "credit": {
+    "who": "Leo Wehrli, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Fedallah._Farm_Egli,_Kinder_in_Egli%27s_Gurbi-Dia_247-09237.tif",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Fedallah._Farm_Egli,_Kinder_in_Egli%27s_Gurbi-Dia_247-09237.tif",
+    "glm": {
+     "n": 6,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1936 coloured lantern slide (period colouring) of children at Fedallah; small but visible faces."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "enfants-c05",
+   "w": 1280,
+   "h": 1266,
+   "cap": "Photo de jeunes filles assises sur de grands coussins et brodant avec un cadre à Tétouan.",
+   "date": "1941 à 1942",
+   "year": 1941,
+   "kind": "photo",
+   "credit": {
+    "who": "Annemarie Schwarzenbach, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Spanisch-Marokko,_T%C3%A9touan-_Kinder_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-26-174.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Spanisch-Marokko,_T%C3%A9touan-_Kinder_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-26-174.jpg",
+    "glm": {
+     "n": 7,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Schwarzenbach B&W photo of girls embroidering in Tétouan, distant/side views."
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "enfants-c06",
+   "w": 1280,
+   "h": 1269,
+   "cap": "Photo de jeunes filles assises sur de grands coussins et brodant avec un cadre à Tétouan.",
+   "date": "1941 à 1942",
+   "year": 1941,
+   "kind": "photo",
+   "credit": {
+    "who": "Annemarie Schwarzenbach, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Spanisch-Marokko,_T%C3%A9touan-_Kinder_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-26-175.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Spanisch-Marokko,_T%C3%A9touan-_Kinder_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-26-175.jpg",
+    "glm": {
+     "n": 8,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "Same Schwarzenbach series, Tétouan girls embroidering; faces indistinct."
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": null,
+  "frwiki_summary": "",
+  "commons_cats": [
+   "Category:Children of Morocco",
+   "Category:Children of Morocco in 1914",
+   "Category:Children of Morocco in 2004",
+   "Category:Children of Morocco in 2009"
+  ]
+ }
+}

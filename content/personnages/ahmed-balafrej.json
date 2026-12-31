@@ -1,0 +1,144 @@
+{
+ "slug": "ahmed-balafrej",
+ "name": "Ahmed Balafrej",
+ "nameAr": "أحمد بلافريج",
+ "category": "vizir",
+ "role": "Premier ministre du Maroc",
+ "born": "1908-09-08",
+ "died": "1990-04-14",
+ "span": "1956 à 1958",
+ "era": 1956,
+ "summary": "Ahmed Balafrej est un homme politique et homme d'État marocain, acteur majeur de la lutte pour l'indépendance du Maroc. Après l'indépendance, il fonde la diplomatie marocaine moderne. Il est Premier ministre du Maroc du 12 mai 1958 au 2 décembre 1958.",
+ "facts": [
+  [
+   "Naissance",
+   "8 septembre 1908"
+  ],
+  [
+   "Mort",
+   "14 avril 1990"
+  ],
+  [
+   "Fonction",
+   "Premier ministre du Maroc du 12 mai 1958 au 2 décembre 1958"
+  ],
+  [
+   "Fonction",
+   "Membre du premier cabinet des affaires étrangères du Maroc en 1956"
+  ],
+  [
+   "Rôle",
+   "Acteur majeur de la lutte pour l'indépendance du Maroc"
+  ],
+  [
+   "Rôle",
+   "Fondateur de la diplomatie marocaine moderne"
+  ]
+ ],
+ "sources": [
+  {
+   "label": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Ahmed_Balafrej"
+  },
+  {
+   "label": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q401160"
+  },
+  {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Ahmed_Balafrej"
+  }
+ ],
+ "photos": [
+  {
+   "img": "ahmed-balafrej-c01",
+   "w": 500,
+   "h": 670,
+   "cap": "Portrait officiel d'Ahmed Balafrej, photographié en 1950-1951.",
+   "date": "1950-1951",
+   "year": 1950,
+   "kind": "photo",
+   "credit": {
+    "who": "Unknown Unknown, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Balafrej2wiki.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Balafrej2wiki.png",
+    "glm": {
+     "n": 1,
+     "shows": "person_alone",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "Black-and-white official studio portrait, large clear face"
+    },
+    "face_ref": true
+   }
+  },
+  {
+   "img": "ahmed-balafrej-c02",
+   "w": 1194,
+   "h": 1400,
+   "cap": "Arrêt des dirigeants de l'Istiqlal, dont Ahmed Balafrej, par la police du protectorat français après les émeutes de Casablanca de 1952.",
+   "date": "1952",
+   "year": 1952,
+   "kind": "photo",
+   "credit": {
+    "who": "Istiqlal (Independence) Party of Morocco, Moroccan Office of Information and Documentation, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Arrest_of_Istiqlal_leaders_after_the_1952_Casablanca_riots.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Arrest_of_Istiqlal_leaders_after_the_1952_Casablanca_riots.png",
+    "glm": {
+     "n": 2,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": true,
+     "reason": "1952 press photo of arrest; Balafrej prominent in foreground, face visible though busy scene"
+    },
+    "face_ref": false
+   }
+  },
+  {
+   "img": "ahmed-balafrej-c03",
+   "w": 500,
+   "h": 288,
+   "cap": "Photographie du premier cabinet des affaires étrangères du Maroc en 1956, avec Ahmed Balafrej.",
+   "date": "1956",
+   "year": 1956,
+   "kind": "photo",
+   "credit": {
+    "who": "sce presse, Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Diplo356wiki.png",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   "basis": {
+    "commons": "https://commons.wikimedia.org/wiki/File:Diplo356wiki.png",
+    "glm": {
+     "n": 3,
+     "shows": "person_in_group",
+     "kind": "photo",
+     "ai_or_colourised": false,
+     "modern": false,
+     "face_clear": false,
+     "reason": "1956 cabinet group photo, faces too small to compare"
+    },
+    "face_ref": false
+   }
+  }
+ ],
+ "updated": "2026-12-31",
+ "basis": {
+  "wikidata": "Q401160",
+  "frwiki_summary": "Ahmed Balafrej est un homme politique, et homme d'État marocain. Il est un acteur majeur de la lutte pour l'indépendance du Maroc, dont il est, une fois l'Indépendance acquise, le fondateur de la diplomatie marocaine moderne.",
+  "commons_cats": null
+ }
+}

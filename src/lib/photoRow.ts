@@ -22,6 +22,13 @@ export interface PhotoRow {
   uploader_id: string | null;
   created_at?: string | null;
   updated_at?: string | null;
+  kind?: string | null;
+  orientation?: string | null;
+  photographer?: string | null;
+  publisher?: string | null;
+  collection?: string | null;
+  people?: string[] | null;
+  trades?: string[] | null;
   // Optional embedded profile from a PostgREST join
   // (`select("*, profiles:uploader_id(username)")`). A to-one relationship
   // returns an object or null, but we tolerate an array just in case.
@@ -60,5 +67,12 @@ export function rowToPhoto(r: PhotoRow): Photo {
     uploader: r.uploader_id,
     uploaderName: uploaderName(r),
     updatedAt: r.updated_at ?? r.created_at ?? null,
+    kind: r.kind ?? null,
+    orientation: r.orientation ?? null,
+    photographer: r.photographer ?? null,
+    publisher: r.publisher ?? null,
+    collection: r.collection ?? null,
+    people: r.people ?? [],
+    trades: r.trades ?? [],
   };
 }

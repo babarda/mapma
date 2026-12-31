@@ -1,0 +1,1319 @@
+{
+  "_about": "Shared facet vocabulary of mapma.org (rule 31 Dec 2026, everything interlinked). One spelling per trade, person and photographer or publisher. A value outside this list is filled only by the rules of scripts/facets/lib.mjs; otherwise it stays empty and is logged as a lead. Author: Badr Abardazzou, 2026-12-31. collections: series or collection names printed on a card (read from the printed caption, the publisher line, the source or a whole tag); a generic name shared by several publishers (Collection Artistique, Série A) is left out.",
+  "blockers": [
+    "rue",
+    "rues",
+    "avenue",
+    "boulevard",
+    "bd",
+    "place",
+    "square",
+    "caserne",
+    "casernes",
+    "cercle",
+    "quartier",
+    "derb",
+    "impasse",
+    "souk",
+    "lycee",
+    "college",
+    "ecole",
+    "statue",
+    "monument",
+    "mausolee",
+    "mosquee",
+    "stade",
+    "pont",
+    "gare",
+    "aeroport",
+    "universite",
+    "hopital",
+    "palais",
+    "dar",
+    "kasbah",
+    "casbah",
+    "riad",
+    "maison",
+    "residence",
+    "parc",
+    "jardin",
+    "cinema",
+    "theatre",
+    "cite",
+    "porte",
+    "bab",
+    "tour",
+    "hotel",
+    "camp",
+    "foyer",
+    "clinique",
+    "institut",
+    "musee",
+    "fondation",
+    "villa",
+    "immeuble",
+    "club",
+    "cafe",
+    "restaurant",
+    "passage",
+    "allee",
+    "route",
+    "piste",
+    "barrage",
+    "base",
+    "centre",
+    "bureau",
+    "magasin",
+    "garage",
+    "ruelle",
+    "ruelles",
+    "artere",
+    "galerie",
+    "galeries",
+    "zone",
+    "voie",
+    "ane",
+    "anes",
+    "mulet",
+    "mulets",
+    "chameau",
+    "chameaux",
+    "lotissement",
+    "marche",
+    "bastion",
+    "fort",
+    "prison",
+    "consulat",
+    "ambassade",
+    "eglise",
+    "cathedrale",
+    "synagogue",
+    "chapelle",
+    "cimetiere",
+    "tombeau",
+    "plaque",
+    "buste",
+    "stele",
+    "enseigne",
+    "enseignes",
+    "boutique",
+    "boutiques",
+    "panneau",
+    "affiche",
+    "inscription",
+    "maisons",
+    "logements",
+    "cites",
+    "carrefour",
+    "qg",
+    "angle",
+    "rond",
+    "jetee",
+    "quai",
+    "digue",
+    "regiment",
+    "bataillon",
+    "division",
+    "subdivision",
+    "promenade",
+    "esplanade",
+    "trottoir",
+    "nom",
+    "baptise",
+    "baptisee",
+    "memoire",
+    "hommage",
+    "effigie",
+    "port",
+    "cours",
+    "paquebot",
+    "navire",
+    "bateau",
+    "vapeur",
+    "ville",
+    "orphelinat"
+  ],
+  "trades": [
+    {
+      "slug": "soldat",
+      "fr": "Soldat",
+      "en": "Soldier",
+      "ar": "جندي",
+      "forms": [
+        "soldat",
+        "soldats",
+        "tirailleur",
+        "tirailleurs",
+        "zouave",
+        "zouaves",
+        "goumier",
+        "goumiers",
+        "spahi",
+        "spahis",
+        "askri",
+        "askris",
+        "legionnaire",
+        "legionnaires",
+        "troupes"
+      ],
+      "personnage": "tirailleur"
+    },
+    {
+      "slug": "garde-noire",
+      "fr": "Garde noire du sultan",
+      "en": "Black Guard of the sultan",
+      "ar": "الحرس الأسود",
+      "forms": [
+        "garde noire"
+      ],
+      "personnage": "garde-noir"
+    },
+    {
+      "slug": "policier",
+      "fr": "Policier",
+      "en": "Policeman",
+      "ar": "شرطي",
+      "forms": [
+        "policier",
+        "policiers",
+        "agent de police",
+        "agents de police",
+        "gardien de la paix"
+      ]
+    },
+    {
+      "slug": "porteur-d-eau",
+      "fr": "Porteur d'eau",
+      "en": "Water carrier",
+      "ar": "الكرّاب (السقّاء)",
+      "forms": [
+        "porteur d eau",
+        "porteurs d eau",
+        "vendeur d eau",
+        "vendeurs d eau",
+        "guerrab",
+        "guerrabs"
+      ]
+    },
+    {
+      "slug": "marchand",
+      "fr": "Marchand",
+      "en": "Merchant",
+      "ar": "تاجر",
+      "forms": [
+        "marchand",
+        "marchands",
+        "marchande",
+        "marchandes",
+        "vendeur",
+        "vendeurs",
+        "vendeuse",
+        "vendeuses",
+        "camelot",
+        "camelots"
+      ]
+    },
+    {
+      "slug": "porteur",
+      "fr": "Porteur",
+      "en": "Porter",
+      "ar": "حمّال",
+      "forms": [
+        "porteur",
+        "porteurs",
+        "portefaix"
+      ]
+    },
+    {
+      "slug": "docker",
+      "fr": "Docker",
+      "en": "Docker",
+      "ar": "عامل الميناء",
+      "forms": [
+        "docker",
+        "dockers",
+        "debardeur",
+        "debardeurs"
+      ]
+    },
+    {
+      "slug": "ouvrier",
+      "fr": "Ouvrier",
+      "en": "Worker",
+      "ar": "عامل",
+      "forms": [
+        "ouvrier",
+        "ouvriers",
+        "ouvriere",
+        "ouvrieres"
+      ]
+    },
+    {
+      "slug": "pecheur",
+      "fr": "Pêcheur",
+      "en": "Fisherman",
+      "ar": "صياد",
+      "forms": [
+        "pecheur",
+        "pecheurs"
+      ]
+    },
+    {
+      "slug": "marin",
+      "fr": "Marin",
+      "en": "Sailor",
+      "ar": "بحّار",
+      "forms": [
+        "marins",
+        "matelot",
+        "matelots"
+      ]
+    },
+    {
+      "slug": "cocher",
+      "fr": "Cocher",
+      "en": "Coachman",
+      "ar": "حوذي",
+      "forms": [
+        "cocher",
+        "cochers"
+      ]
+    },
+    {
+      "slug": "chamelier",
+      "fr": "Chamelier",
+      "en": "Camel driver",
+      "ar": "جمّال",
+      "forms": [
+        "chamelier",
+        "chameliers"
+      ]
+    },
+    {
+      "slug": "paysan",
+      "fr": "Paysan",
+      "en": "Farmer",
+      "ar": "فلاح",
+      "forms": [
+        "paysan",
+        "paysans",
+        "paysanne",
+        "paysannes",
+        "moissonneur",
+        "moissonneurs",
+        "laboureur",
+        "laboureurs"
+      ]
+    },
+    {
+      "slug": "berger",
+      "fr": "Berger",
+      "en": "Shepherd",
+      "ar": "راعي",
+      "forms": [
+        "berger",
+        "bergers",
+        "bergere"
+      ]
+    },
+    {
+      "slug": "musicien",
+      "fr": "Musicien",
+      "en": "Musician",
+      "ar": "موسيقي",
+      "forms": [
+        "musicien",
+        "musiciens",
+        "musicienne",
+        "musiciennes"
+      ],
+      "personnage": "musiciens"
+    },
+    {
+      "slug": "danseuse",
+      "fr": "Danseuse",
+      "en": "Dancer",
+      "ar": "راقصة",
+      "forms": [
+        "danseuse",
+        "danseuses",
+        "danseur",
+        "danseurs"
+      ]
+    },
+    {
+      "slug": "chanteuse",
+      "fr": "Chanteuse",
+      "en": "Singer",
+      "ar": "مغنية",
+      "forms": [
+        "chanteuse",
+        "chanteuses",
+        "chanteur",
+        "chanteurs"
+      ]
+    },
+    {
+      "slug": "conteur",
+      "fr": "Conteur",
+      "en": "Storyteller",
+      "ar": "حكواتي",
+      "forms": [
+        "conteur",
+        "conteurs"
+      ]
+    },
+    {
+      "slug": "charmeur-de-serpents",
+      "fr": "Charmeur de serpents",
+      "en": "Snake charmer",
+      "ar": "عيساوي",
+      "forms": [
+        "charmeur de serpents",
+        "charmeurs de serpents",
+        "charmeur de serpent"
+      ],
+      "personnage": "charmeur-de-serpents"
+    },
+    {
+      "slug": "teinturier",
+      "fr": "Teinturier",
+      "en": "Dyer",
+      "ar": "صبّاغ",
+      "forms": [
+        "teinturier",
+        "teinturiers"
+      ]
+    },
+    {
+      "slug": "tisserand",
+      "fr": "Tisserand",
+      "en": "Weaver",
+      "ar": "نسّاج",
+      "forms": [
+        "tisserand",
+        "tisserands",
+        "tisseuse",
+        "tisseuses",
+        "tisseur",
+        "tisseurs"
+      ]
+    },
+    {
+      "slug": "fileuse",
+      "fr": "Fileuse",
+      "en": "Spinner",
+      "ar": "غزّالة",
+      "forms": [
+        "fileuse",
+        "fileuses"
+      ]
+    },
+    {
+      "slug": "laveuse",
+      "fr": "Laveuse",
+      "en": "Washerwoman",
+      "ar": "غسّالة",
+      "forms": [
+        "laveuse",
+        "laveuses",
+        "lavandiere",
+        "lavandieres",
+        "blanchisseuse",
+        "blanchisseuses"
+      ]
+    },
+    {
+      "slug": "forgeron",
+      "fr": "Forgeron",
+      "en": "Blacksmith",
+      "ar": "حدّاد",
+      "forms": [
+        "forgeron",
+        "forgerons"
+      ]
+    },
+    {
+      "slug": "potier",
+      "fr": "Potier",
+      "en": "Potter",
+      "ar": "فخّار",
+      "forms": [
+        "potier",
+        "potiers"
+      ]
+    },
+    {
+      "slug": "vannier",
+      "fr": "Vannier",
+      "en": "Basket maker",
+      "ar": "صانع السلال",
+      "forms": [
+        "vannier",
+        "vanniers"
+      ]
+    },
+    {
+      "slug": "bijoutier",
+      "fr": "Bijoutier",
+      "en": "Jeweller",
+      "ar": "صائغ",
+      "forms": [
+        "bijoutier",
+        "bijoutiers",
+        "orfevre",
+        "orfevres"
+      ]
+    },
+    {
+      "slug": "barbier",
+      "fr": "Barbier",
+      "en": "Barber",
+      "ar": "حلّاق",
+      "forms": [
+        "barbier",
+        "barbiers",
+        "coiffeur",
+        "coiffeurs"
+      ]
+    },
+    {
+      "slug": "cordonnier",
+      "fr": "Cordonnier",
+      "en": "Shoemaker",
+      "ar": "إسكافي",
+      "forms": [
+        "cordonnier",
+        "cordonniers",
+        "babouchier",
+        "babouchiers",
+        "savetier",
+        "savetiers"
+      ]
+    },
+    {
+      "slug": "tanneur",
+      "fr": "Tanneur",
+      "en": "Tanner",
+      "ar": "دبّاغ",
+      "forms": [
+        "tanneur",
+        "tanneurs"
+      ]
+    },
+    {
+      "slug": "dinandier",
+      "fr": "Dinandier",
+      "en": "Coppersmith",
+      "ar": "نحّاس",
+      "forms": [
+        "dinandier",
+        "dinandiers",
+        "chaudronnier",
+        "chaudronniers"
+      ]
+    },
+    {
+      "slug": "tailleur",
+      "fr": "Tailleur",
+      "en": "Tailor",
+      "ar": "خيّاط",
+      "forms": [
+        "tailleur de djellabas",
+        "tailleurs de djellabas",
+        "tailleur de djelabas",
+        "tailleurs de djelabas",
+        "couturier",
+        "couturiers",
+        "couturiere",
+        "couturieres"
+      ]
+    },
+    {
+      "slug": "artisan",
+      "fr": "Artisan",
+      "en": "Craftsman",
+      "ar": "صانع تقليدي",
+      "forms": [
+        "artisan",
+        "artisans"
+      ]
+    },
+    {
+      "slug": "boulanger",
+      "fr": "Boulanger",
+      "en": "Baker",
+      "ar": "خبّاز",
+      "forms": [
+        "boulanger",
+        "boulangers",
+        "marchand de pain",
+        "marchands de pain"
+      ]
+    },
+    {
+      "slug": "boucher",
+      "fr": "Boucher",
+      "en": "Butcher",
+      "ar": "جزّار",
+      "forms": [
+        "boucher",
+        "bouchers"
+      ]
+    },
+    {
+      "slug": "cireur",
+      "fr": "Cireur de chaussures",
+      "en": "Shoeshiner",
+      "ar": "ماسح الأحذية",
+      "forms": [
+        "cireur",
+        "cireurs"
+      ]
+    },
+    {
+      "slug": "ecrivain-public",
+      "fr": "Écrivain public",
+      "en": "Public scribe",
+      "ar": "كاتب عمومي",
+      "forms": [
+        "ecrivain public",
+        "ecrivains publics"
+      ]
+    },
+    {
+      "slug": "infirmiere",
+      "fr": "Infirmière",
+      "en": "Nurse",
+      "ar": "ممرضة",
+      "forms": [
+        "infirmiere",
+        "infirmieres",
+        "infirmier",
+        "infirmiers"
+      ]
+    },
+    {
+      "slug": "aviateur",
+      "fr": "Aviateur",
+      "en": "Aviator",
+      "ar": "طيّار",
+      "forms": [
+        "aviateur",
+        "aviateurs"
+      ]
+    },
+    {
+      "slug": "douanier",
+      "fr": "Douanier",
+      "en": "Customs officer",
+      "ar": "جمركي",
+      "forms": [
+        "douanier",
+        "douaniers"
+      ]
+    },
+    {
+      "slug": "rekkas",
+      "fr": "Rekkas (messager)",
+      "en": "Rekkas (runner)",
+      "ar": "رقّاص",
+      "forms": [
+        "rekkas",
+        "rekas",
+        "reqqas"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "slug": "hubert-lyautey",
+      "name": "Hubert Lyautey",
+      "forms": [
+        "lyautey",
+        "liautey"
+      ]
+    },
+    {
+      "slug": "albert-d-amade",
+      "name": "Albert d'Amade",
+      "forms": [
+        "general d amade",
+        "albert d amade"
+      ]
+    },
+    {
+      "slug": "antoine-drude",
+      "name": "Antoine Drude",
+      "forms": [
+        "general drude"
+      ]
+    },
+    {
+      "slug": "charles-moinier",
+      "name": "Charles Moinier",
+      "forms": [
+        "general moinier"
+      ]
+    },
+    {
+      "slug": "general-alix",
+      "name": "Général Alix",
+      "forms": [
+        "general alix"
+      ]
+    },
+    {
+      "slug": "general-ditte",
+      "name": "Général Ditte",
+      "forms": [
+        "general ditte"
+      ]
+    },
+    {
+      "slug": "general-baumgarten",
+      "name": "Général Baumgarten",
+      "forms": [
+        "general baumgarten"
+      ]
+    },
+    {
+      "slug": "theodore-steeg",
+      "name": "Théodore Steeg",
+      "forms": [
+        "steeg"
+      ]
+    },
+    {
+      "slug": "paul-painleve",
+      "name": "Paul Painlevé",
+      "forms": [
+        "painleve"
+      ]
+    },
+    {
+      "slug": "mohammed-v",
+      "name": "Mohammed V",
+      "forms": [
+        "mohammed v",
+        "mohamed v",
+        "sultan mohammed ben youssef",
+        "sidi mohammed ben youssef",
+        "mohammed ben youssef"
+      ],
+      "personnage": "mohammed-v"
+    },
+    {
+      "slug": "hassan-ii",
+      "name": "Hassan II",
+      "forms": [
+        "hassan ii",
+        "roi hassan ii"
+      ],
+      "personnage": "hassan-ii"
+    },
+    {
+      "slug": "moulay-youssef",
+      "name": "Moulay Youssef",
+      "forms": [
+        "moulay youssef",
+        "moulai youssef",
+        "moulay yussef",
+        "moulay youssouf",
+        "sultan youssef"
+      ],
+      "personnage": "moulay-youssef"
+    },
+    {
+      "slug": "moulay-abdelhafid",
+      "name": "Moulay Abdelhafid",
+      "forms": [
+        "moulay abdelhafid",
+        "moulay abd el hafid",
+        "moulay hafid",
+        "moulai hafid",
+        "moulay hafidh"
+      ],
+      "personnage": "moulay-abdelhafid"
+    },
+    {
+      "slug": "moulay-abdelaziz",
+      "name": "Moulay Abdelaziz",
+      "forms": [
+        "moulay abdelaziz",
+        "moulay abd el aziz",
+        "sultan abd el aziz"
+      ],
+      "personnage": "moulay-abdelaziz"
+    },
+    {
+      "slug": "mohammed-ben-arafa",
+      "name": "Mohammed ben Arafa",
+      "forms": [
+        "ben arafa"
+      ],
+      "personnage": "mohammed-ben-arafa"
+    },
+    {
+      "slug": "thami-el-glaoui",
+      "name": "Thami El Glaoui",
+      "forms": [
+        "thami el glaoui",
+        "el glaoui",
+        "glaoui"
+      ],
+      "personnage": "thami-el-glaoui"
+    },
+    {
+      "slug": "abdelkrim-el-khattabi",
+      "name": "Abdelkrim el-Khattabi",
+      "forms": [
+        "abd el krim",
+        "abd el krim el khattabi",
+        "abdelkrim el khattabi",
+        "abdelkrim khattabi"
+      ],
+      "personnage": "abdelkrim-el-khattabi"
+    },
+    {
+      "slug": "allal-el-fassi",
+      "name": "Allal El Fassi",
+      "forms": [
+        "allal el fassi",
+        "allal al fassi"
+      ],
+      "personnage": "allal-el-fassi"
+    },
+    {
+      "slug": "mehdi-ben-barka",
+      "name": "Mehdi Ben Barka",
+      "forms": [
+        "ben barka"
+      ],
+      "personnage": "mehdi-ben-barka"
+    },
+    {
+      "slug": "mohammed-el-mokri",
+      "name": "Mohammed El-Mokri",
+      "forms": [
+        "el mokri"
+      ],
+      "personnage": "mohammed-el-mokri"
+    },
+    {
+      "slug": "ahmed-er-raisouni",
+      "name": "Moulay Ahmed Raissouni",
+      "forms": [
+        "raissouni",
+        "raisouni",
+        "raisuli"
+      ],
+      "personnage": "ahmed-er-raisouni"
+    },
+    {
+      "slug": "bou-hmara",
+      "name": "Bou Hmara",
+      "forms": [
+        "bou hmara",
+        "bou hamara",
+        "rogui"
+      ],
+      "personnage": "bou-hmara"
+    },
+    {
+      "slug": "ahmed-balafrej",
+      "name": "Ahmed Balafrej",
+      "forms": [
+        "balafrej"
+      ],
+      "personnage": "ahmed-balafrej"
+    },
+    {
+      "slug": "mbarek-bekkai",
+      "name": "Mbarek Bekkaï",
+      "forms": [
+        "bekkai"
+      ],
+      "personnage": "mbarek-bekkai"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Marcelin Flandrin",
+      "role": "photographe",
+      "forms": [
+        "flandrin",
+        "marcelin flandrin",
+        "m flandrin",
+        "photo flandrin",
+        "phot flandrin",
+        "base flandrin",
+        "flandrin casablanca",
+        "photo flandrin casablanca"
+      ]
+    },
+    {
+      "name": "Nat Farbman",
+      "role": "photographe",
+      "forms": [
+        "farbman",
+        "nat farbman"
+      ]
+    },
+    {
+      "name": "Marcel Dillerin",
+      "role": "photographe",
+      "forms": [
+        "dillerin",
+        "marcel dillerin"
+      ]
+    },
+    {
+      "name": "Jacques Belin",
+      "role": "photographe",
+      "forms": [
+        "j belin",
+        "jacques belin",
+        "fonds j belin",
+        "j belin cadn",
+        "fonds j belin cadn nantes",
+        "belin"
+      ]
+    },
+    {
+      "name": "Jean Geiser",
+      "role": "photographe",
+      "forms": [
+        "geiser",
+        "j geiser",
+        "jean geiser"
+      ]
+    },
+    {
+      "name": "Georges Chevalier",
+      "role": "photographe",
+      "forms": [
+        "georges chevalier",
+        "georges chevalier albert kahn"
+      ]
+    },
+    {
+      "name": "Annemarie Schwarzenbach",
+      "role": "photographe",
+      "forms": [
+        "a schwarzenbach",
+        "annemarie schwarzenbach"
+      ]
+    },
+    {
+      "name": "Lahsen Roussafi",
+      "role": "photographe",
+      "forms": [
+        "lahsen roussafi",
+        "photo roussafi"
+      ]
+    },
+    {
+      "name": "A. Morizet",
+      "role": "photographe",
+      "forms": [
+        "morizet",
+        "a morizet"
+      ]
+    },
+    {
+      "name": "Jean Manuel",
+      "role": "photographe",
+      "forms": [
+        "jean manuel"
+      ]
+    },
+    {
+      "name": "Jean Robichez",
+      "role": "photographe",
+      "forms": [
+        "jean robichez",
+        "robichez"
+      ]
+    },
+    {
+      "name": "Albert",
+      "role": "photographe",
+      "forms": [
+        "albert",
+        "photo albert"
+      ]
+    },
+    {
+      "name": "Félix",
+      "role": "photographe",
+      "forms": [
+        "felix",
+        "felix photo editeur marrakech"
+      ]
+    },
+    {
+      "name": "Maillet",
+      "role": "photographe",
+      "forms": [
+        "maillet",
+        "maillet phot casablanca",
+        "maillet casablanca"
+      ]
+    },
+    {
+      "name": "Schmitt (Rabat)",
+      "role": "editeur",
+      "forms": [
+        "schmitt",
+        "schmitt freres",
+        "schmitt photo rabat",
+        "schmitt freres photo rabat",
+        "p schmitt rabat",
+        "p schmitt photo rabat",
+        "p schmitt",
+        "schmitt editeur a rabat",
+        "schmitt rabat"
+      ]
+    },
+    {
+      "name": "Lévy et Neurdein (LL)",
+      "role": "editeur",
+      "forms": [
+        "ll",
+        "levy et neurdein reunis",
+        "levy fils et cie",
+        "levy et fils"
+      ]
+    },
+    {
+      "name": "Neurdein (ND)",
+      "role": "editeur",
+      "forms": [
+        "nd",
+        "nd neurdein",
+        "nd phot",
+        "neurdein",
+        "neurdein freres"
+      ]
+    },
+    {
+      "name": "La Cigogne",
+      "role": "editeur",
+      "forms": [
+        "la cigogne",
+        "editions la cigogne"
+      ]
+    },
+    {
+      "name": "Combier (Mâcon)",
+      "role": "editeur",
+      "forms": [
+        "combier",
+        "phot combier macon",
+        "phototypie combier macon",
+        "phototypie combier",
+        "cim",
+        "combier macon"
+      ]
+    },
+    {
+      "name": "CAP",
+      "role": "editeur",
+      "forms": [
+        "cap",
+        "carte postale cap",
+        "cap coll ballato",
+        "cap coll sanchez"
+      ]
+    },
+    {
+      "name": "Éditions Mars",
+      "role": "editeur",
+      "forms": [
+        "editions mars",
+        "edition mars"
+      ]
+    },
+    {
+      "name": "Maison Universelle",
+      "role": "editeur",
+      "forms": [
+        "maison universelle",
+        "edition maison universelle",
+        "ll maison universelle"
+      ]
+    },
+    {
+      "name": "P. Cousin et Cie (Rabat)",
+      "role": "editeur",
+      "forms": [
+        "p cousin et cie rabat",
+        "p cousin et cie"
+      ]
+    },
+    {
+      "name": "Nouvelles Galeries (Rabat)",
+      "role": "editeur",
+      "forms": [
+        "nouvelles galeries rabat",
+        "nouvelles galeries"
+      ]
+    },
+    {
+      "name": "Kricorian (Casablanca)",
+      "role": "editeur",
+      "forms": [
+        "edit kricorian casablanca",
+        "kricorian casablanca",
+        "kricorian"
+      ]
+    },
+    {
+      "name": "MAS",
+      "role": "editeur",
+      "forms": [
+        "mas"
+      ]
+    },
+    {
+      "name": "Millet Domingo",
+      "role": "editeur",
+      "forms": [
+        "millet domingo editeur",
+        "millet domingo"
+      ]
+    },
+    {
+      "name": "Magasins Modernes",
+      "role": "editeur",
+      "forms": [
+        "edition speciale des magasins modernes",
+        "magasins modernes",
+        "speciale des magasins modernes",
+        "edit speciale des magasins modernes"
+      ]
+    },
+    {
+      "name": "J. Boussuge (Casablanca)",
+      "role": "editeur",
+      "forms": [
+        "j boussuge casablanca",
+        "jh boussuge casablanca",
+        "boussuge",
+        "j boussuge",
+        "jh boussuge"
+      ]
+    },
+    {
+      "name": "Limanton (Casablanca)",
+      "role": "editeur",
+      "forms": [
+        "limanton casablanca",
+        "limanton",
+        "e limanton"
+      ]
+    },
+    {
+      "name": "Laurent (Mazagan)",
+      "role": "editeur",
+      "forms": [
+        "edit laurent mazagan",
+        "laurent mazagan",
+        "laurent"
+      ]
+    },
+    {
+      "name": "Benichou",
+      "role": "editeur",
+      "forms": [
+        "edition benichou",
+        "benichou"
+      ]
+    },
+    {
+      "name": "Lecorre",
+      "role": "editeur",
+      "forms": [
+        "edition lecorre",
+        "lecorre"
+      ]
+    },
+    {
+      "name": "Veuve Beugnon (Casablanca)",
+      "role": "editeur",
+      "forms": [
+        "veuve beugnon casablanca",
+        "veuve beugnon"
+      ]
+    },
+    {
+      "name": "F. Viala (Casablanca)",
+      "role": "editeur",
+      "forms": [
+        "f viala casablanca",
+        "viala",
+        "f viala"
+      ]
+    },
+    {
+      "name": "A. Sellier",
+      "role": "editeur",
+      "forms": [
+        "edition a sellier",
+        "a sellier"
+      ]
+    },
+    {
+      "name": "Bertou (Alhambra)",
+      "role": "editeur",
+      "forms": [
+        "bertou alhambra",
+        "bertou"
+      ]
+    },
+    {
+      "name": "P. Grébert",
+      "role": "editeur",
+      "forms": [
+        "grebert",
+        "p grebert"
+      ]
+    },
+    {
+      "name": "G. Baudinière",
+      "role": "editeur",
+      "forms": [
+        "baudiniere",
+        "g baudiniere"
+      ]
+    },
+    {
+      "name": "L'Illustration",
+      "role": "editeur",
+      "forms": [
+        "l illustration",
+        "mercier l illustration 1911"
+      ]
+    },
+    {
+      "name": "Arthaud",
+      "role": "editeur",
+      "forms": [
+        "arthaud"
+      ]
+    },
+    {
+      "name": "Brück & Sohn (Meissen)",
+      "role": "editeur",
+      "forms": [
+        "bruck sohn",
+        "bruck und sohn",
+        "bruck sohn meissen"
+      ]
+    },
+    {
+      "name": "Joseph Bouhsira (Fès)",
+      "role": "editeur",
+      "forms": [
+        "bouhsira",
+        "joseph bouhsira",
+        "j bouhsira"
+      ]
+    },
+    {
+      "name": "Ph. Roure",
+      "role": "editeur",
+      "forms": [
+        "roure",
+        "ph roure",
+        "p roure"
+      ]
+    }
+  ],
+  "credit_skip": [
+    "coll",
+    "collection",
+    "fonds",
+    "archives",
+    "archive",
+    "anonyme",
+    "service",
+    "ministere",
+    "cadn",
+    "mae",
+    "mae cadn",
+    "centre des archives",
+    "carte postale",
+    "signal corps",
+    "sci fayolle",
+    "france maroc",
+    "eh",
+    "pilote",
+    "sidi bel abbes",
+    "partly legible",
+    "monogramme",
+    "le maroc illustre",
+    "le maroc pittoresque",
+    "villes du maroc",
+    "collection ideale",
+    "collection artistique",
+    "le maroc",
+    "cp",
+    "k f",
+    "p z",
+    "na",
+    "ministere de la culture",
+    "carte postale jeff",
+    "collection wagner",
+    "le maroc illustre",
+    "d"
+  ],
+  "collections": [
+    {
+      "slug": "le-maroc-illustre",
+      "name": "Le Maroc Illustré",
+      "forms": [
+        "le maroc illustre",
+        "maroc illustre"
+      ]
+    },
+    {
+      "slug": "le-maroc-pittoresque",
+      "name": "Le Maroc Pittoresque",
+      "forms": [
+        "le maroc pittoresque",
+        "maroc pittoresque"
+      ]
+    },
+    {
+      "slug": "villes-du-maroc",
+      "name": "Villes du Maroc",
+      "forms": [
+        "villes du maroc"
+      ]
+    },
+    {
+      "slug": "collection-ideale-ps",
+      "name": "Collection Idéale P. S.",
+      "forms": [
+        "collection ideale p s",
+        "collection ideale p"
+      ]
+    },
+    {
+      "slug": "collection-dantan",
+      "name": "Collection Dantan",
+      "forms": [
+        "collection dantan"
+      ]
+    },
+    {
+      "slug": "collection-wagner",
+      "name": "Collection Wagner",
+      "forms": [
+        "collection wagner"
+      ]
+    }
+  ]
+}

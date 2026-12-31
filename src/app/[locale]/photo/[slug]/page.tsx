@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { notFound, permanentRedirect } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ChevronLeft, ChevronRight, MapPin } from "lucide-react";
@@ -33,6 +34,8 @@ import {
   yearText,
 } from "@/lib/seo";
 import { shareMeta } from "@/lib/share";
+import { personLabel, personnageOf, tradeLabel } from "@/lib/facets";
+import type { Photo } from "@/lib/types";
 
 // Static export: one HTML file per verified photo and locale. Old slugs of a
 // renamed photo are redirected by functions/_middleware.js (id prefix map).
@@ -124,6 +127,60 @@ export default async function PhotoPage({ params }: { params: Params }) {
     .filter((p) => (seen.has(p.id) ? false : (seen.add(p.id), true)))
     .slice(0, 8);
 
+  // Facets of the photo (trade, credit, person, series, format), each linked to
+  // its page when the archive holds at least two photos of it.
+  const L = params.locale;
+  const hubOf = (list: typeof idx.cities, slug: string) => list.find((h) => h.slug === slug);
+  const trades = (photo.trades ?? []).map((s) => ({ slug: s, name: tradeLabel(s, L), hub: hubOf(idx.metiers, s) }));
+  const people = (photo.people ?? []).map((s) => ({ slug: s, name: personLabel(s), hub: hubOf(idx.personnes, s) }));
+  const phot = photo.photographer ? { name: photo.photographer, hub: hubOf(idx.photographes, slugify(photo.photographer)) } : null;
+  const pub = photo.publisher ? { name: photo.publisher, hub: hubOf(idx.photographes, slugify(photo.publisher)) } : null;
+  const coll = photo.collection ? { name: photo.collection, hub: hubOf(idx.collections, slugify(photo.collection)) } : null;
+  const formatHub = photo.orientation ? hubOf(idx.formats, photo.orientation) : undefined;
+  const typeHub = photo.kind ? hubOf(idx.types, photo.kind) : undefined;
+
+  // Sideways links: only through a tag the two photos share, a few per group.
+  const others = (list: Photo[] | undefined, keep: (p: Photo) => boolean = () => true) =>
+    (list ?? []).filter((p) => p.id !== photo.id && keep(p));
+  const onePer = <K,>(list: Photo[], key: (p: Photo) => K, n = 4) => {
+    const seenKeys = new Set<K>();
+    return list.filter((p) => {
+      const k = key(p);
+      if (seenKeys.has(k)) return false;
+      seenKeys.add(k);
+      return true;
+    }).slice(0, n);
+  };
+  const sideways: { key: string; title: string; photos: Photo[]; href: string }[] = [];
+  if (places[0]) {
+    const other = onePer(others(places[0].photos, (p) => decadeOf(p) != null && decadeOf(p) !== decade), (p) => decadeOf(p));
+    if (other.length) {
+      sideways.push({ key: "place", title: t("samePlaceOtherDecades", { place: placeRef(places[0], L).name }), photos: other, href: `/place/${places[0].slug}` });
+    }
+  }
+  for (const c of [phot, pub]) {
+    if (!c?.hub) continue;
+    const other = others(c.hub.photos).slice(0, 4);
+    if (other.length) {
+      sideways.push({ key: `credit-${c.hub.slug}`, title: c === pub ? t("samePublisher") : t("samePhotographer"), photos: other, href: `/photographe/${c.hub.slug}` });
+    }
+  }
+  if (trades[0]?.hub) {
+    const other = onePer(others(trades[0].hub.photos, (p) => p.city !== photo.city), (p) => p.city);
+    if (other.length) {
+      sideways.push({ key: "trade", title: t("sameTradeOtherCities", { trade: trades[0].name }), photos: other, href: `/metier/${trades[0].slug}` });
+    }
+  }
+  if (coll?.hub) {
+    const other = others(coll.hub.photos).slice(0, 4);
+    if (other.length) sideways.push({ key: "collection", title: t("sameCollection"), photos: other, href: `/collection/${coll.hub.slug}` });
+  }
+  const personnageLinks = [
+    ...people.map((x) => ({ name: x.name, slug: personnageOf("personne", x.slug) })),
+    ...trades.map((x) => ({ name: x.name, slug: personnageOf("metier", x.slug) })),
+  ].filter((x): x is { name: string; slug: string } => !!x.slug)
+    .filter((x, i, a) => a.findIndex((y) => y.slug === x.slug) === i);
+
   const story = storyOf(photo);
   const credit = creditOf(photo);
   const url = absoluteUrl(params.locale, photoPath(photo));
@@ -150,8 +207,19 @@ export default async function PhotoPage({ params }: { params: Params }) {
     },
     keywords: [...photo.categories, ...photo.tags].join(", "),
     ...(contributor ? { contributor: { "@type": "Person", name: contributor } } : {}),
-    isPartOf: { "@type": "WebSite", name: "MAPMA", url: "https://mapma.org/" },
+    ...(phot ? { creator: { "@type": "Person", name: phot.name } } : {}),
+    ...(pub ? { publisher: { "@type": "Organization", name: pub.name } } : {}),
+    ...(people.length || trades.length
+      ? {
+          about: [
+            ...people.map((x) => ({ "@type": "Person", name: x.name })),
+            ...trades.map((x) => ({ "@type": "Occupation", name: x.name })),
+          ],
+        }
+      : {}),
+    ...(coll?.hub ? { isPartOf: [{ "@type": "WebSite", name: "MAPMA", url: "https://mapma.org/" }, { "@type": "CreativeWorkSeries", name: coll.name, url: absoluteUrl(L, `/collection/${coll.hub.slug}`) }] } : {}),
   };
+  if (!("isPartOf" in ld)) Object.assign(ld, { isPartOf: { "@type": "WebSite", name: "MAPMA", url: "https://mapma.org/" } });
 
   return (
     <>
@@ -282,6 +350,75 @@ export default async function PhotoPage({ params }: { params: Params }) {
                     </dd>
                   </>
                 )}
+                {trades.length > 0 && (
+                  <>
+                    <dt className="text-sepia-600">{t("trade")}</dt>
+                    <dd className="text-ink">
+                      {trades.map((x, i) => (
+                        <span key={x.slug}>
+                          {i > 0 && " · "}
+                          {x.hub ? (
+                            <Link href={`/metier/${x.slug}`} className="underline-offset-2 hover:underline">{x.name}</Link>
+                          ) : (
+                            x.name
+                          )}
+                        </span>
+                      ))}
+                    </dd>
+                  </>
+                )}
+                {people.length > 0 && (
+                  <>
+                    <dt className="text-sepia-600">{t("person")}</dt>
+                    <dd className="text-ink">
+                      {people.map((x, i) => (
+                        <span key={x.slug}>
+                          {i > 0 && " · "}
+                          {x.hub ? (
+                            <Link href={`/personne/${x.slug}`} className="underline-offset-2 hover:underline">{x.name}</Link>
+                          ) : (
+                            x.name
+                          )}
+                        </span>
+                      ))}
+                    </dd>
+                  </>
+                )}
+                {[
+                  { c: phot, label: t("photographer") },
+                  { c: pub, label: t("publisher") },
+                  { c: coll, label: t("collection") },
+                ].map(({ c, label }) =>
+                  c ? (
+                    <FacetRow key={label} label={label}>
+                      {c.hub ? (
+                        <Link
+                          href={`${c === coll ? "/collection/" : "/photographe/"}${c.hub.slug}`}
+                          className="underline-offset-2 hover:underline"
+                        >
+                          {c.name}
+                        </Link>
+                      ) : (
+                        c.name
+                      )}
+                    </FacetRow>
+                  ) : null,
+                )}
+                {(typeHub || formatHub) && (
+                  <FacetRow label={t("kind")}>
+                    {typeHub && (
+                      <Link href={`/type/${typeHub.slug}`} className="underline-offset-2 hover:underline">
+                        {th(`type_${typeHub.slug}`)}
+                      </Link>
+                    )}
+                    {typeHub && formatHub && " · "}
+                    {formatHub && (
+                      <Link href={`/format/${formatHub.slug}`} className="underline-offset-2 hover:underline">
+                        {th(`format_${formatHub.slug}`)}
+                      </Link>
+                    )}
+                  </FacetRow>
+                )}
                 {contributor && (
                   <>
                     <dt className="text-sepia-600">{t("sharedBy")}</dt>
@@ -367,11 +504,52 @@ export default async function PhotoPage({ params }: { params: Params }) {
           </section>
         )}
 
+        {(sideways.length > 0 || personnageLinks.length > 0) && (
+          <section className="mt-12 grid gap-10">
+            {personnageLinks.length > 0 && (
+              <p className="text-sm">
+                {personnageLinks.map((x, i) => (
+                  <span key={x.slug}>
+                    {i > 0 && " · "}
+                    <Link
+                      href={`/personnages/${x.slug}`}
+                      className="inline-block py-1.5 text-ink underline decoration-sepia-300 underline-offset-4 hover:decoration-ink"
+                    >
+                      {t("personnagePage", { name: x.name })}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            )}
+            {sideways.map((g) => (
+              <div key={g.key}>
+                <h2 className="font-display text-xl text-ink">
+                  <Link href={g.href} className="hover:underline">
+                    {g.title}
+                  </Link>
+                </h2>
+                <div className="mt-3">
+                  <PhotoGrid photos={g.photos} />
+                </div>
+              </div>
+            ))}
+          </section>
+        )}
+
         <section className="mt-12 max-w-3xl">
           <Comments photoId={photo.id} />
         </section>
       </PageShell>
       <JsonLd data={ld} />
+    </>
+  );
+}
+
+function FacetRow({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <>
+      <dt className="text-sepia-600">{label}</dt>
+      <dd className="text-ink">{children}</dd>
     </>
   );
 }

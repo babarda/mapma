@@ -47,6 +47,21 @@ jobs:
       - run: npm ci
         if: steps.ready.outputs.ok == 'yes'
 
+      # Tags of new cards (trade, photographer or publisher, person, series,
+      # format) before the pages are built. A failure here never blocks a deploy.
+      - name: Fill photo facets
+        if: steps.ready.outputs.ok == 'yes'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: node scripts/facets/fill.mjs
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+
       - name: Static build
         if: steps.ready.outputs.ok == 'yes'
         run: npm run build:static

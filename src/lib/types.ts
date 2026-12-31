@@ -48,6 +48,19 @@ export interface Photo {
   uploaderName: string | null;
   /** ISO timestamp of the last change (sitemap lastmod), when known. */
   updatedAt?: string | null;
+  // Shared facets (migration 0007, filled by scripts/facets/fill.mjs).
+  /** "photographie" or "carte-postale". */
+  kind?: string | null;
+  /** "portrait", "paysage" or "carre", measured on the image. */
+  orientation?: string | null;
+  photographer?: string | null;
+  publisher?: string | null;
+  /** Collection or series printed on the card. */
+  collection?: string | null;
+  /** Slugs of content/facets/vocab.json people. */
+  people?: string[];
+  /** Slugs of content/facets/vocab.json trades. */
+  trades?: string[];
 }
 
 export interface Comment {

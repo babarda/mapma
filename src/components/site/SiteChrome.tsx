@@ -215,6 +215,10 @@ export async function SiteFooter({ locale }: { locale: string }) {
           <Link href="/topics" className="hover:text-ink">{t("topics")}</Link>
           <Link href="/art-deco" className="hover:text-ink">{t("artDeco")}</Link>
           <Link href="/personnages" className="hover:text-ink">{t("personnages")}</Link>
+          <Link href="/metiers" className="hover:text-ink">{t("metiers")}</Link>
+          <Link href="/photographes" className="hover:text-ink">{t("photographes")}</Link>
+          <Link href="/collections" className="hover:text-ink">{t("collections")}</Link>
+          <Link href="/personnes" className="hover:text-ink">{t("personnes")}</Link>
           <Link href="/contributors" className="hover:text-ink">{t("contributors")}</Link>
           <Link href="/contribute" className="hover:text-ink">{tc("contribute")}</Link>
           <Link href="/about" className="hover:text-ink">{tc("about")}</Link>

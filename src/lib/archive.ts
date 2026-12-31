@@ -4,6 +4,7 @@ import { cache } from "react";
 import { unstable_cache } from "next/cache";
 
 import { listVerifiedPhotos } from "./db";
+import { facetKeys } from "./facets";
 import type { Category, Photo } from "./types";
 import {
   categoryKey,
@@ -20,6 +21,8 @@ export const MIN_DECADE = 5;
 export const MIN_THEME = 3;
 export const MIN_TOPIC = 8;
 export const MIN_CONTRIBUTOR = 5;
+// Facets (31 Dec 2026): a trade, a person or a credit opens a page from 2 photos.
+export const MIN_FACET = 2;
 
 // The verified archive, shared by every page for 10 minutes. Falls back to a
 // direct read when the data cache refuses the entry (for example over 2 MB).
@@ -94,6 +97,12 @@ export interface ArchiveIndex {
   themes: Hub[];
   topics: Hub[];
   contributors: Hub[];
+  metiers: Hub[];
+  photographes: Hub[];
+  personnes: Hub[];
+  collections: Hub[];
+  formats: Hub[];
+  types: Hub[];
   citySlug: Map<string, string>;
   topicSlugs: Set<string>;
   contributorSlugs: Set<string>;
@@ -156,9 +165,22 @@ export const getIndex = cache(async (): Promise<ArchiveIndex> => {
     MIN_TOPIC,
   );
 
+  const metiers = group(photos, (p) => facetKeys(p, "metier"), MIN_FACET);
+  const photographes = group(photos, (p) => facetKeys(p, "photographe"), MIN_FACET);
+  const personnes = group(photos, (p) => facetKeys(p, "personne"), MIN_FACET);
+  const collections = group(photos, (p) => facetKeys(p, "collection"), MIN_FACET);
+  const formats = group(photos, (p) => facetKeys(p, "format"), 1);
+  const types = group(photos, (p) => facetKeys(p, "type"), 1);
+
   return {
     photos,
     byPrefix,
+    metiers,
+    photographes,
+    personnes,
+    collections,
+    formats,
+    types,
     cities,
     decades,
     themes,

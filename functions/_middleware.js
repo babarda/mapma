@@ -14,7 +14,7 @@
 import { hasVerifiedPrefix } from "./_lib/db";
 
 const LOCALES = ["en", "fr", "ar"];
-const HUBS = new Set(["city", "decade", "theme", "topic", "contributor"]);
+const HUBS = new Set(["city", "decade", "theme", "topic", "contributor", "metier", "photographe", "personne", "collection", "format", "type"]);
 const WWW_HOST = "www.mapma.org";
 const SITE_ORIGIN = "https://mapma.org";
 const COOKIE = "NEXT_LOCALE";

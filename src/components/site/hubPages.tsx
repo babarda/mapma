@@ -17,6 +17,7 @@ import {
   slugify,
 } from "@/lib/seo";
 import { shareMeta } from "@/lib/share";
+import { personnageOf, tradeLabel } from "@/lib/facets";
 import {
   Breadcrumbs,
   HubList,
@@ -28,7 +29,18 @@ import {
   SiteHeader,
 } from "./SiteChrome";
 
-export type HubKind = "city" | "decade" | "theme" | "topic" | "contributor";
+export type HubKind =
+  | "city"
+  | "decade"
+  | "theme"
+  | "topic"
+  | "contributor"
+  | "metier"
+  | "photographe"
+  | "personne"
+  | "collection"
+  | "format"
+  | "type";
 
 const KIND = {
   city: { list: "cities", base: "/city/", index: "/cities", nav: "cities" },
@@ -36,6 +48,12 @@ const KIND = {
   theme: { list: "themes", base: "/theme/", index: "/themes", nav: "themes" },
   topic: { list: "topics", base: "/topic/", index: "/topics", nav: "topics" },
   contributor: { list: "contributors", base: "/contributor/", index: "/contributors", nav: "contributors" },
+  metier: { list: "metiers", base: "/metier/", index: "/metiers", nav: "metiers" },
+  photographe: { list: "photographes", base: "/photographe/", index: "/photographes", nav: "photographes" },
+  personne: { list: "personnes", base: "/personne/", index: "/personnes", nav: "personnes" },
+  collection: { list: "collections", base: "/collection/", index: "/collections", nav: "collections" },
+  format: { list: "formats", base: "/format/", index: "/formats", nav: "formats" },
+  type: { list: "types", base: "/type/", index: "/types", nav: "types" },
 } as const;
 
 type Tr = Awaited<ReturnType<typeof getTranslations>>;
@@ -53,17 +71,26 @@ function hubs(idx: ArchiveIndex, kind: HubKind): Hub[] {
 }
 
 /** Display name of a hub in the page language. */
-function displayName(kind: HubKind, h: Hub, t: Tr, tcat: Tr): string {
+function displayName(kind: HubKind, h: Hub, t: Tr, tcat: Tr, locale = "fr"): string {
   if (kind === "decade") return t("decadeLabel", { decade: Number(h.name) });
   if (kind === "theme") return tcat(h.slug);
+  if (kind === "metier") return tradeLabel(h.slug, locale);
+  if (kind === "format") return t(`format_${h.slug}`);
+  if (kind === "type") return t(`type_${h.slug}`);
   return h.name;
+}
+
+/** A credit page names a publisher when the photos credit the name as publisher. */
+function creditRole(h: Hub): "publisher" | "photographer" {
+  const pub = h.photos.filter((p) => p.publisher === h.name).length;
+  return pub > h.photos.length / 2 ? "publisher" : "photographer";
 }
 
 function citiesIn(photos: Hub["photos"]): number {
   return new Set(photos.map((p) => p.city)).size;
 }
 
-function texts(kind: HubKind, h: Hub, t: Tr, tcat: Tr) {
+function texts(kind: HubKind, h: Hub, t: Tr, tcat: Tr, locale = "fr") {
   const v = {
     count: h.photos.length,
     from: h.from ?? "?",
@@ -90,6 +117,26 @@ function texts(kind: HubKind, h: Hub, t: Tr, tcat: Tr) {
         title: t("contributorTitle", { name: h.name }),
         intro: t("contributorIntro", { ...v, name: h.name }),
       };
+    case "metier": {
+      const trade = tradeLabel(h.slug, locale);
+      return { title: t("metierTitle", { trade }), intro: t("metierIntro", { ...v, trade }) };
+    }
+    case "photographe": {
+      const role = creditRole(h);
+      return { title: t("photographeTitle", { name: h.name, role }), intro: t("photographeIntro", { ...v, name: h.name, role }) };
+    }
+    case "personne":
+      return { title: t("personneTitle", { name: h.name }), intro: t("personneIntro", { ...v, name: h.name }) };
+    case "collection":
+      return { title: t("collectionTitle", { name: h.name }), intro: t("collectionIntro", { ...v, name: h.name, cities: citiesIn(h.photos) }) };
+    case "format": {
+      const format = t(`format_${h.slug}`);
+      return { title: t("formatTitle", { format }), intro: t("formatIntro", { ...v, format }) };
+    }
+    case "type": {
+      const type = t(`type_${h.slug}`);
+      return { title: t("typeTitle", { type }), intro: t("typeIntro", { ...v, type }) };
+    }
   }
 }
 
@@ -106,13 +153,15 @@ function mapHref(kind: HubKind, h: Hub): string {
       return `/?tag=${encodeURIComponent(h.photos[0]?.tags.find((x) => slugify(x) === h.slug) ?? h.name)}`;
     case "contributor":
       return `/?q=${encodeURIComponent(h.name)}`;
+    default:
+      return `/?${kind}=${encodeURIComponent(h.slug)}`;
   }
 }
 
 // ---------------------------------------------------------------------------
 // Static export: the slugs (and pages 2..N) of every hub
 // ---------------------------------------------------------------------------
-const ALL_KINDS: HubKind[] = ["city", "decade", "theme", "topic", "contributor"];
+const ALL_KINDS: HubKind[] = ["city", "decade", "theme", "topic", "contributor", "metier", "photographe", "personne", "collection", "format", "type"];
 
 export async function hubStaticParams(kind: HubKind, _locale?: string) {
   const idx = await getIndex();
@@ -144,7 +193,7 @@ export async function hubDetailMetadata(
   const h = hubs(idx, kind).find((x) => x.slug === slug);
   if (!h) return {};
   const { t, tcat } = await translators(locale);
-  const { title, intro } = texts(kind, h, t, tcat);
+  const { title, intro } = texts(kind, h, t, tcat, locale);
   const { page } = paginate(h.photos, pageParam);
   const path = `${KIND[kind].base}${slug}${page > 1 ? `?page=${page}` : ""}`;
   return {
@@ -177,8 +226,9 @@ export async function HubDetail({
   const h = hubs(idx, kind).find((x) => x.slug === slug);
   if (!h) notFound();
   const { t, tn, tcat } = await translators(locale);
-  const { title, intro } = texts(kind, h, t, tcat);
+  const { title, intro } = texts(kind, h, t, tcat, locale);
   const { page, total, items } = paginate(h.photos, pageParam);
+  const personnage = kind === "metier" || kind === "personne" ? personnageOf(kind, h.slug) : null;
   const cfg = KIND[kind];
 
   // Side facts: decades, cities and subjects inside this hub.
@@ -256,7 +306,7 @@ export async function HubDetail({
           items={[
             { name: tn("home"), href: "/" },
             { name: tn(cfg.nav), href: cfg.index },
-            { name: displayName(kind, h, t, tcat) },
+            { name: displayName(kind, h, t, tcat, locale) },
           ]}
         />
         <h1 className="mt-4 font-display text-3xl leading-tight text-ink sm:text-4xl">{title}</h1>
@@ -267,6 +317,16 @@ export async function HubDetail({
         >
           <MapIcon className="h-4 w-4" /> {t("seeOnMap")}
         </a>
+        {personnage && (
+          <p className="mt-4 text-sm">
+            <Link
+              href={`/personnages/${personnage}`}
+              className="inline-block py-1.5 text-ink underline decoration-sepia-300 underline-offset-4 hover:decoration-ink"
+            >
+              {t("personnageLink")}
+            </Link>
+          </p>
+        )}
         {place && (
           <p className="mt-4 text-sm">
             <Link
@@ -337,6 +397,18 @@ async function indexTexts(kind: HubKind, idx: ArchiveIndex, t: Tr) {
       return { title: t("topicsTitle"), intro: t("topicsIntro", { min: MIN_TOPIC }) };
     case "contributor":
       return { title: t("contributorsTitle"), intro: t("contributorsIntro") };
+    case "metier":
+      return { title: t("metiersTitle"), intro: t("metiersIntro") };
+    case "photographe":
+      return { title: t("photographesTitle"), intro: t("photographesIntro") };
+    case "personne":
+      return { title: t("personnesTitle"), intro: t("personnesIntro") };
+    case "collection":
+      return { title: t("collectionsTitle"), intro: t("collectionsIntro") };
+    case "format":
+      return { title: t("formatsTitle"), intro: t("formatsIntro") };
+    case "type":
+      return { title: t("typesTitle"), intro: t("typesIntro") };
   }
 }
 
@@ -361,7 +433,7 @@ export async function HubIndex({ kind, locale }: { kind: HubKind; locale: string
   const list = hubs(idx, kind);
   const items = list.map((h) => ({
     href: `${cfg.base}${h.slug}`,
-    name: displayName(kind, h, t, tcat),
+    name: displayName(kind, h, t, tcat, locale),
     count: h.photos.length,
   }));
 
@@ -393,7 +465,7 @@ export async function HubIndex({ kind, locale }: { kind: HubKind; locale: string
                   />
                 )}
                 <span className="flex items-baseline justify-between gap-2 px-3 py-2">
-                  <span className="font-display text-base text-ink">{displayName(kind, h, t, tcat)}</span>
+                  <span className="font-display text-base text-ink">{displayName(kind, h, t, tcat, locale)}</span>
                   <span className="text-xs tabular-nums text-sepia-600">{h.photos.length}</span>
                 </span>
               </Link>

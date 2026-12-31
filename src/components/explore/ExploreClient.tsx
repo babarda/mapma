@@ -22,7 +22,7 @@ import { YEAR_MAX, YEAR_MIN } from "@/data/samplePhotos";
 import { cn } from "@/lib/utils";
 import { usePlaceIndex } from "@/components/places/usePlaces";
 import { fold, hasWords, nameIn } from "@/lib/placeTypes";
-import { categoryKey, localePath, photoIdPrefix, photoPath } from "@/lib/seo";
+import { categoryKey, localePath, photoIdPrefix, photoPath, slugify } from "@/lib/seo";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 import { authEnabled, useUser } from "@/lib/useUser";
 import Logo from "@/components/Logo";
@@ -85,6 +85,8 @@ export default function ExploreClient({ photos: built, since }: Props) {
   const [city, setCity] = useState("");
   const [tag, setTag] = useState("");
   const [publisher, setPublisher] = useState("");
+  /** A tag page link (?metier= ?photographe= ?personne= ?collection= ?format= ?type=). */
+  const [facet, setFacet] = useState<{ kind: string; slug: string } | null>(null);
   /** Slug of a building or place: only its photos, oldest first. */
   const [place, setPlace] = useState("");
   const [featured, setFeatured] = useState(0);
@@ -160,6 +162,10 @@ export default function ExploreClient({ photos: built, since }: Props) {
     if (c) setCity(c);
     const tg = sp.get("tag");
     if (tg) setTag(tg);
+    for (const kind of ["metier", "photographe", "personne", "collection", "format", "type"]) {
+      const v = sp.get(kind);
+      if (v) setFacet({ kind, slug: v });
+    }
     const q = sp.get("q");
     if (q) setQuery(q);
     const pl = sp.get("place");
@@ -267,6 +273,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
       if (cityL && p.city.toLowerCase() !== cityL) return false;
       if (tagL && !p.tags.some((t) => t.toLowerCase() === tagL)) return false;
       if (publisher && p.uploaderName !== publisher) return false;
+      if (facet && !hasFacet(p, facet.kind, facet.slug)) return false;
       if (activeCategories.size > 0) {
         if (!p.categories.some((c) => activeCategories.has(c))) return false;
       }
@@ -275,7 +282,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
     });
     if (placeAt >= 0) kept.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.title.localeCompare(b.title, "fr") || a.id.localeCompare(b.id));
     return kept;
-  }, [photos, texts, words, range, activeCategories, city, tag, publisher, index, placeAt]);
+  }, [photos, texts, words, range, activeCategories, city, tag, publisher, facet, index, placeAt]);
 
   // The map goes to the place it is asked for.
   const shownPlace = useRef("");
@@ -544,6 +551,12 @@ export default function ExploreClient({ photos: built, since }: Props) {
               {tag && (
                 <FilterChip label={t("filterTag", { value: tag })} onClear={() => setTag("")} />
               )}
+              {facet && (
+                <FilterChip
+                  label={t("filterTag", { value: facetName(photos, facet.kind, facet.slug) })}
+                  onClear={() => setFacet(null)}
+                />
+              )}
               {publisher && (
                 <FilterChip
                   label={t("filterBy", { value: publisher })}
@@ -756,4 +769,36 @@ function BrowseSelect({
       </select>
     </label>
   );
+}
+
+/** Does the photo carry this tag (trade, credit, person, series, format, kind)? */
+function hasFacet(p: Photo, kind: string, slug: string): boolean {
+  switch (kind) {
+    case "metier":
+      return (p.trades ?? []).includes(slug);
+    case "personne":
+      return (p.people ?? []).includes(slug);
+    case "photographe":
+      return [p.photographer, p.publisher].some((n) => !!n && slugify(n) === slug);
+    case "collection":
+      return !!p.collection && slugify(p.collection) === slug;
+    case "format":
+      return p.orientation === slug;
+    case "type":
+      return p.kind === slug;
+    default:
+      return true;
+  }
+}
+
+/** Name of a tag as printed on its photos, for the filter label. */
+function facetName(photos: Photo[], kind: string, slug: string): string {
+  if (kind === "photographe" || kind === "collection") {
+    for (const p of photos) {
+      for (const n of kind === "collection" ? [p.collection] : [p.photographer, p.publisher]) {
+        if (n && slugify(n) === slug) return n;
+      }
+    }
+  }
+  return slug.replace(/-/g, " ");
 }

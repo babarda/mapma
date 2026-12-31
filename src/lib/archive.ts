@@ -101,6 +101,7 @@ export interface ArchiveIndex {
   photographes: Hub[];
   personnes: Hub[];
   collections: Hub[];
+  rues: Hub[];
   formats: Hub[];
   types: Hub[];
   citySlug: Map<string, string>;
@@ -169,6 +170,7 @@ export const getIndex = cache(async (): Promise<ArchiveIndex> => {
   const photographes = group(photos, (p) => facetKeys(p, "photographe"), MIN_FACET);
   const personnes = group(photos, (p) => facetKeys(p, "personne"), MIN_FACET);
   const collections = group(photos, (p) => facetKeys(p, "collection"), MIN_FACET);
+  const rues = group(photos, (p) => facetKeys(p, "rue"), MIN_FACET);
   const formats = group(photos, (p) => facetKeys(p, "format"), 1);
   const types = group(photos, (p) => facetKeys(p, "type"), 1);
 
@@ -179,6 +181,7 @@ export const getIndex = cache(async (): Promise<ArchiveIndex> => {
     photographes,
     personnes,
     collections,
+    rues,
     formats,
     types,
     cities,

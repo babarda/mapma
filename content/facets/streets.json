@@ -1,0 +1,537 @@
+{
+ "_about": "Checked entries of the street-name dictionary (photo_pipeline/mapma_batch/research/street_names). Written by scripts/facets/export_streets.mjs, never by hand.",
+ "streets": [
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Camille Desmoulins",
+   "generic_printed": true,
+   "current_name": "Boulevard Al Massira Al Khadra"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard d'Alsace",
+   "generic_printed": true,
+   "current_name": "Boulevard d'Alsace"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard d'Anfa",
+   "generic_printed": true,
+   "current_name": "Boulevard d'Anfa"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard de Gergovie",
+   "generic_printed": true,
+   "current_name": "Boulevard Batli Mohamed Ben Mekki"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard de la Gare",
+   "generic_printed": true,
+   "current_name": "Boulevard Mohammed V"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard de Lyon",
+   "generic_printed": true,
+   "current_name": "Rue Barathon"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard de Paris",
+   "generic_printed": true,
+   "current_name": "Boulevard de Paris"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Denfert-Rochereau",
+   "generic_printed": true,
+   "current_name": "Boulevard Bahmad"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard des Cadets de Gascogne",
+   "generic_printed": true,
+   "current_name": "Rue Amr Ben Asse"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Émile Zola",
+   "generic_printed": true,
+   "current_name": "Boulevard Émile Zola"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Maréchal Foch",
+   "generic_printed": true,
+   "current_name": "Boulevard Mohamed Zerktouni"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Moulay Youssef",
+   "generic_printed": true,
+   "current_name": "Boulevard Moulay Youssef"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Ney",
+   "generic_printed": true,
+   "current_name": "Boulevard Abdellah Ben Yassine"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Pétain",
+   "generic_printed": true,
+   "current_name": "Boulevard de la Résistance"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Raspail",
+   "generic_printed": true,
+   "current_name": "Rue Boured"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Boulevard Victor Hugo",
+   "generic_printed": true,
+   "current_name": "Boulevard Victor Hugo"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Caporal Calame",
+   "generic_printed": false,
+   "current_name": "Rue du Sergent Mohamed El Missaoui"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Danton",
+   "generic_printed": false,
+   "current_name": "Boulevard Bir Anzarane"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de Bordeaux",
+   "generic_printed": false,
+   "current_name": "Boulevard de Bordeaux"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de Boulhaut",
+   "generic_printed": false,
+   "current_name": "Boulevard Youssef Ibn Tachafine"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de l'École Industrielle",
+   "generic_printed": false,
+   "current_name": "Rue de l'Ecole Industrielle"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de la Liberté",
+   "generic_printed": false,
+   "current_name": "Boulevard du 11 Janvier"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de la Manutention",
+   "generic_printed": false,
+   "current_name": "Rue de la Manutention"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de Libourne",
+   "generic_printed": false,
+   "current_name": "Rue de Libourne"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de Lille",
+   "generic_printed": false,
+   "current_name": "Rue de Lille"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de Lisbonne",
+   "generic_printed": false,
+   "current_name": "Rue Abdeslam Khattabi"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "de Strasbourg",
+   "generic_printed": false,
+   "current_name": "Boulevard de Strasbourg"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "des Anglais",
+   "generic_printed": false,
+   "current_name": "Rue des Anglais"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "des Oulad Ziane",
+   "generic_printed": false,
+   "current_name": "Route des Ouled Ziane"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "des Régiments Coloniaux",
+   "generic_printed": false,
+   "current_name": "Boulevard Ziraoui"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "du Chayla",
+   "generic_printed": false,
+   "current_name": "Boulevard Moulay Abderrahmane"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "du Mont-Cenis",
+   "generic_printed": false,
+   "current_name": "Rue El Kadi Iass"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Jean Jaurès",
+   "generic_printed": false,
+   "current_name": "Rue Jean Jaurès"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Monod",
+   "generic_printed": false,
+   "current_name": "Boulevard de Khouribga"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "place",
+   "old_name": "Place de la Gare",
+   "generic_printed": true,
+   "current_name": "Jardin Casavoyageurs"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "place",
+   "old_name": "Place de la Victoire",
+   "generic_printed": true,
+   "current_name": "Place de la Victoire"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "place",
+   "old_name": "Place de Verdun",
+   "generic_printed": true,
+   "current_name": "Parc de l'Hypercentre"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Route de Bouskoura",
+   "generic_printed": true,
+   "current_name": "Boulevard Abdelmoumen"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Route de Médiouna",
+   "generic_printed": true,
+   "current_name": "Boulevard Mohammed VI"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Route de Rabat",
+   "generic_printed": true,
+   "current_name": "Boulevard Moulay Ismail"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Amiral Courbet",
+   "generic_printed": true,
+   "current_name": "Rue Pierre Parent"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Barathon",
+   "generic_printed": true,
+   "current_name": "Rue Barathon"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Blondel",
+   "generic_printed": true,
+   "current_name": "Rue Ibn Khalqane"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Camille Saint-Saëns",
+   "generic_printed": true,
+   "current_name": "Rue Saint Saëns"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Cap. Lugherini",
+   "generic_printed": true,
+   "current_name": "Rue Souhail Lahcen"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Claude Lorrain",
+   "generic_printed": true,
+   "current_name": "Rue Mohamed Bahi"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Colbert",
+   "generic_printed": true,
+   "current_name": "Rue Chaouia"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Dalton",
+   "generic_printed": true,
+   "current_name": "Rue Lahcen el Arjoune"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de Charleville",
+   "generic_printed": true,
+   "current_name": "Rue Charleville"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de Foucauld",
+   "generic_printed": true,
+   "current_name": "Rue de Foucauld"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de l'Horloge",
+   "generic_printed": true,
+   "current_name": "Rue Allal Ben Abdellah"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de Provins",
+   "generic_printed": true,
+   "current_name": "Rue Faidi Khalifa"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de Reims",
+   "generic_printed": true,
+   "current_name": "Rue Zerhoune"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de Saint-Loubès",
+   "generic_printed": true,
+   "current_name": "Rue Al Khouzama"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de Salonique",
+   "generic_printed": true,
+   "current_name": "Rue Salonique"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue de Tours",
+   "generic_printed": true,
+   "current_name": "Rue Nichakra Rahal"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue des Colonies",
+   "generic_printed": true,
+   "current_name": "Rue Mohamed Sedki"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue des Oulad Ziane",
+   "generic_printed": true,
+   "current_name": "Rue Hommane Al Fatwaki"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue des Quinconces",
+   "generic_printed": true,
+   "current_name": "Rue Bachir Ibrahimi"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue du Capitaine Thiriat",
+   "generic_printed": true,
+   "current_name": "Rue Adjudant Mohamed Elouakili"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue du Colonel Scal",
+   "generic_printed": true,
+   "current_name": "Rue Al Amir Abdelkader"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue du Général Girardot",
+   "generic_printed": true,
+   "current_name": "Rue Ibn Majid Al Bahhar"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue du Lieutenant Mannevy",
+   "generic_printed": true,
+   "current_name": "Boulevard Ahmed Sebbagh"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue du Soldat Roch",
+   "generic_printed": true,
+   "current_name": "Rue Soldat Tawfik Abdelkader"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Dupleix",
+   "generic_printed": true,
+   "current_name": "Rue d'Azilal"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Forain",
+   "generic_printed": true,
+   "current_name": "Rue Chajarat Addor"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Georges Mercié",
+   "generic_printed": true,
+   "current_name": "Boulevard Mohamed Smiha"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Jean Bart",
+   "generic_printed": true,
+   "current_name": "Rue Ibn Rachid"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Lafayette",
+   "generic_printed": true,
+   "current_name": "Rue Faidi Khalifa"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Larrey",
+   "generic_printed": true,
+   "current_name": "Rue Tarik Bnou Ziad"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Lavoisier",
+   "generic_printed": true,
+   "current_name": "Rue Abou Hassan Askari"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Nolly",
+   "generic_printed": true,
+   "current_name": "Rue Brahim El Amraoui"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Regnault",
+   "generic_printed": true,
+   "current_name": "Rue Al Mortada"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Savorgnan de Brazza",
+   "generic_printed": true,
+   "current_name": "Rue Mohamed Diouri"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "street",
+   "old_name": "Rue Vésale",
+   "generic_printed": true,
+   "current_name": "Rue Abou Alaa Zahr"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "place",
+   "old_name": "Square Gentil",
+   "generic_printed": true,
+   "current_name": "Place Maréchal"
+  }
+ ]
+}

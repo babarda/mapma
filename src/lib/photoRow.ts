@@ -27,6 +27,8 @@ export interface PhotoRow {
   photographer?: string | null;
   publisher?: string | null;
   collection?: string | null;
+  street?: string | null;
+  street_old?: string | null;
   people?: string[] | null;
   trades?: string[] | null;
   // Optional embedded profile from a PostgREST join
@@ -72,6 +74,8 @@ export function rowToPhoto(r: PhotoRow): Photo {
     photographer: r.photographer ?? null,
     publisher: r.publisher ?? null,
     collection: r.collection ?? null,
+    street: r.street ?? null,
+    street_old: r.street_old ?? null,
     people: r.people ?? [],
     trades: r.trades ?? [],
   };

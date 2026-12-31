@@ -259,7 +259,8 @@
     "personnes": "Personnes",
     "collections": "Collections",
     "formats": "Formats",
-    "types": "Types de documents"
+    "types": "Types de documents",
+    "rues": "Rues"
   },
   "ArtDeco": {
     "metaTitle": "Casablanca Art déco : l’histoire de ses grands immeubles | MAPMA",
@@ -371,7 +372,12 @@
     "formatsTitle": "Formats",
     "formatsIntro": "Les photographies selon leur format, en hauteur ou en largeur.",
     "typesTitle": "Types de documents",
-    "typesIntro": "Photographies et cartes postales anciennes du Maroc."
+    "typesIntro": "Photographies et cartes postales anciennes du Maroc.",
+    "rueTitle": "{street}, {city} : la rue en photos anciennes",
+    "rueIntro": "{count, plural, one {# photographie montre} other {# photographies montrent}} le {street} à {city}, {one, select, yes {en {from}} other {de {from} à {to}}}.{hasOld, select, yes { Nom imprimé sur les cartes : {old}.} other {}}",
+    "ruesTitle": "Les rues en photos anciennes",
+    "ruesIntro": "Chaque rue nommée sur au moins deux photos, sous son nom d'aujourd'hui, avec l'ancien nom imprimé sur les cartes.",
+    "type_plan": "Plans"
   },
   "PhotoPage": {
     "date": "Date",
@@ -400,7 +406,10 @@
     "samePublisher": "Du même éditeur",
     "sameTradeOtherCities": "{trade} dans d'autres villes",
     "sameCollection": "Dans la même série",
-    "personnagePage": "{name} dans Personnages"
+    "personnagePage": "{name} dans Personnages",
+    "street": "Rue",
+    "streetOld": "imprimé {old}",
+    "sameStreet": "{street} à d'autres époques"
   },
   "ArtMap": {
     "views": "Les trois cartes",

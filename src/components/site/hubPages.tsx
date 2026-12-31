@@ -39,6 +39,7 @@ export type HubKind =
   | "photographe"
   | "personne"
   | "collection"
+  | "rue"
   | "format"
   | "type";
 
@@ -52,6 +53,7 @@ const KIND = {
   photographe: { list: "photographes", base: "/photographe/", index: "/photographes", nav: "photographes" },
   personne: { list: "personnes", base: "/personne/", index: "/personnes", nav: "personnes" },
   collection: { list: "collections", base: "/collection/", index: "/collections", nav: "collections" },
+  rue: { list: "rues", base: "/rue/", index: "/rues", nav: "rues" },
   format: { list: "formats", base: "/format/", index: "/formats", nav: "formats" },
   type: { list: "types", base: "/type/", index: "/types", nav: "types" },
 } as const;
@@ -75,6 +77,7 @@ function displayName(kind: HubKind, h: Hub, t: Tr, tcat: Tr, locale = "fr"): str
   if (kind === "decade") return t("decadeLabel", { decade: Number(h.name) });
   if (kind === "theme") return tcat(h.slug);
   if (kind === "metier") return tradeLabel(h.slug, locale);
+  if (kind === "rue") return `${h.name}, ${h.photos[0]?.city ?? ""}`;
   if (kind === "format") return t(`format_${h.slug}`);
   if (kind === "type") return t(`type_${h.slug}`);
   return h.name;
@@ -129,6 +132,14 @@ function texts(kind: HubKind, h: Hub, t: Tr, tcat: Tr, locale = "fr") {
       return { title: t("personneTitle", { name: h.name }), intro: t("personneIntro", { ...v, name: h.name }) };
     case "collection":
       return { title: t("collectionTitle", { name: h.name }), intro: t("collectionIntro", { ...v, name: h.name, cities: citiesIn(h.photos) }) };
+    case "rue": {
+      const city = h.photos[0]?.city ?? "";
+      const olds = Array.from(new Set(h.photos.map((p) => p.street_old).filter((x): x is string => !!x)));
+      return {
+        title: t("rueTitle", { street: h.name, city }),
+        intro: t("rueIntro", { ...v, street: h.name, city, hasOld: olds.length ? "yes" : "no", old: olds.join(", ") }),
+      };
+    }
     case "format": {
       const format = t(`format_${h.slug}`);
       return { title: t("formatTitle", { format }), intro: t("formatIntro", { ...v, format }) };
@@ -161,7 +172,7 @@ function mapHref(kind: HubKind, h: Hub): string {
 // ---------------------------------------------------------------------------
 // Static export: the slugs (and pages 2..N) of every hub
 // ---------------------------------------------------------------------------
-const ALL_KINDS: HubKind[] = ["city", "decade", "theme", "topic", "contributor", "metier", "photographe", "personne", "collection", "format", "type"];
+const ALL_KINDS: HubKind[] = ["city", "decade", "theme", "topic", "contributor", "metier", "photographe", "personne", "collection", "rue", "format", "type"];
 
 export async function hubStaticParams(kind: HubKind, _locale?: string) {
   const idx = await getIndex();
@@ -405,6 +416,8 @@ async function indexTexts(kind: HubKind, idx: ArchiveIndex, t: Tr) {
       return { title: t("personnesTitle"), intro: t("personnesIntro") };
     case "collection":
       return { title: t("collectionsTitle"), intro: t("collectionsIntro") };
+    case "rue":
+      return { title: t("ruesTitle"), intro: t("ruesIntro") };
     case "format":
       return { title: t("formatsTitle"), intro: t("formatsIntro") };
     case "type":

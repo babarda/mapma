@@ -35,7 +35,7 @@ if (!SB || !KEY) {
   process.exit(0);
 }
 const H = { apikey: KEY, Authorization: `Bearer ${KEY}` };
-const COLS = "id,title,description,tags,source,status,image_url,kind,orientation,photographer,publisher,collection,people,trades,facet_basis,facet_hints";
+const COLS = "id,title,description,tags,source,status,city,street,street_old,image_url,kind,orientation,photographer,publisher,collection,people,trades,facet_basis,facet_hints";
 
 async function readAll() {
   const rows = [];
@@ -158,7 +158,7 @@ for (const r of rows) {
   }
   values.orientation = orientation;
   const patch = {};
-  for (const k of ["kind", "orientation", "photographer", "publisher", "collection", "people", "trades"]) {
+  for (const k of ["kind", "orientation", "photographer", "publisher", "collection", "people", "trades", "street", "street_old"]) {
     if (!same(values[k], r[k])) patch[k] = values[k];
   }
   if (!same(basis, r.facet_basis)) patch.facet_basis = basis;
@@ -238,6 +238,7 @@ for (const r of rows) {
   count("photographer", n.photographer, pub);
   count("publisher", n.publisher, pub);
   count("collection", n.collection, pub);
+  count("street", n.street, pub);
   for (const t of n.trades ?? []) count("trades", t, pub);
   for (const p of n.people ?? []) count("people", p, pub);
   for (const l of n.facet_basis.leads ?? []) {

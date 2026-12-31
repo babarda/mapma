@@ -33,7 +33,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const out: MetadataRoute.Sitemap = [];
 
   out.push(...entries("/", { lastModified: now, changeFrequency: "daily", priority: 1 }));
-  for (const p of ["/cities", "/places", "/decades", "/themes", "/topics", "/contributors", "/metiers", "/photographes", "/personnes", "/collections", "/formats", "/types"]) {
+  for (const p of ["/cities", "/places", "/decades", "/themes", "/topics", "/contributors", "/metiers", "/photographes", "/personnes", "/collections", "/rues", "/formats", "/types"]) {
     out.push(...entries(p, { lastModified: now, changeFrequency: "weekly", priority: 0.8 }));
   }
   for (const p of ["/about", "/contribute"]) {
@@ -65,6 +65,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ["/photographe/", idx.photographes, 0.7],
     ["/personne/", idx.personnes, 0.7],
     ["/collection/", idx.collections, 0.7],
+    ["/rue/", idx.rues, 0.7],
     ["/format/", idx.formats, 0.4],
     ["/type/", idx.types, 0.4],
   ];

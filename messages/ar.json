@@ -259,7 +259,8 @@
     "personnes": "الشخصيات",
     "collections": "السلاسل",
     "formats": "الأشكال",
-    "types": "أنواع الوثائق"
+    "types": "أنواع الوثائق",
+    "rues": "الشوارع"
   },
   "ArtDeco": {
     "metaTitle": "الدار البيضاء آرت ديكو: حكايات أشهر عماراتها | MAPMA",
@@ -371,7 +372,12 @@
     "formatsTitle": "الأشكال",
     "formatsIntro": "الصور حسب شكلها، عمودية أو أفقية.",
     "typesTitle": "أنواع الوثائق",
-    "typesIntro": "صور فوتوغرافية وبطاقات بريدية قديمة من المغرب."
+    "typesIntro": "صور فوتوغرافية وبطاقات بريدية قديمة من المغرب.",
+    "rueTitle": "{street}، {city}: الشارع في الصور القديمة",
+    "rueIntro": "{count, plural, one {صورة واحدة تُظهر} two {صورتان تُظهران} few {# صور تُظهر} other {# صورة تُظهر}} {street} في {city}، {one, select, yes {سنة {from}} other {من {from} إلى {to}}}.{hasOld, select, yes { الاسم المطبوع على البطاقات: {old}.} other {}}",
+    "ruesTitle": "الشوارع في الصور القديمة",
+    "ruesIntro": "كل شارع ذُكر في صورتين على الأقل، باسمه الحالي، مع الاسم القديم المطبوع على البطاقات.",
+    "type_plan": "خرائط"
   },
   "PhotoPage": {
     "date": "التاريخ",
@@ -400,7 +406,10 @@
     "samePublisher": "للناشر نفسه",
     "sameTradeOtherCities": "{trade} في مدن أخرى",
     "sameCollection": "في السلسلة نفسها",
-    "personnagePage": "{name} في صفحة الشخصيات"
+    "personnagePage": "{name} في صفحة الشخصيات",
+    "street": "الشارع",
+    "streetOld": "مطبوع {old}",
+    "sameStreet": "{street} في سنوات أخرى"
   },
   "ArtMap": {
     "views": "الخرائط الثلاث",

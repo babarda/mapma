@@ -34,7 +34,7 @@ import {
   yearText,
 } from "@/lib/seo";
 import { shareMeta } from "@/lib/share";
-import { personLabel, personnageOf, tradeLabel } from "@/lib/facets";
+import { personLabel, personnageOf, streetSlug, tradeLabel } from "@/lib/facets";
 import type { Photo } from "@/lib/types";
 
 // Static export: one HTML file per verified photo and locale. Old slugs of a
@@ -136,6 +136,7 @@ export default async function PhotoPage({ params }: { params: Params }) {
   const phot = photo.photographer ? { name: photo.photographer, hub: hubOf(idx.photographes, slugify(photo.photographer)) } : null;
   const pub = photo.publisher ? { name: photo.publisher, hub: hubOf(idx.photographes, slugify(photo.publisher)) } : null;
   const coll = photo.collection ? { name: photo.collection, hub: hubOf(idx.collections, slugify(photo.collection)) } : null;
+  const street = photo.street ? { name: photo.street, old: photo.street_old ?? null, hub: hubOf(idx.rues, streetSlug(photo)) } : null;
   const formatHub = photo.orientation ? hubOf(idx.formats, photo.orientation) : undefined;
   const typeHub = photo.kind ? hubOf(idx.types, photo.kind) : undefined;
 
@@ -170,6 +171,10 @@ export default async function PhotoPage({ params }: { params: Params }) {
     if (other.length) {
       sideways.push({ key: "trade", title: t("sameTradeOtherCities", { trade: trades[0].name }), photos: other, href: `/metier/${trades[0].slug}` });
     }
+  }
+  if (street?.hub) {
+    const other = onePer(others(street.hub.photos, (p) => decadeOf(p) !== decade), (p) => decadeOf(p));
+    if (other.length) sideways.push({ key: "street", title: t("sameStreet", { street: street.name }), photos: other, href: `/rue/${street.hub.slug}` });
   }
   if (coll?.hub) {
     const other = others(coll.hub.photos).slice(0, 4);
@@ -403,6 +408,18 @@ export default async function PhotoPage({ params }: { params: Params }) {
                       )}
                     </FacetRow>
                   ) : null,
+                )}
+                {street && (
+                  <FacetRow label={t("street")}>
+                    {street.hub ? (
+                      <Link href={`/rue/${street.hub.slug}`} className="underline-offset-2 hover:underline">
+                        {street.name}
+                      </Link>
+                    ) : (
+                      street.name
+                    )}
+                    {street.old && street.old !== street.name ? <span className="text-ink/60"> ({t("streetOld", { old: street.old })})</span> : null}
+                  </FacetRow>
                 )}
                 {(typeHub || formatHub) && (
                   <FacetRow label={t("kind")}>

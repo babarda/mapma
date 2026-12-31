@@ -57,6 +57,10 @@ export interface Photo {
   publisher?: string | null;
   /** Collection or series printed on the card. */
   collection?: string | null;
+  /** Today's street name (OSM), from content/facets/streets.json. */
+  street?: string | null;
+  /** The street name as printed on the photo, when it differs. */
+  street_old?: string | null;
   /** Slugs of content/facets/vocab.json people. */
   people?: string[];
   /** Slugs of content/facets/vocab.json trades. */

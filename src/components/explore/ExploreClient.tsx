@@ -162,7 +162,7 @@ export default function ExploreClient({ photos: built, since }: Props) {
     if (c) setCity(c);
     const tg = sp.get("tag");
     if (tg) setTag(tg);
-    for (const kind of ["metier", "photographe", "personne", "collection", "format", "type"]) {
+    for (const kind of ["metier", "photographe", "personne", "collection", "rue", "format", "type"]) {
       const v = sp.get(kind);
       if (v) setFacet({ kind, slug: v });
     }
@@ -782,6 +782,8 @@ function hasFacet(p: Photo, kind: string, slug: string): boolean {
       return [p.photographer, p.publisher].some((n) => !!n && slugify(n) === slug);
     case "collection":
       return !!p.collection && slugify(p.collection) === slug;
+    case "rue":
+      return !!p.street && `${slugify(p.street)}-${slugify(p.city ?? "")}` === slug;
     case "format":
       return p.orientation === slug;
     case "type":
@@ -793,6 +795,11 @@ function hasFacet(p: Photo, kind: string, slug: string): boolean {
 
 /** Name of a tag as printed on its photos, for the filter label. */
 function facetName(photos: Photo[], kind: string, slug: string): string {
+  if (kind === "rue") {
+    for (const p of photos) {
+      if (p.street && `${slugify(p.street)}-${slugify(p.city ?? "")}` === slug) return `${p.street}, ${p.city}`;
+    }
+  }
   if (kind === "photographe" || kind === "collection") {
     for (const p of photos) {
       for (const n of kind === "collection" ? [p.collection] : [p.photographer, p.publisher]) {

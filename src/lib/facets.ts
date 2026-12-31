@@ -7,8 +7,8 @@ import vocab from "../../content/facets/vocab.json";
 import type { Photo } from "./types";
 import { slugify } from "./seo";
 
-export type FacetKind = "metier" | "photographe" | "personne" | "collection" | "format" | "type";
-export const FACET_KINDS: FacetKind[] = ["metier", "photographe", "personne", "collection", "format", "type"];
+export type FacetKind = "metier" | "photographe" | "personne" | "collection" | "rue" | "format" | "type";
+export const FACET_KINDS: FacetKind[] = ["metier", "photographe", "personne", "collection", "rue", "format", "type"];
 
 interface TradeDef { slug: string; fr: string; en: string; ar: string; personnage?: string }
 interface PersonDef { slug: string; name: string; personnage?: string }
@@ -40,6 +40,11 @@ export function creditsOf(p: Photo): { name: string; slug: string; role: "photog
   return out;
 }
 
+/** Page slug of a street: the name and its city, since every city has a Boulevard Mohammed V. */
+export function streetSlug(p: Photo): string {
+  return `${slugify(p.street ?? "")}-${slugify(p.city ?? "")}`;
+}
+
 /** The facet values of one photo, as {slug, name}; names of trades are French here. */
 export function facetKeys(p: Photo, kind: FacetKind): { slug: string; name: string }[] {
   switch (kind) {
@@ -51,6 +56,8 @@ export function facetKeys(p: Photo, kind: FacetKind): { slug: string; name: stri
       return (p.people ?? []).filter((s) => PEOPLE.has(s)).map((s) => ({ slug: s, name: personLabel(s) }));
     case "collection":
       return p.collection ? [{ slug: slugify(p.collection), name: p.collection }] : [];
+    case "rue":
+      return p.street ? [{ slug: streetSlug(p), name: p.street }] : [];
     case "format":
       return p.orientation ? [{ slug: p.orientation, name: p.orientation }] : [];
     case "type":

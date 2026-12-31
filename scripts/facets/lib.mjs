@@ -11,7 +11,7 @@
 // photo) or from a tag that the description confirms. Anything weaker is kept
 // as a lead in facet_basis.leads and the column stays empty.
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -243,6 +243,91 @@ function isArchiveHolder(holder) {
 // ---------------------------------------------------------------------------
 // One row
 // ---------------------------------------------------------------------------
+// ---- streets (migration 0010) ----------------------------------------------
+// content/facets/streets.json = checked entries of the street-name dictionary
+// (export_streets.mjs). Missing file: the filler keeps what the rows hold.
+const STREETS_F = path.join(here, "..", "..", "content", "facets", "streets.json");
+export const STREETS = existsSync(STREETS_F) ? JSON.parse(readFileSync(STREETS_F, "utf8")).streets : null;
+
+const S_STOP = new Set("rue boulevard bd avenue av place square de du des la le les l d el al et a au aux the of".split(" "));
+const S_LINK = "(?:de|du|des|la|le|les|l|d|el|al)";
+const STREET_FAMILY = { rue: "rue", boulevard: "boulevard|bd", bd: "boulevard|bd", avenue: "avenue|av", av: "avenue|av", route: "route" };
+const PLACE_WORDS = new Set(["place", "pl", "square", "rond", "parc", "jardin"]);
+const ENDERS = "a|au|aux|en|vers|et|avec|pendant|lors|dans|pres|devant|sous|sur|pour|depuis|vu|vue|entre|ou|un|une|le|la|les|l|cote|angle|coin";
+
+/** fold() plus the ordinal rule of the dictionary: 4eme, 4 eme, 4me become 4e. */
+function sfold(s) {
+  return fold(s).replace(/(\d) ?(?:e|eme|me|o)\b/g, "$1e");
+}
+const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/** Regex for one dictionary name, with the match rule of cp_place.dict_pin:
+ * the printed generic word must be the one of the plan (Rue, Boulevard,
+ * Avenue, Route), a street never matches a place text and the reverse, a name
+ * printed without a generic matches only after a street word. */
+function streetPattern(name, kind, genericPrinted) {
+  const words = sfold(name).split(" ");
+  const keyw = words.filter((w) => !S_STOP.has(w));
+  if (keyw.join(" ").length < 4) return null;
+  const g = words.find((w) => STREET_FAMILY[w] || PLACE_WORDS.has(w));
+  let gen;
+  if (g && STREET_FAMILY[g]) {
+    if (kind !== "street") return null;
+    gen = genericPrinted ? STREET_FAMILY[g] : "rue|boulevard|bd|avenue|av|route";
+  } else if (g && PLACE_WORDS.has(g)) {
+    if (kind !== "place") return null;
+    gen = "place|pl|square|rond point|parc|jardin";
+  } else if (kind === "street") {
+    gen = "rue|boulevard|bd|avenue|av|route";
+  } else {
+    return null; // a place printed without its word cannot be told from prose
+  }
+  const body = keyw.map(esc).join(`(?: ${S_LINK})* `);
+  return new RegExp(`(?:^| )(${gen})(?: ${S_LINK})* ${body}(?= (?:${ENDERS})(?: |$)|$)`);
+}
+
+const STREET_RULES = (STREETS ?? []).flatMap((e) => {
+  const city = sfold(e.city);
+  const rules = [];
+  const o = streetPattern(e.old_name, e.kind, e.generic_printed);
+  // An old name printed without its street word gets the word read on the card ("de la Liberte" -> "Rue de la Liberte").
+  const bare = !sfold(e.old_name).split(" ").some((w) => STREET_FAMILY[w] || PLACE_WORDS.has(w));
+  if (o) rules.push({ city, re: o, street: e.current_name, old: sfold(e.old_name) !== sfold(e.current_name) ? e.old_name : null, bare });
+  const c = streetPattern(e.current_name, e.kind, true);
+  if (c) rules.push({ city, re: c, street: e.current_name, old: null });
+  return rules;
+});
+
+const GEN_WORD = { rue: "Rue", boulevard: "Boulevard", bd: "Boulevard", avenue: "Avenue", av: "Avenue", route: "Route", place: "Place", pl: "Place", square: "Square", parc: "Parc", jardin: "Jardin", "rond point": "Rond-point" };
+const SEG = /[,.;:()\[\]«»"!?\n]| - /;
+
+/** First dictionary street named in the texts, same city. Returns null or {street, old, where}. */
+export function findStreet(row, texts) {
+  if (!STREET_RULES.length) return null;
+  const city = sfold(row.city);
+  if (!city) return null;
+  const cityWords = city.split(" ");
+  const rules = STREET_RULES.filter((r) => r.city === city);
+  if (!rules.length) return null;
+  for (const [where, list] of texts) {
+    for (const t of list) {
+      for (const raw of String(t ?? "").split(SEG)) {
+        // the city name after a street ("Boulevard de la Gare Casablanca") ends the name too
+        let seg = sfold(raw);
+        for (const w of cityWords) seg = seg.replace(new RegExp(` ${esc(w)}\\b.*$`), "");
+        if (!seg) continue;
+        for (const r of rules) {
+          const m = r.re.exec(seg);
+          if (!m) continue;
+          const old = r.old && r.bare ? `${GEN_WORD[m[1]] ?? m[1]} ${r.old}` : r.old;
+          return { street: r.street, old: old && sfold(old) !== sfold(r.street) ? old : null, where };
+        }
+      }
+    }
+  }
+  return null;
+}
+
 /**
  * Computes the facet columns of one row. `unlisted` comes from
  * unlistedCreditCounts over every row. Fields listed in facet_basis.manual
@@ -256,8 +341,9 @@ export function computeFacets(row, unlisted) {
   const verifiedArchive = row.status === "verified" && !/cpa|brocart/i.test(row.source ?? "");
 
   // kind
-  const kind = postcard ? "carte-postale" : "photographie";
-  basis.kind = postcard ? "tag, source or card reading" : "default";
+  const isPlan = (row.tags ?? []).some((t) => fold(t) === "plan");
+  const kind = isPlan ? "plan" : postcard ? "carte-postale" : "photographie";
+  basis.kind = isPlan ? "tag Plan" : postcard ? "tag, source or card reading" : "default";
 
   // credits
   let photographer = null;
@@ -361,7 +447,31 @@ export function computeFacets(row, unlisted) {
     collection,
     trades: [...tradeMap.keys()].sort(),
     people: [...peopleMap.keys()].sort(),
+    street: null,
+    street_old: null,
   };
+  if (STREETS === null) {
+    out.street = row.street ?? null;
+    out.street_old = row.street_old ?? null;
+  } else {
+    const strong = [
+      ["title", [row.title]],
+      ["printed caption", [hints.printed_caption]],
+      ["tag", row.tags ?? []],
+    ];
+    let hit = findStreet(row, strong);
+    // Descriptions carry background prose (an address of the school, the
+    // street of a hotel seen far off): a street read there is a lead only.
+    if (!hit) {
+      const d = findStreet(row, [["description", [row.description]]]);
+      if (d) leads.push({ field: "street", value: d.street, why: "description only" });
+    }
+    if (hit) {
+      out.street = hit.street;
+      out.street_old = hit.old;
+      basis.street = hit.where;
+    }
+  }
 
   // hand corrections win
   const prev = row.facet_basis ?? {};

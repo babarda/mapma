@@ -259,7 +259,8 @@
     "personnes": "People",
     "collections": "Collections",
     "formats": "Formats",
-    "types": "Document types"
+    "types": "Document types",
+    "rues": "Streets"
   },
   "ArtDeco": {
     "metaTitle": "Art Deco Casablanca: the stories of its great buildings | MAPMA",
@@ -371,7 +372,12 @@
     "formatsTitle": "Formats",
     "formatsIntro": "The photographs by format, upright or wide.",
     "typesTitle": "Document types",
-    "typesIntro": "Old photographs and postcards of Morocco."
+    "typesIntro": "Old photographs and postcards of Morocco.",
+    "rueTitle": "{street}, {city}: the street in old photographs",
+    "rueIntro": "{count, plural, one {# photograph shows} other {# photographs show}} {street} in {city}, {one, select, yes {in {from}} other {from {from} to {to}}}.{hasOld, select, yes { Name printed on the cards: {old}.} other {}}",
+    "ruesTitle": "Streets in old photographs",
+    "ruesIntro": "Every street named on at least two photographs, under today's name, with the old name printed on the cards.",
+    "type_plan": "Maps"
   },
   "PhotoPage": {
     "date": "Date",
@@ -400,7 +406,10 @@
     "samePublisher": "From the same publisher",
     "sameTradeOtherCities": "{trade} in other cities",
     "sameCollection": "In the same series",
-    "personnagePage": "{name} in Personnages"
+    "personnagePage": "{name} in Personnages",
+    "street": "Street",
+    "streetOld": "printed {old}",
+    "sameStreet": "{street} in other years"
   },
   "ArtMap": {
     "views": "The three maps",

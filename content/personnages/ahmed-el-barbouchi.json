@@ -53,5 +53,9 @@
   "era": "printed notice: chef des troupes chérifiennes du Souss 1921-1934"
  },
  "cover": "ahmed-el-barbouchi-f01",
- "coverPos": "50% 45%"
+ "coverImg": {
+  "img": "ahmed-el-barbouchi-f01-face",
+  "w": 278,
+  "h": 337
+ }
 }

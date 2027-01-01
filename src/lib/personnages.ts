@@ -51,6 +51,8 @@ export interface Personnage {
   cover?: string | null;
   /** CSS object-position of the cover in the 4:5 wall frame, default "50% 20%". */
   coverPos?: string;
+  /** Cut of the cover picture that frames the person alone (a portrait inset or one numbered man of a group card). */
+  coverImg?: { img: string; w: number; h: number };
 }
 
 const DIR = path.join(process.cwd(), "content", "personnages");
@@ -75,7 +77,10 @@ export const getPersonnage = (slug: string) => getPersonnages().find((p) => p.sl
  */
 export function coverOf(p: Personnage): Portrait | null {
   if (p.cover === null) return null;
-  if (p.cover) return p.photos.find((x) => x.img === p.cover) ?? null;
+  if (p.cover) {
+    const c = p.photos.find((x) => x.img === p.cover);
+    return c ? (p.coverImg ? { ...c, ...p.coverImg } : c) : null;
+  }
   const g = (x: Portrait) => x.basis?.glm;
   const alone = (x: Portrait) => g(x)?.shows === "person_alone";
   return (

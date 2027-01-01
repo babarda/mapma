@@ -36,5 +36,10 @@
   "owner": "Samir Amsaih",
   "era": "'justice indigène' of Casablanca on the printed caption; undated card, bucket protectorat, TBC"
  },
- "cover": "omar-tazi-f01"
+ "cover": "omar-tazi-f01",
+ "coverImg": {
+  "img": "omar-tazi-f01-face",
+  "w": 190,
+  "h": 238
+ }
 }

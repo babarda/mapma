@@ -51,5 +51,9 @@
   "era": "Wikipedia: pacha of Casablanca during the bombardment of 5-7 August 1907"
  },
  "cover": "bou-baker-f01",
- "coverPos": "100% 30%"
+ "coverImg": {
+  "img": "bou-baker-f01-face",
+  "w": 219,
+  "h": 273
+ }
 }

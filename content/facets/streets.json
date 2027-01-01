@@ -532,6 +532,454 @@
    "old_name": "Square Gentil",
    "generic_printed": true,
    "current_name": "Place Maréchal"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Avenue d'Algérie",
+   "generic_printed": true,
+   "current_name": "Boulevard Mohammed V"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Avenue de Paris",
+   "generic_printed": true,
+   "current_name": "Rue Oumam Moutahida"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard A. Briand",
+   "generic_printed": true,
+   "current_name": "Boulevard Mohammed Ben Abdellah Chefchaouni"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard Aug. Kraus",
+   "generic_printed": true,
+   "current_name": "Boulevard Hanan Fatouaki"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard Carmot",
+   "generic_printed": true,
+   "current_name": "Boulevard Zerktouni"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard de la Marne",
+   "generic_printed": true,
+   "current_name": "Avenue des Forces Armées Royales (FAR)"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard du Général Moinier",
+   "generic_printed": true,
+   "current_name": "Boulevard Youssef Ibn Tachafine"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard du Général Poeymirau",
+   "generic_printed": true,
+   "current_name": "Boulevard Hassan Loukili"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard du Maréchal Bugeaud",
+   "generic_printed": true,
+   "current_name": "Rue Driss Ben Bouchaib"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard Maréchal Foch",
+   "generic_printed": true,
+   "current_name": "Boulevard Mohammed Derfoufi"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Boulevard Martimprey",
+   "generic_printed": true,
+   "current_name": "Boulevard Ahfir"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Rue de Casablanca",
+   "generic_printed": true,
+   "current_name": "Rue Casablanca"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Rue de Marrakech",
+   "generic_printed": true,
+   "current_name": "Rue de Marrakech"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Rue du Maréchal Pétain",
+   "generic_printed": true,
+   "current_name": "Boulevard Al Mourabitine"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Rue el Mazouzi",
+   "generic_printed": true,
+   "current_name": "Impasse el Mazouzi"
+  },
+  {
+   "city": "Oujda",
+   "kind": "street",
+   "old_name": "Rue Sidi Ziane",
+   "generic_printed": true,
+   "current_name": "Rue El Wahda"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Avenue d'Alger",
+   "generic_printed": true,
+   "current_name": "Avenue d'Alger"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Avenue de Saint-Aulaire",
+   "generic_printed": true,
+   "current_name": "Avenue d'Ouarzazate"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Avenue Delcassé",
+   "generic_printed": true,
+   "current_name": "Rue Prince Moulay Abdellah"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Avenue du Général Moinier",
+   "generic_printed": false,
+   "current_name": "Avenue Al Alaouiyine"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Avenue du Père de Foucauld",
+   "generic_printed": true,
+   "current_name": "Avenue Al Alaouiyine"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Avenue Jean Jaurès",
+   "generic_printed": true,
+   "current_name": "Avenue Jean Jaurès"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "de Mostaganem",
+   "generic_printed": false,
+   "current_name": "Rue de Sefrou"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "de Petrograd",
+   "generic_printed": false,
+   "current_name": "Rue Mohamed Maddour"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "de Strasbourg",
+   "generic_printed": false,
+   "current_name": "Avenue des Nations Unies"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "de Touraine",
+   "generic_printed": false,
+   "current_name": "Rue Ibn Hajar"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "du Sénégal",
+   "generic_printed": false,
+   "current_name": "Avenue Al Maghrib Al Arabi"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Frédéric Mistral",
+   "generic_printed": false,
+   "current_name": "Rue Mohamed Abdouh"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Route de Meknès",
+   "generic_printed": true,
+   "current_name": "Avenue Hassan II"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue Alfred de Musset",
+   "generic_printed": true,
+   "current_name": "Abou Nouas"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue Curie",
+   "generic_printed": true,
+   "current_name": "Rue Curie"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue d'Ajaccio",
+   "generic_printed": true,
+   "current_name": "Rue Beni Mellel"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de Bruxelles",
+   "generic_printed": true,
+   "current_name": "Rue de Bruxelles"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de Colmar",
+   "generic_printed": true,
+   "current_name": "Avenue Inaouin"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de la Franche-Comté",
+   "generic_printed": false,
+   "current_name": "Rue Daraa"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de la Tour Hassan",
+   "generic_printed": false,
+   "current_name": "Avenue de la Tour Hassan"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de Provence",
+   "generic_printed": true,
+   "current_name": "Rue Al Achaari"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de Sordier",
+   "generic_printed": true,
+   "current_name": "Rue du Caire"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de Taza",
+   "generic_printed": true,
+   "current_name": "Rue de Taza"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue de Toulouse",
+   "generic_printed": true,
+   "current_name": "Rue Mohamed Jazouli"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue Déroulède",
+   "generic_printed": true,
+   "current_name": "Rue Ibn Tayeb Al Kadiri"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue des Alaouites",
+   "generic_printed": true,
+   "current_name": "Rue Mourabitine"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue des Filaos",
+   "generic_printed": true,
+   "current_name": "Abbas Ghanam"
+  },
+  {
+   "city": "Rabat",
+   "kind": "street",
+   "old_name": "Rue du Général Pellé",
+   "generic_printed": true,
+   "current_name": "Rue d'El Jadida"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle de Méjico",
+   "generic_printed": true,
+   "current_name": "Rue du Mexique"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle del Dante",
+   "generic_printed": true,
+   "current_name": "Rue Al Farabi"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle del Monte",
+   "generic_printed": true,
+   "current_name": "Route de la Veille Montagne"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Francisco Victoria",
+   "generic_printed": true,
+   "current_name": "Rue Saidia"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Garibaldi",
+   "generic_printed": true,
+   "current_name": "Rue Assad Ibn Al Farrat"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Gibraltar",
+   "generic_printed": true,
+   "current_name": "Rue Gibraltar"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Hasnona",
+   "generic_printed": true,
+   "current_name": "Rue Hasnouna"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Muley Hassan",
+   "generic_printed": true,
+   "current_name": "Avenue Moulay Al Hassan"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Pestalozzi",
+   "generic_printed": true,
+   "current_name": "Rue Okba Ibn Naffiy"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Quevedo",
+   "generic_printed": true,
+   "current_name": "Avenue de la Résistance"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Salvador Hassan",
+   "generic_printed": true,
+   "current_name": "Rue Chakib Arsalane"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Shakespeare",
+   "generic_printed": true,
+   "current_name": "Rue Shakespeare"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Calle Victor Hugo",
+   "generic_printed": true,
+   "current_name": "Rue Abou Ali El Mâari"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Colón",
+   "generic_printed": false,
+   "current_name": "Rue 10"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Cristóbal",
+   "generic_printed": false,
+   "current_name": "Rue Christophe Colomb"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Gutenberg",
+   "generic_printed": false,
+   "current_name": "Rue Goutbourg"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Mendelsohn Bartholdy",
+   "generic_printed": false,
+   "current_name": "Avenue Idriss Premier"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "New Mountain Road",
+   "generic_printed": true,
+   "current_name": "Route California"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Paseo Cenarro",
+   "generic_printed": true,
+   "current_name": "Avenue Ibn Al Abbar"
+  },
+  {
+   "city": "Tanger",
+   "kind": "street",
+   "old_name": "Sir John Drummond Hay",
+   "generic_printed": false,
+   "current_name": "Avenue Ibn Hazm"
   }
  ]
 }

@@ -249,10 +249,10 @@ function isArchiveHolder(holder) {
 const STREETS_F = path.join(here, "..", "..", "content", "facets", "streets.json");
 export const STREETS = existsSync(STREETS_F) ? JSON.parse(readFileSync(STREETS_F, "utf8")).streets : null;
 
-const S_STOP = new Set("rue boulevard bd avenue av place square de du des la le les l d el al et a au aux the of".split(" "));
-const S_LINK = "(?:de|du|des|la|le|les|l|d|el|al)";
-const STREET_FAMILY = { rue: "rue", boulevard: "boulevard|bd", bd: "boulevard|bd", avenue: "avenue|av", av: "avenue|av", route: "route" };
-const PLACE_WORDS = new Set(["place", "pl", "square", "rond", "parc", "jardin"]);
+const S_STOP = new Set("rue boulevard bd avenue av place square calle avenida paseo plaza de du des del la le les los las l d el al et y a au aux the of".split(" "));
+const S_LINK = "(?:de|du|des|del|la|le|les|los|las|l|d|el|al)";
+const STREET_FAMILY = { rue: "rue", boulevard: "boulevard|bd", bd: "boulevard|bd", avenue: "avenue|av", av: "avenue|av", route: "route", calle: "calle|rue", avenida: "avenida|avenue|av", paseo: "paseo" };
+const PLACE_WORDS = new Set(["place", "pl", "square", "rond", "parc", "jardin", "plaza"]);
 const ENDERS = "a|au|aux|en|vers|et|avec|pendant|lors|dans|pres|devant|sous|sur|pour|depuis|vu|vue|entre|ou|un|une|le|la|les|l|cote|angle|coin";
 
 /** fold() plus the ordinal rule of the dictionary: 4eme, 4 eme, 4me become 4e. */
@@ -273,12 +273,12 @@ function streetPattern(name, kind, genericPrinted) {
   let gen;
   if (g && STREET_FAMILY[g]) {
     if (kind !== "street") return null;
-    gen = genericPrinted ? STREET_FAMILY[g] : "rue|boulevard|bd|avenue|av|route";
+    gen = genericPrinted ? STREET_FAMILY[g] : "rue|boulevard|bd|avenue|av|route|calle|avenida|paseo";
   } else if (g && PLACE_WORDS.has(g)) {
     if (kind !== "place") return null;
-    gen = "place|pl|square|rond point|parc|jardin";
+    gen = "place|pl|square|rond point|parc|jardin|plaza";
   } else if (kind === "street") {
-    gen = "rue|boulevard|bd|avenue|av|route";
+    gen = "rue|boulevard|bd|avenue|av|route|calle|avenida|paseo";
   } else {
     return null; // a place printed without its word cannot be told from prose
   }
@@ -298,7 +298,7 @@ const STREET_RULES = (STREETS ?? []).flatMap((e) => {
   return rules;
 });
 
-const GEN_WORD = { rue: "Rue", boulevard: "Boulevard", bd: "Boulevard", avenue: "Avenue", av: "Avenue", route: "Route", place: "Place", pl: "Place", square: "Square", parc: "Parc", jardin: "Jardin", "rond point": "Rond-point" };
+const GEN_WORD = { rue: "Rue", boulevard: "Boulevard", bd: "Boulevard", avenue: "Avenue", av: "Avenue", route: "Route", place: "Place", pl: "Place", square: "Square", parc: "Parc", jardin: "Jardin", "rond point": "Rond-point", calle: "Calle", avenida: "Avenida", paseo: "Paseo", plaza: "Plaza" };
 const SEG = /[,.;:()\[\]«»"!?\n]| - /;
 
 /** First dictionary street named in the texts, same city. Returns null or {street, old, where}. */

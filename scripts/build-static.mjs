@@ -5,8 +5,8 @@
 //    STATIC_EXPORT=1, then puts them back, even on failure.
 // 2. Moves the English pages from out/en/ to the root, so English keeps its
 //    unprefixed URLs (/cities, /photo/...), as next-intl "as-needed" did.
-// 3. Drops the .txt router files of the photo pages (3 per photo): the free
-//    Pages plan takes 20,000 files. A click on a photo loads its page in full.
+// 3. Drops the .txt router files of the photo and large hub pages: the free
+//    Pages plan takes 20,000 files. A click on those loads the page in full.
 // 4. Writes out/_meta/photo-slugs.json (8-hex id -> current slug) for the
 //    photo redirect in functions/_middleware.js.
 // Before and after the build, check-public-text.mjs reads what visitors read:
@@ -100,19 +100,24 @@ for (const [s, d] of [["en.html", "index.html"], ["en.txt", "index.txt"]]) {
   }
 }
 
-// Photo pages: keep the HTML, drop the router payload next to it. Without it
-// the client router loads the page in full (links to photos set prefetch={false}).
+// Photo pages and the large hub families: keep the HTML, drop the router
+// payload next to it. Without it the client router loads the page in full.
+// The hub families joined on 1 Jan 2027: with the facet hubs and their
+// pages 2..N (hubpage/) the export reached 22,649 files.
+const LEAN = ["photo", "hubpage", "topic", "place", "photographe", "city", "contributor"];
 let dropped = 0;
-for (const dir of ["photo", "fr/photo", "ar/photo"]) {
-  const d = path.join(out, dir);
-  if (!fs.existsSync(d)) continue;
-  for (const f of fs.readdirSync(d)) {
+function drop(d) {
+  if (!fs.existsSync(d)) return;
+  for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    const f = e.name;
+    if (e.isDirectory()) { drop(path.join(d, f)); continue; }
     if (!f.endsWith(".txt") || !fs.existsSync(path.join(d, `${f.slice(0, -4)}.html`))) continue;
     fs.rmSync(path.join(d, f));
     dropped++;
   }
 }
-console.log(`photo pages: ${dropped} .txt files dropped`);
+for (const dir of LEAN) for (const loc of ["", "fr", "ar"]) drop(path.join(out, loc, dir));
+console.log(`photo and hub pages: ${dropped} .txt files dropped`);
 
 // Photo slug map from the exported English photo pages.
 const slugs = {};

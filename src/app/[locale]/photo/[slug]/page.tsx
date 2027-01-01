@@ -172,7 +172,9 @@ export default async function PhotoPage({ params }: { params: Params }) {
       sideways.push({ key: "trade", title: t("sameTradeOtherCities", { trade: trades[0].name }), photos: other, href: `/metier/${trades[0].slug}` });
     }
   }
-  if (street?.hub) {
+  // The street group only when no place page of the same name already gives that row.
+  const placeName = places[0] ? placeRef(places[0], L).name.toLowerCase() : null;
+  if (street?.hub && placeName !== street.name.toLowerCase()) {
     const other = onePer(others(street.hub.photos, (p) => decadeOf(p) !== decade), (p) => decadeOf(p));
     if (other.length) sideways.push({ key: "street", title: t("sameStreet", { street: street.name }), photos: other, href: `/rue/${street.hub.slug}` });
   }

@@ -207,10 +207,12 @@ export async function hubDetailMetadata(
   const { title, intro } = texts(kind, h, t, tcat, locale);
   const { page } = paginate(h.photos, pageParam);
   const path = `${KIND[kind].base}${slug}${page > 1 ? `?page=${page}` : ""}`;
+  // A subject that repeats a facet page names that page as canonical.
+  const same = kind === "topic" ? idx.topicSameAs.get(slug) : undefined;
   return {
     title: page > 1 ? `${title} (${t("page", { page, total: Math.ceil(h.photos.length / 48) })})` : title,
     description: intro.length > 158 ? `${intro.slice(0, 155).replace(/\s+\S*$/, "")}...` : intro,
-    alternates: alternatesFor(locale, path),
+    alternates: alternatesFor(locale, same ?? path),
     ...shareMeta({
       locale,
       path,
@@ -252,7 +254,7 @@ export async function HubDetail({
     cityCounts.set(p.city, (cityCounts.get(p.city) ?? 0) + 1);
     for (const tag of p.tags) {
       const s = slugify(tag);
-      if (idx.topicSlugs.has(s) && !(kind === "topic" && s === h.slug)) {
+      if (idx.topicSlugs.has(s) && !(kind === "topic" && s === h.slug) && idx.topicSameAs.get(s) !== `${KIND[kind].base}${h.slug}`) {
         topicCounts.set(s, (topicCounts.get(s) ?? 0) + 1);
       }
     }
@@ -270,7 +272,7 @@ export async function HubDetail({
     .sort((a, b) => b[1] - a[1])
     .slice(0, 18)
     .map(([s, n]) => ({
-      href: `/topic/${s}`,
+      href: idx.topicSameAs.get(s) ?? `/topic/${s}`,
       name: idx.topics.find((x) => x.slug === s)?.name ?? s,
       count: n,
     }));

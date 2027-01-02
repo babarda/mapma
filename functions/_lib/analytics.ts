@@ -59,7 +59,7 @@ const BOT_RE =
 const SEARCH_RE = /(^|\.)(google|bing|duckduckgo|yahoo|yandex|ecosia|qwant|baidu|startpage|brave)\./;
 const SOCIAL_RE =
   /(^|\.)(facebook|fb|instagram|threads|twitter|x|t|linkedin|reddit|pinterest|tiktok|youtube|snapchat|whatsapp|telegram|messenger|lnkd)\.(com|net|me|co|org|in)$|^l\.(facebook|instagram)\.com$|^lm\.facebook\.com$/;
-const AI_RE = /(chatgpt|openai|perplexity|claude|anthropic|gemini\.google|copilot\.microsoft|you)\.(com|ai)$/;
+const AI_RE = /(chatgpt|openai|perplexity|claude|anthropic|gemini\.google|copilot(\.microsoft)?|you)\.(com|ai)$/;
 
 // ---------------------------------------------------------------------------
 // Classification helpers (pure, exported for tests)
@@ -107,6 +107,9 @@ export function classifyChannel(
   utmMedium?: string | null,
 ): Channel {
   const medium = (utmMedium ?? "").toLowerCase();
+  // AI answer engines tag their links (ChatGPT adds utm_source=chatgpt.com): an AI visit, not a campaign.
+  const source = (utmSource ?? "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
+  if ((host && AI_RE.test(host)) || (source && AI_RE.test(source))) return "ai";
   if (utmSource || medium) {
     if (/cpc|ppc|paid|display|cpm|ads?$/.test(medium)) return "paid";
     if (/social/.test(medium)) return "social";

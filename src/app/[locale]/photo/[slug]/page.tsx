@@ -345,7 +345,7 @@ export default async function PhotoPage({ params }: { params: Params }) {
                           <span key={`${tag}-${i}`}>
                             {i > 0 && " · "}
                             {place || idx.topicSlugs.has(s) ? (
-                              <Link href={place ? `/place/${place.slug}` : `/topic/${s}`} className="underline-offset-2 hover:underline">
+                              <Link href={place ? `/place/${place.slug}` : idx.topicSameAs.get(s) ?? `/topic/${s}`} className="underline-offset-2 hover:underline">
                                 {tag}
                               </Link>
                             ) : (

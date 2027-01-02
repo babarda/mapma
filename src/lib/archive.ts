@@ -106,6 +106,8 @@ export interface ArchiveIndex {
   types: Hub[];
   citySlug: Map<string, string>;
   topicSlugs: Set<string>;
+  /** Subject slug -> facet page that already holds every one of its photos ("carte-postale" -> /type/carte-postale). */
+  topicSameAs: Map<string, string>;
   contributorSlugs: Set<string>;
 }
 
@@ -174,6 +176,32 @@ export const getIndex = cache(async (): Promise<ArchiveIndex> => {
   const formats = group(photos, (p) => facetKeys(p, "format"), 1);
   const types = group(photos, (p) => facetKeys(p, "type"), 1);
 
+  // A subject that repeats a facet value points to the facet page, only when
+  // that page holds every photo of the subject (no photo lost on the way).
+  const topicSameAs = new Map<string, string>();
+  const families: [Hub[], string][] = [
+    [types, "/type/"],
+    [photographes, "/photographe/"],
+    [collections, "/collection/"],
+    [metiers, "/metier/"],
+    [personnes, "/personne/"],
+  ];
+  for (const h of topics) {
+    const cands: [Hub, string][] = [];
+    for (const [list, base] of families) {
+      const f = list.find((x) => x.slug === h.slug);
+      if (f) cands.push([f, `${base}${f.slug}`]);
+    }
+    for (const f of rues) if (slugify(f.name) === h.slug) cands.push([f, `/rue/${f.slug}`]);
+    for (const [f, href] of cands) {
+      const ids = new Set(f.photos.map((p) => p.id));
+      if (h.photos.every((p) => ids.has(p.id))) {
+        topicSameAs.set(h.slug, href);
+        break;
+      }
+    }
+  }
+
   return {
     photos,
     byPrefix,
@@ -191,6 +219,7 @@ export const getIndex = cache(async (): Promise<ArchiveIndex> => {
     contributors,
     citySlug: new Map(cities.map((h) => [h.name, h.slug])),
     topicSlugs: new Set(topics.map((h) => h.slug)),
+    topicSameAs,
     contributorSlugs: new Set(contributors.map((h) => h.slug)),
   };
 });

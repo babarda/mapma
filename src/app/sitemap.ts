@@ -60,7 +60,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ["/city/", idx.cities, 0.8],
     ["/decade/", idx.decades, 0.7],
     ["/theme/", idx.themes, 0.7],
-    ["/topic/", idx.topics, 0.6],
+    ["/topic/", idx.topics.filter((h) => !idx.topicSameAs.has(h.slug)), 0.6],
     ["/contributor/", idx.contributors, 0.5],
     ["/metier/", idx.metiers, 0.7],
     ["/photographe/", idx.photographes, 0.7],

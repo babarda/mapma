@@ -50,7 +50,7 @@ export async function GET() {
     ...places.map((h) => `- [${h.fr}, ${h.city}](${link(`/place/${h.slug}`)}): ${h.photos.length} photographs${h.from ? `, ${h.from} to ${h.to}` : ""}`),
     "",
     "## Most photographed places and subjects",
-    ...idx.topics.slice(0, 60).map((h) => `- [${h.name}](${link(`/topic/${h.slug}`)}): ${h.photos.length} photographs, ${h.from} to ${h.to}`),
+    ...idx.topics.filter((h) => !idx.topicSameAs.has(h.slug)).slice(0, 60).map((h) => `- [${h.name}](${link(`/topic/${h.slug}`)}): ${h.photos.length} photographs, ${h.from} to ${h.to}`),
     "",
     "## Optional",
     `- [Sitemap](${link("/sitemap.xml")}): every photo page`,

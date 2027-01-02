@@ -374,7 +374,7 @@
     "formatsIntro": "الصور حسب شكلها، عمودية أو أفقية.",
     "typesTitle": "أنواع الوثائق",
     "typesIntro": "صور فوتوغرافية وبطاقات بريدية قديمة من المغرب.",
-    "rueTitle": "{street}، {city}: الشارع في الصور القديمة",
+    "rueTitle": "{street}، {city}: {what, select, square {الساحة} other {الشارع}} في الصور القديمة",
     "rueIntro": "{count, plural, one {صورة واحدة تُظهر} two {صورتان تُظهران} few {# صور تُظهر} other {# صورة تُظهر}} {street} في {city}، {one, select, yes {سنة {from}} other {من {from} إلى {to}}}.{hasOld, select, yes { الاسم المطبوع على البطاقات: {old}.} other {}}",
     "ruesTitle": "الشوارع في الصور القديمة",
     "ruesIntro": "كل شارع ذُكر في صورتين على الأقل، باسمه الحالي، مع الاسم القديم المطبوع على البطاقات.",

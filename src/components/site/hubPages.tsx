@@ -135,9 +135,13 @@ function texts(kind: HubKind, h: Hub, t: Tr, tcat: Tr, locale = "fr") {
     case "rue": {
       const city = h.photos[0]?.city ?? "";
       const olds = Array.from(new Set(h.photos.map((p) => p.street_old).filter((x): x is string => !!x)));
+      // French article and kind from the street word: le Boulevard, la Rue, l'Avenue; a Place is a square.
+      const w = fold(h.name).split(/[\s-]/)[0];
+      const what = /^(place|square|rond|parc|jardin|plaza)$/.test(w) ? "square" : "street";
+      const art = /^[aeiouyh]/.test(w) ? "l'" : /^(rue|place|route|corniche|plaza|calle|avenida)$/.test(w) ? "la " : "le ";
       return {
-        title: t("rueTitle", { street: h.name, city }),
-        intro: t("rueIntro", { ...v, street: h.name, city, hasOld: olds.length ? "yes" : "no", old: olds.join(", ") }),
+        title: t("rueTitle", { street: h.name, city, what }),
+        intro: t("rueIntro", { ...v, street: h.name, city, art, hasOld: olds.length ? "yes" : "no", old: olds.join(", ") }),
       };
     }
     case "format": {

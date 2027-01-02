@@ -51,6 +51,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   out.push(...entries("/personnages", { changeFrequency: "weekly", priority: 0.9 }));
+  out.push(...entries("/cartes", { changeFrequency: "monthly", priority: 0.7 }));
   for (const p of getPersonnages()) {
     out.push(...entries(`/personnages/${p.slug}`, { lastModified: new Date(p.updated), changeFrequency: "weekly", priority: 0.8 }));
   }

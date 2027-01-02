@@ -249,6 +249,13 @@
   {
    "city": "Casablanca",
    "kind": "place",
+   "old_name": "Place de la Révolution Française",
+   "generic_printed": true,
+   "current_name": "Place Lemaigre Dubreuil"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "place",
    "old_name": "Place de la Victoire",
    "generic_printed": true,
    "current_name": "Place de la Victoire"
@@ -259,6 +266,13 @@
    "old_name": "Place de Verdun",
    "generic_printed": true,
    "current_name": "Parc de l'Hypercentre"
+  },
+  {
+   "city": "Casablanca",
+   "kind": "place",
+   "old_name": "Rond-Point Savorgnan de Brazza",
+   "generic_printed": true,
+   "current_name": "Place de Dakar"
   },
   {
    "city": "Casablanca",
@@ -728,6 +742,20 @@
    "old_name": "Frédéric Mistral",
    "generic_printed": false,
    "current_name": "Rue Mohamed Abdouh"
+  },
+  {
+   "city": "Rabat",
+   "kind": "place",
+   "old_name": "Place Duclos",
+   "generic_printed": true,
+   "current_name": "Place de l'Unité Africaine"
+  },
+  {
+   "city": "Rabat",
+   "kind": "place",
+   "old_name": "Place Lyautey",
+   "generic_printed": true,
+   "current_name": "Place Mohamed V"
   },
   {
    "city": "Rabat",

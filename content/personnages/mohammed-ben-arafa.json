@@ -281,5 +281,10 @@
   "frwiki_summary": "Sidi Mohammed ben Arafa, né le 18 mars 1886 à Fès et mort le 17 juillet 1976 à Nice, est un sultan que la France plaça brièvement sur le trône de l'Empire chérifien après en avoir chassé le 21 août 1953 le sultan Sidi Mohammed ben Youssef. Il y reste jusqu'à sa date d'abdication le 1er octobre 1955, avant le retour triomphal, revenu de son lieu d'exil (Madagascar) de Ben Youssef le 16 novembre 1955, qui est considéré par les autorités marocaines comme date de l'indépendance, théoriquement reconnue par la France le 2 mars 1956.",
   "commons_cats": null
  },
- "cover": null
+ "cover": "mohammed-ben-arafa-c02",
+ "coverImg": {
+  "img": "mohammed-ben-arafa-c02-face",
+  "w": 250,
+  "h": 312
+ }
 }
